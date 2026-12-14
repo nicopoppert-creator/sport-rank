@@ -14,6 +14,7 @@ import {
   SelectValue,
 } from "@/components/ui/select"
 import { Separator } from "@/components/ui/separator"
+import { AthleteMediaPanel } from "@/components/athlete-media-panel"
 import { VisitorRankingPanel } from "@/components/visitor-ranking-panel"
 import {
   SKILL_KEYS,
@@ -404,6 +405,8 @@ export function RankingBoard() {
                           )}
                         </div>
                       )}
+
+                      {isOpen ? <AthleteMediaPanel athlete={athlete} /> : null}
 
                       {athlete.active && athlete.currentSkills ? (
                         <div className="space-y-2">

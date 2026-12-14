@@ -52,6 +52,7 @@ export type Athlete = {
   peakYear?: number | null
   peakGame?: string | null
   peakMomentSource?: string | null
+  youtubeChannelId?: string | null
   metrics: AthleteMetrics
   skills: Record<SkillKey, number>
   skillMeta: Record<SkillKey, SkillMeta>

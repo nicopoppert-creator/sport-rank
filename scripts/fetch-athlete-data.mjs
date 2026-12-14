@@ -409,6 +409,13 @@ function claimValues(entity, prop) {
     .filter(Boolean)
 }
 
+/** Wikidata P2397 YouTube channel ID (string). */
+function extractYoutubeChannelId(entity) {
+  const raw = claimValues(entity, "P2397")[0]
+  if (typeof raw === "string" && raw.trim()) return raw.trim()
+  return null
+}
+
 function birthYear(entity) {
   const raw = claimValues(entity, "P569")[0]
   if (!raw?.time) return null
@@ -795,6 +802,8 @@ async function main() {
       }
     }
 
+    const youtubeChannelId = extractYoutubeChannelId(entity)
+
     enriched.push({
       ...athlete,
       wikipediaTitle: title,
@@ -802,6 +811,7 @@ async function main() {
       peakYear: peakMoment.year,
       peakGame: peakMoment.game,
       peakMomentSource: peakMoment.source,
+      youtubeChannelId,
       metrics: {
         awardCount: awards.length,
         majorAwardCount,
@@ -1001,6 +1011,7 @@ async function main() {
       peakYear: athlete.peakYear,
       peakGame: athlete.peakGame,
       peakMomentSource: athlete.peakMomentSource,
+      youtubeChannelId: athlete.youtubeChannelId || null,
       metrics: {
         ...athlete.metrics,
         primeAge: peakAge,
