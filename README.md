@@ -58,9 +58,11 @@ Rebuild only the title catalog:
 npm run build-titles
 ```
 
-## Visitor rankings
+## Visitor rankings & fan comments
 
 Visitors can build a personal Top 10 under **Rank yourself**. Submissions are stored in Postgres (PGlite locally) and aggregated into a **Community** board with Borda points.
+
+Expanded athlete cards also have a **Fan comments** box (name + short message, rate-limited).
 
 ## Run locally
 

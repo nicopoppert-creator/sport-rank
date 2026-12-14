@@ -15,6 +15,7 @@ import {
 } from "@/components/ui/select"
 import { Separator } from "@/components/ui/separator"
 import { AthleteMediaPanel } from "@/components/athlete-media-panel"
+import { FanComments } from "@/components/fan-comments"
 import { VisitorRankingPanel } from "@/components/visitor-ranking-panel"
 import {
   SKILL_KEYS,
@@ -407,6 +408,7 @@ export function RankingBoard() {
                       )}
 
                       {isOpen ? <AthleteMediaPanel athlete={athlete} /> : null}
+                      {isOpen ? <FanComments athlete={athlete} /> : null}
 
                       {athlete.active && athlete.currentSkills ? (
                         <div className="space-y-2">

@@ -9,12 +9,7 @@ export function isKnownAthleteId(id: string): boolean {
   return athleteIdSet.has(id)
 }
 
-export function sanitizeDisplayName(raw: unknown): string | null {
-  if (typeof raw !== "string") return null
-  const name = raw.trim().replace(/\s+/g, " ").slice(0, 40)
-  if (name.length < 1) return null
-  return name
-}
+export { sanitizeDisplayName } from "@/lib/visitor"
 
 export function sanitizeAthleteIds(raw: unknown): string[] | null {
   if (!Array.isArray(raw)) return null
@@ -32,11 +27,7 @@ export function sanitizeAthleteIds(raw: unknown): string[] | null {
   return ids
 }
 
-export function sameOriginWriteAllowed(request: Request): boolean {
-  const site = request.headers.get("sec-fetch-site")
-  if (site == null) return true
-  return site === "same-origin" || site === "none"
-}
+export { sameOriginWriteAllowed } from "@/lib/visitor"
 
 export type CommunityEntry = {
   athleteId: string
