@@ -1,0 +1,455 @@
+#!/usr/bin/env python3
+"""Build curated major-title catalog to supplement incomplete Wikidata awards."""
+
+from __future__ import annotations
+
+import json
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[1]
+
+
+def years(title: str, ys: list[int], source: str, weight: int) -> list[dict]:
+    return [
+        {"title": title, "year": y, "source": source, "weight": weight} for y in ys
+    ]
+
+
+def counted(title: str, count: int, source: str, weight: int) -> list[dict]:
+    return [
+        {
+            "title": title,
+            "year": None,
+            "count": count,
+            "source": source,
+            "weight": weight,
+        }
+    ]
+
+
+athletes: dict[str, list[dict]] = {}
+
+
+def add(athlete_id: str, items: list[dict]) -> None:
+    athletes[athlete_id] = items
+
+
+# Football
+add(
+    "messi",
+    years("FIFA World Cup", [2022], "FIFA", 10)
+    + years("Copa América", [2021, 2024], "CONMEBOL", 7)
+    + years("Finalissima", [2022], "UEFA/CONMEBOL", 5)
+    + years("UEFA Champions League", [2006, 2009, 2011, 2015], "UEFA", 8)
+    + years(
+        "Ballon d'Or",
+        [2009, 2010, 2011, 2012, 2015, 2019, 2021, 2023],
+        "France Football",
+        7,
+    )
+    + years(
+        "FIFA World Player / The Best",
+        [2009, 2010, 2011, 2012, 2015, 2019, 2022],
+        "FIFA",
+        6,
+    )
+    + years(
+        "La Liga",
+        [2005, 2006, 2009, 2010, 2011, 2013, 2015, 2016, 2018, 2019],
+        "Laliga",
+        2,
+    )
+    + years("Olympic gold", [2008], "IOC", 6),
+)
+add(
+    "ronaldo",
+    years("UEFA Champions League", [2008, 2014, 2016, 2017, 2018], "UEFA", 8)
+    + years("UEFA European Championship", [2016], "UEFA", 8)
+    + years("UEFA Nations League", [2019], "UEFA", 5)
+    + years("Ballon d'Or", [2008, 2013, 2014, 2016, 2017], "France Football", 7)
+    + years("FIFA Club World Cup", [2008, 2014, 2016, 2017], "FIFA", 5)
+    + years("Premier League", [2007, 2008, 2009], "Premier League", 2)
+    + years("La Liga", [2012, 2017], "Laliga", 2)
+    + years("Serie A", [2019, 2020], "Lega Serie A", 2),
+)
+add(
+    "mbappe",
+    years("FIFA World Cup", [2018], "FIFA", 10)
+    + years("UEFA Nations League", [2021], "UEFA", 5)
+    + years("FIFA World Cup Golden Boot", [2022], "FIFA", 6)
+    + years("FIFA World Cup Silver Ball", [2022], "FIFA", 5)
+    + years(
+        "Ligue 1",
+        [2017, 2018, 2019, 2020, 2022, 2023, 2024],
+        "Ligue 1",
+        2,
+    )
+    + years("Coupe de France", [2017, 2018, 2020, 2021, 2024], "FFF", 2)
+    + years("Kopa Trophy", [2018], "France Football", 3)
+    + years("Golden Boy", [2017], "Tuttosport", 3),
+)
+add(
+    "haaland",
+    years("UEFA Champions League", [2023], "UEFA", 8)
+    + years("Premier League", [2023, 2024], "Premier League", 2)
+    + years("FIFA Club World Cup", [2023], "FIFA", 5)
+    + years("Bundesliga", [2020, 2021, 2022], "DFL", 2)
+    + years("European Golden Shoe", [2023], "European Sports Media", 4),
+)
+add(
+    "neymar",
+    years("Olympic gold", [2016], "IOC", 6)
+    + years("Copa América", [2019], "CONMEBOL", 7)
+    + years("Copa Libertadores", [2011], "CONMEBOL", 7)
+    + years("Ligue 1", [2018, 2019, 2020, 2022, 2023], "Ligue 1", 2)
+    + years("FIFA Confederations Cup", [2013], "FIFA", 5),
+)
+add(
+    "modric",
+    years(
+        "UEFA Champions League",
+        [2014, 2016, 2017, 2018, 2022, 2024],
+        "UEFA",
+        8,
+    )
+    + years("Ballon d'Or", [2018], "France Football", 7)
+    + years("FIFA World Cup runner-up", [2018], "FIFA", 4)
+    + years("La Liga", [2017, 2020, 2022, 2024], "Laliga", 2),
+)
+add(
+    "benzema",
+    years("UEFA Champions League", [2014, 2016, 2017, 2018, 2022], "UEFA", 8)
+    + years("Ballon d'Or", [2022], "France Football", 7)
+    + years("La Liga", [2012, 2017, 2020, 2022], "Laliga", 2),
+)
+add(
+    "salah",
+    years("UEFA Champions League", [2019], "UEFA", 8)
+    + years("Premier League", [2020], "Premier League", 2)
+    + years("FIFA Club World Cup", [2019], "FIFA", 5)
+    + years("UEFA Super Cup", [2019], "UEFA", 3)
+    + years("FA Cup", [2022], "The FA", 2)
+    + years("EFL Cup", [2022, 2024], "EFL", 2)
+    + years("African Footballer of the Year", [2017, 2018], "CAF", 4),
+)
+add(
+    "kane",
+    years("World Cup Golden Boot", [2018], "FIFA", 6)
+    + years("European Championship runner-up", [2021, 2024], "UEFA", 3)
+    + years("Premier League Golden Boot", [2016, 2017, 2021], "Premier League", 3),
+)
+add(
+    "lewandowski",
+    years(
+        "Bundesliga",
+        [2013, 2014, 2015, 2016, 2017, 2018, 2019, 2020, 2021],
+        "DFL",
+        2,
+    )
+    + years("UEFA Champions League", [2013], "UEFA", 8)
+    + years("The Best FIFA Men's Player", [2020, 2021], "FIFA", 6)
+    + years("European Golden Shoe", [2021, 2022], "ESM", 4)
+    + years("La Liga", [2023], "Laliga", 2),
+)
+add(
+    "debruyne",
+    years("Premier League", [2018, 2019, 2021, 2022, 2023, 2024], "Premier League", 2)
+    + years("UEFA Champions League", [2023], "UEFA", 8)
+    + years("FIFA Club World Cup", [2023], "FIFA", 5),
+)
+add(
+    "vinicius",
+    years("UEFA Champions League", [2022, 2024], "UEFA", 8)
+    + years("La Liga", [2022, 2024], "Laliga", 2)
+    + years("The Best FIFA Men's Player", [2024], "FIFA", 6),
+)
+add(
+    "bellingham",
+    years("UEFA Champions League", [2024], "UEFA", 8)
+    + years("La Liga", [2024], "Laliga", 2)
+    + years("UEFA Nations League", [2023], "UEFA", 5)
+    + years("Kopa Trophy", [2023], "France Football", 3),
+)
+add(
+    "yamal",
+    years("UEFA European Championship", [2024], "UEFA", 8)
+    + years("Golden Boy", [2024], "Tuttosport", 3)
+    + years("Kopa Trophy", [2024], "France Football", 3)
+    + years("La Liga", [2023], "Laliga", 2),
+)
+add(
+    "rodri",
+    years("UEFA Champions League", [2023], "UEFA", 8)
+    + years("Ballon d'Or", [2024], "France Football", 7)
+    + years("Premier League", [2021, 2022, 2023, 2024], "Premier League", 2)
+    + years("UEFA European Championship", [2024], "UEFA", 8)
+    + years("FIFA Club World Cup", [2023], "FIFA", 5),
+)
+add(
+    "putellas",
+    years("Ballon d'Or Féminin", [2021, 2022], "France Football", 7)
+    + years(
+        "UEFA Women's Champions League",
+        [2019, 2020, 2021, 2022, 2023],
+        "UEFA",
+        8,
+    )
+    + years("FIFA Women's World Cup", [2023], "FIFA", 10)
+    + years("UEFA Women's Euro", [2022], "UEFA", 8),
+)
+add(
+    "bonmati",
+    years("Ballon d'Or Féminin", [2023, 2024], "France Football", 7)
+    + years("FIFA Women's World Cup", [2023], "FIFA", 10)
+    + years(
+        "UEFA Women's Champions League",
+        [2021, 2022, 2023, 2024],
+        "UEFA",
+        8,
+    )
+    + years("UEFA Women's Euro", [2022], "UEFA", 8),
+)
+add(
+    "dembele",
+    years("La Liga", [2018, 2019], "Laliga", 2)
+    + years("Copa del Rey", [2018, 2021], "RFEF", 2)
+    + years("Ligue 1", [2023, 2024], "Ligue 1", 2),
+)
+add(
+    "wirtz",
+    years("DFB-Pokal", [2024], "DFB", 2)
+    + years("UEFA Euro runner-up", [2024], "UEFA", 3),
+)
+add(
+    "musiala",
+    years("Bundesliga", [2021, 2022, 2023], "DFL", 2)
+    + years("DFB-Pokal", [2020], "DFB", 2),
+)
+add(
+    "foden",
+    years("Premier League", [2021, 2022, 2023, 2024], "Premier League", 2)
+    + years("UEFA Champions League", [2023], "UEFA", 8)
+    + years("FIFA Club World Cup", [2023], "FIFA", 5),
+)
+add(
+    "pedri",
+    years("UEFA European Championship", [2024], "UEFA", 8)
+    + years("UEFA Nations League", [2023], "UEFA", 5)
+    + years("La Liga", [2023], "Laliga", 2),
+)
+add(
+    "saka",
+    years("FA Community Shield", [2023], "The FA", 1)
+    + years("UEFA Euro runner-up", [2021, 2024], "UEFA", 3),
+)
+add(
+    "marta",
+    years("Olympic silver", [2004, 2008], "IOC", 4)
+    + years("Copa América Femenina", [2018], "CONMEBOL", 6)
+    + years(
+        "FIFA World Player",
+        [2006, 2007, 2008, 2009, 2010, 2018],
+        "FIFA",
+        6,
+    ),
+)
+add(
+    "hamm",
+    years("FIFA Women's World Cup", [1991, 1999], "FIFA", 10)
+    + years("Olympic gold", [1996, 2004], "IOC", 6),
+)
+add(
+    "rapinoe",
+    years("FIFA Women's World Cup", [2015, 2019], "FIFA", 10)
+    + years("Ballon d'Or Féminin", [2019], "France Football", 7)
+    + years("Olympic gold", [2012], "IOC", 6),
+)
+add(
+    "pele",
+    years("FIFA World Cup", [1958, 1962, 1970], "FIFA", 10)
+    + counted("Copa Libertadores", 2, "CONMEBOL", 7),
+)
+add(
+    "maradona",
+    years("FIFA World Cup", [1986], "FIFA", 10)
+    + years("UEFA Cup", [1989], "UEFA", 6),
+)
+add(
+    "zidane",
+    years("FIFA World Cup", [1998], "FIFA", 10)
+    + years("UEFA European Championship", [2000], "UEFA", 8)
+    + years("UEFA Champions League", [2002], "UEFA", 8)
+    + years("Ballon d'Or", [1998], "France Football", 7),
+)
+add(
+    "r9",
+    years("FIFA World Cup", [1994, 2002], "FIFA", 10)
+    + years("Ballon d'Or", [1997, 2002], "France Football", 7),
+)
+add(
+    "ronaldinho",
+    years("FIFA World Cup", [2002], "FIFA", 10)
+    + years("Ballon d'Or", [2005], "France Football", 7)
+    + years("UEFA Champions League", [2006], "UEFA", 8),
+)
+add(
+    "iniesta",
+    years("FIFA World Cup", [2010], "FIFA", 10)
+    + years("UEFA European Championship", [2008, 2012], "UEFA", 8)
+    + years("UEFA Champions League", [2006, 2009, 2011, 2015], "UEFA", 8),
+)
+add(
+    "xavi",
+    years("FIFA World Cup", [2010], "FIFA", 10)
+    + years("UEFA European Championship", [2008, 2012], "UEFA", 8)
+    + years("UEFA Champions League", [2006, 2009, 2011], "UEFA", 8),
+)
+
+# Basketball
+add(
+    "lebron",
+    years("NBA Championship", [2012, 2013, 2016, 2020], "NBA", 8)
+    + years("NBA MVP", [2009, 2010, 2012, 2013], "NBA", 6)
+    + years("Olympic gold", [2008, 2012, 2024], "IOC", 6),
+)
+add(
+    "curry",
+    years("NBA Championship", [2015, 2017, 2018, 2022], "NBA", 8)
+    + years("NBA MVP", [2015, 2016], "NBA", 6),
+)
+add(
+    "jokic",
+    years("NBA Championship", [2023], "NBA", 8)
+    + years("NBA MVP", [2021, 2022, 2024], "NBA", 6),
+)
+add(
+    "giannis",
+    years("NBA Championship", [2021], "NBA", 8)
+    + years("NBA MVP", [2019, 2020], "NBA", 6),
+)
+add(
+    "doncic",
+    years("EuroLeague Championship", [2018], "Euroleague Basketball", 6),
+)
+add("wembanyama", years("NBA Rookie of the Year", [2024], "NBA", 3))
+add(
+    "clark",
+    years("WNBA Rookie of the Year", [2024], "WNBA", 3)
+    + years("Olympic gold", [2024], "IOC", 6),
+)
+add(
+    "wilson-ajuan",
+    years("WNBA Championship", [2022, 2023], "WNBA", 8)
+    + years("WNBA MVP", [2020, 2022, 2023, 2024], "WNBA", 6)
+    + years("Olympic gold", [2021, 2024], "IOC", 6),
+)
+add(
+    "jordan",
+    years("NBA Championship", [1991, 1992, 1993, 1996, 1997, 1998], "NBA", 8)
+    + years("NBA MVP", [1988, 1991, 1992, 1996, 1998], "NBA", 6)
+    + years("Olympic gold", [1984, 1992], "IOC", 6),
+)
+add(
+    "kobe",
+    years("NBA Championship", [2000, 2001, 2002, 2009, 2010], "NBA", 8)
+    + years("NBA MVP", [2008], "NBA", 6)
+    + years("Olympic gold", [2008, 2012], "IOC", 6),
+)
+add(
+    "shaq",
+    years("NBA Championship", [2000, 2001, 2002, 2006], "NBA", 8)
+    + years("NBA MVP", [2000], "NBA", 6),
+)
+
+# Tennis / F1 / Olympic sports
+add("djokovic", counted("Grand Slam singles titles", 24, "ATP/ITF", 8))
+add("federer", counted("Grand Slam singles titles", 20, "ATP/ITF", 8))
+add("nadal", counted("Grand Slam singles titles", 22, "ATP/ITF", 8))
+add(
+    "alcaraz",
+    counted("Grand Slam singles titles", 4, "ATP/ITF", 8)
+    + years("ATP Year-End No. 1", [2022], "ATP", 5),
+)
+add("sinner", counted("Grand Slam singles titles", 4, "ATP/ITF", 8))
+add("swiatek", counted("Grand Slam singles titles", 5, "WTA/ITF", 8))
+add("serena", counted("Grand Slam singles titles", 23, "WTA/ITF", 8))
+add("gauff", counted("Grand Slam singles titles", 1, "WTA/ITF", 8))
+add("sabalenka", counted("Grand Slam singles titles", 3, "WTA/ITF", 8))
+add("verstappen", counted("Formula 1 World Championships", 4, "FIA", 10))
+add("hamilton", counted("Formula 1 World Championships", 7, "FIA", 10))
+add("schumacher", counted("Formula 1 World Championships", 7, "FIA", 10))
+add("senna", counted("Formula 1 World Championships", 3, "FIA", 10))
+add("norris", counted("Formula 1 race wins", 8, "FIA", 3))
+add("leclerc", counted("Formula 1 race wins", 8, "FIA", 3))
+add("piastri", counted("Formula 1 race wins", 3, "FIA", 3))
+add("russell", counted("Formula 1 race wins", 3, "FIA", 3))
+add("phelps", counted("Olympic gold medals", 23, "IOC", 6))
+add("ledecky", counted("Olympic gold medals", 9, "IOC", 6))
+add(
+    "biles",
+    counted("Olympic gold medals", 7, "IOC", 6)
+    + counted("World Championship gold medals", 23, "FIG", 5),
+)
+add(
+    "bolt",
+    counted("Olympic gold medals", 8, "IOC", 6)
+    + counted("World Championship gold medals", 11, "World Athletics", 5),
+)
+add(
+    "kipchoge",
+    years("Olympic gold", [2016, 2021], "IOC", 6)
+    + years("Berlin Marathon world record", [2018, 2022], "World Athletics", 5),
+)
+add(
+    "duplantis",
+    years("Olympic gold", [2021, 2024], "IOC", 6)
+    + years("World Championship gold", [2022, 2023], "World Athletics", 5),
+)
+add("marchand", counted("Olympic gold medals", 4, "IOC", 6))
+add("mcintosh", counted("Olympic gold medals", 3, "IOC", 6))
+
+catalog = {
+    "version": 1,
+    "note": "Curated major titles supplementing incomplete Wikidata P166. Each item has an explicit source. Used for major-title scoring and peak standing.",
+    "athletes": {},
+}
+
+for athlete_id, majors_raw in athletes.items():
+    majors = []
+    for item in majors_raw:
+        count = item.get("count") or 1
+        weight = item["weight"]
+        majors.append(
+            {
+                "title": item["title"],
+                "year": item.get("year"),
+                "count": count if item.get("count") else None,
+                "source": item["source"],
+                "weight": weight,
+                "points": count * weight,
+            }
+        )
+    catalog["athletes"][athlete_id] = {
+        "majors": majors,
+        "majorPoints": sum(m["points"] for m in majors),
+        "majorCount": sum((m["count"] or 1) for m in majors),
+    }
+
+payload = json.dumps(catalog, indent=2) + "\n"
+out = ROOT / "data" / "title-catalog.json"
+out.write_text(payload)
+public_out = ROOT / "public" / "title-catalog.json"
+public_out.parent.mkdir(parents=True, exist_ok=True)
+public_out.write_text(payload)
+print(f"Wrote {len(catalog['athletes'])} athletes -> {out}")
+print(f"Also wrote {public_out}")
+print(
+    "mbappe",
+    catalog["athletes"]["mbappe"]["majorPoints"],
+    catalog["athletes"]["mbappe"]["majorCount"],
+)
+print(
+    "messi",
+    catalog["athletes"]["messi"]["majorPoints"],
+    catalog["athletes"]["messi"]["majorCount"],
+)

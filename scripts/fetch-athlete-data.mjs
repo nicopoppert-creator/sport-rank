@@ -4,6 +4,7 @@
  *
  * Sources:
  * - Wikidata (CC0): awards (P166), birth year (P569), sitelinks
+ * - Curated major-title catalog (data/title-catalog.json) with explicit sources
  * - Wikimedia Pageviews API: 90-day enwiki article views
  * - Wikimedia Commons ATP singles ranking table (CC0, from ATP Tour)
  * - Jolpica/Ergast F1 API: current driver standings
@@ -21,6 +22,7 @@ const root = path.join(__dirname, "..")
 const cacheDir = path.join(root, "data", "cache")
 const outPath = path.join(root, "src", "data", "athletes.generated.json")
 const rosterPath = path.join(root, "data", "roster.json")
+const titleCatalogPath = path.join(root, "data", "title-catalog.json")
 
 const UA = "FieldIndex/1.0 (open-data ranking demo; https://cursor.com)"
 
@@ -40,14 +42,27 @@ const MAJOR_PATTERNS = [
   /giro d['’]?italia/i,
   /vuelta/i,
   /super bowl/i,
-  /nba championship|nba finals/i,
+  /nba championship|nba finals|nba mvp/i,
+  /wnba/i,
   /stanley cup/i,
   /uefa champions league/i,
+  /champions league/i,
+  /copa am[eé]rica/i,
+  /nations league/i,
+  /european championship|euro 20/i,
+  /premier league/i,
+  /la liga|laliga/i,
+  /bundesliga/i,
+  /serie a/i,
+  /ligue 1/i,
+  /golden boot|golden ball|golden shoe|kopa trophy|golden boy/i,
   /formula one world champion|world drivers['’]? champion/i,
   /gold medal/i,
   /ballondor/i,
   /laureus/i,
   /champion of the world/i,
+  /world player/i,
+  /the best fifa/i,
 ]
 
 function sleep(ms) {
@@ -450,6 +465,16 @@ async function main() {
   const roster = JSON.parse(fs.readFileSync(rosterPath, "utf8"))
   console.log(`Roster: ${roster.length} athletes`)
 
+  if (!fs.existsSync(titleCatalogPath)) {
+    throw new Error(
+      `Missing ${titleCatalogPath}. Run: python3 scripts/build-title-catalog.py`
+    )
+  }
+  const titleCatalog = JSON.parse(fs.readFileSync(titleCatalogPath, "utf8"))
+  console.log(
+    `Title catalog: ${Object.keys(titleCatalog.athletes || {}).length} athletes`
+  )
+
   const atp = await fetchAtpRankings()
   const f1 = await fetchF1Standings()
   console.log(`ATP rows: ${atp.size}, F1 drivers: ${f1.size}`)
@@ -479,7 +504,27 @@ async function main() {
       .map((v) => v.id)
       .filter(Boolean)
     const awards = awardIds.map((id) => awardLabels[id] || id)
-    const majorAwards = awards.filter(isMajorAward)
+    const wikidataMajorAwards = awards.filter(isMajorAward)
+    const catalogEntry = titleCatalog.athletes?.[athlete.id]
+    const catalogMajors = catalogEntry?.majors || []
+    const catalogMajorCount = catalogEntry?.majorCount || 0
+    const catalogMajorPoints = catalogEntry?.majorPoints || 0
+    // Prefer the richer signal: curated catalog when present, else Wikidata majors.
+    const majorAwardCount = Math.max(
+      wikidataMajorAwards.length,
+      catalogMajorCount
+    )
+    const majorPoints = Math.max(
+      wikidataMajorAwards.length * 5,
+      catalogMajorPoints
+    )
+    const majorAwards = [
+      ...catalogMajors.map(
+        (m) =>
+          `${m.title}${m.count ? ` ×${m.count}` : m.year ? ` (${m.year})` : ""} [${m.source}]`
+      ),
+      ...wikidataMajorAwards,
+    ].slice(0, 12)
     const sitelinks = entity?.sitelinks ? Object.keys(entity.sitelinks).length : 0
     const title = wikiTitleFromSitelinks(entity?.sitelinks)
     const pageviews90d = await fetchPageviews(title)
@@ -559,7 +604,10 @@ async function main() {
       wikipediaTitle: title,
       metrics: {
         awardCount: awards.length,
-        majorAwardCount: majorAwards.length,
+        majorAwardCount,
+        majorPoints,
+        wikidataMajorCount: wikidataMajorAwards.length,
+        catalogMajorCount,
         sitelinks,
         pageviews90d,
         birthYear: year,
@@ -581,12 +629,12 @@ async function main() {
       },
     })
     console.log(
-      `Metrics ${athlete.name}: awards=${awards.length} majors=${majorAwards.length} sitelinks=${sitelinks} pv=${pageviews90d} rank=${worldRank ?? "-"} peak=${peakWorldRank ?? "-"} active=${activity.active}`
+      `Metrics ${athlete.name}: awards=${awards.length} majors=${majorAwardCount} (wd=${wikidataMajorAwards.length}, catalog=${catalogMajorCount}) points=${majorPoints} sitelinks=${sitelinks} pv=${pageviews90d} rank=${worldRank ?? "-"} peak=${peakWorldRank ?? "-"} active=${activity.active}`
     )
   }
 
   const awardScores = logMinMax(enriched.map((a) => a.metrics.awardCount))
-  const majorScores = logMinMax(enriched.map((a) => a.metrics.majorAwardCount))
+  const majorScores = logMinMax(enriched.map((a) => a.metrics.majorPoints))
   const notabilityScores = logMinMax(enriched.map((a) => a.metrics.sitelinks))
   const attentionScores = logMinMax(enriched.map((a) => a.metrics.pageviews90d))
   const longevityScores = linearMinMax(enriched.map((a) => a.metrics.careerYears))
@@ -600,13 +648,20 @@ async function main() {
       athlete.metrics.peakWorldRank,
       Math.max(athlete.metrics.rankListSize || 0, 500)
     )
+    // Standing without an official peak rank: blend notability + majors + awards
+    // so incomplete Wikidata award pages cannot crush current stars alone.
+    const blendedStanding = Math.round(
+      notabilityScores[index] * 0.4 +
+        majorScores[index] * 0.4 +
+        awardScores[index] * 0.2
+    )
     const accoladesProxy = Math.round(
-      awardScores[index] * 0.65 + majorScores[index] * 0.35
+      awardScores[index] * 0.45 + majorScores[index] * 0.55
     )
 
     // Peak = career-high quality. Do NOT use current pageviews here —
     // fame today would otherwise make veterans look like they're still at peak.
-    const peakStanding = peakStandingFromRank ?? accoladesProxy
+    const peakStanding = peakStandingFromRank ?? blendedStanding
     const formFactor = primeFormFactor(athlete.metrics.age, athlete.sport)
     const peakAge = SPORT_PEAK_AGE[athlete.sport] ?? 27
 
@@ -698,10 +753,10 @@ async function main() {
             source: athlete.metrics.peakWorldRankSource,
           }
         : {
-            metric: "accolades_proxy",
-            value: athlete.metrics.awardCount,
+            metric: "blended_standing_proxy",
+            value: blendedStanding,
             source:
-              "No Wikidata peak ranking (P1352) found; peak standing uses Wikidata accolades mix.",
+              "No Wikidata peak ranking (P1352); standing blends notability + curated/Wikidata majors + awards (40/40/20).",
           },
       accolades: {
         metric: "wikidata_award_count",
@@ -709,9 +764,12 @@ async function main() {
         source: "Wikidata P166 (award received), CC0",
       },
       majors: {
-        metric: "wikidata_major_award_count",
-        value: athlete.metrics.majorAwardCount,
-        source: "Wikidata P166 labels matched to major-title patterns",
+        metric: "major_title_points",
+        value: athlete.metrics.majorPoints,
+        source:
+          athlete.metrics.catalogMajorCount > 0
+            ? `Curated title catalog (${athlete.metrics.catalogMajorCount} titles, weighted) supplemented by Wikidata majors (${athlete.metrics.wikidataMajorCount})`
+            : "Wikidata P166 labels matched to major-title patterns",
       },
       notability: {
         metric: "wikidata_sitelinks",
@@ -764,21 +822,31 @@ async function main() {
       overall:
         "Peak is a career-high index. Current is an age-adjusted form estimate for active athletes and is forced below peak after prime age — pageview fame alone cannot keep veterans at all-time level.",
       peak:
-        "Peak averages peak standing, accolades, majors, notability, a full prime-era signal (100), and longevity. Peak standing uses best Wikidata P1352 rank when present; otherwise accolades. Sorted by peakScore.",
+        "Peak averages peak standing, accolades, majors, notability, a full prime-era signal (100), and longevity. Majors use a curated title catalog (FIFA/UEFA/NBA/ATP/etc.) plus Wikidata. Peak standing uses P1352 when present; otherwise notability+majors+awards. Sorted by peakScore.",
       current:
         "Active only. Uses live ATP/F1 rank when available; otherwise peak standing × sport-specific age curve (e.g. football prime ≈ 28, ~5.5% drop per year after). Small Wikipedia attention nudge only. After prime+1 year, current is capped below peak.",
       normalization:
-        "Accolades, majors, notability, and pageviews use log1p min-max across the roster. Longevity uses linear min-max. Standing uses log rank conversion.",
+        "Accolades, major points, notability, and pageviews use log1p min-max across the roster. Longevity uses linear min-max. Standing uses log rank conversion.",
       dimensions: {
-        standing: "Peak: best Wikidata P1352 or accolades proxy. Current: live rank or age-curved peak standing.",
+        standing:
+          "Peak: best Wikidata P1352, else blend of notability + major titles + awards. Current: live rank or age-curved peak standing.",
         accolades: "Count of Wikidata award_received (P166).",
-        majors: "Subset of awards whose English labels match major-title patterns.",
+        majors:
+          "Weighted major titles from curated catalog (with sources) and/or Wikidata major-pattern awards.",
         notability: "Number of Wikidata sitelinks.",
         attention: "Pageviews shown for context; only a small nudge to current form, not peak.",
         longevity: "Years since age 18 from Wikidata birth date, capped at 30.",
       },
     },
     sources: [
+      {
+        name: "Curated major-title catalog",
+        license: "Project data (each title cites FIFA/UEFA/NBA/ATP/IOC/etc.)",
+        url: "/title-catalog.json",
+        usedFor: [
+          "World Cups, Champions Leagues, Ballons d'Or, NBA titles, Grand Slams, F1 championships, Olympic golds",
+        ],
+      },
       {
         name: "Wikidata",
         license: "CC0-1.0",

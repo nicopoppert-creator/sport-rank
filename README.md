@@ -1,6 +1,6 @@
 # Field Index
 
-Cross-sport athlete ranking with an overall score from **1–100**, computed from **open data** (not hand-scored opinions).
+Cross-sport athlete ranking with an overall score from **1–100**, computed from **open data** plus a curated major-title catalog (not hand-scored opinions).
 
 ## Peak vs current
 
@@ -17,11 +17,11 @@ Equal-weight average of:
 
 | Dimension | Real metric |
 | --- | --- |
-| World Standing | Best Wikidata ranking (P1352) when present; otherwise accolades proxy |
+| World Standing | Best Wikidata ranking (P1352) when present; otherwise blend of notability + major titles + awards |
 | Accolades | Wikidata `award received` (P166) count |
-| Major Titles | Subset of those awards matching major-title label patterns |
+| Major Titles | Weighted titles from `data/title-catalog.json` (FIFA/UEFA/NBA/ATP/IOC/…) and Wikidata major patterns |
 | Notability | Wikidata sitelinks count |
-| Public Attention | English Wikipedia pageviews (~90 days) |
+| Public Attention | English Wikipedia pageviews (~90 days) — context / small current nudge only |
 | Longevity | Years since age 18 from Wikidata birth date (capped at 30) |
 
 ### Current dimensions (active only)
@@ -30,6 +30,7 @@ Average of current standing (live ATP/F1 rank, or peak standing × sport age cur
 
 ## Data sources
 
+- Curated major-title catalog (`data/title-catalog.json`) — each title cites FIFA, UEFA, NBA, ATP, IOC, etc.
 - [Wikidata](https://www.wikidata.org/) (CC0)
 - [Wikimedia Pageviews API](https://wikimedia.org/api/rest_v1/)
 - [ATP singles ranking table on Commons](https://commons.wikimedia.org/wiki/Data:ATP_singles_ranking.tab) (CC0; upstream ATP Tour)
@@ -39,6 +40,12 @@ Refresh the snapshot:
 
 ```bash
 npm run fetch-data
+```
+
+Rebuild only the title catalog:
+
+```bash
+npm run build-titles
 ```
 
 ## Run locally

@@ -1,0 +1,3276 @@
+{
+  "version": 1,
+  "note": "Curated major titles supplementing incomplete Wikidata P166. Each item has an explicit source. Used for major-title scoring and peak standing.",
+  "athletes": {
+    "messi": {
+      "majors": [
+        {
+          "title": "FIFA World Cup",
+          "year": 2022,
+          "count": null,
+          "source": "FIFA",
+          "weight": 10,
+          "points": 10
+        },
+        {
+          "title": "Copa Am\u00e9rica",
+          "year": 2021,
+          "count": null,
+          "source": "CONMEBOL",
+          "weight": 7,
+          "points": 7
+        },
+        {
+          "title": "Copa Am\u00e9rica",
+          "year": 2024,
+          "count": null,
+          "source": "CONMEBOL",
+          "weight": 7,
+          "points": 7
+        },
+        {
+          "title": "Finalissima",
+          "year": 2022,
+          "count": null,
+          "source": "UEFA/CONMEBOL",
+          "weight": 5,
+          "points": 5
+        },
+        {
+          "title": "UEFA Champions League",
+          "year": 2006,
+          "count": null,
+          "source": "UEFA",
+          "weight": 8,
+          "points": 8
+        },
+        {
+          "title": "UEFA Champions League",
+          "year": 2009,
+          "count": null,
+          "source": "UEFA",
+          "weight": 8,
+          "points": 8
+        },
+        {
+          "title": "UEFA Champions League",
+          "year": 2011,
+          "count": null,
+          "source": "UEFA",
+          "weight": 8,
+          "points": 8
+        },
+        {
+          "title": "UEFA Champions League",
+          "year": 2015,
+          "count": null,
+          "source": "UEFA",
+          "weight": 8,
+          "points": 8
+        },
+        {
+          "title": "Ballon d'Or",
+          "year": 2009,
+          "count": null,
+          "source": "France Football",
+          "weight": 7,
+          "points": 7
+        },
+        {
+          "title": "Ballon d'Or",
+          "year": 2010,
+          "count": null,
+          "source": "France Football",
+          "weight": 7,
+          "points": 7
+        },
+        {
+          "title": "Ballon d'Or",
+          "year": 2011,
+          "count": null,
+          "source": "France Football",
+          "weight": 7,
+          "points": 7
+        },
+        {
+          "title": "Ballon d'Or",
+          "year": 2012,
+          "count": null,
+          "source": "France Football",
+          "weight": 7,
+          "points": 7
+        },
+        {
+          "title": "Ballon d'Or",
+          "year": 2015,
+          "count": null,
+          "source": "France Football",
+          "weight": 7,
+          "points": 7
+        },
+        {
+          "title": "Ballon d'Or",
+          "year": 2019,
+          "count": null,
+          "source": "France Football",
+          "weight": 7,
+          "points": 7
+        },
+        {
+          "title": "Ballon d'Or",
+          "year": 2021,
+          "count": null,
+          "source": "France Football",
+          "weight": 7,
+          "points": 7
+        },
+        {
+          "title": "Ballon d'Or",
+          "year": 2023,
+          "count": null,
+          "source": "France Football",
+          "weight": 7,
+          "points": 7
+        },
+        {
+          "title": "FIFA World Player / The Best",
+          "year": 2009,
+          "count": null,
+          "source": "FIFA",
+          "weight": 6,
+          "points": 6
+        },
+        {
+          "title": "FIFA World Player / The Best",
+          "year": 2010,
+          "count": null,
+          "source": "FIFA",
+          "weight": 6,
+          "points": 6
+        },
+        {
+          "title": "FIFA World Player / The Best",
+          "year": 2011,
+          "count": null,
+          "source": "FIFA",
+          "weight": 6,
+          "points": 6
+        },
+        {
+          "title": "FIFA World Player / The Best",
+          "year": 2012,
+          "count": null,
+          "source": "FIFA",
+          "weight": 6,
+          "points": 6
+        },
+        {
+          "title": "FIFA World Player / The Best",
+          "year": 2015,
+          "count": null,
+          "source": "FIFA",
+          "weight": 6,
+          "points": 6
+        },
+        {
+          "title": "FIFA World Player / The Best",
+          "year": 2019,
+          "count": null,
+          "source": "FIFA",
+          "weight": 6,
+          "points": 6
+        },
+        {
+          "title": "FIFA World Player / The Best",
+          "year": 2022,
+          "count": null,
+          "source": "FIFA",
+          "weight": 6,
+          "points": 6
+        },
+        {
+          "title": "La Liga",
+          "year": 2005,
+          "count": null,
+          "source": "Laliga",
+          "weight": 2,
+          "points": 2
+        },
+        {
+          "title": "La Liga",
+          "year": 2006,
+          "count": null,
+          "source": "Laliga",
+          "weight": 2,
+          "points": 2
+        },
+        {
+          "title": "La Liga",
+          "year": 2009,
+          "count": null,
+          "source": "Laliga",
+          "weight": 2,
+          "points": 2
+        },
+        {
+          "title": "La Liga",
+          "year": 2010,
+          "count": null,
+          "source": "Laliga",
+          "weight": 2,
+          "points": 2
+        },
+        {
+          "title": "La Liga",
+          "year": 2011,
+          "count": null,
+          "source": "Laliga",
+          "weight": 2,
+          "points": 2
+        },
+        {
+          "title": "La Liga",
+          "year": 2013,
+          "count": null,
+          "source": "Laliga",
+          "weight": 2,
+          "points": 2
+        },
+        {
+          "title": "La Liga",
+          "year": 2015,
+          "count": null,
+          "source": "Laliga",
+          "weight": 2,
+          "points": 2
+        },
+        {
+          "title": "La Liga",
+          "year": 2016,
+          "count": null,
+          "source": "Laliga",
+          "weight": 2,
+          "points": 2
+        },
+        {
+          "title": "La Liga",
+          "year": 2018,
+          "count": null,
+          "source": "Laliga",
+          "weight": 2,
+          "points": 2
+        },
+        {
+          "title": "La Liga",
+          "year": 2019,
+          "count": null,
+          "source": "Laliga",
+          "weight": 2,
+          "points": 2
+        },
+        {
+          "title": "Olympic gold",
+          "year": 2008,
+          "count": null,
+          "source": "IOC",
+          "weight": 6,
+          "points": 6
+        }
+      ],
+      "majorPoints": 185,
+      "majorCount": 34
+    },
+    "ronaldo": {
+      "majors": [
+        {
+          "title": "UEFA Champions League",
+          "year": 2008,
+          "count": null,
+          "source": "UEFA",
+          "weight": 8,
+          "points": 8
+        },
+        {
+          "title": "UEFA Champions League",
+          "year": 2014,
+          "count": null,
+          "source": "UEFA",
+          "weight": 8,
+          "points": 8
+        },
+        {
+          "title": "UEFA Champions League",
+          "year": 2016,
+          "count": null,
+          "source": "UEFA",
+          "weight": 8,
+          "points": 8
+        },
+        {
+          "title": "UEFA Champions League",
+          "year": 2017,
+          "count": null,
+          "source": "UEFA",
+          "weight": 8,
+          "points": 8
+        },
+        {
+          "title": "UEFA Champions League",
+          "year": 2018,
+          "count": null,
+          "source": "UEFA",
+          "weight": 8,
+          "points": 8
+        },
+        {
+          "title": "UEFA European Championship",
+          "year": 2016,
+          "count": null,
+          "source": "UEFA",
+          "weight": 8,
+          "points": 8
+        },
+        {
+          "title": "UEFA Nations League",
+          "year": 2019,
+          "count": null,
+          "source": "UEFA",
+          "weight": 5,
+          "points": 5
+        },
+        {
+          "title": "Ballon d'Or",
+          "year": 2008,
+          "count": null,
+          "source": "France Football",
+          "weight": 7,
+          "points": 7
+        },
+        {
+          "title": "Ballon d'Or",
+          "year": 2013,
+          "count": null,
+          "source": "France Football",
+          "weight": 7,
+          "points": 7
+        },
+        {
+          "title": "Ballon d'Or",
+          "year": 2014,
+          "count": null,
+          "source": "France Football",
+          "weight": 7,
+          "points": 7
+        },
+        {
+          "title": "Ballon d'Or",
+          "year": 2016,
+          "count": null,
+          "source": "France Football",
+          "weight": 7,
+          "points": 7
+        },
+        {
+          "title": "Ballon d'Or",
+          "year": 2017,
+          "count": null,
+          "source": "France Football",
+          "weight": 7,
+          "points": 7
+        },
+        {
+          "title": "FIFA Club World Cup",
+          "year": 2008,
+          "count": null,
+          "source": "FIFA",
+          "weight": 5,
+          "points": 5
+        },
+        {
+          "title": "FIFA Club World Cup",
+          "year": 2014,
+          "count": null,
+          "source": "FIFA",
+          "weight": 5,
+          "points": 5
+        },
+        {
+          "title": "FIFA Club World Cup",
+          "year": 2016,
+          "count": null,
+          "source": "FIFA",
+          "weight": 5,
+          "points": 5
+        },
+        {
+          "title": "FIFA Club World Cup",
+          "year": 2017,
+          "count": null,
+          "source": "FIFA",
+          "weight": 5,
+          "points": 5
+        },
+        {
+          "title": "Premier League",
+          "year": 2007,
+          "count": null,
+          "source": "Premier League",
+          "weight": 2,
+          "points": 2
+        },
+        {
+          "title": "Premier League",
+          "year": 2008,
+          "count": null,
+          "source": "Premier League",
+          "weight": 2,
+          "points": 2
+        },
+        {
+          "title": "Premier League",
+          "year": 2009,
+          "count": null,
+          "source": "Premier League",
+          "weight": 2,
+          "points": 2
+        },
+        {
+          "title": "La Liga",
+          "year": 2012,
+          "count": null,
+          "source": "Laliga",
+          "weight": 2,
+          "points": 2
+        },
+        {
+          "title": "La Liga",
+          "year": 2017,
+          "count": null,
+          "source": "Laliga",
+          "weight": 2,
+          "points": 2
+        },
+        {
+          "title": "Serie A",
+          "year": 2019,
+          "count": null,
+          "source": "Lega Serie A",
+          "weight": 2,
+          "points": 2
+        },
+        {
+          "title": "Serie A",
+          "year": 2020,
+          "count": null,
+          "source": "Lega Serie A",
+          "weight": 2,
+          "points": 2
+        }
+      ],
+      "majorPoints": 122,
+      "majorCount": 23
+    },
+    "mbappe": {
+      "majors": [
+        {
+          "title": "FIFA World Cup",
+          "year": 2018,
+          "count": null,
+          "source": "FIFA",
+          "weight": 10,
+          "points": 10
+        },
+        {
+          "title": "UEFA Nations League",
+          "year": 2021,
+          "count": null,
+          "source": "UEFA",
+          "weight": 5,
+          "points": 5
+        },
+        {
+          "title": "FIFA World Cup Golden Boot",
+          "year": 2022,
+          "count": null,
+          "source": "FIFA",
+          "weight": 6,
+          "points": 6
+        },
+        {
+          "title": "FIFA World Cup Silver Ball",
+          "year": 2022,
+          "count": null,
+          "source": "FIFA",
+          "weight": 5,
+          "points": 5
+        },
+        {
+          "title": "Ligue 1",
+          "year": 2017,
+          "count": null,
+          "source": "Ligue 1",
+          "weight": 2,
+          "points": 2
+        },
+        {
+          "title": "Ligue 1",
+          "year": 2018,
+          "count": null,
+          "source": "Ligue 1",
+          "weight": 2,
+          "points": 2
+        },
+        {
+          "title": "Ligue 1",
+          "year": 2019,
+          "count": null,
+          "source": "Ligue 1",
+          "weight": 2,
+          "points": 2
+        },
+        {
+          "title": "Ligue 1",
+          "year": 2020,
+          "count": null,
+          "source": "Ligue 1",
+          "weight": 2,
+          "points": 2
+        },
+        {
+          "title": "Ligue 1",
+          "year": 2022,
+          "count": null,
+          "source": "Ligue 1",
+          "weight": 2,
+          "points": 2
+        },
+        {
+          "title": "Ligue 1",
+          "year": 2023,
+          "count": null,
+          "source": "Ligue 1",
+          "weight": 2,
+          "points": 2
+        },
+        {
+          "title": "Ligue 1",
+          "year": 2024,
+          "count": null,
+          "source": "Ligue 1",
+          "weight": 2,
+          "points": 2
+        },
+        {
+          "title": "Coupe de France",
+          "year": 2017,
+          "count": null,
+          "source": "FFF",
+          "weight": 2,
+          "points": 2
+        },
+        {
+          "title": "Coupe de France",
+          "year": 2018,
+          "count": null,
+          "source": "FFF",
+          "weight": 2,
+          "points": 2
+        },
+        {
+          "title": "Coupe de France",
+          "year": 2020,
+          "count": null,
+          "source": "FFF",
+          "weight": 2,
+          "points": 2
+        },
+        {
+          "title": "Coupe de France",
+          "year": 2021,
+          "count": null,
+          "source": "FFF",
+          "weight": 2,
+          "points": 2
+        },
+        {
+          "title": "Coupe de France",
+          "year": 2024,
+          "count": null,
+          "source": "FFF",
+          "weight": 2,
+          "points": 2
+        },
+        {
+          "title": "Kopa Trophy",
+          "year": 2018,
+          "count": null,
+          "source": "France Football",
+          "weight": 3,
+          "points": 3
+        },
+        {
+          "title": "Golden Boy",
+          "year": 2017,
+          "count": null,
+          "source": "Tuttosport",
+          "weight": 3,
+          "points": 3
+        }
+      ],
+      "majorPoints": 56,
+      "majorCount": 18
+    },
+    "haaland": {
+      "majors": [
+        {
+          "title": "UEFA Champions League",
+          "year": 2023,
+          "count": null,
+          "source": "UEFA",
+          "weight": 8,
+          "points": 8
+        },
+        {
+          "title": "Premier League",
+          "year": 2023,
+          "count": null,
+          "source": "Premier League",
+          "weight": 2,
+          "points": 2
+        },
+        {
+          "title": "Premier League",
+          "year": 2024,
+          "count": null,
+          "source": "Premier League",
+          "weight": 2,
+          "points": 2
+        },
+        {
+          "title": "FIFA Club World Cup",
+          "year": 2023,
+          "count": null,
+          "source": "FIFA",
+          "weight": 5,
+          "points": 5
+        },
+        {
+          "title": "Bundesliga",
+          "year": 2020,
+          "count": null,
+          "source": "DFL",
+          "weight": 2,
+          "points": 2
+        },
+        {
+          "title": "Bundesliga",
+          "year": 2021,
+          "count": null,
+          "source": "DFL",
+          "weight": 2,
+          "points": 2
+        },
+        {
+          "title": "Bundesliga",
+          "year": 2022,
+          "count": null,
+          "source": "DFL",
+          "weight": 2,
+          "points": 2
+        },
+        {
+          "title": "European Golden Shoe",
+          "year": 2023,
+          "count": null,
+          "source": "European Sports Media",
+          "weight": 4,
+          "points": 4
+        }
+      ],
+      "majorPoints": 27,
+      "majorCount": 8
+    },
+    "neymar": {
+      "majors": [
+        {
+          "title": "Olympic gold",
+          "year": 2016,
+          "count": null,
+          "source": "IOC",
+          "weight": 6,
+          "points": 6
+        },
+        {
+          "title": "Copa Am\u00e9rica",
+          "year": 2019,
+          "count": null,
+          "source": "CONMEBOL",
+          "weight": 7,
+          "points": 7
+        },
+        {
+          "title": "Copa Libertadores",
+          "year": 2011,
+          "count": null,
+          "source": "CONMEBOL",
+          "weight": 7,
+          "points": 7
+        },
+        {
+          "title": "Ligue 1",
+          "year": 2018,
+          "count": null,
+          "source": "Ligue 1",
+          "weight": 2,
+          "points": 2
+        },
+        {
+          "title": "Ligue 1",
+          "year": 2019,
+          "count": null,
+          "source": "Ligue 1",
+          "weight": 2,
+          "points": 2
+        },
+        {
+          "title": "Ligue 1",
+          "year": 2020,
+          "count": null,
+          "source": "Ligue 1",
+          "weight": 2,
+          "points": 2
+        },
+        {
+          "title": "Ligue 1",
+          "year": 2022,
+          "count": null,
+          "source": "Ligue 1",
+          "weight": 2,
+          "points": 2
+        },
+        {
+          "title": "Ligue 1",
+          "year": 2023,
+          "count": null,
+          "source": "Ligue 1",
+          "weight": 2,
+          "points": 2
+        },
+        {
+          "title": "FIFA Confederations Cup",
+          "year": 2013,
+          "count": null,
+          "source": "FIFA",
+          "weight": 5,
+          "points": 5
+        }
+      ],
+      "majorPoints": 35,
+      "majorCount": 9
+    },
+    "modric": {
+      "majors": [
+        {
+          "title": "UEFA Champions League",
+          "year": 2014,
+          "count": null,
+          "source": "UEFA",
+          "weight": 8,
+          "points": 8
+        },
+        {
+          "title": "UEFA Champions League",
+          "year": 2016,
+          "count": null,
+          "source": "UEFA",
+          "weight": 8,
+          "points": 8
+        },
+        {
+          "title": "UEFA Champions League",
+          "year": 2017,
+          "count": null,
+          "source": "UEFA",
+          "weight": 8,
+          "points": 8
+        },
+        {
+          "title": "UEFA Champions League",
+          "year": 2018,
+          "count": null,
+          "source": "UEFA",
+          "weight": 8,
+          "points": 8
+        },
+        {
+          "title": "UEFA Champions League",
+          "year": 2022,
+          "count": null,
+          "source": "UEFA",
+          "weight": 8,
+          "points": 8
+        },
+        {
+          "title": "UEFA Champions League",
+          "year": 2024,
+          "count": null,
+          "source": "UEFA",
+          "weight": 8,
+          "points": 8
+        },
+        {
+          "title": "Ballon d'Or",
+          "year": 2018,
+          "count": null,
+          "source": "France Football",
+          "weight": 7,
+          "points": 7
+        },
+        {
+          "title": "FIFA World Cup runner-up",
+          "year": 2018,
+          "count": null,
+          "source": "FIFA",
+          "weight": 4,
+          "points": 4
+        },
+        {
+          "title": "La Liga",
+          "year": 2017,
+          "count": null,
+          "source": "Laliga",
+          "weight": 2,
+          "points": 2
+        },
+        {
+          "title": "La Liga",
+          "year": 2020,
+          "count": null,
+          "source": "Laliga",
+          "weight": 2,
+          "points": 2
+        },
+        {
+          "title": "La Liga",
+          "year": 2022,
+          "count": null,
+          "source": "Laliga",
+          "weight": 2,
+          "points": 2
+        },
+        {
+          "title": "La Liga",
+          "year": 2024,
+          "count": null,
+          "source": "Laliga",
+          "weight": 2,
+          "points": 2
+        }
+      ],
+      "majorPoints": 67,
+      "majorCount": 12
+    },
+    "benzema": {
+      "majors": [
+        {
+          "title": "UEFA Champions League",
+          "year": 2014,
+          "count": null,
+          "source": "UEFA",
+          "weight": 8,
+          "points": 8
+        },
+        {
+          "title": "UEFA Champions League",
+          "year": 2016,
+          "count": null,
+          "source": "UEFA",
+          "weight": 8,
+          "points": 8
+        },
+        {
+          "title": "UEFA Champions League",
+          "year": 2017,
+          "count": null,
+          "source": "UEFA",
+          "weight": 8,
+          "points": 8
+        },
+        {
+          "title": "UEFA Champions League",
+          "year": 2018,
+          "count": null,
+          "source": "UEFA",
+          "weight": 8,
+          "points": 8
+        },
+        {
+          "title": "UEFA Champions League",
+          "year": 2022,
+          "count": null,
+          "source": "UEFA",
+          "weight": 8,
+          "points": 8
+        },
+        {
+          "title": "Ballon d'Or",
+          "year": 2022,
+          "count": null,
+          "source": "France Football",
+          "weight": 7,
+          "points": 7
+        },
+        {
+          "title": "La Liga",
+          "year": 2012,
+          "count": null,
+          "source": "Laliga",
+          "weight": 2,
+          "points": 2
+        },
+        {
+          "title": "La Liga",
+          "year": 2017,
+          "count": null,
+          "source": "Laliga",
+          "weight": 2,
+          "points": 2
+        },
+        {
+          "title": "La Liga",
+          "year": 2020,
+          "count": null,
+          "source": "Laliga",
+          "weight": 2,
+          "points": 2
+        },
+        {
+          "title": "La Liga",
+          "year": 2022,
+          "count": null,
+          "source": "Laliga",
+          "weight": 2,
+          "points": 2
+        }
+      ],
+      "majorPoints": 55,
+      "majorCount": 10
+    },
+    "salah": {
+      "majors": [
+        {
+          "title": "UEFA Champions League",
+          "year": 2019,
+          "count": null,
+          "source": "UEFA",
+          "weight": 8,
+          "points": 8
+        },
+        {
+          "title": "Premier League",
+          "year": 2020,
+          "count": null,
+          "source": "Premier League",
+          "weight": 2,
+          "points": 2
+        },
+        {
+          "title": "FIFA Club World Cup",
+          "year": 2019,
+          "count": null,
+          "source": "FIFA",
+          "weight": 5,
+          "points": 5
+        },
+        {
+          "title": "UEFA Super Cup",
+          "year": 2019,
+          "count": null,
+          "source": "UEFA",
+          "weight": 3,
+          "points": 3
+        },
+        {
+          "title": "FA Cup",
+          "year": 2022,
+          "count": null,
+          "source": "The FA",
+          "weight": 2,
+          "points": 2
+        },
+        {
+          "title": "EFL Cup",
+          "year": 2022,
+          "count": null,
+          "source": "EFL",
+          "weight": 2,
+          "points": 2
+        },
+        {
+          "title": "EFL Cup",
+          "year": 2024,
+          "count": null,
+          "source": "EFL",
+          "weight": 2,
+          "points": 2
+        },
+        {
+          "title": "African Footballer of the Year",
+          "year": 2017,
+          "count": null,
+          "source": "CAF",
+          "weight": 4,
+          "points": 4
+        },
+        {
+          "title": "African Footballer of the Year",
+          "year": 2018,
+          "count": null,
+          "source": "CAF",
+          "weight": 4,
+          "points": 4
+        }
+      ],
+      "majorPoints": 32,
+      "majorCount": 9
+    },
+    "kane": {
+      "majors": [
+        {
+          "title": "World Cup Golden Boot",
+          "year": 2018,
+          "count": null,
+          "source": "FIFA",
+          "weight": 6,
+          "points": 6
+        },
+        {
+          "title": "European Championship runner-up",
+          "year": 2021,
+          "count": null,
+          "source": "UEFA",
+          "weight": 3,
+          "points": 3
+        },
+        {
+          "title": "European Championship runner-up",
+          "year": 2024,
+          "count": null,
+          "source": "UEFA",
+          "weight": 3,
+          "points": 3
+        },
+        {
+          "title": "Premier League Golden Boot",
+          "year": 2016,
+          "count": null,
+          "source": "Premier League",
+          "weight": 3,
+          "points": 3
+        },
+        {
+          "title": "Premier League Golden Boot",
+          "year": 2017,
+          "count": null,
+          "source": "Premier League",
+          "weight": 3,
+          "points": 3
+        },
+        {
+          "title": "Premier League Golden Boot",
+          "year": 2021,
+          "count": null,
+          "source": "Premier League",
+          "weight": 3,
+          "points": 3
+        }
+      ],
+      "majorPoints": 21,
+      "majorCount": 6
+    },
+    "lewandowski": {
+      "majors": [
+        {
+          "title": "Bundesliga",
+          "year": 2013,
+          "count": null,
+          "source": "DFL",
+          "weight": 2,
+          "points": 2
+        },
+        {
+          "title": "Bundesliga",
+          "year": 2014,
+          "count": null,
+          "source": "DFL",
+          "weight": 2,
+          "points": 2
+        },
+        {
+          "title": "Bundesliga",
+          "year": 2015,
+          "count": null,
+          "source": "DFL",
+          "weight": 2,
+          "points": 2
+        },
+        {
+          "title": "Bundesliga",
+          "year": 2016,
+          "count": null,
+          "source": "DFL",
+          "weight": 2,
+          "points": 2
+        },
+        {
+          "title": "Bundesliga",
+          "year": 2017,
+          "count": null,
+          "source": "DFL",
+          "weight": 2,
+          "points": 2
+        },
+        {
+          "title": "Bundesliga",
+          "year": 2018,
+          "count": null,
+          "source": "DFL",
+          "weight": 2,
+          "points": 2
+        },
+        {
+          "title": "Bundesliga",
+          "year": 2019,
+          "count": null,
+          "source": "DFL",
+          "weight": 2,
+          "points": 2
+        },
+        {
+          "title": "Bundesliga",
+          "year": 2020,
+          "count": null,
+          "source": "DFL",
+          "weight": 2,
+          "points": 2
+        },
+        {
+          "title": "Bundesliga",
+          "year": 2021,
+          "count": null,
+          "source": "DFL",
+          "weight": 2,
+          "points": 2
+        },
+        {
+          "title": "UEFA Champions League",
+          "year": 2013,
+          "count": null,
+          "source": "UEFA",
+          "weight": 8,
+          "points": 8
+        },
+        {
+          "title": "The Best FIFA Men's Player",
+          "year": 2020,
+          "count": null,
+          "source": "FIFA",
+          "weight": 6,
+          "points": 6
+        },
+        {
+          "title": "The Best FIFA Men's Player",
+          "year": 2021,
+          "count": null,
+          "source": "FIFA",
+          "weight": 6,
+          "points": 6
+        },
+        {
+          "title": "European Golden Shoe",
+          "year": 2021,
+          "count": null,
+          "source": "ESM",
+          "weight": 4,
+          "points": 4
+        },
+        {
+          "title": "European Golden Shoe",
+          "year": 2022,
+          "count": null,
+          "source": "ESM",
+          "weight": 4,
+          "points": 4
+        },
+        {
+          "title": "La Liga",
+          "year": 2023,
+          "count": null,
+          "source": "Laliga",
+          "weight": 2,
+          "points": 2
+        }
+      ],
+      "majorPoints": 48,
+      "majorCount": 15
+    },
+    "debruyne": {
+      "majors": [
+        {
+          "title": "Premier League",
+          "year": 2018,
+          "count": null,
+          "source": "Premier League",
+          "weight": 2,
+          "points": 2
+        },
+        {
+          "title": "Premier League",
+          "year": 2019,
+          "count": null,
+          "source": "Premier League",
+          "weight": 2,
+          "points": 2
+        },
+        {
+          "title": "Premier League",
+          "year": 2021,
+          "count": null,
+          "source": "Premier League",
+          "weight": 2,
+          "points": 2
+        },
+        {
+          "title": "Premier League",
+          "year": 2022,
+          "count": null,
+          "source": "Premier League",
+          "weight": 2,
+          "points": 2
+        },
+        {
+          "title": "Premier League",
+          "year": 2023,
+          "count": null,
+          "source": "Premier League",
+          "weight": 2,
+          "points": 2
+        },
+        {
+          "title": "Premier League",
+          "year": 2024,
+          "count": null,
+          "source": "Premier League",
+          "weight": 2,
+          "points": 2
+        },
+        {
+          "title": "UEFA Champions League",
+          "year": 2023,
+          "count": null,
+          "source": "UEFA",
+          "weight": 8,
+          "points": 8
+        },
+        {
+          "title": "FIFA Club World Cup",
+          "year": 2023,
+          "count": null,
+          "source": "FIFA",
+          "weight": 5,
+          "points": 5
+        }
+      ],
+      "majorPoints": 25,
+      "majorCount": 8
+    },
+    "vinicius": {
+      "majors": [
+        {
+          "title": "UEFA Champions League",
+          "year": 2022,
+          "count": null,
+          "source": "UEFA",
+          "weight": 8,
+          "points": 8
+        },
+        {
+          "title": "UEFA Champions League",
+          "year": 2024,
+          "count": null,
+          "source": "UEFA",
+          "weight": 8,
+          "points": 8
+        },
+        {
+          "title": "La Liga",
+          "year": 2022,
+          "count": null,
+          "source": "Laliga",
+          "weight": 2,
+          "points": 2
+        },
+        {
+          "title": "La Liga",
+          "year": 2024,
+          "count": null,
+          "source": "Laliga",
+          "weight": 2,
+          "points": 2
+        },
+        {
+          "title": "The Best FIFA Men's Player",
+          "year": 2024,
+          "count": null,
+          "source": "FIFA",
+          "weight": 6,
+          "points": 6
+        }
+      ],
+      "majorPoints": 26,
+      "majorCount": 5
+    },
+    "bellingham": {
+      "majors": [
+        {
+          "title": "UEFA Champions League",
+          "year": 2024,
+          "count": null,
+          "source": "UEFA",
+          "weight": 8,
+          "points": 8
+        },
+        {
+          "title": "La Liga",
+          "year": 2024,
+          "count": null,
+          "source": "Laliga",
+          "weight": 2,
+          "points": 2
+        },
+        {
+          "title": "UEFA Nations League",
+          "year": 2023,
+          "count": null,
+          "source": "UEFA",
+          "weight": 5,
+          "points": 5
+        },
+        {
+          "title": "Kopa Trophy",
+          "year": 2023,
+          "count": null,
+          "source": "France Football",
+          "weight": 3,
+          "points": 3
+        }
+      ],
+      "majorPoints": 18,
+      "majorCount": 4
+    },
+    "yamal": {
+      "majors": [
+        {
+          "title": "UEFA European Championship",
+          "year": 2024,
+          "count": null,
+          "source": "UEFA",
+          "weight": 8,
+          "points": 8
+        },
+        {
+          "title": "Golden Boy",
+          "year": 2024,
+          "count": null,
+          "source": "Tuttosport",
+          "weight": 3,
+          "points": 3
+        },
+        {
+          "title": "Kopa Trophy",
+          "year": 2024,
+          "count": null,
+          "source": "France Football",
+          "weight": 3,
+          "points": 3
+        },
+        {
+          "title": "La Liga",
+          "year": 2023,
+          "count": null,
+          "source": "Laliga",
+          "weight": 2,
+          "points": 2
+        }
+      ],
+      "majorPoints": 16,
+      "majorCount": 4
+    },
+    "rodri": {
+      "majors": [
+        {
+          "title": "UEFA Champions League",
+          "year": 2023,
+          "count": null,
+          "source": "UEFA",
+          "weight": 8,
+          "points": 8
+        },
+        {
+          "title": "Ballon d'Or",
+          "year": 2024,
+          "count": null,
+          "source": "France Football",
+          "weight": 7,
+          "points": 7
+        },
+        {
+          "title": "Premier League",
+          "year": 2021,
+          "count": null,
+          "source": "Premier League",
+          "weight": 2,
+          "points": 2
+        },
+        {
+          "title": "Premier League",
+          "year": 2022,
+          "count": null,
+          "source": "Premier League",
+          "weight": 2,
+          "points": 2
+        },
+        {
+          "title": "Premier League",
+          "year": 2023,
+          "count": null,
+          "source": "Premier League",
+          "weight": 2,
+          "points": 2
+        },
+        {
+          "title": "Premier League",
+          "year": 2024,
+          "count": null,
+          "source": "Premier League",
+          "weight": 2,
+          "points": 2
+        },
+        {
+          "title": "UEFA European Championship",
+          "year": 2024,
+          "count": null,
+          "source": "UEFA",
+          "weight": 8,
+          "points": 8
+        },
+        {
+          "title": "FIFA Club World Cup",
+          "year": 2023,
+          "count": null,
+          "source": "FIFA",
+          "weight": 5,
+          "points": 5
+        }
+      ],
+      "majorPoints": 36,
+      "majorCount": 8
+    },
+    "putellas": {
+      "majors": [
+        {
+          "title": "Ballon d'Or F\u00e9minin",
+          "year": 2021,
+          "count": null,
+          "source": "France Football",
+          "weight": 7,
+          "points": 7
+        },
+        {
+          "title": "Ballon d'Or F\u00e9minin",
+          "year": 2022,
+          "count": null,
+          "source": "France Football",
+          "weight": 7,
+          "points": 7
+        },
+        {
+          "title": "UEFA Women's Champions League",
+          "year": 2019,
+          "count": null,
+          "source": "UEFA",
+          "weight": 8,
+          "points": 8
+        },
+        {
+          "title": "UEFA Women's Champions League",
+          "year": 2020,
+          "count": null,
+          "source": "UEFA",
+          "weight": 8,
+          "points": 8
+        },
+        {
+          "title": "UEFA Women's Champions League",
+          "year": 2021,
+          "count": null,
+          "source": "UEFA",
+          "weight": 8,
+          "points": 8
+        },
+        {
+          "title": "UEFA Women's Champions League",
+          "year": 2022,
+          "count": null,
+          "source": "UEFA",
+          "weight": 8,
+          "points": 8
+        },
+        {
+          "title": "UEFA Women's Champions League",
+          "year": 2023,
+          "count": null,
+          "source": "UEFA",
+          "weight": 8,
+          "points": 8
+        },
+        {
+          "title": "FIFA Women's World Cup",
+          "year": 2023,
+          "count": null,
+          "source": "FIFA",
+          "weight": 10,
+          "points": 10
+        },
+        {
+          "title": "UEFA Women's Euro",
+          "year": 2022,
+          "count": null,
+          "source": "UEFA",
+          "weight": 8,
+          "points": 8
+        }
+      ],
+      "majorPoints": 72,
+      "majorCount": 9
+    },
+    "bonmati": {
+      "majors": [
+        {
+          "title": "Ballon d'Or F\u00e9minin",
+          "year": 2023,
+          "count": null,
+          "source": "France Football",
+          "weight": 7,
+          "points": 7
+        },
+        {
+          "title": "Ballon d'Or F\u00e9minin",
+          "year": 2024,
+          "count": null,
+          "source": "France Football",
+          "weight": 7,
+          "points": 7
+        },
+        {
+          "title": "FIFA Women's World Cup",
+          "year": 2023,
+          "count": null,
+          "source": "FIFA",
+          "weight": 10,
+          "points": 10
+        },
+        {
+          "title": "UEFA Women's Champions League",
+          "year": 2021,
+          "count": null,
+          "source": "UEFA",
+          "weight": 8,
+          "points": 8
+        },
+        {
+          "title": "UEFA Women's Champions League",
+          "year": 2022,
+          "count": null,
+          "source": "UEFA",
+          "weight": 8,
+          "points": 8
+        },
+        {
+          "title": "UEFA Women's Champions League",
+          "year": 2023,
+          "count": null,
+          "source": "UEFA",
+          "weight": 8,
+          "points": 8
+        },
+        {
+          "title": "UEFA Women's Champions League",
+          "year": 2024,
+          "count": null,
+          "source": "UEFA",
+          "weight": 8,
+          "points": 8
+        },
+        {
+          "title": "UEFA Women's Euro",
+          "year": 2022,
+          "count": null,
+          "source": "UEFA",
+          "weight": 8,
+          "points": 8
+        }
+      ],
+      "majorPoints": 64,
+      "majorCount": 8
+    },
+    "dembele": {
+      "majors": [
+        {
+          "title": "La Liga",
+          "year": 2018,
+          "count": null,
+          "source": "Laliga",
+          "weight": 2,
+          "points": 2
+        },
+        {
+          "title": "La Liga",
+          "year": 2019,
+          "count": null,
+          "source": "Laliga",
+          "weight": 2,
+          "points": 2
+        },
+        {
+          "title": "Copa del Rey",
+          "year": 2018,
+          "count": null,
+          "source": "RFEF",
+          "weight": 2,
+          "points": 2
+        },
+        {
+          "title": "Copa del Rey",
+          "year": 2021,
+          "count": null,
+          "source": "RFEF",
+          "weight": 2,
+          "points": 2
+        },
+        {
+          "title": "Ligue 1",
+          "year": 2023,
+          "count": null,
+          "source": "Ligue 1",
+          "weight": 2,
+          "points": 2
+        },
+        {
+          "title": "Ligue 1",
+          "year": 2024,
+          "count": null,
+          "source": "Ligue 1",
+          "weight": 2,
+          "points": 2
+        }
+      ],
+      "majorPoints": 12,
+      "majorCount": 6
+    },
+    "wirtz": {
+      "majors": [
+        {
+          "title": "DFB-Pokal",
+          "year": 2024,
+          "count": null,
+          "source": "DFB",
+          "weight": 2,
+          "points": 2
+        },
+        {
+          "title": "UEFA Euro runner-up",
+          "year": 2024,
+          "count": null,
+          "source": "UEFA",
+          "weight": 3,
+          "points": 3
+        }
+      ],
+      "majorPoints": 5,
+      "majorCount": 2
+    },
+    "musiala": {
+      "majors": [
+        {
+          "title": "Bundesliga",
+          "year": 2021,
+          "count": null,
+          "source": "DFL",
+          "weight": 2,
+          "points": 2
+        },
+        {
+          "title": "Bundesliga",
+          "year": 2022,
+          "count": null,
+          "source": "DFL",
+          "weight": 2,
+          "points": 2
+        },
+        {
+          "title": "Bundesliga",
+          "year": 2023,
+          "count": null,
+          "source": "DFL",
+          "weight": 2,
+          "points": 2
+        },
+        {
+          "title": "DFB-Pokal",
+          "year": 2020,
+          "count": null,
+          "source": "DFB",
+          "weight": 2,
+          "points": 2
+        }
+      ],
+      "majorPoints": 8,
+      "majorCount": 4
+    },
+    "foden": {
+      "majors": [
+        {
+          "title": "Premier League",
+          "year": 2021,
+          "count": null,
+          "source": "Premier League",
+          "weight": 2,
+          "points": 2
+        },
+        {
+          "title": "Premier League",
+          "year": 2022,
+          "count": null,
+          "source": "Premier League",
+          "weight": 2,
+          "points": 2
+        },
+        {
+          "title": "Premier League",
+          "year": 2023,
+          "count": null,
+          "source": "Premier League",
+          "weight": 2,
+          "points": 2
+        },
+        {
+          "title": "Premier League",
+          "year": 2024,
+          "count": null,
+          "source": "Premier League",
+          "weight": 2,
+          "points": 2
+        },
+        {
+          "title": "UEFA Champions League",
+          "year": 2023,
+          "count": null,
+          "source": "UEFA",
+          "weight": 8,
+          "points": 8
+        },
+        {
+          "title": "FIFA Club World Cup",
+          "year": 2023,
+          "count": null,
+          "source": "FIFA",
+          "weight": 5,
+          "points": 5
+        }
+      ],
+      "majorPoints": 21,
+      "majorCount": 6
+    },
+    "pedri": {
+      "majors": [
+        {
+          "title": "UEFA European Championship",
+          "year": 2024,
+          "count": null,
+          "source": "UEFA",
+          "weight": 8,
+          "points": 8
+        },
+        {
+          "title": "UEFA Nations League",
+          "year": 2023,
+          "count": null,
+          "source": "UEFA",
+          "weight": 5,
+          "points": 5
+        },
+        {
+          "title": "La Liga",
+          "year": 2023,
+          "count": null,
+          "source": "Laliga",
+          "weight": 2,
+          "points": 2
+        }
+      ],
+      "majorPoints": 15,
+      "majorCount": 3
+    },
+    "saka": {
+      "majors": [
+        {
+          "title": "FA Community Shield",
+          "year": 2023,
+          "count": null,
+          "source": "The FA",
+          "weight": 1,
+          "points": 1
+        },
+        {
+          "title": "UEFA Euro runner-up",
+          "year": 2021,
+          "count": null,
+          "source": "UEFA",
+          "weight": 3,
+          "points": 3
+        },
+        {
+          "title": "UEFA Euro runner-up",
+          "year": 2024,
+          "count": null,
+          "source": "UEFA",
+          "weight": 3,
+          "points": 3
+        }
+      ],
+      "majorPoints": 7,
+      "majorCount": 3
+    },
+    "marta": {
+      "majors": [
+        {
+          "title": "Olympic silver",
+          "year": 2004,
+          "count": null,
+          "source": "IOC",
+          "weight": 4,
+          "points": 4
+        },
+        {
+          "title": "Olympic silver",
+          "year": 2008,
+          "count": null,
+          "source": "IOC",
+          "weight": 4,
+          "points": 4
+        },
+        {
+          "title": "Copa Am\u00e9rica Femenina",
+          "year": 2018,
+          "count": null,
+          "source": "CONMEBOL",
+          "weight": 6,
+          "points": 6
+        },
+        {
+          "title": "FIFA World Player",
+          "year": 2006,
+          "count": null,
+          "source": "FIFA",
+          "weight": 6,
+          "points": 6
+        },
+        {
+          "title": "FIFA World Player",
+          "year": 2007,
+          "count": null,
+          "source": "FIFA",
+          "weight": 6,
+          "points": 6
+        },
+        {
+          "title": "FIFA World Player",
+          "year": 2008,
+          "count": null,
+          "source": "FIFA",
+          "weight": 6,
+          "points": 6
+        },
+        {
+          "title": "FIFA World Player",
+          "year": 2009,
+          "count": null,
+          "source": "FIFA",
+          "weight": 6,
+          "points": 6
+        },
+        {
+          "title": "FIFA World Player",
+          "year": 2010,
+          "count": null,
+          "source": "FIFA",
+          "weight": 6,
+          "points": 6
+        },
+        {
+          "title": "FIFA World Player",
+          "year": 2018,
+          "count": null,
+          "source": "FIFA",
+          "weight": 6,
+          "points": 6
+        }
+      ],
+      "majorPoints": 50,
+      "majorCount": 9
+    },
+    "hamm": {
+      "majors": [
+        {
+          "title": "FIFA Women's World Cup",
+          "year": 1991,
+          "count": null,
+          "source": "FIFA",
+          "weight": 10,
+          "points": 10
+        },
+        {
+          "title": "FIFA Women's World Cup",
+          "year": 1999,
+          "count": null,
+          "source": "FIFA",
+          "weight": 10,
+          "points": 10
+        },
+        {
+          "title": "Olympic gold",
+          "year": 1996,
+          "count": null,
+          "source": "IOC",
+          "weight": 6,
+          "points": 6
+        },
+        {
+          "title": "Olympic gold",
+          "year": 2004,
+          "count": null,
+          "source": "IOC",
+          "weight": 6,
+          "points": 6
+        }
+      ],
+      "majorPoints": 32,
+      "majorCount": 4
+    },
+    "rapinoe": {
+      "majors": [
+        {
+          "title": "FIFA Women's World Cup",
+          "year": 2015,
+          "count": null,
+          "source": "FIFA",
+          "weight": 10,
+          "points": 10
+        },
+        {
+          "title": "FIFA Women's World Cup",
+          "year": 2019,
+          "count": null,
+          "source": "FIFA",
+          "weight": 10,
+          "points": 10
+        },
+        {
+          "title": "Ballon d'Or F\u00e9minin",
+          "year": 2019,
+          "count": null,
+          "source": "France Football",
+          "weight": 7,
+          "points": 7
+        },
+        {
+          "title": "Olympic gold",
+          "year": 2012,
+          "count": null,
+          "source": "IOC",
+          "weight": 6,
+          "points": 6
+        }
+      ],
+      "majorPoints": 33,
+      "majorCount": 4
+    },
+    "pele": {
+      "majors": [
+        {
+          "title": "FIFA World Cup",
+          "year": 1958,
+          "count": null,
+          "source": "FIFA",
+          "weight": 10,
+          "points": 10
+        },
+        {
+          "title": "FIFA World Cup",
+          "year": 1962,
+          "count": null,
+          "source": "FIFA",
+          "weight": 10,
+          "points": 10
+        },
+        {
+          "title": "FIFA World Cup",
+          "year": 1970,
+          "count": null,
+          "source": "FIFA",
+          "weight": 10,
+          "points": 10
+        },
+        {
+          "title": "Copa Libertadores",
+          "year": null,
+          "count": 2,
+          "source": "CONMEBOL",
+          "weight": 7,
+          "points": 14
+        }
+      ],
+      "majorPoints": 44,
+      "majorCount": 5
+    },
+    "maradona": {
+      "majors": [
+        {
+          "title": "FIFA World Cup",
+          "year": 1986,
+          "count": null,
+          "source": "FIFA",
+          "weight": 10,
+          "points": 10
+        },
+        {
+          "title": "UEFA Cup",
+          "year": 1989,
+          "count": null,
+          "source": "UEFA",
+          "weight": 6,
+          "points": 6
+        }
+      ],
+      "majorPoints": 16,
+      "majorCount": 2
+    },
+    "zidane": {
+      "majors": [
+        {
+          "title": "FIFA World Cup",
+          "year": 1998,
+          "count": null,
+          "source": "FIFA",
+          "weight": 10,
+          "points": 10
+        },
+        {
+          "title": "UEFA European Championship",
+          "year": 2000,
+          "count": null,
+          "source": "UEFA",
+          "weight": 8,
+          "points": 8
+        },
+        {
+          "title": "UEFA Champions League",
+          "year": 2002,
+          "count": null,
+          "source": "UEFA",
+          "weight": 8,
+          "points": 8
+        },
+        {
+          "title": "Ballon d'Or",
+          "year": 1998,
+          "count": null,
+          "source": "France Football",
+          "weight": 7,
+          "points": 7
+        }
+      ],
+      "majorPoints": 33,
+      "majorCount": 4
+    },
+    "r9": {
+      "majors": [
+        {
+          "title": "FIFA World Cup",
+          "year": 1994,
+          "count": null,
+          "source": "FIFA",
+          "weight": 10,
+          "points": 10
+        },
+        {
+          "title": "FIFA World Cup",
+          "year": 2002,
+          "count": null,
+          "source": "FIFA",
+          "weight": 10,
+          "points": 10
+        },
+        {
+          "title": "Ballon d'Or",
+          "year": 1997,
+          "count": null,
+          "source": "France Football",
+          "weight": 7,
+          "points": 7
+        },
+        {
+          "title": "Ballon d'Or",
+          "year": 2002,
+          "count": null,
+          "source": "France Football",
+          "weight": 7,
+          "points": 7
+        }
+      ],
+      "majorPoints": 34,
+      "majorCount": 4
+    },
+    "ronaldinho": {
+      "majors": [
+        {
+          "title": "FIFA World Cup",
+          "year": 2002,
+          "count": null,
+          "source": "FIFA",
+          "weight": 10,
+          "points": 10
+        },
+        {
+          "title": "Ballon d'Or",
+          "year": 2005,
+          "count": null,
+          "source": "France Football",
+          "weight": 7,
+          "points": 7
+        },
+        {
+          "title": "UEFA Champions League",
+          "year": 2006,
+          "count": null,
+          "source": "UEFA",
+          "weight": 8,
+          "points": 8
+        }
+      ],
+      "majorPoints": 25,
+      "majorCount": 3
+    },
+    "iniesta": {
+      "majors": [
+        {
+          "title": "FIFA World Cup",
+          "year": 2010,
+          "count": null,
+          "source": "FIFA",
+          "weight": 10,
+          "points": 10
+        },
+        {
+          "title": "UEFA European Championship",
+          "year": 2008,
+          "count": null,
+          "source": "UEFA",
+          "weight": 8,
+          "points": 8
+        },
+        {
+          "title": "UEFA European Championship",
+          "year": 2012,
+          "count": null,
+          "source": "UEFA",
+          "weight": 8,
+          "points": 8
+        },
+        {
+          "title": "UEFA Champions League",
+          "year": 2006,
+          "count": null,
+          "source": "UEFA",
+          "weight": 8,
+          "points": 8
+        },
+        {
+          "title": "UEFA Champions League",
+          "year": 2009,
+          "count": null,
+          "source": "UEFA",
+          "weight": 8,
+          "points": 8
+        },
+        {
+          "title": "UEFA Champions League",
+          "year": 2011,
+          "count": null,
+          "source": "UEFA",
+          "weight": 8,
+          "points": 8
+        },
+        {
+          "title": "UEFA Champions League",
+          "year": 2015,
+          "count": null,
+          "source": "UEFA",
+          "weight": 8,
+          "points": 8
+        }
+      ],
+      "majorPoints": 58,
+      "majorCount": 7
+    },
+    "xavi": {
+      "majors": [
+        {
+          "title": "FIFA World Cup",
+          "year": 2010,
+          "count": null,
+          "source": "FIFA",
+          "weight": 10,
+          "points": 10
+        },
+        {
+          "title": "UEFA European Championship",
+          "year": 2008,
+          "count": null,
+          "source": "UEFA",
+          "weight": 8,
+          "points": 8
+        },
+        {
+          "title": "UEFA European Championship",
+          "year": 2012,
+          "count": null,
+          "source": "UEFA",
+          "weight": 8,
+          "points": 8
+        },
+        {
+          "title": "UEFA Champions League",
+          "year": 2006,
+          "count": null,
+          "source": "UEFA",
+          "weight": 8,
+          "points": 8
+        },
+        {
+          "title": "UEFA Champions League",
+          "year": 2009,
+          "count": null,
+          "source": "UEFA",
+          "weight": 8,
+          "points": 8
+        },
+        {
+          "title": "UEFA Champions League",
+          "year": 2011,
+          "count": null,
+          "source": "UEFA",
+          "weight": 8,
+          "points": 8
+        }
+      ],
+      "majorPoints": 50,
+      "majorCount": 6
+    },
+    "lebron": {
+      "majors": [
+        {
+          "title": "NBA Championship",
+          "year": 2012,
+          "count": null,
+          "source": "NBA",
+          "weight": 8,
+          "points": 8
+        },
+        {
+          "title": "NBA Championship",
+          "year": 2013,
+          "count": null,
+          "source": "NBA",
+          "weight": 8,
+          "points": 8
+        },
+        {
+          "title": "NBA Championship",
+          "year": 2016,
+          "count": null,
+          "source": "NBA",
+          "weight": 8,
+          "points": 8
+        },
+        {
+          "title": "NBA Championship",
+          "year": 2020,
+          "count": null,
+          "source": "NBA",
+          "weight": 8,
+          "points": 8
+        },
+        {
+          "title": "NBA MVP",
+          "year": 2009,
+          "count": null,
+          "source": "NBA",
+          "weight": 6,
+          "points": 6
+        },
+        {
+          "title": "NBA MVP",
+          "year": 2010,
+          "count": null,
+          "source": "NBA",
+          "weight": 6,
+          "points": 6
+        },
+        {
+          "title": "NBA MVP",
+          "year": 2012,
+          "count": null,
+          "source": "NBA",
+          "weight": 6,
+          "points": 6
+        },
+        {
+          "title": "NBA MVP",
+          "year": 2013,
+          "count": null,
+          "source": "NBA",
+          "weight": 6,
+          "points": 6
+        },
+        {
+          "title": "Olympic gold",
+          "year": 2008,
+          "count": null,
+          "source": "IOC",
+          "weight": 6,
+          "points": 6
+        },
+        {
+          "title": "Olympic gold",
+          "year": 2012,
+          "count": null,
+          "source": "IOC",
+          "weight": 6,
+          "points": 6
+        },
+        {
+          "title": "Olympic gold",
+          "year": 2024,
+          "count": null,
+          "source": "IOC",
+          "weight": 6,
+          "points": 6
+        }
+      ],
+      "majorPoints": 74,
+      "majorCount": 11
+    },
+    "curry": {
+      "majors": [
+        {
+          "title": "NBA Championship",
+          "year": 2015,
+          "count": null,
+          "source": "NBA",
+          "weight": 8,
+          "points": 8
+        },
+        {
+          "title": "NBA Championship",
+          "year": 2017,
+          "count": null,
+          "source": "NBA",
+          "weight": 8,
+          "points": 8
+        },
+        {
+          "title": "NBA Championship",
+          "year": 2018,
+          "count": null,
+          "source": "NBA",
+          "weight": 8,
+          "points": 8
+        },
+        {
+          "title": "NBA Championship",
+          "year": 2022,
+          "count": null,
+          "source": "NBA",
+          "weight": 8,
+          "points": 8
+        },
+        {
+          "title": "NBA MVP",
+          "year": 2015,
+          "count": null,
+          "source": "NBA",
+          "weight": 6,
+          "points": 6
+        },
+        {
+          "title": "NBA MVP",
+          "year": 2016,
+          "count": null,
+          "source": "NBA",
+          "weight": 6,
+          "points": 6
+        }
+      ],
+      "majorPoints": 44,
+      "majorCount": 6
+    },
+    "jokic": {
+      "majors": [
+        {
+          "title": "NBA Championship",
+          "year": 2023,
+          "count": null,
+          "source": "NBA",
+          "weight": 8,
+          "points": 8
+        },
+        {
+          "title": "NBA MVP",
+          "year": 2021,
+          "count": null,
+          "source": "NBA",
+          "weight": 6,
+          "points": 6
+        },
+        {
+          "title": "NBA MVP",
+          "year": 2022,
+          "count": null,
+          "source": "NBA",
+          "weight": 6,
+          "points": 6
+        },
+        {
+          "title": "NBA MVP",
+          "year": 2024,
+          "count": null,
+          "source": "NBA",
+          "weight": 6,
+          "points": 6
+        }
+      ],
+      "majorPoints": 26,
+      "majorCount": 4
+    },
+    "giannis": {
+      "majors": [
+        {
+          "title": "NBA Championship",
+          "year": 2021,
+          "count": null,
+          "source": "NBA",
+          "weight": 8,
+          "points": 8
+        },
+        {
+          "title": "NBA MVP",
+          "year": 2019,
+          "count": null,
+          "source": "NBA",
+          "weight": 6,
+          "points": 6
+        },
+        {
+          "title": "NBA MVP",
+          "year": 2020,
+          "count": null,
+          "source": "NBA",
+          "weight": 6,
+          "points": 6
+        }
+      ],
+      "majorPoints": 20,
+      "majorCount": 3
+    },
+    "doncic": {
+      "majors": [
+        {
+          "title": "EuroLeague Championship",
+          "year": 2018,
+          "count": null,
+          "source": "Euroleague Basketball",
+          "weight": 6,
+          "points": 6
+        }
+      ],
+      "majorPoints": 6,
+      "majorCount": 1
+    },
+    "wembanyama": {
+      "majors": [
+        {
+          "title": "NBA Rookie of the Year",
+          "year": 2024,
+          "count": null,
+          "source": "NBA",
+          "weight": 3,
+          "points": 3
+        }
+      ],
+      "majorPoints": 3,
+      "majorCount": 1
+    },
+    "clark": {
+      "majors": [
+        {
+          "title": "WNBA Rookie of the Year",
+          "year": 2024,
+          "count": null,
+          "source": "WNBA",
+          "weight": 3,
+          "points": 3
+        },
+        {
+          "title": "Olympic gold",
+          "year": 2024,
+          "count": null,
+          "source": "IOC",
+          "weight": 6,
+          "points": 6
+        }
+      ],
+      "majorPoints": 9,
+      "majorCount": 2
+    },
+    "wilson-ajuan": {
+      "majors": [
+        {
+          "title": "WNBA Championship",
+          "year": 2022,
+          "count": null,
+          "source": "WNBA",
+          "weight": 8,
+          "points": 8
+        },
+        {
+          "title": "WNBA Championship",
+          "year": 2023,
+          "count": null,
+          "source": "WNBA",
+          "weight": 8,
+          "points": 8
+        },
+        {
+          "title": "WNBA MVP",
+          "year": 2020,
+          "count": null,
+          "source": "WNBA",
+          "weight": 6,
+          "points": 6
+        },
+        {
+          "title": "WNBA MVP",
+          "year": 2022,
+          "count": null,
+          "source": "WNBA",
+          "weight": 6,
+          "points": 6
+        },
+        {
+          "title": "WNBA MVP",
+          "year": 2023,
+          "count": null,
+          "source": "WNBA",
+          "weight": 6,
+          "points": 6
+        },
+        {
+          "title": "WNBA MVP",
+          "year": 2024,
+          "count": null,
+          "source": "WNBA",
+          "weight": 6,
+          "points": 6
+        },
+        {
+          "title": "Olympic gold",
+          "year": 2021,
+          "count": null,
+          "source": "IOC",
+          "weight": 6,
+          "points": 6
+        },
+        {
+          "title": "Olympic gold",
+          "year": 2024,
+          "count": null,
+          "source": "IOC",
+          "weight": 6,
+          "points": 6
+        }
+      ],
+      "majorPoints": 52,
+      "majorCount": 8
+    },
+    "jordan": {
+      "majors": [
+        {
+          "title": "NBA Championship",
+          "year": 1991,
+          "count": null,
+          "source": "NBA",
+          "weight": 8,
+          "points": 8
+        },
+        {
+          "title": "NBA Championship",
+          "year": 1992,
+          "count": null,
+          "source": "NBA",
+          "weight": 8,
+          "points": 8
+        },
+        {
+          "title": "NBA Championship",
+          "year": 1993,
+          "count": null,
+          "source": "NBA",
+          "weight": 8,
+          "points": 8
+        },
+        {
+          "title": "NBA Championship",
+          "year": 1996,
+          "count": null,
+          "source": "NBA",
+          "weight": 8,
+          "points": 8
+        },
+        {
+          "title": "NBA Championship",
+          "year": 1997,
+          "count": null,
+          "source": "NBA",
+          "weight": 8,
+          "points": 8
+        },
+        {
+          "title": "NBA Championship",
+          "year": 1998,
+          "count": null,
+          "source": "NBA",
+          "weight": 8,
+          "points": 8
+        },
+        {
+          "title": "NBA MVP",
+          "year": 1988,
+          "count": null,
+          "source": "NBA",
+          "weight": 6,
+          "points": 6
+        },
+        {
+          "title": "NBA MVP",
+          "year": 1991,
+          "count": null,
+          "source": "NBA",
+          "weight": 6,
+          "points": 6
+        },
+        {
+          "title": "NBA MVP",
+          "year": 1992,
+          "count": null,
+          "source": "NBA",
+          "weight": 6,
+          "points": 6
+        },
+        {
+          "title": "NBA MVP",
+          "year": 1996,
+          "count": null,
+          "source": "NBA",
+          "weight": 6,
+          "points": 6
+        },
+        {
+          "title": "NBA MVP",
+          "year": 1998,
+          "count": null,
+          "source": "NBA",
+          "weight": 6,
+          "points": 6
+        },
+        {
+          "title": "Olympic gold",
+          "year": 1984,
+          "count": null,
+          "source": "IOC",
+          "weight": 6,
+          "points": 6
+        },
+        {
+          "title": "Olympic gold",
+          "year": 1992,
+          "count": null,
+          "source": "IOC",
+          "weight": 6,
+          "points": 6
+        }
+      ],
+      "majorPoints": 90,
+      "majorCount": 13
+    },
+    "kobe": {
+      "majors": [
+        {
+          "title": "NBA Championship",
+          "year": 2000,
+          "count": null,
+          "source": "NBA",
+          "weight": 8,
+          "points": 8
+        },
+        {
+          "title": "NBA Championship",
+          "year": 2001,
+          "count": null,
+          "source": "NBA",
+          "weight": 8,
+          "points": 8
+        },
+        {
+          "title": "NBA Championship",
+          "year": 2002,
+          "count": null,
+          "source": "NBA",
+          "weight": 8,
+          "points": 8
+        },
+        {
+          "title": "NBA Championship",
+          "year": 2009,
+          "count": null,
+          "source": "NBA",
+          "weight": 8,
+          "points": 8
+        },
+        {
+          "title": "NBA Championship",
+          "year": 2010,
+          "count": null,
+          "source": "NBA",
+          "weight": 8,
+          "points": 8
+        },
+        {
+          "title": "NBA MVP",
+          "year": 2008,
+          "count": null,
+          "source": "NBA",
+          "weight": 6,
+          "points": 6
+        },
+        {
+          "title": "Olympic gold",
+          "year": 2008,
+          "count": null,
+          "source": "IOC",
+          "weight": 6,
+          "points": 6
+        },
+        {
+          "title": "Olympic gold",
+          "year": 2012,
+          "count": null,
+          "source": "IOC",
+          "weight": 6,
+          "points": 6
+        }
+      ],
+      "majorPoints": 58,
+      "majorCount": 8
+    },
+    "shaq": {
+      "majors": [
+        {
+          "title": "NBA Championship",
+          "year": 2000,
+          "count": null,
+          "source": "NBA",
+          "weight": 8,
+          "points": 8
+        },
+        {
+          "title": "NBA Championship",
+          "year": 2001,
+          "count": null,
+          "source": "NBA",
+          "weight": 8,
+          "points": 8
+        },
+        {
+          "title": "NBA Championship",
+          "year": 2002,
+          "count": null,
+          "source": "NBA",
+          "weight": 8,
+          "points": 8
+        },
+        {
+          "title": "NBA Championship",
+          "year": 2006,
+          "count": null,
+          "source": "NBA",
+          "weight": 8,
+          "points": 8
+        },
+        {
+          "title": "NBA MVP",
+          "year": 2000,
+          "count": null,
+          "source": "NBA",
+          "weight": 6,
+          "points": 6
+        }
+      ],
+      "majorPoints": 38,
+      "majorCount": 5
+    },
+    "djokovic": {
+      "majors": [
+        {
+          "title": "Grand Slam singles titles",
+          "year": null,
+          "count": 24,
+          "source": "ATP/ITF",
+          "weight": 8,
+          "points": 192
+        }
+      ],
+      "majorPoints": 192,
+      "majorCount": 24
+    },
+    "federer": {
+      "majors": [
+        {
+          "title": "Grand Slam singles titles",
+          "year": null,
+          "count": 20,
+          "source": "ATP/ITF",
+          "weight": 8,
+          "points": 160
+        }
+      ],
+      "majorPoints": 160,
+      "majorCount": 20
+    },
+    "nadal": {
+      "majors": [
+        {
+          "title": "Grand Slam singles titles",
+          "year": null,
+          "count": 22,
+          "source": "ATP/ITF",
+          "weight": 8,
+          "points": 176
+        }
+      ],
+      "majorPoints": 176,
+      "majorCount": 22
+    },
+    "alcaraz": {
+      "majors": [
+        {
+          "title": "Grand Slam singles titles",
+          "year": null,
+          "count": 4,
+          "source": "ATP/ITF",
+          "weight": 8,
+          "points": 32
+        },
+        {
+          "title": "ATP Year-End No. 1",
+          "year": 2022,
+          "count": null,
+          "source": "ATP",
+          "weight": 5,
+          "points": 5
+        }
+      ],
+      "majorPoints": 37,
+      "majorCount": 5
+    },
+    "sinner": {
+      "majors": [
+        {
+          "title": "Grand Slam singles titles",
+          "year": null,
+          "count": 4,
+          "source": "ATP/ITF",
+          "weight": 8,
+          "points": 32
+        }
+      ],
+      "majorPoints": 32,
+      "majorCount": 4
+    },
+    "swiatek": {
+      "majors": [
+        {
+          "title": "Grand Slam singles titles",
+          "year": null,
+          "count": 5,
+          "source": "WTA/ITF",
+          "weight": 8,
+          "points": 40
+        }
+      ],
+      "majorPoints": 40,
+      "majorCount": 5
+    },
+    "serena": {
+      "majors": [
+        {
+          "title": "Grand Slam singles titles",
+          "year": null,
+          "count": 23,
+          "source": "WTA/ITF",
+          "weight": 8,
+          "points": 184
+        }
+      ],
+      "majorPoints": 184,
+      "majorCount": 23
+    },
+    "gauff": {
+      "majors": [
+        {
+          "title": "Grand Slam singles titles",
+          "year": null,
+          "count": 1,
+          "source": "WTA/ITF",
+          "weight": 8,
+          "points": 8
+        }
+      ],
+      "majorPoints": 8,
+      "majorCount": 1
+    },
+    "sabalenka": {
+      "majors": [
+        {
+          "title": "Grand Slam singles titles",
+          "year": null,
+          "count": 3,
+          "source": "WTA/ITF",
+          "weight": 8,
+          "points": 24
+        }
+      ],
+      "majorPoints": 24,
+      "majorCount": 3
+    },
+    "verstappen": {
+      "majors": [
+        {
+          "title": "Formula 1 World Championships",
+          "year": null,
+          "count": 4,
+          "source": "FIA",
+          "weight": 10,
+          "points": 40
+        }
+      ],
+      "majorPoints": 40,
+      "majorCount": 4
+    },
+    "hamilton": {
+      "majors": [
+        {
+          "title": "Formula 1 World Championships",
+          "year": null,
+          "count": 7,
+          "source": "FIA",
+          "weight": 10,
+          "points": 70
+        }
+      ],
+      "majorPoints": 70,
+      "majorCount": 7
+    },
+    "schumacher": {
+      "majors": [
+        {
+          "title": "Formula 1 World Championships",
+          "year": null,
+          "count": 7,
+          "source": "FIA",
+          "weight": 10,
+          "points": 70
+        }
+      ],
+      "majorPoints": 70,
+      "majorCount": 7
+    },
+    "senna": {
+      "majors": [
+        {
+          "title": "Formula 1 World Championships",
+          "year": null,
+          "count": 3,
+          "source": "FIA",
+          "weight": 10,
+          "points": 30
+        }
+      ],
+      "majorPoints": 30,
+      "majorCount": 3
+    },
+    "norris": {
+      "majors": [
+        {
+          "title": "Formula 1 race wins",
+          "year": null,
+          "count": 8,
+          "source": "FIA",
+          "weight": 3,
+          "points": 24
+        }
+      ],
+      "majorPoints": 24,
+      "majorCount": 8
+    },
+    "leclerc": {
+      "majors": [
+        {
+          "title": "Formula 1 race wins",
+          "year": null,
+          "count": 8,
+          "source": "FIA",
+          "weight": 3,
+          "points": 24
+        }
+      ],
+      "majorPoints": 24,
+      "majorCount": 8
+    },
+    "piastri": {
+      "majors": [
+        {
+          "title": "Formula 1 race wins",
+          "year": null,
+          "count": 3,
+          "source": "FIA",
+          "weight": 3,
+          "points": 9
+        }
+      ],
+      "majorPoints": 9,
+      "majorCount": 3
+    },
+    "russell": {
+      "majors": [
+        {
+          "title": "Formula 1 race wins",
+          "year": null,
+          "count": 3,
+          "source": "FIA",
+          "weight": 3,
+          "points": 9
+        }
+      ],
+      "majorPoints": 9,
+      "majorCount": 3
+    },
+    "phelps": {
+      "majors": [
+        {
+          "title": "Olympic gold medals",
+          "year": null,
+          "count": 23,
+          "source": "IOC",
+          "weight": 6,
+          "points": 138
+        }
+      ],
+      "majorPoints": 138,
+      "majorCount": 23
+    },
+    "ledecky": {
+      "majors": [
+        {
+          "title": "Olympic gold medals",
+          "year": null,
+          "count": 9,
+          "source": "IOC",
+          "weight": 6,
+          "points": 54
+        }
+      ],
+      "majorPoints": 54,
+      "majorCount": 9
+    },
+    "biles": {
+      "majors": [
+        {
+          "title": "Olympic gold medals",
+          "year": null,
+          "count": 7,
+          "source": "IOC",
+          "weight": 6,
+          "points": 42
+        },
+        {
+          "title": "World Championship gold medals",
+          "year": null,
+          "count": 23,
+          "source": "FIG",
+          "weight": 5,
+          "points": 115
+        }
+      ],
+      "majorPoints": 157,
+      "majorCount": 30
+    },
+    "bolt": {
+      "majors": [
+        {
+          "title": "Olympic gold medals",
+          "year": null,
+          "count": 8,
+          "source": "IOC",
+          "weight": 6,
+          "points": 48
+        },
+        {
+          "title": "World Championship gold medals",
+          "year": null,
+          "count": 11,
+          "source": "World Athletics",
+          "weight": 5,
+          "points": 55
+        }
+      ],
+      "majorPoints": 103,
+      "majorCount": 19
+    },
+    "kipchoge": {
+      "majors": [
+        {
+          "title": "Olympic gold",
+          "year": 2016,
+          "count": null,
+          "source": "IOC",
+          "weight": 6,
+          "points": 6
+        },
+        {
+          "title": "Olympic gold",
+          "year": 2021,
+          "count": null,
+          "source": "IOC",
+          "weight": 6,
+          "points": 6
+        },
+        {
+          "title": "Berlin Marathon world record",
+          "year": 2018,
+          "count": null,
+          "source": "World Athletics",
+          "weight": 5,
+          "points": 5
+        },
+        {
+          "title": "Berlin Marathon world record",
+          "year": 2022,
+          "count": null,
+          "source": "World Athletics",
+          "weight": 5,
+          "points": 5
+        }
+      ],
+      "majorPoints": 22,
+      "majorCount": 4
+    },
+    "duplantis": {
+      "majors": [
+        {
+          "title": "Olympic gold",
+          "year": 2021,
+          "count": null,
+          "source": "IOC",
+          "weight": 6,
+          "points": 6
+        },
+        {
+          "title": "Olympic gold",
+          "year": 2024,
+          "count": null,
+          "source": "IOC",
+          "weight": 6,
+          "points": 6
+        },
+        {
+          "title": "World Championship gold",
+          "year": 2022,
+          "count": null,
+          "source": "World Athletics",
+          "weight": 5,
+          "points": 5
+        },
+        {
+          "title": "World Championship gold",
+          "year": 2023,
+          "count": null,
+          "source": "World Athletics",
+          "weight": 5,
+          "points": 5
+        }
+      ],
+      "majorPoints": 22,
+      "majorCount": 4
+    },
+    "marchand": {
+      "majors": [
+        {
+          "title": "Olympic gold medals",
+          "year": null,
+          "count": 4,
+          "source": "IOC",
+          "weight": 6,
+          "points": 24
+        }
+      ],
+      "majorPoints": 24,
+      "majorCount": 4
+    },
+    "mcintosh": {
+      "majors": [
+        {
+          "title": "Olympic gold medals",
+          "year": null,
+          "count": 3,
+          "source": "IOC",
+          "weight": 6,
+          "points": 18
+        }
+      ],
+      "majorPoints": 18,
+      "majorCount": 3
+    }
+  }
+}

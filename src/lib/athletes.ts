@@ -17,6 +17,9 @@ export type SkillMeta = {
 export type AthleteMetrics = {
   awardCount: number
   majorAwardCount: number
+  majorPoints?: number
+  wikidataMajorCount?: number
+  catalogMajorCount?: number
   sitelinks: number
   pageviews90d: number
   birthYear: number | null

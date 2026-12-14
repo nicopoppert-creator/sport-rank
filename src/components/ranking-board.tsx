@@ -91,7 +91,8 @@ export function RankingBoard() {
           </h2>
           <p className="mt-2 max-w-2xl text-stone-600">
             Each athlete shows career peak and, if still active, current form —
-            from Wikidata, Wikipedia pageviews, ATP, and F1. Snapshot:{" "}
+            from a curated major-title catalog, Wikidata, Wikipedia pageviews,
+            ATP, and F1. Snapshot:{" "}
             {formatGeneratedAt(dataBundle.generatedAt)} (Vienna).
           </p>
         </div>
@@ -423,7 +424,7 @@ export function RankingBoard() {
                         athlete.metrics.sampleAwards.length > 0) && (
                         <div className="rounded-xl border border-stone-200 bg-white px-3 py-3 text-sm text-stone-600">
                           <p className="font-medium text-stone-800">
-                            Sample Wikidata awards
+                            Sample major titles
                           </p>
                           <p className="mt-1">
                             {(athlete.metrics.sampleMajors.length > 0
@@ -463,8 +464,9 @@ export function RankingBoard() {
           ))}
         </ul>
         <p className="mt-4 text-xs text-stone-400">
-          Wikidata coverage varies by athlete. Missing awards lower Accolades /
-          Majors even for all-time greats until those statements exist upstream.
+          Accolades still come from Wikidata P166 (coverage varies). Major Titles
+          blend a curated catalog with sourced FIFA/UEFA/NBA/ATP/IOC titles and
+          Wikidata majors, so thin award pages alone cannot crush current stars.
         </p>
       </div>
     </section>
