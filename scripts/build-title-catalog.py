@@ -408,9 +408,207 @@ add(
 add("marchand", counted("Olympic gold medals", 4, "IOC", 6))
 add("mcintosh", counted("Olympic gold medals", 3, "IOC", 6))
 
+# Signature peak game/event for curated stars (year + particular match or final).
+PEAK_MOMENTS = {
+    "messi": {
+        "year": 2022,
+        "game": "FIFA World Cup final vs France (Lusail Stadium)",
+        "source": "FIFA",
+    },
+    "ronaldo": {
+        "year": 2017,
+        "game": "UEFA Champions League final vs Juventus (Cardiff)",
+        "source": "UEFA",
+    },
+    "mbappe": {
+        "year": 2018,
+        "game": "FIFA World Cup final vs Croatia (Luzhniki Stadium)",
+        "source": "FIFA",
+    },
+    "haaland": {
+        "year": 2023,
+        "game": "UEFA Champions League final vs Inter Milan (Istanbul)",
+        "source": "UEFA",
+    },
+    "neymar": {
+        "year": 2016,
+        "game": "Olympic men's football gold-medal match vs Germany (Rio)",
+        "source": "IOC",
+    },
+    "modric": {
+        "year": 2018,
+        "game": "FIFA World Cup final vs France (Luzhniki Stadium)",
+        "source": "FIFA",
+    },
+    "benzema": {
+        "year": 2022,
+        "game": "UEFA Champions League final vs Liverpool (Paris)",
+        "source": "UEFA",
+    },
+    "salah": {
+        "year": 2019,
+        "game": "UEFA Champions League final vs Tottenham (Madrid)",
+        "source": "UEFA",
+    },
+    "vinicius": {
+        "year": 2022,
+        "game": "UEFA Champions League final vs Liverpool (Paris)",
+        "source": "UEFA",
+    },
+    "bellingham": {
+        "year": 2024,
+        "game": "UEFA Champions League final vs Borussia Dortmund (London)",
+        "source": "UEFA",
+    },
+    "jordan": {
+        "year": 1998,
+        "game": "NBA Finals Game 6 vs Utah Jazz (The Last Dance)",
+        "source": "NBA",
+    },
+    "lebron": {
+        "year": 2016,
+        "game": "NBA Finals Game 7 vs Golden State Warriors",
+        "source": "NBA",
+    },
+    "kobe": {
+        "year": 2010,
+        "game": "NBA Finals Game 7 vs Boston Celtics",
+        "source": "NBA",
+    },
+    "federer": {
+        "year": 2009,
+        "game": "Wimbledon men's singles final vs Andy Roddick",
+        "source": "ATP / Wimbledon",
+    },
+    "nadal": {
+        "year": 2008,
+        "game": "Wimbledon men's singles final vs Roger Federer",
+        "source": "ATP / Wimbledon",
+    },
+    "djokovic": {
+        "year": 2011,
+        "game": "US Open men's singles final vs Rafael Nadal",
+        "source": "ATP / USTA",
+    },
+    "serena": {
+        "year": 2012,
+        "game": "Wimbledon women's singles final vs Agnieszka Radwańska",
+        "source": "WTA / Wimbledon",
+    },
+    "hamilton": {
+        "year": 2020,
+        "game": "Turkish Grand Prix (7th world title sealed)",
+        "source": "FIA Formula 1",
+    },
+    "verstappen": {
+        "year": 2021,
+        "game": "Abu Dhabi Grand Prix (first world title)",
+        "source": "FIA Formula 1",
+    },
+    "schumacher": {
+        "year": 2004,
+        "game": "Belgian Grand Prix era peak / 7th world championship season",
+        "source": "FIA Formula 1",
+    },
+    "bolt": {
+        "year": 2012,
+        "game": "Olympic 100 m final (London)",
+        "source": "IOC",
+    },
+    "pele": {
+        "year": 1970,
+        "game": "FIFA World Cup final vs Italy (Mexico City)",
+        "source": "FIFA",
+    },
+    "maradona": {
+        "year": 1986,
+        "game": "FIFA World Cup quarter-final vs England (Hand of God / Goal of the Century)",
+        "source": "FIFA",
+    },
+    "ali": {
+        "year": 1974,
+        "game": "The Rumble in the Jungle vs George Foreman (Kinshasa)",
+        "source": "Boxing records",
+    },
+    "tiger": {
+        "year": 2000,
+        "game": "US Open (Pebble Beach) — major season peak",
+        "source": "USGA",
+    },
+    "phelps": {
+        "year": 2008,
+        "game": "Olympic 100 m butterfly final (Beijing, 8 golds)",
+        "source": "IOC",
+    },
+}
+
+
+def is_game_like(title: str) -> bool:
+    t = title.lower()
+    awardish = (
+        "ballon" in t
+        or "mvp" in t
+        or "golden" in t
+        or "player of the year" in t
+        or "the best" in t
+        or "kopa" in t
+        or "boy" in t
+    )
+    if awardish:
+        return False
+    keys = (
+        "world cup",
+        "champions league",
+        "olympic",
+        "final",
+        "wimbledon",
+        "open",
+        "super bowl",
+        "stanley",
+        "nba",
+        "championship",
+        "copa",
+        "euro",
+        "nations league",
+        "grand prix",
+        "tour de france",
+        "world championship",
+    )
+    return any(k in t for k in keys)
+
+
+def derive_peak_moment(majors: list[dict]) -> dict | None:
+    dated = [m for m in majors if m.get("year")]
+    if not dated:
+        return None
+    games = [m for m in dated if is_game_like(m["title"])]
+    pool = games or dated
+    pool.sort(key=lambda m: (m["weight"], m["year"]), reverse=True)
+    best = pool[0]
+    title = best["title"]
+    game = title
+    low = title.lower()
+    if "final" not in low and any(
+        k in low
+        for k in (
+            "world cup",
+            "champions league",
+            "copa",
+            "euro",
+            "nba",
+            "stanley",
+            "super bowl",
+        )
+    ):
+        game = f"{title} final"
+    elif "olympic" in low and "final" not in low:
+        game = f"{title} — Olympic final / gold-medal event"
+    return {"year": best["year"], "game": game, "source": best["source"]}
+
+
 catalog = {
     "version": 1,
-    "note": "Curated major titles supplementing incomplete Wikidata P166. Each item has an explicit source. Used for major-title scoring and peak standing.",
+    "note": "Curated major titles supplementing incomplete Wikidata P166. Each item has an explicit source. Used for major-title scoring, peak standing, and peak-game context.",
     "athletes": {},
 }
 
@@ -429,11 +627,15 @@ for athlete_id, majors_raw in athletes.items():
                 "points": count * weight,
             }
         )
-    catalog["athletes"][athlete_id] = {
+    peak_moment = PEAK_MOMENTS.get(athlete_id) or derive_peak_moment(majors)
+    entry = {
         "majors": majors,
         "majorPoints": sum(m["points"] for m in majors),
         "majorCount": sum((m["count"] or 1) for m in majors),
     }
+    if peak_moment:
+        entry["peakMoment"] = peak_moment
+    catalog["athletes"][athlete_id] = entry
 
 payload = json.dumps(catalog, indent=2) + "\n"
 out = ROOT / "data" / "title-catalog.json"

@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "note": "Curated major titles supplementing incomplete Wikidata P166. Each item has an explicit source. Used for major-title scoring and peak standing.",
+  "note": "Curated major titles supplementing incomplete Wikidata P166. Each item has an explicit source. Used for major-title scoring, peak standing, and peak-game context.",
   "athletes": {
     "messi": {
       "majors": [
@@ -278,7 +278,12 @@
         }
       ],
       "majorPoints": 185,
-      "majorCount": 34
+      "majorCount": 34,
+      "peakMoment": {
+        "year": 2022,
+        "game": "FIFA World Cup final vs France (Lusail Stadium)",
+        "source": "FIFA"
+      }
     },
     "ronaldo": {
       "majors": [
@@ -468,7 +473,12 @@
         }
       ],
       "majorPoints": 122,
-      "majorCount": 23
+      "majorCount": 23,
+      "peakMoment": {
+        "year": 2017,
+        "game": "UEFA Champions League final vs Juventus (Cardiff)",
+        "source": "UEFA"
+      }
     },
     "mbappe": {
       "majors": [
@@ -618,7 +628,12 @@
         }
       ],
       "majorPoints": 56,
-      "majorCount": 18
+      "majorCount": 18,
+      "peakMoment": {
+        "year": 2018,
+        "game": "FIFA World Cup final vs Croatia (Luzhniki Stadium)",
+        "source": "FIFA"
+      }
     },
     "haaland": {
       "majors": [
@@ -688,7 +703,12 @@
         }
       ],
       "majorPoints": 27,
-      "majorCount": 8
+      "majorCount": 8,
+      "peakMoment": {
+        "year": 2023,
+        "game": "UEFA Champions League final vs Inter Milan (Istanbul)",
+        "source": "UEFA"
+      }
     },
     "neymar": {
       "majors": [
@@ -766,7 +786,12 @@
         }
       ],
       "majorPoints": 35,
-      "majorCount": 9
+      "majorCount": 9,
+      "peakMoment": {
+        "year": 2016,
+        "game": "Olympic men's football gold-medal match vs Germany (Rio)",
+        "source": "IOC"
+      }
     },
     "modric": {
       "majors": [
@@ -868,7 +893,12 @@
         }
       ],
       "majorPoints": 67,
-      "majorCount": 12
+      "majorCount": 12,
+      "peakMoment": {
+        "year": 2018,
+        "game": "FIFA World Cup final vs France (Luzhniki Stadium)",
+        "source": "FIFA"
+      }
     },
     "benzema": {
       "majors": [
@@ -954,7 +984,12 @@
         }
       ],
       "majorPoints": 55,
-      "majorCount": 10
+      "majorCount": 10,
+      "peakMoment": {
+        "year": 2022,
+        "game": "UEFA Champions League final vs Liverpool (Paris)",
+        "source": "UEFA"
+      }
     },
     "salah": {
       "majors": [
@@ -1032,7 +1067,12 @@
         }
       ],
       "majorPoints": 32,
-      "majorCount": 9
+      "majorCount": 9,
+      "peakMoment": {
+        "year": 2019,
+        "game": "UEFA Champions League final vs Tottenham (Madrid)",
+        "source": "UEFA"
+      }
     },
     "kane": {
       "majors": [
@@ -1086,7 +1126,12 @@
         }
       ],
       "majorPoints": 21,
-      "majorCount": 6
+      "majorCount": 6,
+      "peakMoment": {
+        "year": 2024,
+        "game": "European Championship runner-up final",
+        "source": "UEFA"
+      }
     },
     "lewandowski": {
       "majors": [
@@ -1212,7 +1257,12 @@
         }
       ],
       "majorPoints": 48,
-      "majorCount": 15
+      "majorCount": 15,
+      "peakMoment": {
+        "year": 2013,
+        "game": "UEFA Champions League final",
+        "source": "UEFA"
+      }
     },
     "debruyne": {
       "majors": [
@@ -1282,7 +1332,12 @@
         }
       ],
       "majorPoints": 25,
-      "majorCount": 8
+      "majorCount": 8,
+      "peakMoment": {
+        "year": 2023,
+        "game": "UEFA Champions League final",
+        "source": "UEFA"
+      }
     },
     "vinicius": {
       "majors": [
@@ -1328,7 +1383,12 @@
         }
       ],
       "majorPoints": 26,
-      "majorCount": 5
+      "majorCount": 5,
+      "peakMoment": {
+        "year": 2022,
+        "game": "UEFA Champions League final vs Liverpool (Paris)",
+        "source": "UEFA"
+      }
     },
     "bellingham": {
       "majors": [
@@ -1366,7 +1426,12 @@
         }
       ],
       "majorPoints": 18,
-      "majorCount": 4
+      "majorCount": 4,
+      "peakMoment": {
+        "year": 2024,
+        "game": "UEFA Champions League final vs Borussia Dortmund (London)",
+        "source": "UEFA"
+      }
     },
     "yamal": {
       "majors": [
@@ -1404,7 +1469,12 @@
         }
       ],
       "majorPoints": 16,
-      "majorCount": 4
+      "majorCount": 4,
+      "peakMoment": {
+        "year": 2024,
+        "game": "UEFA European Championship final",
+        "source": "UEFA"
+      }
     },
     "rodri": {
       "majors": [
@@ -1474,7 +1544,12 @@
         }
       ],
       "majorPoints": 36,
-      "majorCount": 8
+      "majorCount": 8,
+      "peakMoment": {
+        "year": 2024,
+        "game": "UEFA European Championship final",
+        "source": "UEFA"
+      }
     },
     "putellas": {
       "majors": [
@@ -1552,7 +1627,12 @@
         }
       ],
       "majorPoints": 72,
-      "majorCount": 9
+      "majorCount": 9,
+      "peakMoment": {
+        "year": 2023,
+        "game": "FIFA Women's World Cup final",
+        "source": "FIFA"
+      }
     },
     "bonmati": {
       "majors": [
@@ -1622,7 +1702,12 @@
         }
       ],
       "majorPoints": 64,
-      "majorCount": 8
+      "majorCount": 8,
+      "peakMoment": {
+        "year": 2023,
+        "game": "FIFA Women's World Cup final",
+        "source": "FIFA"
+      }
     },
     "dembele": {
       "majors": [
@@ -1676,7 +1761,12 @@
         }
       ],
       "majorPoints": 12,
-      "majorCount": 6
+      "majorCount": 6,
+      "peakMoment": {
+        "year": 2021,
+        "game": "Copa del Rey final",
+        "source": "RFEF"
+      }
     },
     "wirtz": {
       "majors": [
@@ -1698,7 +1788,12 @@
         }
       ],
       "majorPoints": 5,
-      "majorCount": 2
+      "majorCount": 2,
+      "peakMoment": {
+        "year": 2024,
+        "game": "UEFA Euro runner-up final",
+        "source": "UEFA"
+      }
     },
     "musiala": {
       "majors": [
@@ -1736,7 +1831,12 @@
         }
       ],
       "majorPoints": 8,
-      "majorCount": 4
+      "majorCount": 4,
+      "peakMoment": {
+        "year": 2023,
+        "game": "Bundesliga",
+        "source": "DFL"
+      }
     },
     "foden": {
       "majors": [
@@ -1790,7 +1890,12 @@
         }
       ],
       "majorPoints": 21,
-      "majorCount": 6
+      "majorCount": 6,
+      "peakMoment": {
+        "year": 2023,
+        "game": "UEFA Champions League final",
+        "source": "UEFA"
+      }
     },
     "pedri": {
       "majors": [
@@ -1820,7 +1925,12 @@
         }
       ],
       "majorPoints": 15,
-      "majorCount": 3
+      "majorCount": 3,
+      "peakMoment": {
+        "year": 2024,
+        "game": "UEFA European Championship final",
+        "source": "UEFA"
+      }
     },
     "saka": {
       "majors": [
@@ -1850,7 +1960,12 @@
         }
       ],
       "majorPoints": 7,
-      "majorCount": 3
+      "majorCount": 3,
+      "peakMoment": {
+        "year": 2024,
+        "game": "UEFA Euro runner-up final",
+        "source": "UEFA"
+      }
     },
     "marta": {
       "majors": [
@@ -1928,7 +2043,12 @@
         }
       ],
       "majorPoints": 50,
-      "majorCount": 9
+      "majorCount": 9,
+      "peakMoment": {
+        "year": 2018,
+        "game": "Copa Am\u00e9rica Femenina final",
+        "source": "CONMEBOL"
+      }
     },
     "hamm": {
       "majors": [
@@ -1966,7 +2086,12 @@
         }
       ],
       "majorPoints": 32,
-      "majorCount": 4
+      "majorCount": 4,
+      "peakMoment": {
+        "year": 1999,
+        "game": "FIFA Women's World Cup final",
+        "source": "FIFA"
+      }
     },
     "rapinoe": {
       "majors": [
@@ -2004,7 +2129,12 @@
         }
       ],
       "majorPoints": 33,
-      "majorCount": 4
+      "majorCount": 4,
+      "peakMoment": {
+        "year": 2019,
+        "game": "FIFA Women's World Cup final",
+        "source": "FIFA"
+      }
     },
     "pele": {
       "majors": [
@@ -2042,7 +2172,12 @@
         }
       ],
       "majorPoints": 44,
-      "majorCount": 5
+      "majorCount": 5,
+      "peakMoment": {
+        "year": 1970,
+        "game": "FIFA World Cup final vs Italy (Mexico City)",
+        "source": "FIFA"
+      }
     },
     "maradona": {
       "majors": [
@@ -2064,7 +2199,12 @@
         }
       ],
       "majorPoints": 16,
-      "majorCount": 2
+      "majorCount": 2,
+      "peakMoment": {
+        "year": 1986,
+        "game": "FIFA World Cup quarter-final vs England (Hand of God / Goal of the Century)",
+        "source": "FIFA"
+      }
     },
     "zidane": {
       "majors": [
@@ -2102,7 +2242,12 @@
         }
       ],
       "majorPoints": 33,
-      "majorCount": 4
+      "majorCount": 4,
+      "peakMoment": {
+        "year": 1998,
+        "game": "FIFA World Cup final",
+        "source": "FIFA"
+      }
     },
     "r9": {
       "majors": [
@@ -2140,7 +2285,12 @@
         }
       ],
       "majorPoints": 34,
-      "majorCount": 4
+      "majorCount": 4,
+      "peakMoment": {
+        "year": 2002,
+        "game": "FIFA World Cup final",
+        "source": "FIFA"
+      }
     },
     "ronaldinho": {
       "majors": [
@@ -2170,7 +2320,12 @@
         }
       ],
       "majorPoints": 25,
-      "majorCount": 3
+      "majorCount": 3,
+      "peakMoment": {
+        "year": 2002,
+        "game": "FIFA World Cup final",
+        "source": "FIFA"
+      }
     },
     "iniesta": {
       "majors": [
@@ -2232,7 +2387,12 @@
         }
       ],
       "majorPoints": 58,
-      "majorCount": 7
+      "majorCount": 7,
+      "peakMoment": {
+        "year": 2010,
+        "game": "FIFA World Cup final",
+        "source": "FIFA"
+      }
     },
     "xavi": {
       "majors": [
@@ -2286,7 +2446,12 @@
         }
       ],
       "majorPoints": 50,
-      "majorCount": 6
+      "majorCount": 6,
+      "peakMoment": {
+        "year": 2010,
+        "game": "FIFA World Cup final",
+        "source": "FIFA"
+      }
     },
     "lebron": {
       "majors": [
@@ -2380,7 +2545,12 @@
         }
       ],
       "majorPoints": 74,
-      "majorCount": 11
+      "majorCount": 11,
+      "peakMoment": {
+        "year": 2016,
+        "game": "NBA Finals Game 7 vs Golden State Warriors",
+        "source": "NBA"
+      }
     },
     "curry": {
       "majors": [
@@ -2434,7 +2604,12 @@
         }
       ],
       "majorPoints": 44,
-      "majorCount": 6
+      "majorCount": 6,
+      "peakMoment": {
+        "year": 2022,
+        "game": "NBA Championship final",
+        "source": "NBA"
+      }
     },
     "jokic": {
       "majors": [
@@ -2472,7 +2647,12 @@
         }
       ],
       "majorPoints": 26,
-      "majorCount": 4
+      "majorCount": 4,
+      "peakMoment": {
+        "year": 2023,
+        "game": "NBA Championship final",
+        "source": "NBA"
+      }
     },
     "giannis": {
       "majors": [
@@ -2502,7 +2682,12 @@
         }
       ],
       "majorPoints": 20,
-      "majorCount": 3
+      "majorCount": 3,
+      "peakMoment": {
+        "year": 2021,
+        "game": "NBA Championship final",
+        "source": "NBA"
+      }
     },
     "doncic": {
       "majors": [
@@ -2516,7 +2701,12 @@
         }
       ],
       "majorPoints": 6,
-      "majorCount": 1
+      "majorCount": 1,
+      "peakMoment": {
+        "year": 2018,
+        "game": "EuroLeague Championship final",
+        "source": "Euroleague Basketball"
+      }
     },
     "wembanyama": {
       "majors": [
@@ -2530,7 +2720,12 @@
         }
       ],
       "majorPoints": 3,
-      "majorCount": 1
+      "majorCount": 1,
+      "peakMoment": {
+        "year": 2024,
+        "game": "NBA Rookie of the Year final",
+        "source": "NBA"
+      }
     },
     "clark": {
       "majors": [
@@ -2552,7 +2747,12 @@
         }
       ],
       "majorPoints": 9,
-      "majorCount": 2
+      "majorCount": 2,
+      "peakMoment": {
+        "year": 2024,
+        "game": "Olympic gold \u2014 Olympic final / gold-medal event",
+        "source": "IOC"
+      }
     },
     "wilson-ajuan": {
       "majors": [
@@ -2622,7 +2822,12 @@
         }
       ],
       "majorPoints": 52,
-      "majorCount": 8
+      "majorCount": 8,
+      "peakMoment": {
+        "year": 2023,
+        "game": "WNBA Championship final",
+        "source": "WNBA"
+      }
     },
     "jordan": {
       "majors": [
@@ -2732,7 +2937,12 @@
         }
       ],
       "majorPoints": 90,
-      "majorCount": 13
+      "majorCount": 13,
+      "peakMoment": {
+        "year": 1998,
+        "game": "NBA Finals Game 6 vs Utah Jazz (The Last Dance)",
+        "source": "NBA"
+      }
     },
     "kobe": {
       "majors": [
@@ -2802,7 +3012,12 @@
         }
       ],
       "majorPoints": 58,
-      "majorCount": 8
+      "majorCount": 8,
+      "peakMoment": {
+        "year": 2010,
+        "game": "NBA Finals Game 7 vs Boston Celtics",
+        "source": "NBA"
+      }
     },
     "shaq": {
       "majors": [
@@ -2848,7 +3063,12 @@
         }
       ],
       "majorPoints": 38,
-      "majorCount": 5
+      "majorCount": 5,
+      "peakMoment": {
+        "year": 2006,
+        "game": "NBA Championship final",
+        "source": "NBA"
+      }
     },
     "djokovic": {
       "majors": [
@@ -2862,7 +3082,12 @@
         }
       ],
       "majorPoints": 192,
-      "majorCount": 24
+      "majorCount": 24,
+      "peakMoment": {
+        "year": 2011,
+        "game": "US Open men's singles final vs Rafael Nadal",
+        "source": "ATP / USTA"
+      }
     },
     "federer": {
       "majors": [
@@ -2876,7 +3101,12 @@
         }
       ],
       "majorPoints": 160,
-      "majorCount": 20
+      "majorCount": 20,
+      "peakMoment": {
+        "year": 2009,
+        "game": "Wimbledon men's singles final vs Andy Roddick",
+        "source": "ATP / Wimbledon"
+      }
     },
     "nadal": {
       "majors": [
@@ -2890,7 +3120,12 @@
         }
       ],
       "majorPoints": 176,
-      "majorCount": 22
+      "majorCount": 22,
+      "peakMoment": {
+        "year": 2008,
+        "game": "Wimbledon men's singles final vs Roger Federer",
+        "source": "ATP / Wimbledon"
+      }
     },
     "alcaraz": {
       "majors": [
@@ -2912,7 +3147,12 @@
         }
       ],
       "majorPoints": 37,
-      "majorCount": 5
+      "majorCount": 5,
+      "peakMoment": {
+        "year": 2022,
+        "game": "ATP Year-End No. 1",
+        "source": "ATP"
+      }
     },
     "sinner": {
       "majors": [
@@ -2954,7 +3194,12 @@
         }
       ],
       "majorPoints": 184,
-      "majorCount": 23
+      "majorCount": 23,
+      "peakMoment": {
+        "year": 2012,
+        "game": "Wimbledon women's singles final vs Agnieszka Radwa\u0144ska",
+        "source": "WTA / Wimbledon"
+      }
     },
     "gauff": {
       "majors": [
@@ -2996,7 +3241,12 @@
         }
       ],
       "majorPoints": 40,
-      "majorCount": 4
+      "majorCount": 4,
+      "peakMoment": {
+        "year": 2021,
+        "game": "Abu Dhabi Grand Prix (first world title)",
+        "source": "FIA Formula 1"
+      }
     },
     "hamilton": {
       "majors": [
@@ -3010,7 +3260,12 @@
         }
       ],
       "majorPoints": 70,
-      "majorCount": 7
+      "majorCount": 7,
+      "peakMoment": {
+        "year": 2020,
+        "game": "Turkish Grand Prix (7th world title sealed)",
+        "source": "FIA Formula 1"
+      }
     },
     "schumacher": {
       "majors": [
@@ -3024,7 +3279,12 @@
         }
       ],
       "majorPoints": 70,
-      "majorCount": 7
+      "majorCount": 7,
+      "peakMoment": {
+        "year": 2004,
+        "game": "Belgian Grand Prix era peak / 7th world championship season",
+        "source": "FIA Formula 1"
+      }
     },
     "senna": {
       "majors": [
@@ -3108,7 +3368,12 @@
         }
       ],
       "majorPoints": 138,
-      "majorCount": 23
+      "majorCount": 23,
+      "peakMoment": {
+        "year": 2008,
+        "game": "Olympic 100 m butterfly final (Beijing, 8 golds)",
+        "source": "IOC"
+      }
     },
     "ledecky": {
       "majors": [
@@ -3166,7 +3431,12 @@
         }
       ],
       "majorPoints": 103,
-      "majorCount": 19
+      "majorCount": 19,
+      "peakMoment": {
+        "year": 2012,
+        "game": "Olympic 100 m final (London)",
+        "source": "IOC"
+      }
     },
     "kipchoge": {
       "majors": [
@@ -3204,7 +3474,12 @@
         }
       ],
       "majorPoints": 22,
-      "majorCount": 4
+      "majorCount": 4,
+      "peakMoment": {
+        "year": 2021,
+        "game": "Olympic gold \u2014 Olympic final / gold-medal event",
+        "source": "IOC"
+      }
     },
     "duplantis": {
       "majors": [
@@ -3242,7 +3517,12 @@
         }
       ],
       "majorPoints": 22,
-      "majorCount": 4
+      "majorCount": 4,
+      "peakMoment": {
+        "year": 2024,
+        "game": "Olympic gold \u2014 Olympic final / gold-medal event",
+        "source": "IOC"
+      }
     },
     "marchand": {
       "majors": [

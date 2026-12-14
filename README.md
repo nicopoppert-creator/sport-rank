@@ -28,6 +28,13 @@ Equal-weight average of:
 
 Average of current standing (live ATP/F1 rank, or peak standing × sport age curve), age-curve form, and pedigree × form. After prime age, current is capped **below** peak — Wikipedia fame alone cannot keep Messi/Ronaldo at all-time level.
 
+### Bio & peak moment
+
+Each athlete card also shows:
+
+- a short **bio** (English Wikipedia intro extract, else Wikidata description)
+- **peak year** and **signature game/event** (curated finals for stars, else highest-weight dated major / Wikidata award or ranking year)
+
 ## Data sources
 
 - Curated major-title catalog (`data/title-catalog.json`) — each title cites FIFA, UEFA, NBA, ATP, IOC, etc.

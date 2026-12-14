@@ -48,6 +48,10 @@ export type Athlete = {
   club?: string | null
   wikidataId?: string | null
   wikipediaTitle?: string | null
+  bio?: string | null
+  peakYear?: number | null
+  peakGame?: string | null
+  peakMomentSource?: string | null
   metrics: AthleteMetrics
   skills: Record<SkillKey, number>
   skillMeta: Record<SkillKey, SkillMeta>

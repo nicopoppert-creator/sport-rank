@@ -3,8 +3,9 @@
  * Fetch real open-data metrics and compute Field Index scores.
  *
  * Sources:
- * - Wikidata (CC0): awards (P166), birth year (P569), sitelinks
+ * - Wikidata (CC0): awards (P166), birth year (P569), sitelinks, descriptions
  * - Curated major-title catalog (data/title-catalog.json) with explicit sources
+ * - English Wikipedia extracts: short athlete bios
  * - Wikimedia Pageviews API: 90-day enwiki article views
  * - Wikimedia Commons ATP singles ranking table (CC0, from ATP Tour)
  * - Jolpica/Ergast F1 API: current driver standings
@@ -205,7 +206,7 @@ async function fetchEntities(ids) {
   for (let i = 0; i < ids.length; i += 40) chunks.push(ids.slice(i, i + 40))
   const map = {}
   for (const chunk of chunks) {
-    const key = `wd-entities-${chunk.join("-")}`
+    const key = `wd-entities-v3-${chunk.join("-")}`
     const data = await cached(key, async () => {
       await sleep(400)
       const url =
@@ -213,7 +214,7 @@ async function fetchEntities(ids) {
         new URLSearchParams({
           action: "wbgetentities",
           ids: chunk.join("|"),
-          props: "labels|claims|sitelinks",
+          props: "labels|descriptions|claims|sitelinks",
           languages: "en",
           format: "json",
           origin: "*",
@@ -223,6 +224,182 @@ async function fetchEntities(ids) {
     Object.assign(map, data.entities || {})
   }
   return map
+}
+
+async function fetchWikipediaExtracts(titles) {
+  const unique = [...new Set(titles.filter(Boolean))]
+  const map = new Map()
+  for (let i = 0; i < unique.length; i += 18) {
+    const chunk = unique.slice(i, i + 18)
+    const key = `wiki-extract-v1-${chunk.join("|")}`
+    const data = await cached(key, async () => {
+      await sleep(150)
+      const url =
+        "https://en.wikipedia.org/w/api.php?" +
+        new URLSearchParams({
+          action: "query",
+          prop: "extracts",
+          exintro: "1",
+          explaintext: "1",
+          redirects: "1",
+          titles: chunk.join("|"),
+          format: "json",
+          origin: "*",
+        })
+      return fetchJson(url)
+    })
+    const pages = data.query?.pages || {}
+    for (const page of Object.values(pages)) {
+      if (!page || page.missing != null || page.invalid != null) continue
+      const title = page.title
+      const extract = String(page.extract || "")
+        .replace(/\s+/g, " ")
+        .trim()
+      if (title && extract) map.set(title, extract)
+    }
+  }
+  return map
+}
+
+function clipBio(text, max = 420) {
+  if (!text) return null
+  const clean = String(text).replace(/\s+/g, " ").trim()
+  if (clean.length <= max) return clean
+  const sliced = clean.slice(0, max - 1)
+  const cut = Math.max(sliced.lastIndexOf(". "), sliced.lastIndexOf("; "), sliced.lastIndexOf(", "))
+  const base = cut > 120 ? sliced.slice(0, cut + 1) : sliced
+  return `${base.trim()}…`
+}
+
+function isGameLikeTitle(title) {
+  const t = String(title || "").toLowerCase()
+  if (
+    /ballon|mvp|golden (boot|ball|shoe|boy)|player of the year|the best|kopa|laureus/.test(
+      t
+    )
+  ) {
+    return false
+  }
+  return /world cup|champions league|olympic|final|wimbledon|us open|french open|australian open|super bowl|stanley cup|nba|world championship|copa |euro|nations league|grand prix|tour de france|giro|vuelta|masters|world series/.test(
+    t
+  )
+}
+
+function formatPeakGameLabel(title) {
+  const t = String(title || "")
+  const low = t.toLowerCase()
+  if (low.includes("final")) return t
+  if (
+    /world cup|champions league|copa |european championship|euro |nba|stanley|super bowl|world series/.test(
+      low
+    )
+  ) {
+    return `${t} final`
+  }
+  if (low.includes("olympic")) return `${t} — Olympic gold-medal event`
+  return t
+}
+
+function qualifierYear(claim) {
+  const point = claim?.qualifiers?.P585?.[0]?.datavalue?.value
+  return parseWikiYear(point)
+}
+
+/** Best ranking claim with its year when available. */
+function extractPeakRankMoment(entity) {
+  const claims = entity?.claims?.P1352 || []
+  let best = null
+  for (const claim of claims) {
+    const amount = claim?.mainsnak?.datavalue?.value?.amount
+    if (amount == null) continue
+    const rank = Number(amount)
+    if (!Number.isFinite(rank) || rank <= 0) continue
+    const year = qualifierYear(claim)
+    if (
+      !best ||
+      rank < best.rank ||
+      (rank === best.rank && (year || 0) > (best.year || 0))
+    ) {
+      best = { rank, year }
+    }
+  }
+  return best
+}
+
+function extractAwardPeakMoment(entity, awardLabels) {
+  const claims = entity?.claims?.P166 || []
+  const candidates = []
+  for (const claim of claims) {
+    const id = claim?.mainsnak?.datavalue?.value?.id
+    if (!id) continue
+    const label = awardLabels[id] || id
+    if (!isMajorAward(label)) continue
+    const year = qualifierYear(claim)
+    if (!year) continue
+    candidates.push({
+      title: label,
+      year,
+      weight: isGameLikeTitle(label) ? 3 : 1,
+    })
+  }
+  if (!candidates.length) return null
+  candidates.sort((a, b) => b.weight - a.weight || b.year - a.year)
+  const best = candidates[0]
+  return {
+    year: best.year,
+    game: formatPeakGameLabel(best.title),
+    source: "Wikidata P166 (award received, with point in time)",
+  }
+}
+
+function resolvePeakMoment({ catalogEntry, entity, awardLabels, sport, birthYear }) {
+  if (catalogEntry?.peakMoment?.year && catalogEntry.peakMoment.game) {
+    return {
+      year: catalogEntry.peakMoment.year,
+      game: catalogEntry.peakMoment.game,
+      source: `Curated peak moment (${catalogEntry.peakMoment.source || "title catalog"})`,
+    }
+  }
+
+  const majors = catalogEntry?.majors || []
+  const dated = majors.filter((m) => m.year)
+  if (dated.length) {
+    const games = dated.filter((m) => isGameLikeTitle(m.title))
+    const pool = games.length ? games : dated
+    pool.sort((a, b) => (b.weight || 0) - (a.weight || 0) || b.year - a.year)
+    const best = pool[0]
+    return {
+      year: best.year,
+      game: formatPeakGameLabel(best.title),
+      source: `Title catalog (${best.source})`,
+    }
+  }
+
+  const awardMoment = extractAwardPeakMoment(entity, awardLabels)
+  if (awardMoment) return awardMoment
+
+  const rankMoment = extractPeakRankMoment(entity)
+  if (rankMoment?.year) {
+    return {
+      year: rankMoment.year,
+      game: `World No. ${rankMoment.rank} peak ranking season (${sport})`,
+      source: "Wikidata P1352 (ranking) with point-in-time qualifier",
+    }
+  }
+
+  // Soft fallback: sport prime age year from birth date.
+  if (birthYear) {
+    const prime = SPORT_PEAK_AGE[sport] ?? 27
+    const year = birthYear + prime
+    if (year <= new Date().getUTCFullYear()) {
+      return {
+        year,
+        game: `Estimated prime-age season (${sport})`,
+        source: "Derived from birth year + sport prime-age model (no dated major found)",
+      }
+    }
+  }
+  return { year: null, game: null, source: null }
 }
 
 function claimValues(entity, prop) {
@@ -497,6 +674,15 @@ async function main() {
   }
   const awardLabels = await fetchAwardLabels(allAwardIds)
 
+  const wikiTitles = []
+  for (const id of ids) {
+    const title = wikiTitleFromSitelinks(entities[id]?.sitelinks)
+    if (title) wikiTitles.push(title)
+  }
+  console.log(`Fetching Wikipedia bios for ${[...new Set(wikiTitles)].length} titles…`)
+  const wikiExtracts = await fetchWikipediaExtracts(wikiTitles)
+  console.log(`Wikipedia extracts: ${wikiExtracts.size}`)
+
   const enriched = []
   for (const athlete of roster) {
     const entity = athlete.wikidataId ? entities[athlete.wikidataId] : null
@@ -528,7 +714,17 @@ async function main() {
     const sitelinks = entity?.sitelinks ? Object.keys(entity.sitelinks).length : 0
     const title = wikiTitleFromSitelinks(entity?.sitelinks)
     const pageviews90d = await fetchPageviews(title)
+    const description = entity?.descriptions?.en?.value || null
+    const wikiBio = title ? wikiExtracts.get(title) : null
+    const bio = clipBio(wikiBio) || clipBio(description, 280)
     const year = birthYear(entity)
+    const peakMoment = resolvePeakMoment({
+      catalogEntry,
+      entity,
+      awardLabels,
+      sport: athlete.sport,
+      birthYear: year,
+    })
     const age = year ? new Date().getUTCFullYear() - year : null
     // Longevity proxy: years since age 18, capped.
     const careerYears = age ? Math.max(0, Math.min(age - 18, 30)) : 0
@@ -602,6 +798,10 @@ async function main() {
     enriched.push({
       ...athlete,
       wikipediaTitle: title,
+      bio,
+      peakYear: peakMoment.year,
+      peakGame: peakMoment.game,
+      peakMomentSource: peakMoment.source,
       metrics: {
         awardCount: awards.length,
         majorAwardCount,
@@ -629,7 +829,7 @@ async function main() {
       },
     })
     console.log(
-      `Metrics ${athlete.name}: awards=${awards.length} majors=${majorAwardCount} (wd=${wikidataMajorAwards.length}, catalog=${catalogMajorCount}) points=${majorPoints} sitelinks=${sitelinks} pv=${pageviews90d} rank=${worldRank ?? "-"} peak=${peakWorldRank ?? "-"} active=${activity.active}`
+      `Metrics ${athlete.name}: awards=${awards.length} majors=${majorAwardCount} peak=${peakMoment.year ?? "-"}/${peakMoment.game ? "game" : "-"} sitelinks=${sitelinks} pv=${pageviews90d} active=${activity.active}`
     )
   }
 
@@ -797,6 +997,10 @@ async function main() {
       club: athlete.club,
       wikidataId: athlete.wikidataId,
       wikipediaTitle: athlete.wikipediaTitle,
+      bio: athlete.bio,
+      peakYear: athlete.peakYear,
+      peakGame: athlete.peakGame,
+      peakMomentSource: athlete.peakMomentSource,
       metrics: {
         ...athlete.metrics,
         primeAge: peakAge,
@@ -822,7 +1026,7 @@ async function main() {
       overall:
         "Peak is a career-high index. Current is an age-adjusted form estimate for active athletes and is forced below peak after prime age — pageview fame alone cannot keep veterans at all-time level.",
       peak:
-        "Peak averages peak standing, accolades, majors, notability, a full prime-era signal (100), and longevity. Majors use a curated title catalog (FIFA/UEFA/NBA/ATP/etc.) plus Wikidata. Peak standing uses P1352 when present; otherwise notability+majors+awards. Sorted by peakScore.",
+        "Peak averages peak standing, accolades, majors, notability, a full prime-era signal (100), and longevity. Majors use a curated title catalog (FIFA/UEFA/NBA/ATP/etc.) plus Wikidata. Peak standing uses P1352 when present; otherwise notability+majors+awards. Sorted by peakScore. Each athlete also carries a bio plus peak year / signature game when sources allow.",
       current:
         "Active only. Uses live ATP/F1 rank when available; otherwise peak standing × sport-specific age curve (e.g. football prime ≈ 28, ~5.5% drop per year after). Small Wikipedia attention nudge only. After prime+1 year, current is capped below peak.",
       normalization:
@@ -845,6 +1049,7 @@ async function main() {
         url: "/title-catalog.json",
         usedFor: [
           "World Cups, Champions Leagues, Ballons d'Or, NBA titles, Grand Slams, F1 championships, Olympic golds",
+          "signature peak games / years for curated stars",
         ],
       },
       {
@@ -858,8 +1063,15 @@ async function main() {
           "club memberships",
           "peak rankings (P1352)",
           "sitelinks",
+          "descriptions",
           "entity ids",
         ],
+      },
+      {
+        name: "English Wikipedia",
+        license: "CC BY-SA 4.0",
+        url: "https://en.wikipedia.org/",
+        usedFor: ["short athlete bios (intro extracts)"],
       },
       {
         name: "Wikimedia Pageviews API",

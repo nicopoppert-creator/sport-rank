@@ -284,6 +284,7 @@ export function RankingBoard() {
                       {athlete.club ? ` · ${athlete.club}` : ""}
                       {" · "}
                       {statusLabel(athlete)}
+                      {athlete.peakYear ? ` · Peak ${athlete.peakYear}` : ""}
                       {athlete.metrics.worldRank
                         ? ` · Current rank #${athlete.metrics.worldRank}`
                         : ""}
@@ -368,6 +369,41 @@ export function RankingBoard() {
                           </>
                         ) : null}
                       </div>
+
+                      {(athlete.bio ||
+                        athlete.peakYear ||
+                        athlete.peakGame) && (
+                        <div className="rounded-xl border border-emerald-900/10 bg-emerald-50/50 px-3 py-3 sm:px-4">
+                          {athlete.bio ? (
+                            <p className="text-sm leading-relaxed text-stone-700">
+                              {athlete.bio}
+                            </p>
+                          ) : null}
+                          {(athlete.peakYear || athlete.peakGame) && (
+                            <div
+                              className={cn(
+                                "text-sm text-stone-700",
+                                athlete.bio && "mt-3 border-t border-emerald-900/10 pt-3"
+                              )}
+                            >
+                              <p className="font-medium text-emerald-950">
+                                Peak moment
+                                {athlete.peakYear ? ` · ${athlete.peakYear}` : ""}
+                              </p>
+                              {athlete.peakGame ? (
+                                <p className="mt-1 text-stone-700">
+                                  {athlete.peakGame}
+                                </p>
+                              ) : null}
+                              {athlete.peakMomentSource ? (
+                                <p className="mt-1 text-xs text-stone-500">
+                                  Source: {athlete.peakMomentSource}
+                                </p>
+                              ) : null}
+                            </div>
+                          )}
+                        </div>
+                      )}
 
                       {athlete.active && athlete.currentSkills ? (
                         <div className="space-y-2">
