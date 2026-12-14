@@ -18,16 +18,15 @@ import {
   SKILL_KEYS,
   SKILL_LABELS,
   TIER_LABELS,
-  type SkillKey,
+  type SortKey,
   dataBundle,
   formatGeneratedAt,
   rankAthletes,
+  statusLabel,
   uniqueSports,
   athletes as allAthletes,
 } from "@/lib/athletes"
 import { cn } from "cn"
-
-type SortKey = "overall" | SkillKey
 
 function scoreColor(score: number): string {
   if (score >= 90) return "text-emerald-700"
@@ -52,7 +51,7 @@ function formatMetricValue(value: number | string | null): string {
 export function RankingBoard() {
   const [query, setQuery] = useState("")
   const [sport, setSport] = useState<string>("all")
-  const [sortBy, setSortBy] = useState<SortKey>("overall")
+  const [sortBy, setSortBy] = useState<SortKey>("peak")
   const [expandedId, setExpandedId] = useState<string | null>(null)
   const deferredQuery = useDeferredValue(query)
 
@@ -72,6 +71,13 @@ export function RankingBoard() {
   }, [deferredQuery, sport, sortBy])
 
   const topScore = ranked[0]?.displayScore ?? 0
+  const formula = dataBundle.formula as {
+    overall: string
+    peak?: string
+    current?: string
+    normalization: string
+    dimensions: Record<string, string>
+  }
 
   return (
     <section id="ranking" className="mx-auto w-full max-w-5xl px-4 pb-20 sm:px-6">
@@ -81,12 +87,12 @@ export function RankingBoard() {
             Open-data ranking
           </p>
           <h2 className="font-display mt-1 text-3xl tracking-tight text-stone-900 sm:text-4xl">
-            Every athlete. One index.
+            Peak level. Current level.
           </h2>
           <p className="mt-2 max-w-2xl text-stone-600">
-            Scores are computed from Wikidata awards/sitelinks, Wikipedia
-            pageviews, and official rankings where an open feed exists (ATP, F1).
-            Snapshot: {formatGeneratedAt(dataBundle.generatedAt)} (Vienna).
+            Each athlete shows career peak and, if still active, current form —
+            from Wikidata, Wikipedia pageviews, ATP, and F1. Snapshot:{" "}
+            {formatGeneratedAt(dataBundle.generatedAt)} (Vienna).
           </p>
         </div>
         <div className="flex items-center gap-2 text-sm text-stone-500">
@@ -102,16 +108,18 @@ export function RankingBoard() {
         <div className="flex items-start gap-3">
           <Database className="mt-0.5 size-5 shrink-0 text-emerald-800" />
           <div className="space-y-2 text-sm text-stone-600">
-            <p className="font-medium text-stone-800">How the 1–100 index is built</p>
-            <p>{dataBundle.formula.overall}</p>
-            <p>{dataBundle.formula.normalization}</p>
+            <p className="font-medium text-stone-800">How the 1–100 levels are built</p>
+            <p>{formula.overall}</p>
+            {formula.peak ? <p>{formula.peak}</p> : null}
+            {formula.current ? <p>{formula.current}</p> : null}
+            <p>{formula.normalization}</p>
             <ul className="grid gap-1 sm:grid-cols-2">
               {SKILL_KEYS.map((key) => (
                 <li key={key}>
                   <span className="font-medium text-stone-800">
                     {SKILL_LABELS[key]}:
                   </span>{" "}
-                  {dataBundle.formula.dimensions[key]}
+                  {formula.dimensions[key]}
                 </li>
               ))}
             </ul>
@@ -147,13 +155,14 @@ export function RankingBoard() {
             </Select>
             <Select
               value={sortBy}
-              onValueChange={(value) => setSortBy((value as SortKey) ?? "overall")}
+              onValueChange={(value) => setSortBy((value as SortKey) ?? "peak")}
             >
               <SelectTrigger className="h-11 w-full border-stone-300 bg-white/90">
                 <SelectValue placeholder="Sort by" />
               </SelectTrigger>
               <SelectContent>
-                <SelectItem value="overall">Overall score</SelectItem>
+                <SelectItem value="peak">Peak level</SelectItem>
+                <SelectItem value="current">Current level (active)</SelectItem>
                 {SKILL_KEYS.map((key) => (
                   <SelectItem key={key} value={key}>
                     {SKILL_LABELS[key]}
@@ -186,7 +195,6 @@ export function RankingBoard() {
         ) : (
           ranked.map((athlete, index) => {
             const isOpen = expandedId === athlete.id
-            const displayScore = athlete.displayScore
 
             return (
               <article
@@ -238,26 +246,50 @@ export function RankingBoard() {
                       {athlete.country}
                       {athlete.club ? ` · ${athlete.club}` : ""}
                       {" · "}
-                      {TIER_LABELS[athlete.tier]}
+                      {statusLabel(athlete)}
                       {athlete.metrics.worldRank
-                        ? ` · Rank #${athlete.metrics.worldRank}`
+                        ? ` · Current rank #${athlete.metrics.worldRank}`
+                        : ""}
+                      {athlete.metrics.peakWorldRank
+                        ? ` · Peak rank #${athlete.metrics.peakWorldRank}`
                         : ""}
                     </p>
                   </div>
 
                   <div className="flex items-center gap-3 sm:gap-4">
-                    <div className="text-right">
-                      <p
-                        className={cn(
-                          "font-display text-2xl leading-none tabular-nums sm:text-3xl",
-                          scoreColor(displayScore)
+                    <div className="flex items-end gap-3 sm:gap-4">
+                      <div className="text-right">
+                        <p className="text-[10px] tracking-wide text-stone-400 uppercase">
+                          Peak
+                        </p>
+                        <p
+                          className={cn(
+                            "font-display text-2xl leading-none tabular-nums sm:text-3xl",
+                            scoreColor(athlete.peakScore)
+                          )}
+                        >
+                          {athlete.peakScore}
+                        </p>
+                      </div>
+                      <div className="text-right min-w-[3.25rem]">
+                        <p className="text-[10px] tracking-wide text-stone-400 uppercase">
+                          Now
+                        </p>
+                        {athlete.active && athlete.currentScore != null ? (
+                          <p
+                            className={cn(
+                              "font-display text-2xl leading-none tabular-nums sm:text-3xl",
+                              scoreColor(athlete.currentScore)
+                            )}
+                          >
+                            {athlete.currentScore}
+                          </p>
+                        ) : (
+                          <p className="font-display text-sm leading-8 text-stone-400 sm:text-base">
+                            —
+                          </p>
                         )}
-                      >
-                        {displayScore}
-                      </p>
-                      <p className="mt-1 text-[11px] tracking-wide text-stone-400 uppercase">
-                        {sortBy === "overall" ? "Index" : SKILL_LABELS[sortBy]}
-                      </p>
+                      </div>
                     </div>
                     <ChevronDown
                       className={cn(
@@ -279,8 +311,12 @@ export function RankingBoard() {
                     <div className="space-y-4 px-4 py-5 sm:px-5">
                       <div className="flex flex-wrap items-center gap-2 text-sm text-stone-600">
                         <Sparkles className="size-4 text-emerald-700" />
-                        Overall index {athlete.score}/100 · equal-weight average of
-                        six open-data dimensions
+                        Peak {athlete.peakScore}/100
+                        {athlete.active && athlete.currentScore != null
+                          ? ` · Current ${athlete.currentScore}/100`
+                          : ` · ${statusLabel(athlete)} (no current level)`}
+                        {" · "}
+                        {TIER_LABELS[athlete.tier]}
                         {athlete.wikidataId ? (
                           <>
                             {" · "}
@@ -295,6 +331,37 @@ export function RankingBoard() {
                           </>
                         ) : null}
                       </div>
+
+                      {athlete.active && athlete.currentSkills ? (
+                        <div className="grid gap-3 sm:grid-cols-3">
+                          {(
+                            [
+                              ["standing", "Current standing"],
+                              ["attention", "Current attention"],
+                              ["pedigree", "Pedigree"],
+                            ] as const
+                          ).map(([key, label]) => (
+                            <div
+                              key={key}
+                              className="rounded-xl border border-emerald-900/10 bg-emerald-50/60 px-3 py-3"
+                            >
+                              <div className="flex items-center justify-between text-sm">
+                                <span className="font-medium text-stone-700">
+                                  {label}
+                                </span>
+                                <span
+                                  className={cn(
+                                    "font-display tabular-nums",
+                                    scoreColor(athlete.currentSkills![key])
+                                  )}
+                                >
+                                  {athlete.currentSkills![key]}
+                                </span>
+                              </div>
+                            </div>
+                          ))}
+                        </div>
+                      ) : null}
 
                       <div className="grid gap-3 sm:grid-cols-2">
                         {SKILL_KEYS.map((key) => {

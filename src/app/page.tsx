@@ -56,8 +56,8 @@ export default function Home() {
             Field Index
           </p>
           <p className="hero-copy-delay mt-5 max-w-xl text-lg text-emerald-50/90 sm:text-xl">
-            Cross-sport athlete ranking on a 1–100 scale, built from open data —
-            Wikidata, Wikipedia pageviews, ATP, and F1 standings.
+            Career peak and current form on a 1–100 scale — from Wikidata,
+            Wikipedia pageviews, ATP, and F1 standings.
           </p>
           <div className="hero-cta mt-8 flex flex-wrap items-center gap-3">
             <Link

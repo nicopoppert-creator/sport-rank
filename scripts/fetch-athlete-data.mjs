@@ -224,6 +224,82 @@ function birthYear(entity) {
   return m ? Number(m[1]) : null
 }
 
+function parseWikiYear(timeValue) {
+  const time = typeof timeValue === "string" ? timeValue : timeValue?.time
+  if (!time) return null
+  const m = String(time).match(/([+-]?\d+)/)
+  return m ? Number(m[1]) : null
+}
+
+/** Best (lowest) Wikidata ranking statement (P1352). */
+function extractPeakWorldRank(entity) {
+  const claims = entity?.claims?.P1352 || []
+  let best = null
+  for (const claim of claims) {
+    const amount = claim?.mainsnak?.datavalue?.value?.amount
+    if (amount == null) continue
+    const rank = Number(amount)
+    if (!Number.isFinite(rank) || rank <= 0) continue
+    if (best === null || rank < best) best = rank
+  }
+  return best
+}
+
+/**
+ * Active if not deceased, no work-period end, and either:
+ * - currently ranked in an open feed, or
+ * - has an open club membership (P54 without end), or
+ * - no strong retirement signal.
+ */
+function extractActivity(entity, { hasCurrentRanking = false } = {}) {
+  if (hasCurrentRanking) {
+    return { active: true, statusReason: "current_ranking_feed", careerEndYear: null }
+  }
+
+  const death = claimValues(entity, "P570")[0]
+  if (death?.time) {
+    return {
+      active: false,
+      statusReason: "deceased",
+      careerEndYear: parseWikiYear(death),
+    }
+  }
+
+  const workEnd = claimValues(entity, "P2032")[0]
+  if (workEnd?.time) {
+    return {
+      active: false,
+      statusReason: "work_period_end",
+      careerEndYear: parseWikiYear(workEnd),
+    }
+  }
+
+  const teams = entity?.claims?.P54 || []
+  if (teams.length > 0) {
+    const openTeams = teams.filter((claim) => !claim.qualifiers?.P582)
+    if (openTeams.length > 0) {
+      return { active: true, statusReason: "current_club", careerEndYear: null }
+    }
+
+    let latestEnd = null
+    for (const claim of teams) {
+      const end = claim.qualifiers?.P582?.[0]?.datavalue?.value
+      const year = parseWikiYear(end)
+      if (year != null && (latestEnd === null || year > latestEnd)) latestEnd = year
+    }
+    const currentYear = new Date().getUTCFullYear()
+    if (latestEnd != null && latestEnd < currentYear - 1) {
+      return {
+        active: false,
+        statusReason: "no_current_club",
+        careerEndYear: latestEnd,
+      }
+    }
+  }
+
+  return { active: true, statusReason: "assumed_active", careerEndYear: null }
+}
+
 async function fetchAwardLabels(awardIds) {
   const unique = [...new Set(awardIds)]
   const labels = {}
@@ -410,6 +486,26 @@ async function main() {
       }
     }
 
+    const peakWorldRank = extractPeakWorldRank(entity)
+    let activity = extractActivity(entity, {
+      hasCurrentRanking: worldRank != null,
+    })
+    // Wikidata club memberships are often incomplete. If our curated roster
+    // still lists a club and the athlete is of typical active age, keep them active.
+    if (
+      !activity.active &&
+      activity.statusReason === "no_current_club" &&
+      athlete.club &&
+      age != null &&
+      age <= 42
+    ) {
+      activity = {
+        active: true,
+        statusReason: "roster_club",
+        careerEndYear: null,
+      }
+    }
+
     enriched.push({
       ...athlete,
       wikipediaTitle: title,
@@ -425,12 +521,19 @@ async function main() {
         worldRankPoints,
         worldRankSource,
         rankListSize,
+        peakWorldRank,
+        peakWorldRankSource: peakWorldRank
+          ? "Wikidata P1352 (best ranking statement)"
+          : null,
+        active: activity.active,
+        statusReason: activity.statusReason,
+        careerEndYear: activity.careerEndYear,
         sampleAwards: awards.slice(0, 8),
         sampleMajors: majorAwards.slice(0, 8),
       },
     })
     console.log(
-      `Metrics ${athlete.name}: awards=${awards.length} majors=${majorAwards.length} sitelinks=${sitelinks} pv=${pageviews90d} rank=${worldRank ?? "-"}`
+      `Metrics ${athlete.name}: awards=${awards.length} majors=${majorAwards.length} sitelinks=${sitelinks} pv=${pageviews90d} rank=${worldRank ?? "-"} peak=${peakWorldRank ?? "-"} active=${activity.active}`
     )
   }
 
@@ -441,17 +544,28 @@ async function main() {
   const longevityScores = linearMinMax(enriched.map((a) => a.metrics.careerYears))
 
   const athletes = enriched.map((athlete, index) => {
-    const standingFromRank = rankToScore(
+    const currentStandingFromRank = rankToScore(
       athlete.metrics.worldRank,
       athlete.metrics.rankListSize
     )
-    // If no official ranking feed for this sport, use accolades as a documented proxy.
-    const standing =
-      standingFromRank ??
-      Math.round(awardScores[index] * 0.65 + majorScores[index] * 0.35)
+    const peakStandingFromRank = rankToScore(
+      athlete.metrics.peakWorldRank,
+      Math.max(athlete.metrics.rankListSize || 0, 500)
+    )
+    const accoladesProxy = Math.round(
+      awardScores[index] * 0.65 + majorScores[index] * 0.35
+    )
+
+    // Peak uses best historical ranking when known; otherwise career accolades.
+    const peakStanding = peakStandingFromRank ?? accoladesProxy
+    // Current uses live ranking feeds when known; active athletes without a feed
+    // fall back to recent attention blended with pedigree.
+    const currentStanding =
+      currentStandingFromRank ??
+      Math.round(attentionScores[index] * 0.55 + accoladesProxy * 0.45)
 
     const skills = {
-      standing,
+      standing: peakStanding,
       accolades: awardScores[index],
       majors: majorScores[index],
       notability: notabilityScores[index],
@@ -459,18 +573,31 @@ async function main() {
       longevity: longevityScores[index],
     }
 
+    const careerIndex = overallFromSkills(skills)
+    const currentSkills = athlete.metrics.active
+      ? {
+          standing: currentStanding,
+          attention: attentionScores[index],
+          pedigree: accoladesProxy,
+        }
+      : null
+    const rawCurrent = currentSkills ? overallFromSkills(currentSkills) : null
+    // Peak is the highest level reached: career index, floored at current form.
+    const peakScore = Math.max(careerIndex, rawCurrent ?? 0)
+    const currentScore = rawCurrent
+
     const skillMeta = {
-      standing: standingFromRank
+      standing: peakStandingFromRank
         ? {
-            metric: "world_rank",
-            value: athlete.metrics.worldRank,
-            source: athlete.metrics.worldRankSource,
+            metric: "peak_world_rank",
+            value: athlete.metrics.peakWorldRank,
+            source: athlete.metrics.peakWorldRankSource,
           }
         : {
             metric: "accolades_proxy",
             value: athlete.metrics.awardCount,
             source:
-              "No open individual world-ranking feed for this sport in Field Index yet; standing uses Wikidata accolades mix.",
+              "No Wikidata peak ranking (P1352) found; peak standing uses Wikidata accolades mix.",
           },
       accolades: {
         metric: "wikidata_award_count",
@@ -510,21 +637,30 @@ async function main() {
       metrics: athlete.metrics,
       skills,
       skillMeta,
-      score: overallFromSkills(skills),
+      score: peakScore,
+      peakScore,
+      currentScore,
+      currentSkills,
+      active: athlete.metrics.active,
+      statusReason: athlete.metrics.statusReason,
     }
   })
 
-  athletes.sort((a, b) => b.score - a.score || a.name.localeCompare(b.name))
+  athletes.sort((a, b) => b.peakScore - a.peakScore || a.name.localeCompare(b.name))
 
   const payload = {
     generatedAt: new Date().toISOString(),
     formula: {
       overall:
-        "Average of standing, accolades, majors, notability, attention, longevity (equal weights), rounded to 1–100.",
+        "Peak level averages standing, accolades, majors, notability, attention, longevity (equal weights). Current level (active athletes only) averages current standing, attention, and pedigree.",
+      peak:
+        "Peak standing uses best Wikidata ranking (P1352) when present; otherwise an accolades proxy. Peak level is max(career index, current level). Ranking list is sorted by peakScore.",
+      current:
+        "Shown only when the athlete is treated as active. Current standing prefers live ATP/F1 rank; otherwise attention + pedigree. Inactive if Wikidata has death date, work-period end, or only ended club memberships.",
       normalization:
-        "Accolades, majors, notability, and attention use log1p min-max across the roster. Longevity uses linear min-max. Standing uses log rank conversion when an official ranking row exists.",
+        "Accolades, majors, notability, and attention use log1p min-max across the roster. Longevity uses linear min-max. Standing uses log rank conversion.",
       dimensions: {
-        standing: "Official world rank when available (ATP / F1); otherwise Wikidata accolades proxy.",
+        standing: "Peak: best Wikidata P1352 rank or accolades proxy. Current: ATP/F1 rank or attention/pedigree mix.",
         accolades: "Count of Wikidata award_received (P166).",
         majors: "Subset of awards whose English labels match major-title patterns.",
         notability: "Number of Wikidata sitelinks.",
@@ -537,25 +673,33 @@ async function main() {
         name: "Wikidata",
         license: "CC0-1.0",
         url: "https://www.wikidata.org/",
-        usedFor: ["awards", "birth date", "sitelinks", "entity ids"],
+        usedFor: [
+          "awards",
+          "birth/death dates",
+          "work period",
+          "club memberships",
+          "peak rankings (P1352)",
+          "sitelinks",
+          "entity ids",
+        ],
       },
       {
         name: "Wikimedia Pageviews API",
         license: "Terms of Use",
         url: "https://wikimedia.org/api/rest_v1/",
-        usedFor: ["90-day English Wikipedia attention"],
+        usedFor: ["90-day English Wikipedia attention / current form proxy"],
       },
       {
         name: "ATP singles ranking table",
         license: "CC0-1.0 (Commons tabular data; upstream ATP Tour)",
         url: "https://commons.wikimedia.org/wiki/Data:ATP_singles_ranking.tab",
-        usedFor: ["tennis world standing"],
+        usedFor: ["tennis current world standing"],
       },
       {
         name: "Jolpica F1 API",
         license: "Ergast-compatible open API",
         url: "https://api.jolpi.ca/ergast/f1/current/driverStandings.json",
-        usedFor: ["Formula 1 world standing"],
+        usedFor: ["Formula 1 current world standing"],
       },
     ],
     athletes,

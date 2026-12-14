@@ -2,20 +2,31 @@
 
 Cross-sport athlete ranking with an overall score from **1–100**, computed from **open data** (not hand-scored opinions).
 
-## Scoring dimensions
+## Peak vs current
+
+Every athlete shows:
+
+- **Peak level** — career-high index (default sort)
+- **Current level** — only if still active; otherwise shown as `—` / retired
+
+Active status comes from Wikidata (death date, work-period end, open club membership) and live ranking feeds.
+
+### Peak dimensions
 
 Equal-weight average of:
 
 | Dimension | Real metric |
 | --- | --- |
-| World Standing | ATP / F1 rank when available; otherwise Wikidata accolades proxy |
+| World Standing | Best Wikidata ranking (P1352) when present; otherwise accolades proxy |
 | Accolades | Wikidata `award received` (P166) count |
 | Major Titles | Subset of those awards matching major-title label patterns |
 | Notability | Wikidata sitelinks count |
 | Public Attention | English Wikipedia pageviews (~90 days) |
 | Longevity | Years since age 18 from Wikidata birth date (capped at 30) |
 
-Counts use log-scale min-max across the roster; longevity is linear min-max; ranks use a log conversion.
+### Current dimensions (active only)
+
+Average of current standing (ATP/F1 or attention+pedigree mix), attention, and pedigree.
 
 ## Data sources
 

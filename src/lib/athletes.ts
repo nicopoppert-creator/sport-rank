@@ -26,6 +26,11 @@ export type AthleteMetrics = {
   worldRankPoints: number | null
   worldRankSource: string | null
   rankListSize: number | null
+  peakWorldRank: number | null
+  peakWorldRankSource: string | null
+  active: boolean
+  statusReason: string
+  careerEndYear: number | null
   sampleAwards: string[]
   sampleMajors: string[]
 }
@@ -42,6 +47,15 @@ export type Athlete = {
   skills: Record<SkillKey, number>
   skillMeta: Record<SkillKey, SkillMeta>
   score: number
+  peakScore: number
+  currentScore: number | null
+  currentSkills: {
+    standing: number
+    attention: number
+    pedigree: number
+  } | null
+  active: boolean
+  statusReason: string
 }
 
 export const SKILL_LABELS: Record<SkillKey, string> = {
@@ -59,9 +73,12 @@ export const dataBundle = generated
 
 export const athletes = generated.athletes as Athlete[]
 
-export function overallScore(skills: Record<SkillKey, number>): number {
-  const values = SKILL_KEYS.map((key) => skills[key])
-  return Math.min(100, Math.max(1, Math.round(values.reduce((sum, v) => sum + v, 0) / values.length)))
+export function overallScore(skills: Record<string, number>): number {
+  const values = Object.values(skills)
+  return Math.min(
+    100,
+    Math.max(1, Math.round(values.reduce((sum, v) => sum + v, 0) / values.length))
+  )
 }
 
 export function scoreTier(score: number): "elite" | "strong" | "solid" | "rising" {
@@ -78,6 +95,8 @@ export const TIER_LABELS = {
   rising: "Rising",
 } as const
 
+export type SortKey = "peak" | "current" | SkillKey
+
 export type RankedAthlete = Athlete & {
   rank: number
   tier: ReturnType<typeof scoreTier>
@@ -86,20 +105,23 @@ export type RankedAthlete = Athlete & {
 
 export function rankAthletes(
   list: Athlete[] = athletes,
-  sortSkill?: SkillKey | "overall"
+  sortSkill: SortKey = "peak"
 ): RankedAthlete[] {
-  const scored = list.map((athlete) => {
-    const displayScore =
-      sortSkill && sortSkill !== "overall"
-        ? athlete.skills[sortSkill]
-        : athlete.score
-    return {
-      ...athlete,
-      displayScore,
-      tier: scoreTier(athlete.score),
-      rank: 0,
-    }
-  })
+  const scored = list
+    .map((athlete) => {
+      let displayScore: number | null = athlete.peakScore
+      if (sortSkill === "peak") displayScore = athlete.peakScore
+      else if (sortSkill === "current") displayScore = athlete.currentScore
+      else displayScore = athlete.skills[sortSkill]
+
+      return {
+        ...athlete,
+        displayScore: displayScore ?? -1,
+        tier: scoreTier(athlete.peakScore),
+        rank: 0,
+      }
+    })
+    .filter((athlete) => (sortSkill === "current" ? athlete.active : true))
 
   scored.sort((a, b) => {
     if (b.displayScore !== a.displayScore) return b.displayScore - a.displayScore
@@ -125,4 +147,11 @@ export function formatGeneratedAt(iso: string): string {
   } catch {
     return iso
   }
+}
+
+export function statusLabel(athlete: Athlete): string {
+  if (athlete.active) return "Active"
+  if (athlete.statusReason === "deceased") return "Deceased"
+  if (athlete.metrics.careerEndYear) return `Retired ${athlete.metrics.careerEndYear}`
+  return "Retired"
 }
