@@ -174,8 +174,8 @@ export function AthleteMediaPanel({ athlete }: { athlete: Athlete }) {
           {data && !loading ? (
             <span className="text-xs font-normal text-stone-500">
               {data.affiliateEnabled
-                ? "Amazon links use your Associates tag"
-                : "Shop links ready — add AMAZON_ASSOCIATE_TAG for commissions"}
+                ? "Some shop links may earn a commission"
+                : "Jerseys, kits, and official-store searches"}
             </span>
           ) : null}
         </div>
