@@ -1,7 +1,11 @@
 import { athletes, type Athlete } from "@/lib/athletes"
-import type { AthleteMediaPayload, MediaLink } from "@/lib/athlete-media-types"
+import type {
+  AthleteMediaPayload,
+  MediaLink,
+  MerchLink,
+} from "@/lib/athlete-media-types"
 
-export type { AthleteMediaPayload, MediaLink }
+export type { AthleteMediaPayload, MediaLink, MerchLink }
 
 const UA =
   "FieldIndex/1.0 (athlete media; open ranking demo; https://cursor.com)"
@@ -144,4 +148,62 @@ export function youtubeSearchVideoLinks(athlete: Athlete): MediaLink[] {
     })
   }
   return links
+}
+
+function amazonDomain(): { host: string; defaultTagParam: string } {
+  const market = (process.env.AMAZON_MARKETPLACE || "de").toLowerCase()
+  if (market === "com" || market === "us") {
+    return { host: "www.amazon.com", defaultTagParam: "tag" }
+  }
+  if (market === "co.uk" || market === "uk") {
+    return { host: "www.amazon.co.uk", defaultTagParam: "tag" }
+  }
+  return { host: "www.amazon.de", defaultTagParam: "tag" }
+}
+
+/**
+ * Merch deep-links. Amazon Associates commissions require AMAZON_ASSOCIATE_TAG
+ * (and an approved Associates account for that marketplace).
+ */
+export function merchLinks(athlete: Athlete): {
+  links: MerchLink[]
+  affiliateEnabled: boolean
+} {
+  const tag = process.env.AMAZON_ASSOCIATE_TAG?.trim() || ""
+  const affiliateEnabled = tag.length > 0
+  const { host, defaultTagParam } = amazonDomain()
+  const jerseyQ = `${athlete.name} jersey`
+  const merchQ = `${athlete.name} merchandise`
+  const kitQ = `${athlete.name} ${athlete.sport} kit`
+
+  const amazonSearch = (query: string, title: string): MerchLink => {
+    const params = new URLSearchParams({ k: query })
+    if (affiliateEnabled) params.set(defaultTagParam, tag)
+    return {
+      title,
+      url: `https://${host}/s?${params.toString()}`,
+      retailer: host.replace("www.", ""),
+      affiliate: affiliateEnabled,
+    }
+  }
+
+  const links: MerchLink[] = [
+    amazonSearch(jerseyQ, `${athlete.name} jersey / shirt`),
+    amazonSearch(merchQ, `${athlete.name} merchandise`),
+    amazonSearch(kitQ, `${athlete.name} ${athlete.sport} gear`),
+    {
+      title: `${athlete.name} on Fanatics`,
+      url: `https://www.fanatics.com/search/${encodeURIComponent(athlete.name)}`,
+      retailer: "fanatics.com",
+      affiliate: false,
+    },
+    {
+      title: `${athlete.name} official / club store search`,
+      url: `https://www.google.com/search?q=${encodeURIComponent(`${athlete.name} official store merchandise`)}`,
+      retailer: "Google",
+      affiliate: false,
+    },
+  ]
+
+  return { links, affiliateEnabled }
 }

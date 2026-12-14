@@ -1,7 +1,7 @@
 "use client"
 
 import { useEffect, useState } from "react"
-import { ExternalLink, Newspaper, Play } from "lucide-react"
+import { ExternalLink, Newspaper, Play, ShoppingBag } from "lucide-react"
 
 import type { Athlete } from "@/lib/athletes"
 import type { AthleteMediaPayload } from "@/lib/athlete-media-types"
@@ -50,6 +50,7 @@ export function AthleteMediaPanel({ athlete }: { athlete: Athlete }) {
   }, [athlete.id])
 
   return (
+    <div className="space-y-3">
     <div className="grid gap-3 sm:grid-cols-2">
       <section className="rounded-xl border border-stone-200 bg-white px-3 py-3">
         <div className="mb-2 flex items-center gap-2 text-sm font-medium text-stone-800">
@@ -163,6 +164,48 @@ export function AthleteMediaPanel({ athlete }: { athlete: Athlete }) {
             </a>
           ) : null}
         </div>
+      </section>
+    </div>
+
+      <section className="rounded-xl border border-stone-200 bg-white px-3 py-3">
+        <div className="mb-1 flex flex-wrap items-center gap-2 text-sm font-medium text-stone-800">
+          <ShoppingBag className="size-4 text-emerald-800" />
+          Merch
+          {data && !loading ? (
+            <span className="text-xs font-normal text-stone-500">
+              {data.affiliateEnabled
+                ? "Amazon links use your Associates tag"
+                : "Shop links ready — add AMAZON_ASSOCIATE_TAG for commissions"}
+            </span>
+          ) : null}
+        </div>
+        {loading ? (
+          <p className="text-xs text-stone-500">Loading shop links…</p>
+        ) : error ? (
+          <p className="text-xs text-red-700">{error}</p>
+        ) : (
+          <ul className="mt-2 grid gap-2 sm:grid-cols-2">
+            {(data?.merch || []).map((item) => (
+              <li key={item.url}>
+                <a
+                  href={item.url}
+                  target="_blank"
+                  rel="noreferrer sponsored"
+                  className="group flex items-start gap-2 rounded-lg border border-stone-100 px-2.5 py-2 text-sm text-emerald-950 hover:border-emerald-800/20 hover:bg-emerald-50/40"
+                >
+                  <ExternalLink className="mt-0.5 size-3.5 shrink-0 text-stone-400 group-hover:text-emerald-800" />
+                  <span>
+                    <span className="leading-snug">{item.title}</span>
+                    <span className="mt-0.5 block text-xs text-stone-400">
+                      {item.retailer}
+                      {item.affiliate ? " · affiliate" : ""}
+                    </span>
+                  </span>
+                </a>
+              </li>
+            ))}
+          </ul>
+        )}
       </section>
     </div>
   )

@@ -5,6 +5,7 @@ import {
   fetchYoutubeChannelVideos,
   findAthlete,
   mediaSearchUrls,
+  merchLinks,
   youtubeSearchVideoLinks,
   type AthleteMediaPayload,
 } from "@/lib/athlete-media"
@@ -37,6 +38,7 @@ export async function GET(request: Request) {
     ...youtubeSearchVideoLinks(athlete),
     ...channelVideos.slice(0, 3),
   ]
+  const merch = merchLinks(athlete)
 
   const payload: AthleteMediaPayload = {
     athleteId: athlete.id,
@@ -52,10 +54,12 @@ export async function GET(request: Request) {
             },
           ],
     videos,
+    merch: merch.links,
     search,
     youtubeChannelUrl: youtubeChannelId
       ? `https://www.youtube.com/channel/${youtubeChannelId}`
       : null,
+    affiliateEnabled: merch.affiliateEnabled,
     fetchedAt: new Date().toISOString(),
   }
 

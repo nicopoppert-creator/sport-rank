@@ -36,6 +36,7 @@ Each athlete card also shows:
 - **peak year** and **signature game/event** (curated finals for stars, else highest-weight dated major / Wikidata award or ranking year)
 - **current news** headlines (Google News RSS, loaded when you expand a card)
 - **YouTube** links (channel feed when Wikidata has P2397, otherwise highlight/peak-moment search links)
+- **merch** shop links (Amazon search + Fanatics / official-store search). Set `AMAZON_ASSOCIATE_TAG` (and optionally `AMAZON_MARKETPLACE=de|com|uk`) as an app secret to earn Amazon Associates commissions on clicks that convert.
 
 ## Data sources
 
