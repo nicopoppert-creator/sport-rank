@@ -26,7 +26,7 @@ import {
 } from "@/lib/athletes"
 import { cn } from "cn"
 
-type SortKey = "gesamt" | SkillKey
+type SortKey = "overall" | SkillKey
 
 function scoreColor(score: number): string {
   if (score >= 90) return "text-emerald-700"
@@ -44,8 +44,8 @@ function barColor(score: number): string {
 
 export function RankingBoard() {
   const [query, setQuery] = useState("")
-  const [sport, setSport] = useState<string>("alle")
-  const [sortBy, setSortBy] = useState<SortKey>("gesamt")
+  const [sport, setSport] = useState<string>("all")
+  const [sortBy, setSortBy] = useState<SortKey>("overall")
   const [expandedId, setExpandedId] = useState<string | null>(null)
   const deferredQuery = useDeferredValue(query)
 
@@ -53,8 +53,9 @@ export function RankingBoard() {
 
   const ranked = useMemo(() => {
     const filtered = allAthletes.filter((athlete) => {
-      const matchesSport = sport === "alle" || athlete.sport === sport
-      const haystack = `${athlete.name} ${athlete.sport} ${athlete.country} ${athlete.club ?? ""}`.toLowerCase()
+      const matchesSport = sport === "all" || athlete.sport === sport
+      const haystack =
+        `${athlete.name} ${athlete.sport} ${athlete.country} ${athlete.club ?? ""}`.toLowerCase()
       const matchesQuery =
         deferredQuery.trim().length === 0 ||
         haystack.includes(deferredQuery.trim().toLowerCase())
@@ -70,20 +71,21 @@ export function RankingBoard() {
       <div className="mb-8 flex flex-col gap-4 sm:flex-row sm:items-end sm:justify-between">
         <div>
           <p className="font-display text-sm tracking-[0.2em] text-emerald-800 uppercase">
-            Gesamtrangliste
+            Full ranking
           </p>
           <h2 className="font-display mt-1 text-3xl tracking-tight text-stone-900 sm:text-4xl">
-            Jeder Athlet. Ein Index.
+            Every athlete. One index.
           </h2>
           <p className="mt-2 max-w-xl text-stone-600">
-            Der Feldindex mittelt Technik, Athletik, Mentalität, Erfolge, Konstanz
-            und Einfluss zu einem Score von 1–100.
+            Field Index averages technique, athleticism, mentality, achievements,
+            consistency, and influence into a score from 1–100. Scores are
+            illustrative sample ratings for this demo.
           </p>
         </div>
         <div className="flex items-center gap-2 text-sm text-stone-500">
           <Trophy className="size-4 text-emerald-700" />
           <span>
-            {ranked.length} Athleten
+            {ranked.length} athletes
             {ranked.length > 0 ? ` · Top ${topScore}` : ""}
           </span>
         </div>
@@ -96,18 +98,18 @@ export function RankingBoard() {
             <Input
               value={query}
               onChange={(event) => setQuery(event.target.value)}
-              placeholder="Name, Sport, Land oder Verein…"
+              placeholder="Search name, sport, country, or club…"
               className="h-11 border-stone-300 bg-white/90 pl-10"
-              aria-label="Athleten suchen"
+              aria-label="Search athletes"
             />
           </div>
           <div className="grid grid-cols-2 gap-3 lg:w-[420px]">
-            <Select value={sport} onValueChange={(value) => setSport(value ?? "alle")}>
+            <Select value={sport} onValueChange={(value) => setSport(value ?? "all")}>
               <SelectTrigger className="h-11 w-full border-stone-300 bg-white/90">
-                <SelectValue placeholder="Sportart" />
+                <SelectValue placeholder="Sport" />
               </SelectTrigger>
               <SelectContent>
-                <SelectItem value="alle">Alle Sportarten</SelectItem>
+                <SelectItem value="all">All sports</SelectItem>
                 {sports.map((item) => (
                   <SelectItem key={item} value={item}>
                     {item}
@@ -117,13 +119,13 @@ export function RankingBoard() {
             </Select>
             <Select
               value={sortBy}
-              onValueChange={(value) => setSortBy((value as SortKey) ?? "gesamt")}
+              onValueChange={(value) => setSortBy((value as SortKey) ?? "overall")}
             >
               <SelectTrigger className="h-11 w-full border-stone-300 bg-white/90">
-                <SelectValue placeholder="Sortierung" />
+                <SelectValue placeholder="Sort by" />
               </SelectTrigger>
               <SelectContent>
-                <SelectItem value="gesamt">Gesamt-Score</SelectItem>
+                <SelectItem value="overall">Overall score</SelectItem>
                 {SKILL_KEYS.map((key) => (
                   <SelectItem key={key} value={key}>
                     {SKILL_LABELS[key]}
@@ -138,33 +140,35 @@ export function RankingBoard() {
       <div className="mt-6 space-y-3">
         {ranked.length === 0 ? (
           <div className="rounded-2xl border border-dashed border-stone-300 bg-white/60 px-6 py-16 text-center">
-            <p className="font-display text-xl text-stone-800">Keine Treffer</p>
+            <p className="font-display text-xl text-stone-800">No matches</p>
             <p className="mt-2 text-stone-500">
-              Passe Suche oder Sportart an, um Athleten zu finden.
+              Adjust search or sport to find athletes.
             </p>
             <Button
               variant="outline"
               className="mt-6"
               onClick={() => {
                 setQuery("")
-                setSport("alle")
+                setSport("all")
               }}
             >
-              Filter zurücksetzen
+              Reset filters
             </Button>
           </div>
         ) : (
           ranked.map((athlete, index) => {
             const isOpen = expandedId === athlete.id
             const total = overallScore(athlete.skills)
-            const displayScore = sortBy === "gesamt" ? total : athlete.skills[sortBy]
+            const displayScore =
+              sortBy === "overall" ? total : athlete.skills[sortBy]
 
             return (
               <article
                 key={athlete.id}
                 className={cn(
                   "ranking-row overflow-hidden rounded-2xl border border-stone-200/90 bg-white/80 shadow-[0_1px_0_rgba(28,45,34,0.04)] transition-[transform,box-shadow,background-color] duration-300",
-                  isOpen && "border-emerald-700/25 bg-white shadow-[0_12px_40px_-24px_rgba(6,78,59,0.45)]",
+                  isOpen &&
+                    "border-emerald-700/25 bg-white shadow-[0_12px_40px_-24px_rgba(6,78,59,0.45)]",
                   index < 3 && !isOpen && "ring-1 ring-emerald-800/10"
                 )}
                 style={{ animationDelay: `${Math.min(index, 12) * 40}ms` }}
@@ -223,7 +227,7 @@ export function RankingBoard() {
                         {displayScore}
                       </p>
                       <p className="mt-1 text-[11px] tracking-wide text-stone-400 uppercase">
-                        {sortBy === "gesamt" ? "Index" : SKILL_LABELS[sortBy]}
+                        {sortBy === "overall" ? "Index" : SKILL_LABELS[sortBy]}
                       </p>
                     </div>
                     <ChevronDown
@@ -246,14 +250,16 @@ export function RankingBoard() {
                     <div className="space-y-4 px-4 py-5 sm:px-5">
                       <div className="flex flex-wrap items-center gap-2 text-sm text-stone-600">
                         <Sparkles className="size-4 text-emerald-700" />
-                        Gesamt-Index {total}/100 · Durchschnitt aus sechs
-                        Bewertungsfeldern
+                        Overall index {total}/100 · average of six rating fields
                       </div>
                       <div className="grid gap-3 sm:grid-cols-2">
                         {SKILL_KEYS.map((key) => {
                           const value = athlete.skills[key]
                           return (
-                            <div key={key} className="rounded-xl bg-stone-50 px-3 py-3">
+                            <div
+                              key={key}
+                              className="rounded-xl bg-stone-50 px-3 py-3"
+                            >
                               <div className="mb-2 flex items-center justify-between text-sm">
                                 <span className="font-medium text-stone-700">
                                   {SKILL_LABELS[key]}

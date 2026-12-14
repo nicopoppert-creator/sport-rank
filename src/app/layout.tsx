@@ -15,15 +15,15 @@ const sans = Manrope({
 })
 
 export const metadata: Metadata = {
-  title: "Feldindex — Sportler-Ranking",
+  title: "Field Index — Athlete Ranking",
   description:
-    "Rangliste aller Sportler mit einem Gesamtscore von 1–100 aus dem Durchschnitt ihrer Fähigkeiten und Erfolge.",
+    "Rank athletes with an overall score from 1–100 based on the average of skills, achievements, and consistency.",
 }
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
     <html
-      lang="de"
+      lang="en"
       className={`${display.variable} ${sans.variable} h-full antialiased`}
     >
       <body className="min-h-full flex flex-col font-sans">{children}</body>

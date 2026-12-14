@@ -40,33 +40,33 @@ export default function Home() {
 
         <nav className="relative z-10 mx-auto flex w-full max-w-5xl items-center justify-between px-4 py-5 sm:px-6">
           <p className="font-display brand-mark text-2xl tracking-[0.08em] text-emerald-50 uppercase">
-            Feldindex
+            Field Index
           </p>
           <Link
             href="#ranking"
             className="text-sm font-medium text-emerald-50/85 transition-colors hover:text-white"
           >
-            Zur Rangliste
+            Jump to ranking
           </Link>
         </nav>
 
         <div className="relative z-10 mx-auto flex min-h-[calc(100svh-72px)] w-full max-w-5xl flex-col justify-end px-4 pb-16 sm:px-6 sm:pb-20">
           <p className="hero-copy font-display text-6xl leading-[0.9] tracking-tight text-white sm:text-8xl md:text-9xl">
-            Feldindex
+            Field Index
           </p>
           <p className="hero-copy-delay mt-5 max-w-xl text-lg text-emerald-50/90 sm:text-xl">
-            Jeder Sportler auf einer Skala von 1–100 — gemittelt aus Fähigkeiten,
-            Erfolgen und Konstanz.
+            Every athlete on a 1–100 scale — averaged from skills, achievements,
+            and consistency.
           </p>
           <div className="hero-cta mt-8 flex flex-wrap items-center gap-3">
             <Link
               href="#ranking"
               className="inline-flex h-12 items-center justify-center rounded-full bg-white px-6 text-sm font-medium text-emerald-950 transition-colors hover:bg-emerald-50"
             >
-              Ranking öffnen
+              Open ranking
             </Link>
             <p className="text-sm text-emerald-100/80">
-              {athleteCount} Profile · Ø Index {avgIndex}
+              {athleteCount} athletes · avg index {avgIndex}
             </p>
           </div>
         </div>
@@ -77,8 +77,9 @@ export default function Home() {
       </div>
 
       <footer className="mt-auto border-t border-stone-200/80 px-4 py-8 text-center text-sm text-stone-500 sm:px-6">
-        Feldindex berechnet den Gesamtscore als gerundeten Durchschnitt aus
-        Technik, Athletik, Mentalität, Erfolgen, Konstanz und Einfluss.
+        Field Index averages technique, athleticism, mentality, achievements,
+        consistency, and influence. Athlete names are real; scores are
+        illustrative sample ratings for this demo.
       </footer>
     </main>
   )

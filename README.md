@@ -1,22 +1,24 @@
-# Feldindex
+# Field Index
 
-Sportler-Ranking mit einem Gesamtscore von **1–100**. Der Index ist der gerundete Durchschnitt aus sechs Bewertungsfeldern:
+Athlete ranking with an overall score from **1–100**. The index is the rounded average of six rating fields:
 
-- Technik
-- Athletik
-- Mentalität
-- Erfolge
-- Konstanz
-- Einfluss
+- Technique
+- Athleticism
+- Mentality
+- Achievements
+- Consistency
+- Influence
 
-## Lokal starten
+Athlete names are real and well-known. The skill scores are **illustrative sample ratings** for this demo — not official stats.
+
+## Run locally
 
 ```bash
 npm install
-npm run dev -- --hostname 127.0.0.1 --port 3417
+npm run dev
 ```
 
-Danach im Browser: [http://127.0.0.1:3417](http://127.0.0.1:3417)
+Then open [http://127.0.0.1:3417](http://127.0.0.1:3417).
 
 ## Stack
 
