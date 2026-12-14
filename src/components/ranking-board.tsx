@@ -1,7 +1,7 @@
 "use client"
 
 import { useDeferredValue, useMemo, useState } from "react"
-import { ChevronDown, Database, Search, Sparkles, Trophy } from "lucide-react"
+import { ChevronDown, Database, Search, Sparkles, Trophy, Users } from "lucide-react"
 
 import { Badge } from "@/components/ui/badge"
 import { Button } from "@/components/ui/button"
@@ -14,6 +14,7 @@ import {
   SelectValue,
 } from "@/components/ui/select"
 import { Separator } from "@/components/ui/separator"
+import { VisitorRankingPanel } from "@/components/visitor-ranking-panel"
 import {
   SKILL_KEYS,
   SKILL_LABELS,
@@ -27,6 +28,8 @@ import {
   athletes as allAthletes,
 } from "@/lib/athletes"
 import { cn } from "cn"
+
+type BoardMode = "data" | "community" | "mine"
 
 function scoreColor(score: number): string {
   if (score >= 90) return "text-emerald-700"
@@ -49,6 +52,7 @@ function formatMetricValue(value: number | string | null): string {
 }
 
 export function RankingBoard() {
+  const [boardMode, setBoardMode] = useState<BoardMode>("data")
   const [query, setQuery] = useState("")
   const [sport, setSport] = useState<string>("all")
   const [sortBy, setSortBy] = useState<SortKey>("peak")
@@ -87,24 +91,56 @@ export function RankingBoard() {
             Open-data ranking
           </p>
           <h2 className="font-display mt-1 text-3xl tracking-tight text-stone-900 sm:text-4xl">
-            Peak level. Current level.
+            Peak level. Current level. Your call.
           </h2>
           <p className="mt-2 max-w-2xl text-stone-600">
-            Each athlete shows career peak and, if still active, current form —
-            from a curated major-title catalog, Wikidata, Wikipedia pageviews,
-            ATP, and F1. Snapshot:{" "}
+            Open-data peak and current levels — plus a visitor Top 10 that
+            builds the community board. Snapshot:{" "}
             {formatGeneratedAt(dataBundle.generatedAt)} (Vienna).
           </p>
         </div>
         <div className="flex items-center gap-2 text-sm text-stone-500">
           <Trophy className="size-4 text-emerald-700" />
           <span>
-            {ranked.length} athletes
-            {ranked.length > 0 ? ` · Top ${topScore}` : ""}
+            {allAthletes.length} athletes
+            {boardMode === "data" && ranked.length > 0
+              ? ` · Top ${topScore}`
+              : ""}
           </span>
         </div>
       </div>
 
+      <div className="mb-6 flex flex-wrap gap-2">
+        {(
+          [
+            ["data", "Open data"],
+            ["community", "Community"],
+            ["mine", "Rank yourself"],
+          ] as const
+        ).map(([id, label]) => (
+          <Button
+            key={id}
+            type="button"
+            variant={boardMode === id ? "default" : "outline"}
+            className={cn(
+              boardMode === id
+                ? "bg-emerald-900 text-white hover:bg-emerald-800"
+                : "border-stone-300 bg-white/90"
+            )}
+            onClick={() => setBoardMode(id)}
+          >
+            {id === "community" ? <Users className="size-4" /> : null}
+            {label}
+          </Button>
+        ))}
+      </div>
+
+      {boardMode !== "data" ? (
+        <VisitorRankingPanel mode={boardMode} />
+      ) : null}
+
+      {boardMode === "data" ? (
+      <>
       <div className="mb-6 rounded-2xl border border-emerald-900/10 bg-white/70 p-4 sm:p-5">
         <div className="flex items-start gap-3">
           <Database className="mt-0.5 size-5 shrink-0 text-emerald-800" />
@@ -442,6 +478,9 @@ export function RankingBoard() {
           })
         )}
       </div>
+
+      </>
+      ) : null}
 
       <div id="sources" className="mt-12 rounded-2xl border border-stone-200 bg-white/70 p-5">
         <h3 className="font-display text-2xl text-stone-900">Data sources</h3>

@@ -48,10 +48,16 @@ Rebuild only the title catalog:
 npm run build-titles
 ```
 
+## Visitor rankings
+
+Visitors can build a personal Top 10 under **Rank yourself**. Submissions are stored in Postgres (PGlite locally) and aggregated into a **Community** board with Borda points.
+
 ## Run locally
 
 ```bash
 npm install
+npm run expand-roster   # optional: pull more athletes from Wikidata
+npm run fetch-data      # refresh open-data scores
 npm run dev
 ```
 

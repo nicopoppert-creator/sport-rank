@@ -42,3 +42,6 @@ next-env.d.ts
 
 # local API response cache from npm run fetch-data
 /data/cache/
+
+# local PGlite database for visitor rankings
+.pglite/

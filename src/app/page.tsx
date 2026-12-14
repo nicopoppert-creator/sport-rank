@@ -46,7 +46,7 @@ export default function Home() {
               Sources
             </Link>
             <Link href="#ranking" className="transition-colors hover:text-white">
-              Jump to ranking
+              Rank athletes
             </Link>
           </div>
         </nav>
@@ -56,8 +56,8 @@ export default function Home() {
             Field Index
           </p>
           <p className="hero-copy-delay mt-5 max-w-xl text-lg text-emerald-50/90 sm:text-xl">
-            Career peak and current form on a 1–100 scale — from Wikidata,
-            Wikipedia pageviews, ATP, and F1 standings.
+            Career peak, current form, and visitor Top 10s that build a live
+            community board — from Wikidata, Wikipedia, ATP, and F1.
           </p>
           <div className="hero-cta mt-8 flex flex-wrap items-center gap-3">
             <Link
