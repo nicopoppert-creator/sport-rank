@@ -1,0 +1,914 @@
+[
+  {
+    "id": "messi",
+    "name": "Lionel Messi",
+    "sport": "Football",
+    "country": "Argentina",
+    "club": "Inter Miami",
+    "wikidataId": "Q615"
+  },
+  {
+    "id": "ronaldo",
+    "name": "Cristiano Ronaldo",
+    "sport": "Football",
+    "country": "Portugal",
+    "club": "Al Nassr",
+    "wikidataId": "Q11571"
+  },
+  {
+    "id": "mbappe",
+    "name": "Kylian Mbappé",
+    "sport": "Football",
+    "country": "France",
+    "club": "Real Madrid",
+    "wikidataId": "Q21621995"
+  },
+  {
+    "id": "haaland",
+    "name": "Erling Haaland",
+    "sport": "Football",
+    "country": "Norway",
+    "club": "Manchester City",
+    "wikidataId": "Q28967995"
+  },
+  {
+    "id": "putellas",
+    "name": "Alexia Putellas",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "FC Barcelona",
+    "wikidataId": "Q4721366"
+  },
+  {
+    "id": "bonmati",
+    "name": "Aitana Bonmatí",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "FC Barcelona",
+    "wikidataId": "Q27995553"
+  },
+  {
+    "id": "saliba",
+    "name": "William Saliba",
+    "sport": "Football",
+    "country": "France",
+    "club": "Arsenal",
+    "wikidataId": "Q56868118"
+  },
+  {
+    "id": "bellingham",
+    "name": "Jude Bellingham",
+    "sport": "Football",
+    "country": "England",
+    "club": "Real Madrid",
+    "wikidataId": "Q66241169"
+  },
+  {
+    "id": "yamal",
+    "name": "Lamine Yamal",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "FC Barcelona",
+    "wikidataId": "Q113704154"
+  },
+  {
+    "id": "neymar",
+    "name": "Neymar Jr",
+    "sport": "Football",
+    "country": "Brazil",
+    "club": "Santos",
+    "wikidataId": "Q142794"
+  },
+  {
+    "id": "djokovic",
+    "name": "Novak Djokovic",
+    "sport": "Tennis",
+    "country": "Serbia",
+    "club": null,
+    "wikidataId": "Q5812"
+  },
+  {
+    "id": "alcaraz",
+    "name": "Carlos Alcaraz",
+    "sport": "Tennis",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q85518537"
+  },
+  {
+    "id": "sinner",
+    "name": "Jannik Sinner",
+    "sport": "Tennis",
+    "country": "Italy",
+    "club": null,
+    "wikidataId": "Q54812588"
+  },
+  {
+    "id": "swiatek",
+    "name": "Iga Świątek",
+    "sport": "Tennis",
+    "country": "Poland",
+    "club": null,
+    "wikidataId": "Q26840238"
+  },
+  {
+    "id": "gauff",
+    "name": "Coco Gauff",
+    "sport": "Tennis",
+    "country": "USA",
+    "club": null,
+    "wikidataId": "Q39263365"
+  },
+  {
+    "id": "sabalenka",
+    "name": "Aryna Sabalenka",
+    "sport": "Tennis",
+    "country": "Belarus",
+    "club": null,
+    "wikidataId": "Q23448791"
+  },
+  {
+    "id": "federer",
+    "name": "Roger Federer",
+    "sport": "Tennis",
+    "country": "Switzerland",
+    "club": null,
+    "wikidataId": "Q1426"
+  },
+  {
+    "id": "serena",
+    "name": "Serena Williams",
+    "sport": "Tennis",
+    "country": "USA",
+    "club": null,
+    "wikidataId": "Q11459"
+  },
+  {
+    "id": "jokic",
+    "name": "Nikola Jokić",
+    "sport": "Basketball",
+    "country": "Serbia",
+    "club": "Denver Nuggets",
+    "wikidataId": "Q17281073"
+  },
+  {
+    "id": "doncic",
+    "name": "Luka Dončić",
+    "sport": "Basketball",
+    "country": "Slovenia",
+    "club": "Los Angeles Lakers",
+    "wikidataId": "Q19844712"
+  },
+  {
+    "id": "curry",
+    "name": "Stephen Curry",
+    "sport": "Basketball",
+    "country": "USA",
+    "club": "Golden State Warriors",
+    "wikidataId": "Q352159"
+  },
+  {
+    "id": "giannis",
+    "name": "Giannis Antetokounmpo",
+    "sport": "Basketball",
+    "country": "Greece",
+    "club": "Milwaukee Bucks",
+    "wikidataId": "Q8991894"
+  },
+  {
+    "id": "lebron",
+    "name": "LeBron James",
+    "sport": "Basketball",
+    "country": "USA",
+    "club": "Los Angeles Lakers",
+    "wikidataId": "Q36159"
+  },
+  {
+    "id": "wembanyama",
+    "name": "Victor Wembanyama",
+    "sport": "Basketball",
+    "country": "France",
+    "club": "San Antonio Spurs",
+    "wikidataId": "Q72941595"
+  },
+  {
+    "id": "clark",
+    "name": "Caitlin Clark",
+    "sport": "Basketball",
+    "country": "USA",
+    "club": "Indiana Fever",
+    "wikidataId": "Q106298476"
+  },
+  {
+    "id": "wilson-ajuan",
+    "name": "A'ja Wilson",
+    "sport": "Basketball",
+    "country": "USA",
+    "club": "Las Vegas Aces",
+    "wikidataId": "Q21623331"
+  },
+  {
+    "id": "bol",
+    "name": "Femke Bol",
+    "sport": "Athletics",
+    "country": "Netherlands",
+    "club": null,
+    "wikidataId": "Q69424112"
+  },
+  {
+    "id": "lyles",
+    "name": "Noah Lyles",
+    "sport": "Athletics",
+    "country": "USA",
+    "club": null,
+    "wikidataId": "Q15989263"
+  },
+  {
+    "id": "fraser-pryce",
+    "name": "Shelly-Ann Fraser-Pryce",
+    "sport": "Athletics",
+    "country": "Jamaica",
+    "club": null,
+    "wikidataId": "Q5793"
+  },
+  {
+    "id": "duplantis",
+    "name": "Armand Duplantis",
+    "sport": "Athletics",
+    "country": "Sweden",
+    "club": null,
+    "wikidataId": "Q20740797"
+  },
+  {
+    "id": "hassan",
+    "name": "Sifan Hassan",
+    "sport": "Athletics",
+    "country": "Netherlands",
+    "club": null,
+    "wikidataId": "Q14855644"
+  },
+  {
+    "id": "kipchoge",
+    "name": "Eliud Kipchoge",
+    "sport": "Athletics",
+    "country": "Kenya",
+    "club": null,
+    "wikidataId": "Q9124"
+  },
+  {
+    "id": "thompson-herah",
+    "name": "Elaine Thompson-Herah",
+    "sport": "Athletics",
+    "country": "Jamaica",
+    "club": null,
+    "wikidataId": "Q20035636"
+  },
+  {
+    "id": "inhgebrigtsen",
+    "name": "Jakob Ingebrigtsen",
+    "sport": "Athletics",
+    "country": "Norway",
+    "club": null,
+    "wikidataId": "Q19974493"
+  },
+  {
+    "id": "phelps",
+    "name": "Michael Phelps",
+    "sport": "Swimming",
+    "country": "USA",
+    "club": null,
+    "wikidataId": "Q39562"
+  },
+  {
+    "id": "ledecky",
+    "name": "Katie Ledecky",
+    "sport": "Swimming",
+    "country": "USA",
+    "club": null,
+    "wikidataId": "Q137374"
+  },
+  {
+    "id": "dressel",
+    "name": "Caeleb Dressel",
+    "sport": "Swimming",
+    "country": "USA",
+    "club": null,
+    "wikidataId": "Q21005673"
+  },
+  {
+    "id": "mckeown",
+    "name": "Kaylee McKeown",
+    "sport": "Swimming",
+    "country": "Australia",
+    "club": null,
+    "wikidataId": "Q33835139"
+  },
+  {
+    "id": "marchand",
+    "name": "Léon Marchand",
+    "sport": "Swimming",
+    "country": "France",
+    "club": null,
+    "wikidataId": "Q63246909"
+  },
+  {
+    "id": "titmus",
+    "name": "Ariarne Titmus",
+    "sport": "Swimming",
+    "country": "Australia",
+    "club": null,
+    "wikidataId": "Q33320896"
+  },
+  {
+    "id": "shiffrin",
+    "name": "Mikaela Shiffrin",
+    "sport": "Alpine Skiing",
+    "country": "USA",
+    "club": null,
+    "wikidataId": "Q139075"
+  },
+  {
+    "id": "odermatt",
+    "name": "Marco Odermatt",
+    "sport": "Alpine Skiing",
+    "country": "Switzerland",
+    "club": null,
+    "wikidataId": "Q23707652"
+  },
+  {
+    "id": "vonn",
+    "name": "Lindsey Vonn",
+    "sport": "Alpine Skiing",
+    "country": "USA",
+    "club": null,
+    "wikidataId": "Q10068"
+  },
+  {
+    "id": "kilde",
+    "name": "Aleksander Aamodt Kilde",
+    "sport": "Alpine Skiing",
+    "country": "Norway",
+    "club": null,
+    "wikidataId": "Q15268879"
+  },
+  {
+    "id": "verstappen",
+    "name": "Max Verstappen",
+    "sport": "Formula 1",
+    "country": "Netherlands",
+    "club": "Red Bull Racing",
+    "wikidataId": "Q2239218"
+  },
+  {
+    "id": "hamilton",
+    "name": "Lewis Hamilton",
+    "sport": "Formula 1",
+    "country": "United Kingdom",
+    "club": "Ferrari",
+    "wikidataId": "Q9673"
+  },
+  {
+    "id": "leclerc",
+    "name": "Charles Leclerc",
+    "sport": "Formula 1",
+    "country": "Monaco",
+    "club": "Ferrari",
+    "wikidataId": "Q17541912"
+  },
+  {
+    "id": "norris",
+    "name": "Lando Norris",
+    "sport": "Formula 1",
+    "country": "United Kingdom",
+    "club": "McLaren",
+    "wikidataId": "Q22007193"
+  },
+  {
+    "id": "mcgregor",
+    "name": "Conor McGregor",
+    "sport": "MMA",
+    "country": "Ireland",
+    "club": null,
+    "wikidataId": "Q5162259"
+  },
+  {
+    "id": "adesanya",
+    "name": "Israel Adesanya",
+    "sport": "MMA",
+    "country": "Nigeria",
+    "club": null,
+    "wikidataId": "Q27050195"
+  },
+  {
+    "id": "shevchenko",
+    "name": "Valentina Shevchenko",
+    "sport": "MMA",
+    "country": "Kyrgyzstan",
+    "club": null,
+    "wikidataId": "Q4522047"
+  },
+  {
+    "id": "canelo",
+    "name": "Canelo Álvarez",
+    "sport": "Boxing",
+    "country": "Mexico",
+    "club": null,
+    "wikidataId": "Q2117769"
+  },
+  {
+    "id": "usyk",
+    "name": "Oleksandr Usyk",
+    "sport": "Boxing",
+    "country": "Ukraine",
+    "club": null,
+    "wikidataId": "Q938027"
+  },
+  {
+    "id": "tyson-fury",
+    "name": "Tyson Fury",
+    "sport": "Boxing",
+    "country": "United Kingdom",
+    "club": null,
+    "wikidataId": "Q1000592"
+  },
+  {
+    "id": "pogacar",
+    "name": "Tadej Pogačar",
+    "sport": "Cycling",
+    "country": "Slovenia",
+    "club": "UAE Team Emirates",
+    "wikidataId": "Q26904312"
+  },
+  {
+    "id": "vingegaard",
+    "name": "Jonas Vingegaard",
+    "sport": "Cycling",
+    "country": "Denmark",
+    "club": "Visma–Lease a Bike",
+    "wikidataId": "Q26868933"
+  },
+  {
+    "id": "van-vleuten",
+    "name": "Annemiek van Vleuten",
+    "sport": "Cycling",
+    "country": "Netherlands",
+    "club": null,
+    "wikidataId": "Q289826"
+  },
+  {
+    "id": "vos",
+    "name": "Marianne Vos",
+    "sport": "Cycling",
+    "country": "Netherlands",
+    "club": null,
+    "wikidataId": "Q6242"
+  },
+  {
+    "id": "scheffler",
+    "name": "Scottie Scheffler",
+    "sport": "Golf",
+    "country": "USA",
+    "club": null,
+    "wikidataId": "Q30161386"
+  },
+  {
+    "id": "rahm",
+    "name": "Jon Rahm",
+    "sport": "Golf",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q24800169"
+  },
+  {
+    "id": "koepka",
+    "name": "Brooks Koepka",
+    "sport": "Golf",
+    "country": "USA",
+    "club": null,
+    "wikidataId": "Q749702"
+  },
+  {
+    "id": "ko",
+    "name": "Lydia Ko",
+    "sport": "Golf",
+    "country": "New Zealand",
+    "club": null,
+    "wikidataId": "Q6707639"
+  },
+  {
+    "id": "biles",
+    "name": "Simone Biles",
+    "sport": "Gymnastics",
+    "country": "USA",
+    "club": null,
+    "wikidataId": "Q7520267"
+  },
+  {
+    "id": "nadia",
+    "name": "Rebeca Andrade",
+    "sport": "Gymnastics",
+    "country": "Brazil",
+    "club": null,
+    "wikidataId": "Q10357885"
+  },
+  {
+    "id": "ono",
+    "name": "Daiki Hashimoto",
+    "sport": "Gymnastics",
+    "country": "Japan",
+    "club": null,
+    "wikidataId": "Q76760760"
+  },
+  {
+    "id": "egnor",
+    "name": "Paola Egonu",
+    "sport": "Volleyball",
+    "country": "Italy",
+    "club": null,
+    "wikidataId": "Q22049086"
+  },
+  {
+    "id": "gabi",
+    "name": "Gabi Guimarães",
+    "sport": "Volleyball",
+    "country": "Brazil",
+    "club": null,
+    "wikidataId": "Q3094045"
+  },
+  {
+    "id": "hansen",
+    "name": "Mikkel Hansen",
+    "sport": "Handball",
+    "country": "Denmark",
+    "club": null,
+    "wikidataId": "Q365077"
+  },
+  {
+    "id": "muller-handball",
+    "name": "Nora Mørk",
+    "sport": "Handball",
+    "country": "Norway",
+    "club": null,
+    "wikidataId": "Q3499591"
+  },
+  {
+    "id": "kohli",
+    "name": "Virat Kohli",
+    "sport": "Cricket",
+    "country": "India",
+    "club": null,
+    "wikidataId": "Q213854"
+  },
+  {
+    "id": "babar",
+    "name": "Babar Azam",
+    "sport": "Cricket",
+    "country": "Pakistan",
+    "club": null,
+    "wikidataId": "Q4837515"
+  },
+  {
+    "id": "ohtani",
+    "name": "Shohei Ohtani",
+    "sport": "Baseball",
+    "country": "Japan",
+    "club": "Los Angeles Dodgers",
+    "wikidataId": "Q4391858"
+  },
+  {
+    "id": "judge",
+    "name": "Aaron Judge",
+    "sport": "Baseball",
+    "country": "USA",
+    "club": "New York Yankees",
+    "wikidataId": "Q16234676"
+  },
+  {
+    "id": "mahomes",
+    "name": "Patrick Mahomes",
+    "sport": "American Football",
+    "country": "USA",
+    "club": "Kansas City Chiefs",
+    "wikidataId": "Q19667998"
+  },
+  {
+    "id": "allen",
+    "name": "Josh Allen",
+    "sport": "American Football",
+    "country": "USA",
+    "club": "Buffalo Bills",
+    "wikidataId": "Q27966578"
+  },
+  {
+    "id": "dupont",
+    "name": "Antoine Dupont",
+    "sport": "Rugby",
+    "country": "France",
+    "club": null,
+    "wikidataId": "Q20666534"
+  },
+  {
+    "id": "kolbe",
+    "name": "Cheslin Kolbe",
+    "sport": "Rugby",
+    "country": "South Africa",
+    "club": null,
+    "wikidataId": "Q16235526"
+  },
+  {
+    "id": "mcdavid",
+    "name": "Connor McDavid",
+    "sport": "Ice Hockey",
+    "country": "Canada",
+    "club": "Edmonton Oilers",
+    "wikidataId": "Q2806736"
+  },
+  {
+    "id": "mackinnon",
+    "name": "Nathan MacKinnon",
+    "sport": "Ice Hockey",
+    "country": "Canada",
+    "club": "Colorado Avalanche",
+    "wikidataId": "Q1966594"
+  },
+  {
+    "id": "hischier",
+    "name": "Nico Hischier",
+    "sport": "Ice Hockey",
+    "country": "Switzerland",
+    "club": "New Jersey Devils",
+    "wikidataId": "Q23817773"
+  },
+  {
+    "id": "valieva",
+    "name": "Kaori Sakamoto",
+    "sport": "Figure Skating",
+    "country": "Japan",
+    "club": null,
+    "wikidataId": "Q19467646"
+  },
+  {
+    "id": "hanyu",
+    "name": "Yuzuru Hanyu",
+    "sport": "Figure Skating",
+    "country": "Japan",
+    "club": null,
+    "wikidataId": "Q597023"
+  },
+  {
+    "id": "axelsen",
+    "name": "Viktor Axelsen",
+    "sport": "Badminton",
+    "country": "Denmark",
+    "club": null,
+    "wikidataId": "Q586422"
+  },
+  {
+    "id": "tai-tzu-ying",
+    "name": "Tai Tzu-ying",
+    "sport": "Badminton",
+    "country": "Taiwan",
+    "club": null,
+    "wikidataId": "Q516815"
+  },
+  {
+    "id": "fan-zhendong",
+    "name": "Fan Zhendong",
+    "sport": "Table Tennis",
+    "country": "China",
+    "club": null,
+    "wikidataId": "Q14594723"
+  },
+  {
+    "id": "sun-yingsha",
+    "name": "Sun Yingsha",
+    "sport": "Table Tennis",
+    "country": "China",
+    "club": null,
+    "wikidataId": "Q32772779"
+  },
+  {
+    "id": "jabinet",
+    "name": "Teddy Riner",
+    "sport": "Judo",
+    "country": "France",
+    "club": null,
+    "wikidataId": "Q353514"
+  },
+  {
+    "id": "abe",
+    "name": "Uta Abe",
+    "sport": "Judo",
+    "country": "Japan",
+    "club": null,
+    "wikidataId": "Q55281936"
+  },
+  {
+    "id": "parra",
+    "name": "Sydney McLaughlin-Levrone",
+    "sport": "Athletics",
+    "country": "USA",
+    "club": null,
+    "wikidataId": "Q24955939"
+  },
+  {
+    "id": "girmay",
+    "name": "Biniam Girmay",
+    "sport": "Cycling",
+    "country": "Eritrea",
+    "club": null,
+    "wikidataId": "Q60807605"
+  },
+  {
+    "id": "rashford",
+    "name": "Marcus Rashford",
+    "sport": "Football",
+    "country": "England",
+    "club": "Manchester United",
+    "wikidataId": "Q22951255"
+  },
+  {
+    "id": "osaka",
+    "name": "Naomi Osaka",
+    "sport": "Tennis",
+    "country": "Japan",
+    "club": null,
+    "wikidataId": "Q17466583"
+  },
+  {
+    "id": "raducanu",
+    "name": "Emma Raducanu",
+    "sport": "Tennis",
+    "country": "United Kingdom",
+    "club": null,
+    "wikidataId": "Q64849968"
+  },
+  {
+    "id": "edwards",
+    "name": "Sabrina Ionescu",
+    "sport": "Basketball",
+    "country": "USA",
+    "club": "New York Liberty",
+    "wikidataId": "Q50425487"
+  },
+  {
+    "id": "ruby-tui",
+    "name": "Ruby Tui",
+    "sport": "Rugby",
+    "country": "New Zealand",
+    "club": null,
+    "wikidataId": "Q26217965"
+  },
+  {
+    "id": "black-ferns-portia",
+    "name": "Portia Woodman-Wickliffe",
+    "sport": "Rugby",
+    "country": "New Zealand",
+    "club": null,
+    "wikidataId": "Q19877046"
+  },
+  {
+    "id": "pele",
+    "name": "Pelé",
+    "sport": "Football",
+    "country": "Brazil",
+    "club": null,
+    "wikidataId": "Q12897"
+  },
+  {
+    "id": "maradona",
+    "name": "Diego Maradona",
+    "sport": "Football",
+    "country": "Argentina",
+    "club": null,
+    "wikidataId": "Q17515"
+  },
+  {
+    "id": "jordan",
+    "name": "Michael Jordan",
+    "sport": "Basketball",
+    "country": "USA",
+    "club": "Chicago Bulls",
+    "wikidataId": "Q41421"
+  },
+  {
+    "id": "bolt",
+    "name": "Usain Bolt",
+    "sport": "Athletics",
+    "country": "Jamaica",
+    "club": null,
+    "wikidataId": "Q1189"
+  },
+  {
+    "id": "williams-venus",
+    "name": "Venus Williams",
+    "sport": "Tennis",
+    "country": "USA",
+    "club": null,
+    "wikidataId": "Q11578"
+  },
+  {
+    "id": "nadal",
+    "name": "Rafael Nadal",
+    "sport": "Tennis",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q10132"
+  },
+  {
+    "id": "schumacher",
+    "name": "Michael Schumacher",
+    "sport": "Formula 1",
+    "country": "Germany",
+    "club": null,
+    "wikidataId": "Q9671"
+  },
+  {
+    "id": "senna",
+    "name": "Ayrton Senna",
+    "sport": "Formula 1",
+    "country": "Brazil",
+    "club": null,
+    "wikidataId": "Q10490"
+  },
+  {
+    "id": "comaneci",
+    "name": "Nadia Comăneci",
+    "sport": "Gymnastics",
+    "country": "Romania",
+    "club": null,
+    "wikidataId": "Q33228"
+  },
+  {
+    "id": "ali",
+    "name": "Muhammad Ali",
+    "sport": "Boxing",
+    "country": "USA",
+    "club": null,
+    "wikidataId": "Q36107"
+  },
+  {
+    "id": "gretzky",
+    "name": "Wayne Gretzky",
+    "sport": "Ice Hockey",
+    "country": "Canada",
+    "club": null,
+    "wikidataId": "Q209518"
+  },
+  {
+    "id": "federer-active-peer",
+    "name": "Andy Murray",
+    "sport": "Tennis",
+    "country": "United Kingdom",
+    "club": null,
+    "wikidataId": "Q10125"
+  },
+  {
+    "id": "saka",
+    "name": "Bukayo Saka",
+    "sport": "Football",
+    "country": "England",
+    "club": "Arsenal",
+    "wikidataId": "Q59306386"
+  },
+  {
+    "id": "palmer",
+    "name": "Cole Palmer",
+    "sport": "Football",
+    "country": "England",
+    "club": "Chelsea",
+    "wikidataId": "Q99760796"
+  },
+  {
+    "id": "wiegman",
+    "name": "Sam Kerr",
+    "sport": "Football",
+    "country": "Australia",
+    "club": "Chelsea",
+    "wikidataId": "Q919634"
+  },
+  {
+    "id": "popov",
+    "name": "Arman Tsarukyan",
+    "sport": "MMA",
+    "country": "Armenia",
+    "club": null,
+    "wikidataId": "Q61996306"
+  },
+  {
+    "id": "zhang-weili",
+    "name": "Zhang Weili",
+    "sport": "MMA",
+    "country": "China",
+    "club": null,
+    "wikidataId": "Q61949317"
+  },
+  {
+    "id": "eilish",
+    "name": "Quinn Hughes",
+    "sport": "Ice Hockey",
+    "country": "USA",
+    "club": "Vancouver Canucks",
+    "wikidataId": "Q47492979"
+  }
+]

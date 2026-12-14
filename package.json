@@ -6,7 +6,8 @@
     "dev": "next dev --hostname 127.0.0.1 --port 3417",
     "build": "next build",
     "start": "next start --hostname 127.0.0.1 --port 3417",
-    "lint": "eslint"
+    "lint": "eslint",
+    "fetch-data": "node scripts/fetch-athlete-data.mjs"
   },
   "dependencies": {
     "@base-ui/react": "^1.9.0",

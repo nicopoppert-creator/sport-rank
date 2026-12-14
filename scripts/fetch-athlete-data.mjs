@@ -1,0 +1,571 @@
+#!/usr/bin/env node
+/**
+ * Fetch real open-data metrics and compute Field Index scores.
+ *
+ * Sources:
+ * - Wikidata (CC0): awards (P166), birth year (P569), sitelinks
+ * - Wikimedia Pageviews API: 90-day enwiki article views
+ * - Wikimedia Commons ATP singles ranking table (CC0, from ATP Tour)
+ * - Jolpica/Ergast F1 API: current driver standings
+ *
+ * Scores are relative (log-minmax) within this roster, then mapped to 1–100.
+ */
+
+import crypto from "node:crypto"
+import fs from "node:fs"
+import path from "node:path"
+import { fileURLToPath } from "node:url"
+
+const __dirname = path.dirname(fileURLToPath(import.meta.url))
+const root = path.join(__dirname, "..")
+const cacheDir = path.join(root, "data", "cache")
+const outPath = path.join(root, "src", "data", "athletes.generated.json")
+const rosterPath = path.join(root, "data", "roster.json")
+
+const UA = "FieldIndex/1.0 (open-data ranking demo; https://cursor.com)"
+
+const MAJOR_PATTERNS = [
+  /olympic/i,
+  /world cup/i,
+  /world championship/i,
+  /ballon d['’]?or/i,
+  /fifa/i,
+  /mvp/i,
+  /grand slam/i,
+  /wimbledon/i,
+  /us open/i,
+  /french open/i,
+  /australian open/i,
+  /tour de france/i,
+  /giro d['’]?italia/i,
+  /vuelta/i,
+  /super bowl/i,
+  /nba championship|nba finals/i,
+  /stanley cup/i,
+  /uefa champions league/i,
+  /formula one world champion|world drivers['’]? champion/i,
+  /gold medal/i,
+  /ballondor/i,
+  /laureus/i,
+  /champion of the world/i,
+]
+
+function sleep(ms) {
+  return new Promise((resolve) => setTimeout(resolve, ms))
+}
+
+async function fetchJson(url, { retries = 4 } = {}) {
+  for (let attempt = 0; attempt <= retries; attempt++) {
+    const res = await fetch(url, {
+      headers: {
+        "User-Agent": UA,
+        Accept: "application/json",
+      },
+    })
+    if (res.status === 429 || res.status >= 500) {
+      const wait = 15_000 * (attempt + 1)
+      console.warn(`Retry ${res.status} in ${wait}ms: ${url}`)
+      await sleep(wait)
+      continue
+    }
+    if (!res.ok) {
+      const text = await res.text()
+      throw new Error(`${res.status} ${url}\n${text.slice(0, 200)}`)
+    }
+    return res.json()
+  }
+  throw new Error(`Failed after retries: ${url}`)
+}
+
+function cachePath(key) {
+  const safe = key.replace(/[^a-zA-Z0-9._-]+/g, "_")
+  const name =
+    safe.length > 120
+      ? `${safe.slice(0, 80)}_${crypto.createHash("sha1").update(key).digest("hex")}`
+      : safe
+  return path.join(cacheDir, `${name}.json`)
+}
+
+async function cached(key, fn, { ttlMs = 1000 * 60 * 60 * 24 * 7 } = {}) {
+  fs.mkdirSync(cacheDir, { recursive: true })
+  const file = cachePath(key)
+  if (fs.existsSync(file)) {
+    const parsed = JSON.parse(fs.readFileSync(file, "utf8"))
+    if (Date.now() - parsed.fetchedAt < ttlMs) return parsed.data
+  }
+  const data = await fn()
+  fs.writeFileSync(file, JSON.stringify({ fetchedAt: Date.now(), data }, null, 2))
+  return data
+}
+
+function logMinMax(values) {
+  const positive = values.map((v) => Math.log1p(Math.max(0, v)))
+  const min = Math.min(...positive)
+  const max = Math.max(...positive)
+  const span = max - min || 1
+  return values.map((v) => {
+    const norm = (Math.log1p(Math.max(0, v)) - min) / span
+    return Math.min(100, Math.max(1, Math.round(1 + norm * 99)))
+  })
+}
+
+function linearMinMax(values) {
+  const min = Math.min(...values)
+  const max = Math.max(...values)
+  const span = max - min || 1
+  return values.map((v) =>
+    Math.min(100, Math.max(1, Math.round(1 + ((v - min) / span) * 99)))
+  )
+}
+
+function rankToScore(rank, listSize) {
+  if (!rank || rank < 1) return null
+  const size = Math.max(listSize || 100, rank + 1)
+  const score = 100 * (1 - Math.log(rank) / Math.log(size + 1))
+  return Math.min(100, Math.max(1, Math.round(score)))
+}
+
+function isMajorAward(label) {
+  if (!label) return false
+  return MAJOR_PATTERNS.some((re) => re.test(label))
+}
+
+function wikiTitleFromSitelinks(sitelinks) {
+  return sitelinks?.enwiki?.title || null
+}
+
+async function resolveWikidataId(name, sport = "") {
+  const url =
+    "https://www.wikidata.org/w/api.php?" +
+    new URLSearchParams({
+      action: "wbsearchentities",
+      search: name,
+      language: "en",
+      format: "json",
+      limit: "5",
+      type: "item",
+      origin: "*",
+    })
+  const data = await cached(`wd-search-v2-${name}`, async () => {
+    await sleep(250)
+    return fetchJson(url)
+  })
+  const hits = data?.search || []
+  if (!hits.length) return null
+  const sportHints = {
+    Football: ["football", "soccer"],
+    Tennis: ["tennis"],
+    Basketball: ["basketball"],
+    Athletics: ["athlet", "sprinter", "runner"],
+    Swimming: ["swimmer", "swimming"],
+    "Alpine Skiing": ["alpine skier", "ski"],
+    "Formula 1": ["racing driver", "formula"],
+    MMA: ["mixed martial", "mma"],
+    Boxing: ["boxer", "boxing"],
+    Cycling: ["cyclist", "cycling"],
+    Golf: ["golfer", "golf"],
+    Gymnastics: ["gymnast"],
+    Volleyball: ["volleyball"],
+    Handball: ["handball"],
+    Cricket: ["cricket"],
+    Baseball: ["baseball"],
+    "American Football": ["american football", "football player"],
+    Rugby: ["rugby"],
+    "Ice Hockey": ["ice hockey", "hockey"],
+    "Figure Skating": ["figure skater", "skating"],
+    Badminton: ["badminton"],
+    "Table Tennis": ["table tennis"],
+    Judo: ["judo"],
+  }
+  const hints = sportHints[sport] || []
+  const preferred = hits.find((hit) => {
+    const desc = `${hit.description || ""}`.toLowerCase()
+    return hints.some((hint) => desc.includes(hint))
+  })
+  return preferred?.id || hits[0].id
+}
+
+async function fetchEntities(ids) {
+  const chunks = []
+  for (let i = 0; i < ids.length; i += 40) chunks.push(ids.slice(i, i + 40))
+  const map = {}
+  for (const chunk of chunks) {
+    const key = `wd-entities-${chunk.join("-")}`
+    const data = await cached(key, async () => {
+      await sleep(400)
+      const url =
+        "https://www.wikidata.org/w/api.php?" +
+        new URLSearchParams({
+          action: "wbgetentities",
+          ids: chunk.join("|"),
+          props: "labels|claims|sitelinks",
+          languages: "en",
+          format: "json",
+          origin: "*",
+        })
+      return fetchJson(url)
+    })
+    Object.assign(map, data.entities || {})
+  }
+  return map
+}
+
+function claimValues(entity, prop) {
+  const claims = entity?.claims?.[prop] || []
+  return claims
+    .map((c) => c.mainsnak?.datavalue?.value)
+    .filter(Boolean)
+}
+
+function birthYear(entity) {
+  const raw = claimValues(entity, "P569")[0]
+  if (!raw?.time) return null
+  const m = raw.time.match(/([+-]?\d+)-/)
+  return m ? Number(m[1]) : null
+}
+
+async function fetchAwardLabels(awardIds) {
+  const unique = [...new Set(awardIds)]
+  const labels = {}
+  for (let i = 0; i < unique.length; i += 40) {
+    const chunk = unique.slice(i, i + 40)
+    const data = await cached(`wd-award-labels-${chunk.join("-")}`, async () => {
+      await sleep(350)
+      const url =
+        "https://www.wikidata.org/w/api.php?" +
+        new URLSearchParams({
+          action: "wbgetentities",
+          ids: chunk.join("|"),
+          props: "labels",
+          languages: "en",
+          format: "json",
+          origin: "*",
+        })
+      return fetchJson(url)
+    })
+    for (const [id, ent] of Object.entries(data.entities || {})) {
+      labels[id] = ent.labels?.en?.value || id
+    }
+  }
+  return labels
+}
+
+async function fetchPageviews(title) {
+  if (!title) return 0
+  const end = new Date()
+  const start = new Date(Date.now() - 90 * 24 * 60 * 60 * 1000)
+  const fmt = (d) =>
+    `${d.getUTCFullYear()}${String(d.getUTCMonth() + 1).padStart(2, "0")}${String(d.getUTCDate()).padStart(2, "0")}`
+  const encoded = encodeURIComponent(title.replace(/ /g, "_"))
+  const url = `https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia/all-access/user/${encoded}/daily/${fmt(start)}/${fmt(end)}`
+  try {
+    const data = await cached(`pv-${title}`, async () => {
+      await sleep(120)
+      return fetchJson(url)
+    })
+    return (data.items || []).reduce((sum, row) => sum + (row.views || 0), 0)
+  } catch {
+    return 0
+  }
+}
+
+async function fetchAtpRankings() {
+  const url =
+    "https://commons.wikimedia.org/w/api.php?" +
+    new URLSearchParams({
+      action: "query",
+      prop: "revisions",
+      titles: "Data:ATP_singles_ranking.tab",
+      rvslots: "main",
+      rvprop: "content",
+      format: "json",
+      origin: "*",
+    })
+  const data = await cached("atp-ranking-table", async () => fetchJson(url))
+  const page = Object.values(data.query.pages)[0]
+  const content = JSON.parse(page.revisions[0].slots.main["*"])
+  const byName = new Map()
+  for (const row of content.data || []) {
+    // schema: wikidata, atp_code, position, name, ...
+    const position = row[2]
+    const name = row[3]
+    const qid = row[0]
+    if (name) byName.set(String(name).toLowerCase(), { rank: position, qid, source: "ATP Tour via Wikimedia Commons" })
+  }
+  return byName
+}
+
+async function fetchF1Standings() {
+  const url = "https://api.jolpi.ca/ergast/f1/current/driverStandings.json"
+  const data = await cached("f1-standings", async () => fetchJson(url))
+  const list =
+    data?.MRData?.StandingsTable?.StandingsLists?.[0]?.DriverStandings || []
+  const byName = new Map()
+  for (const row of list) {
+    const name = `${row.Driver.givenName} ${row.Driver.familyName}`.toLowerCase()
+    byName.set(name, {
+      rank: Number(row.position),
+      points: Number(row.points),
+      wins: Number(row.wins),
+      source: "Jolpica F1 API (Ergast-compatible)",
+      listSize: list.length,
+    })
+  }
+  return byName
+}
+
+function overallFromSkills(skills) {
+  const values = Object.values(skills)
+  return Math.min(100, Math.max(1, Math.round(values.reduce((a, b) => a + b, 0) / values.length)))
+}
+
+async function main() {
+  if (!fs.existsSync(rosterPath)) {
+    throw new Error(`Missing ${rosterPath}`)
+  }
+  const roster = JSON.parse(fs.readFileSync(rosterPath, "utf8"))
+  console.log(`Roster: ${roster.length} athletes`)
+
+  const atp = await fetchAtpRankings()
+  const f1 = await fetchF1Standings()
+  console.log(`ATP rows: ${atp.size}, F1 drivers: ${f1.size}`)
+
+  for (const athlete of roster) {
+    if (!athlete.wikidataId) {
+      athlete.wikidataId = await resolveWikidataId(athlete.name, athlete.sport)
+      console.log(`Resolved ${athlete.name} -> ${athlete.wikidataId}`)
+    }
+  }
+
+  const ids = roster.map((a) => a.wikidataId).filter(Boolean)
+  const entities = await fetchEntities(ids)
+
+  const allAwardIds = []
+  for (const id of ids) {
+    for (const val of claimValues(entities[id], "P166")) {
+      if (val?.id) allAwardIds.push(val.id)
+    }
+  }
+  const awardLabels = await fetchAwardLabels(allAwardIds)
+
+  const enriched = []
+  for (const athlete of roster) {
+    const entity = athlete.wikidataId ? entities[athlete.wikidataId] : null
+    const awardIds = claimValues(entity, "P166")
+      .map((v) => v.id)
+      .filter(Boolean)
+    const awards = awardIds.map((id) => awardLabels[id] || id)
+    const majorAwards = awards.filter(isMajorAward)
+    const sitelinks = entity?.sitelinks ? Object.keys(entity.sitelinks).length : 0
+    const title = wikiTitleFromSitelinks(entity?.sitelinks)
+    const pageviews90d = await fetchPageviews(title)
+    const year = birthYear(entity)
+    const age = year ? new Date().getUTCFullYear() - year : null
+    // Longevity proxy: years since age 18, capped.
+    const careerYears = age ? Math.max(0, Math.min(age - 18, 30)) : 0
+
+    let worldRank = null
+    let worldRankPoints = null
+    let worldRankSource = null
+    let rankListSize = null
+
+    const nameKey = athlete.name.toLowerCase()
+    if (athlete.sport === "Tennis" && atp.has(nameKey)) {
+      const hit = atp.get(nameKey)
+      worldRank = hit.rank
+      worldRankSource = hit.source
+      rankListSize = Math.max(atp.size, 200)
+    } else if (athlete.sport === "Formula 1" && f1.has(nameKey)) {
+      const hit = f1.get(nameKey)
+      worldRank = hit.rank
+      worldRankPoints = hit.points
+      worldRankSource = hit.source
+      rankListSize = hit.listSize
+    } else if (athlete.wikidataId) {
+      // ATP rows also include wikidata ids
+      for (const hit of atp.values()) {
+        if (hit.qid === athlete.wikidataId) {
+          worldRank = hit.rank
+          worldRankSource = hit.source
+          rankListSize = Math.max(atp.size, 200)
+          break
+        }
+      }
+    }
+
+    enriched.push({
+      ...athlete,
+      wikipediaTitle: title,
+      metrics: {
+        awardCount: awards.length,
+        majorAwardCount: majorAwards.length,
+        sitelinks,
+        pageviews90d,
+        birthYear: year,
+        age,
+        careerYears,
+        worldRank,
+        worldRankPoints,
+        worldRankSource,
+        rankListSize,
+        sampleAwards: awards.slice(0, 8),
+        sampleMajors: majorAwards.slice(0, 8),
+      },
+    })
+    console.log(
+      `Metrics ${athlete.name}: awards=${awards.length} majors=${majorAwards.length} sitelinks=${sitelinks} pv=${pageviews90d} rank=${worldRank ?? "-"}`
+    )
+  }
+
+  const awardScores = logMinMax(enriched.map((a) => a.metrics.awardCount))
+  const majorScores = logMinMax(enriched.map((a) => a.metrics.majorAwardCount))
+  const notabilityScores = logMinMax(enriched.map((a) => a.metrics.sitelinks))
+  const attentionScores = logMinMax(enriched.map((a) => a.metrics.pageviews90d))
+  const longevityScores = linearMinMax(enriched.map((a) => a.metrics.careerYears))
+
+  const athletes = enriched.map((athlete, index) => {
+    const standingFromRank = rankToScore(
+      athlete.metrics.worldRank,
+      athlete.metrics.rankListSize
+    )
+    // If no official ranking feed for this sport, use accolades as a documented proxy.
+    const standing =
+      standingFromRank ??
+      Math.round(awardScores[index] * 0.65 + majorScores[index] * 0.35)
+
+    const skills = {
+      standing,
+      accolades: awardScores[index],
+      majors: majorScores[index],
+      notability: notabilityScores[index],
+      attention: attentionScores[index],
+      longevity: longevityScores[index],
+    }
+
+    const skillMeta = {
+      standing: standingFromRank
+        ? {
+            metric: "world_rank",
+            value: athlete.metrics.worldRank,
+            source: athlete.metrics.worldRankSource,
+          }
+        : {
+            metric: "accolades_proxy",
+            value: athlete.metrics.awardCount,
+            source:
+              "No open individual world-ranking feed for this sport in Field Index yet; standing uses Wikidata accolades mix.",
+          },
+      accolades: {
+        metric: "wikidata_award_count",
+        value: athlete.metrics.awardCount,
+        source: "Wikidata P166 (award received), CC0",
+      },
+      majors: {
+        metric: "wikidata_major_award_count",
+        value: athlete.metrics.majorAwardCount,
+        source: "Wikidata P166 labels matched to major-title patterns",
+      },
+      notability: {
+        metric: "wikidata_sitelinks",
+        value: athlete.metrics.sitelinks,
+        source: "Wikidata sitelinks count, CC0",
+      },
+      attention: {
+        metric: "wikipedia_pageviews_90d",
+        value: athlete.metrics.pageviews90d,
+        source: "Wikimedia Pageviews API (en.wikipedia, last ~90 days)",
+      },
+      longevity: {
+        metric: "career_years_proxy",
+        value: athlete.metrics.careerYears,
+        source: "Derived from Wikidata birth year (P569): years since age 18, capped at 30",
+      },
+    }
+
+    return {
+      id: athlete.id,
+      name: athlete.name,
+      sport: athlete.sport,
+      country: athlete.country,
+      club: athlete.club,
+      wikidataId: athlete.wikidataId,
+      wikipediaTitle: athlete.wikipediaTitle,
+      metrics: athlete.metrics,
+      skills,
+      skillMeta,
+      score: overallFromSkills(skills),
+    }
+  })
+
+  athletes.sort((a, b) => b.score - a.score || a.name.localeCompare(b.name))
+
+  const payload = {
+    generatedAt: new Date().toISOString(),
+    formula: {
+      overall:
+        "Average of standing, accolades, majors, notability, attention, longevity (equal weights), rounded to 1–100.",
+      normalization:
+        "Accolades, majors, notability, and attention use log1p min-max across the roster. Longevity uses linear min-max. Standing uses log rank conversion when an official ranking row exists.",
+      dimensions: {
+        standing: "Official world rank when available (ATP / F1); otherwise Wikidata accolades proxy.",
+        accolades: "Count of Wikidata award_received (P166).",
+        majors: "Subset of awards whose English labels match major-title patterns.",
+        notability: "Number of Wikidata sitelinks.",
+        attention: "Sum of English Wikipedia pageviews over ~90 days.",
+        longevity: "Years since age 18 from Wikidata birth date, capped at 30.",
+      },
+    },
+    sources: [
+      {
+        name: "Wikidata",
+        license: "CC0-1.0",
+        url: "https://www.wikidata.org/",
+        usedFor: ["awards", "birth date", "sitelinks", "entity ids"],
+      },
+      {
+        name: "Wikimedia Pageviews API",
+        license: "Terms of Use",
+        url: "https://wikimedia.org/api/rest_v1/",
+        usedFor: ["90-day English Wikipedia attention"],
+      },
+      {
+        name: "ATP singles ranking table",
+        license: "CC0-1.0 (Commons tabular data; upstream ATP Tour)",
+        url: "https://commons.wikimedia.org/wiki/Data:ATP_singles_ranking.tab",
+        usedFor: ["tennis world standing"],
+      },
+      {
+        name: "Jolpica F1 API",
+        license: "Ergast-compatible open API",
+        url: "https://api.jolpi.ca/ergast/f1/current/driverStandings.json",
+        usedFor: ["Formula 1 world standing"],
+      },
+    ],
+    athletes,
+  }
+
+  fs.mkdirSync(path.dirname(outPath), { recursive: true })
+  fs.writeFileSync(outPath, JSON.stringify(payload, null, 2))
+  // Persist resolved QIDs back into roster for stable re-runs
+  fs.writeFileSync(
+    rosterPath,
+    JSON.stringify(
+      roster.map(({ id, name, sport, country, club, wikidataId }) => ({
+        id,
+        name,
+        sport,
+        country,
+        club,
+        wikidataId,
+      })),
+      null,
+      2
+    )
+  )
+  console.log(`Wrote ${athletes.length} athletes -> ${outPath}`)
+}
+
+main().catch((err) => {
+  console.error(err)
+  process.exit(1)
+})

@@ -1,12 +1,11 @@
 import Link from "next/link"
 
 import { RankingBoard } from "@/components/ranking-board"
-import { overallScore, athletes } from "@/lib/athletes"
+import { athletes, dataBundle, formatGeneratedAt } from "@/lib/athletes"
 
 const athleteCount = athletes.length
 const avgIndex = Math.round(
-  athletes.reduce((sum, athlete) => sum + overallScore(athlete.skills), 0) /
-    athletes.length
+  athletes.reduce((sum, athlete) => sum + athlete.score, 0) / athletes.length
 )
 
 export default function Home() {
@@ -42,12 +41,14 @@ export default function Home() {
           <p className="font-display brand-mark text-2xl tracking-[0.08em] text-emerald-50 uppercase">
             Field Index
           </p>
-          <Link
-            href="#ranking"
-            className="text-sm font-medium text-emerald-50/85 transition-colors hover:text-white"
-          >
-            Jump to ranking
-          </Link>
+          <div className="flex items-center gap-4 text-sm font-medium text-emerald-50/85">
+            <Link href="#sources" className="transition-colors hover:text-white">
+              Sources
+            </Link>
+            <Link href="#ranking" className="transition-colors hover:text-white">
+              Jump to ranking
+            </Link>
+          </div>
         </nav>
 
         <div className="relative z-10 mx-auto flex min-h-[calc(100svh-72px)] w-full max-w-5xl flex-col justify-end px-4 pb-16 sm:px-6 sm:pb-20">
@@ -55,8 +56,8 @@ export default function Home() {
             Field Index
           </p>
           <p className="hero-copy-delay mt-5 max-w-xl text-lg text-emerald-50/90 sm:text-xl">
-            Every athlete on a 1–100 scale — averaged from skills, achievements,
-            and consistency.
+            Cross-sport athlete ranking on a 1–100 scale, built from open data —
+            Wikidata, Wikipedia pageviews, ATP, and F1 standings.
           </p>
           <div className="hero-cta mt-8 flex flex-wrap items-center gap-3">
             <Link
@@ -66,7 +67,8 @@ export default function Home() {
               Open ranking
             </Link>
             <p className="text-sm text-emerald-100/80">
-              {athleteCount} athletes · avg index {avgIndex}
+              {athleteCount} athletes · avg index {avgIndex} · updated{" "}
+              {formatGeneratedAt(dataBundle.generatedAt)}
             </p>
           </div>
         </div>
@@ -77,9 +79,11 @@ export default function Home() {
       </div>
 
       <footer className="mt-auto border-t border-stone-200/80 px-4 py-8 text-center text-sm text-stone-500 sm:px-6">
-        Field Index averages technique, athleticism, mentality, achievements,
-        consistency, and influence. Athlete names are real; scores are
-        illustrative sample ratings for this demo.
+        Field Index averages six open-data dimensions. Refresh metrics with{" "}
+        <code className="rounded bg-stone-100 px-1.5 py-0.5 text-stone-700">
+          npm run fetch-data
+        </code>
+        .
       </footer>
     </main>
   )

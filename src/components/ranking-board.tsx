@@ -1,7 +1,7 @@
 "use client"
 
 import { useDeferredValue, useMemo, useState } from "react"
-import { ChevronDown, Search, Sparkles, Trophy } from "lucide-react"
+import { ChevronDown, Database, Search, Sparkles, Trophy } from "lucide-react"
 
 import { Badge } from "@/components/ui/badge"
 import { Button } from "@/components/ui/button"
@@ -19,7 +19,8 @@ import {
   SKILL_LABELS,
   TIER_LABELS,
   type SkillKey,
-  overallScore,
+  dataBundle,
+  formatGeneratedAt,
   rankAthletes,
   uniqueSports,
   athletes as allAthletes,
@@ -40,6 +41,12 @@ function barColor(score: number): string {
   if (score >= 80) return "bg-teal-600"
   if (score >= 70) return "bg-stone-500"
   return "bg-stone-400"
+}
+
+function formatMetricValue(value: number | string | null): string {
+  if (value === null || value === undefined) return "—"
+  if (typeof value === "number") return value.toLocaleString("en-US")
+  return String(value)
 }
 
 export function RankingBoard() {
@@ -64,22 +71,22 @@ export function RankingBoard() {
     return rankAthletes(filtered, sortBy)
   }, [deferredQuery, sport, sortBy])
 
-  const topScore = ranked[0]?.score ?? 0
+  const topScore = ranked[0]?.displayScore ?? 0
 
   return (
     <section id="ranking" className="mx-auto w-full max-w-5xl px-4 pb-20 sm:px-6">
       <div className="mb-8 flex flex-col gap-4 sm:flex-row sm:items-end sm:justify-between">
         <div>
           <p className="font-display text-sm tracking-[0.2em] text-emerald-800 uppercase">
-            Full ranking
+            Open-data ranking
           </p>
           <h2 className="font-display mt-1 text-3xl tracking-tight text-stone-900 sm:text-4xl">
             Every athlete. One index.
           </h2>
-          <p className="mt-2 max-w-xl text-stone-600">
-            Field Index averages technique, athleticism, mentality, achievements,
-            consistency, and influence into a score from 1–100. Scores are
-            illustrative sample ratings for this demo.
+          <p className="mt-2 max-w-2xl text-stone-600">
+            Scores are computed from Wikidata awards/sitelinks, Wikipedia
+            pageviews, and official rankings where an open feed exists (ATP, F1).
+            Snapshot: {formatGeneratedAt(dataBundle.generatedAt)} (Vienna).
           </p>
         </div>
         <div className="flex items-center gap-2 text-sm text-stone-500">
@@ -88,6 +95,27 @@ export function RankingBoard() {
             {ranked.length} athletes
             {ranked.length > 0 ? ` · Top ${topScore}` : ""}
           </span>
+        </div>
+      </div>
+
+      <div className="mb-6 rounded-2xl border border-emerald-900/10 bg-white/70 p-4 sm:p-5">
+        <div className="flex items-start gap-3">
+          <Database className="mt-0.5 size-5 shrink-0 text-emerald-800" />
+          <div className="space-y-2 text-sm text-stone-600">
+            <p className="font-medium text-stone-800">How the 1–100 index is built</p>
+            <p>{dataBundle.formula.overall}</p>
+            <p>{dataBundle.formula.normalization}</p>
+            <ul className="grid gap-1 sm:grid-cols-2">
+              {SKILL_KEYS.map((key) => (
+                <li key={key}>
+                  <span className="font-medium text-stone-800">
+                    {SKILL_LABELS[key]}:
+                  </span>{" "}
+                  {dataBundle.formula.dimensions[key]}
+                </li>
+              ))}
+            </ul>
+          </div>
         </div>
       </div>
 
@@ -158,9 +186,7 @@ export function RankingBoard() {
         ) : (
           ranked.map((athlete, index) => {
             const isOpen = expandedId === athlete.id
-            const total = overallScore(athlete.skills)
-            const displayScore =
-              sortBy === "overall" ? total : athlete.skills[sortBy]
+            const displayScore = athlete.displayScore
 
             return (
               <article
@@ -213,6 +239,9 @@ export function RankingBoard() {
                       {athlete.club ? ` · ${athlete.club}` : ""}
                       {" · "}
                       {TIER_LABELS[athlete.tier]}
+                      {athlete.metrics.worldRank
+                        ? ` · Rank #${athlete.metrics.worldRank}`
+                        : ""}
                     </p>
                   </div>
 
@@ -250,11 +279,27 @@ export function RankingBoard() {
                     <div className="space-y-4 px-4 py-5 sm:px-5">
                       <div className="flex flex-wrap items-center gap-2 text-sm text-stone-600">
                         <Sparkles className="size-4 text-emerald-700" />
-                        Overall index {total}/100 · average of six rating fields
+                        Overall index {athlete.score}/100 · equal-weight average of
+                        six open-data dimensions
+                        {athlete.wikidataId ? (
+                          <>
+                            {" · "}
+                            <a
+                              className="underline decoration-emerald-700/40 underline-offset-2 hover:text-emerald-900"
+                              href={`https://www.wikidata.org/wiki/${athlete.wikidataId}`}
+                              target="_blank"
+                              rel="noreferrer"
+                            >
+                              {athlete.wikidataId}
+                            </a>
+                          </>
+                        ) : null}
                       </div>
+
                       <div className="grid gap-3 sm:grid-cols-2">
                         {SKILL_KEYS.map((key) => {
                           const value = athlete.skills[key]
+                          const meta = athlete.skillMeta[key]
                           return (
                             <div
                               key={key}
@@ -282,10 +327,31 @@ export function RankingBoard() {
                                   style={{ width: isOpen ? `${value}%` : "0%" }}
                                 />
                               </div>
+                              <p className="mt-2 text-xs text-stone-500">
+                                Raw {meta.metric}: {formatMetricValue(meta.value)}
+                              </p>
+                              <p className="mt-1 text-xs leading-relaxed text-stone-400">
+                                {meta.source}
+                              </p>
                             </div>
                           )
                         })}
                       </div>
+
+                      {(athlete.metrics.sampleMajors.length > 0 ||
+                        athlete.metrics.sampleAwards.length > 0) && (
+                        <div className="rounded-xl border border-stone-200 bg-white px-3 py-3 text-sm text-stone-600">
+                          <p className="font-medium text-stone-800">
+                            Sample Wikidata awards
+                          </p>
+                          <p className="mt-1">
+                            {(athlete.metrics.sampleMajors.length > 0
+                              ? athlete.metrics.sampleMajors
+                              : athlete.metrics.sampleAwards
+                            ).join(" · ")}
+                          </p>
+                        </div>
+                      )}
                     </div>
                   </div>
                 </div>
@@ -293,6 +359,32 @@ export function RankingBoard() {
             )
           })
         )}
+      </div>
+
+      <div id="sources" className="mt-12 rounded-2xl border border-stone-200 bg-white/70 p-5">
+        <h3 className="font-display text-2xl text-stone-900">Data sources</h3>
+        <ul className="mt-4 space-y-3 text-sm text-stone-600">
+          {dataBundle.sources.map((source) => (
+            <li key={source.url}>
+              <a
+                href={source.url}
+                className="font-medium text-emerald-900 underline-offset-2 hover:underline"
+                target="_blank"
+                rel="noreferrer"
+              >
+                {source.name}
+              </a>
+              <span className="text-stone-400"> · {source.license}</span>
+              <div className="text-stone-500">
+                Used for: {source.usedFor.join(", ")}
+              </div>
+            </li>
+          ))}
+        </ul>
+        <p className="mt-4 text-xs text-stone-400">
+          Wikidata coverage varies by athlete. Missing awards lower Accolades /
+          Majors even for all-time greats until those statements exist upstream.
+        </p>
       </div>
     </section>
   )
