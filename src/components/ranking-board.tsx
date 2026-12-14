@@ -413,16 +413,34 @@ export function RankingBoard() {
                       {athlete.active && athlete.currentSkills ? (
                         <div className="space-y-2">
                           <p className="text-xs text-stone-500">
-                            Current form uses a sport age curve
-                            {athlete.metrics.primeAge
-                              ? ` (prime ≈ ${athlete.metrics.primeAge}`
-                              : ""}
-                            {athlete.metrics.formFactor != null
-                              ? `, factor ${athlete.metrics.formFactor}`
-                              : ""}
-                            {athlete.metrics.primeAge ? ")" : ""}. Fame/pageviews
-                            only nudge slightly — they cannot keep a veteran at
-                            peak.
+                            {athlete.currentStandingMeta?.metric ===
+                            "current_world_rank" ? (
+                              <>
+                                Current standing from live feed
+                                {athlete.currentStandingMeta.source
+                                  ? ` (${athlete.currentStandingMeta.source}`
+                                  : ""}
+                                {athlete.metrics.worldRank != null
+                                  ? `, rank #${athlete.metrics.worldRank}`
+                                  : ""}
+                                {athlete.currentStandingMeta.source ? ")" : ""}
+                                . Age-curve form and pedigree still apply;
+                                fame/pageviews only nudge slightly.
+                              </>
+                            ) : (
+                              <>
+                                Current form uses a sport age curve
+                                {athlete.metrics.primeAge
+                                  ? ` (prime ≈ ${athlete.metrics.primeAge}`
+                                  : ""}
+                                {athlete.metrics.formFactor != null
+                                  ? `, factor ${athlete.metrics.formFactor}`
+                                  : ""}
+                                {athlete.metrics.primeAge ? ")" : ""}.
+                                Fame/pageviews only nudge slightly — they cannot
+                                keep a veteran at peak.
+                              </>
+                            )}
                           </p>
                           <div className="grid gap-3 sm:grid-cols-3">
                             {(

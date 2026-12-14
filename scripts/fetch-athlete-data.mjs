@@ -9,6 +9,7 @@
  * - Wikimedia Pageviews API: 90-day enwiki article views
  * - Wikimedia Commons ATP singles ranking table (CC0, from ATP Tour)
  * - Jolpica/Ergast F1 API: current driver standings
+ * - ESPN Sports Core API: NBA/WNBA PPG leaders + top European/MLS/UCL scorers
  *
  * Scores are relative (log-minmax) within this roster, then mapped to 1–100.
  */
@@ -576,7 +577,15 @@ async function fetchAtpRankings() {
     const position = row[2]
     const name = row[3]
     const qid = row[0]
-    if (name) byName.set(String(name).toLowerCase(), { rank: position, qid, source: "ATP Tour via Wikimedia Commons" })
+    if (!name) continue
+    const entry = {
+      rank: position,
+      qid,
+      source: "ATP Tour via Wikimedia Commons",
+      listSize: Math.max((content.data || []).length, 200),
+    }
+    byName.set(String(name).toLowerCase(), entry)
+    byName.set(normalizeNameKey(name), entry)
   }
   return byName
 }
@@ -588,16 +597,190 @@ async function fetchF1Standings() {
     data?.MRData?.StandingsTable?.StandingsLists?.[0]?.DriverStandings || []
   const byName = new Map()
   for (const row of list) {
-    const name = `${row.Driver.givenName} ${row.Driver.familyName}`.toLowerCase()
-    byName.set(name, {
+    const full = `${row.Driver.givenName} ${row.Driver.familyName}`
+    const entry = {
       rank: Number(row.position),
       points: Number(row.points),
       wins: Number(row.wins),
       source: "Jolpica F1 API (Ergast-compatible)",
       listSize: list.length,
-    })
+    }
+    byName.set(full.toLowerCase(), entry)
+    byName.set(normalizeNameKey(full), entry)
   }
   return byName
+}
+
+/** Accent-insensitive person key for matching ESPN / ATP / F1 names. */
+function normalizeNameKey(name) {
+  return String(name || "")
+    .normalize("NFKD")
+    .replace(/[\u0300-\u036f]/g, "")
+    .toLowerCase()
+    .replace(/\b(jr|sr|iii|ii|iv)\.?\b/g, "")
+    .replace(/[^a-z0-9]+/g, " ")
+    .trim()
+    .replace(/\s+/g, " ")
+}
+
+function storeBestStanding(byName, name, row) {
+  const key = normalizeNameKey(name)
+  if (!key) return
+  const prev = byName.get(key)
+  if (!prev || row.rank < prev.rank) byName.set(key, row)
+}
+
+async function resolveEspnAthlete(ref) {
+  if (!ref) return null
+  const url = String(ref).replace(/^http:\/\//, "https://")
+  const data = await cached(
+    `espn-athlete-${url}`,
+    async () => {
+      await sleep(40)
+      return fetchJson(url)
+    },
+    { ttlMs: 1000 * 60 * 60 * 24 * 14 }
+  )
+  return data?.displayName || data?.fullName || null
+}
+
+async function fetchEspnCategoryLeaders({
+  sportPath,
+  league,
+  season,
+  type,
+  categoryName,
+  limit = 40,
+  metricLabel,
+}) {
+  const url = `https://sports.core.api.espn.com/v2/sports/${sportPath}/leagues/${league}/seasons/${season}/types/${type}/leaders?limit=${limit}`
+  const data = await cached(
+    `espn-leaders-${sportPath}-${league}-${season}-t${type}-${categoryName}-l${limit}`,
+    async () => {
+      await sleep(80)
+      return fetchJson(url)
+    },
+    { ttlMs: 1000 * 60 * 60 * 12 }
+  )
+  const category = (data?.categories || []).find((c) => c.name === categoryName)
+  const leaders = category?.leaders || []
+  const rows = []
+  for (let i = 0; i < leaders.length; i++) {
+    const leader = leaders[i]
+    const name = await resolveEspnAthlete(leader.athlete?.$ref)
+    if (!name) continue
+    rows.push({
+      name,
+      rank: i + 1,
+      value: Number(leader.value) || null,
+      league,
+      season,
+      metric: metricLabel,
+      source: `ESPN ${league} ${metricLabel} (season ${season})`,
+      listSize: Math.max(leaders.length, 30),
+    })
+  }
+  return rows
+}
+
+/** Current calendar year on ESPN soccer/NBA season endpoints; fall back one year. */
+function espnSeasonCandidates() {
+  const year = new Date().getUTCFullYear()
+  return [year, year - 1]
+}
+
+async function fetchNbaBasketballStandings() {
+  const byName = new Map()
+  const leagues = [
+    { league: "nba", label: "NBA PPG" },
+    { league: "wnba", label: "WNBA PPG" },
+  ]
+  for (const { league, label } of leagues) {
+    let rows = []
+    for (const season of espnSeasonCandidates()) {
+      try {
+        rows = await fetchEspnCategoryLeaders({
+          sportPath: "basketball",
+          league,
+          season,
+          type: 2,
+          categoryName: "pointsPerGame",
+          limit: 50,
+          metricLabel: label,
+        })
+      } catch (err) {
+        console.warn(`ESPN ${league} ${season}: ${err.message}`)
+        rows = []
+      }
+      if (rows.length >= 10) break
+    }
+    for (const row of rows) storeBestStanding(byName, row.name, row)
+    console.log(`ESPN ${league}: ${rows.length} PPG leaders`)
+  }
+  return byName
+}
+
+async function fetchFootballScorerStandings() {
+  const byName = new Map()
+  const leagues = [
+    { league: "eng.1", label: "Premier League goals" },
+    { league: "esp.1", label: "La Liga goals" },
+    { league: "ger.1", label: "Bundesliga goals" },
+    { league: "ita.1", label: "Serie A goals" },
+    { league: "fra.1", label: "Ligue 1 goals" },
+    { league: "usa.1", label: "MLS goals" },
+    { league: "uefa.champions", label: "UCL goals" },
+  ]
+  for (const { league, label } of leagues) {
+    let rows = []
+    for (const season of espnSeasonCandidates()) {
+      try {
+        rows = await fetchEspnCategoryLeaders({
+          sportPath: "soccer",
+          league,
+          season,
+          type: 1,
+          categoryName: "goalsLeaders",
+          limit: 40,
+          metricLabel: label,
+        })
+      } catch (err) {
+        console.warn(`ESPN ${league} ${season}: ${err.message}`)
+        rows = []
+      }
+      if (rows.length >= 8) break
+    }
+    for (const row of rows) storeBestStanding(byName, row.name, row)
+    console.log(`ESPN ${league}: ${rows.length} scorers`)
+  }
+  return byName
+}
+
+function lookupStandingByName(byName, athleteName) {
+  if (!byName?.size) return null
+  const key = normalizeNameKey(athleteName)
+  if (byName.has(key)) return byName.get(key)
+  // Soft match: full containment either way (handles middle names / accents already stripped).
+  for (const [mapKey, row] of byName.entries()) {
+    if (key.includes(mapKey) || mapKey.includes(key)) return row
+  }
+  // Last-name + first-token match when unique among leaders.
+  const parts = key.split(" ").filter(Boolean)
+  if (parts.length < 2) return null
+  const last = parts[parts.length - 1]
+  const first = parts[0]
+  const candidates = []
+  for (const [mapKey, row] of byName.entries()) {
+    const mapParts = mapKey.split(" ").filter(Boolean)
+    if (mapParts.length < 2) continue
+    if (
+      mapParts[mapParts.length - 1] === last &&
+      mapParts[0] === first
+    ) {
+      candidates.push(row)
+    }
+  }
+  return candidates.length === 1 ? candidates[0] : null
 }
 
 function overallFromSkills(skills) {
@@ -672,7 +855,11 @@ async function main() {
 
   const atp = await fetchAtpRankings()
   const f1 = await fetchF1Standings()
-  console.log(`ATP rows: ${atp.size}, F1 drivers: ${f1.size}`)
+  const nba = await fetchNbaBasketballStandings()
+  const football = await fetchFootballScorerStandings()
+  console.log(
+    `ATP rows: ${atp.size}, F1 drivers: ${f1.size}, NBA/WNBA: ${nba.size}, Football scorers: ${football.size}`
+  )
 
   for (const athlete of roster) {
     if (!athlete.wikidataId) {
@@ -753,22 +940,24 @@ async function main() {
     let rankListSize = null
 
     const nameKey = athlete.name.toLowerCase()
-    const nameKeyPlain = nameKey
-      .replace(/\bjr\.?\b/g, "")
-      .replace(/\s+/g, " ")
-      .trim()
-    if (athlete.sport === "Tennis" && (atp.has(nameKey) || atp.has(nameKeyPlain))) {
-      const hit = atp.get(nameKey) || atp.get(nameKeyPlain)
-      worldRank = hit.rank
-      worldRankSource = hit.source
-      rankListSize = Math.max(atp.size, 200)
+    const nameKeyPlain = normalizeNameKey(athlete.name)
+    if (athlete.sport === "Tennis") {
+      const hit =
+        atp.get(nameKey) ||
+        atp.get(nameKeyPlain) ||
+        lookupStandingByName(atp, athlete.name)
+      if (hit) {
+        worldRank = hit.rank
+        worldRankSource = hit.source
+        rankListSize = hit.listSize || Math.max(200, Math.ceil(atp.size / 2))
+      }
     } else if (athlete.sport === "Formula 1") {
-      let hit = f1.get(nameKey) || f1.get(nameKeyPlain)
+      let hit = f1.get(nameKey) || f1.get(nameKeyPlain) || lookupStandingByName(f1, athlete.name)
       if (!hit) {
         for (const [driverName, row] of f1.entries()) {
           if (
-            nameKeyPlain.includes(driverName) ||
-            driverName.includes(nameKeyPlain)
+            nameKeyPlain.includes(normalizeNameKey(driverName)) ||
+            normalizeNameKey(driverName).includes(nameKeyPlain)
           ) {
             hit = row
             break
@@ -781,13 +970,29 @@ async function main() {
         worldRankSource = hit.source
         rankListSize = hit.listSize
       }
-    } else if (athlete.wikidataId) {
+    } else if (athlete.sport === "Basketball") {
+      const hit = lookupStandingByName(nba, athlete.name)
+      if (hit) {
+        worldRank = hit.rank
+        worldRankPoints = hit.value
+        worldRankSource = hit.source
+        rankListSize = hit.listSize
+      }
+    } else if (athlete.sport === "Football") {
+      const hit = lookupStandingByName(football, athlete.name)
+      if (hit) {
+        worldRank = hit.rank
+        worldRankPoints = hit.value
+        worldRankSource = hit.source
+        rankListSize = hit.listSize
+      }
+    } else if (athlete.wikidataId && worldRank == null) {
       // ATP rows also include wikidata ids
       for (const hit of atp.values()) {
         if (hit.qid === athlete.wikidataId) {
           worldRank = hit.rank
           worldRankSource = hit.source
-          rankListSize = Math.max(atp.size, 200)
+          rankListSize = hit.listSize || Math.max(200, Math.ceil(atp.size / 2))
           break
         }
       }
@@ -1050,7 +1255,7 @@ async function main() {
       peak:
         "Peak averages peak standing, accolades, majors, notability, a full prime-era signal (100), and longevity. Majors use a curated title catalog (FIFA/UEFA/NBA/ATP/etc.) plus Wikidata. Peak standing uses P1352 when present; otherwise notability+majors+awards. Sorted by peakScore. Each athlete also carries a bio plus peak year / signature game when sources allow.",
       current:
-        "Active only. Uses live ATP/F1 rank when available; otherwise peak standing × sport-specific age curve (e.g. football prime ≈ 28, ~5.5% drop per year after). Small Wikipedia attention nudge only. After prime+1 year, current is capped below peak.",
+        "Active only. Uses live ATP/F1 rank, ESPN NBA/WNBA PPG leaders, or ESPN football league/UCL goal ranks when available; otherwise peak standing × sport-specific age curve (e.g. football prime ≈ 28, ~5.5% drop per year after). Small Wikipedia attention nudge only. After prime+1 year, current is capped below peak.",
       normalization:
         "Accolades, major points, notability, and pageviews use log1p min-max across the roster. Longevity uses linear min-max. Standing uses log rank conversion.",
       dimensions: {
@@ -1112,6 +1317,15 @@ async function main() {
         license: "Ergast-compatible open API",
         url: "https://api.jolpi.ca/ergast/f1/current/driverStandings.json",
         usedFor: ["Formula 1 current world standing"],
+      },
+      {
+        name: "ESPN Sports Core API",
+        license: "ESPN public sports data (fair use / attribution)",
+        url: "https://sports.core.api.espn.com/",
+        usedFor: [
+          "NBA & WNBA points-per-game leaders (current basketball standing)",
+          "Premier League, La Liga, Bundesliga, Serie A, Ligue 1, MLS, and UCL goal leaders (current football standing)",
+        ],
       },
     ],
     athletes,

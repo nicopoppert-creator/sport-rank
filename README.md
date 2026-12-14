@@ -26,7 +26,7 @@ Equal-weight average of:
 
 ### Current dimensions (active only)
 
-Average of current standing (live ATP/F1 rank, or peak standing × sport age curve), age-curve form, and pedigree × form. After prime age, current is capped **below** peak — Wikipedia fame alone cannot keep Messi/Ronaldo at all-time level.
+Average of current standing (live ATP/F1 rank, ESPN NBA/WNBA PPG or football league/UCL scorers, or peak standing × sport age curve), age-curve form, and pedigree × form. After prime age, current is capped **below** peak — Wikipedia fame alone cannot keep Messi/Ronaldo at all-time level.
 
 ### Bio, peak moment, news & video
 
@@ -45,6 +45,7 @@ Each athlete card also shows:
 - [Wikimedia Pageviews API](https://wikimedia.org/api/rest_v1/)
 - [ATP singles ranking table on Commons](https://commons.wikimedia.org/wiki/Data:ATP_singles_ranking.tab) (CC0; upstream ATP Tour)
 - [Jolpica F1 API](https://api.jolpi.ca/ergast/f1/current/driverStandings.json)
+- [ESPN Sports Core API](https://sports.core.api.espn.com/) — NBA/WNBA PPG leaders; top scorers in big-five leagues, MLS, and UCL
 
 Refresh the snapshot:
 
