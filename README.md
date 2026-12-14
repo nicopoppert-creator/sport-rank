@@ -26,7 +26,7 @@ Equal-weight average of:
 
 ### Current dimensions (active only)
 
-Average of current standing (ATP/F1 or attention+pedigree mix), attention, and pedigree.
+Average of current standing (live ATP/F1 rank, or peak standing × sport age curve), age-curve form, and pedigree × form. After prime age, current is capped **below** peak — Wikipedia fame alone cannot keep Messi/Ronaldo at all-time level.
 
 ## Data sources
 

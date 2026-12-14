@@ -333,33 +333,47 @@ export function RankingBoard() {
                       </div>
 
                       {athlete.active && athlete.currentSkills ? (
-                        <div className="grid gap-3 sm:grid-cols-3">
-                          {(
-                            [
-                              ["standing", "Current standing"],
-                              ["attention", "Current attention"],
-                              ["pedigree", "Pedigree"],
-                            ] as const
-                          ).map(([key, label]) => (
-                            <div
-                              key={key}
-                              className="rounded-xl border border-emerald-900/10 bg-emerald-50/60 px-3 py-3"
-                            >
-                              <div className="flex items-center justify-between text-sm">
-                                <span className="font-medium text-stone-700">
-                                  {label}
-                                </span>
-                                <span
-                                  className={cn(
-                                    "font-display tabular-nums",
-                                    scoreColor(athlete.currentSkills![key])
-                                  )}
-                                >
-                                  {athlete.currentSkills![key]}
-                                </span>
+                        <div className="space-y-2">
+                          <p className="text-xs text-stone-500">
+                            Current form uses a sport age curve
+                            {athlete.metrics.primeAge
+                              ? ` (prime ≈ ${athlete.metrics.primeAge}`
+                              : ""}
+                            {athlete.metrics.formFactor != null
+                              ? `, factor ${athlete.metrics.formFactor}`
+                              : ""}
+                            {athlete.metrics.primeAge ? ")" : ""}. Fame/pageviews
+                            only nudge slightly — they cannot keep a veteran at
+                            peak.
+                          </p>
+                          <div className="grid gap-3 sm:grid-cols-3">
+                            {(
+                              [
+                                ["standing", "Current standing"],
+                                ["form", "Age-curve form"],
+                                ["pedigree", "Pedigree × form"],
+                              ] as const
+                            ).map(([key, label]) => (
+                              <div
+                                key={key}
+                                className="rounded-xl border border-emerald-900/10 bg-emerald-50/60 px-3 py-3"
+                              >
+                                <div className="flex items-center justify-between text-sm">
+                                  <span className="font-medium text-stone-700">
+                                    {label}
+                                  </span>
+                                  <span
+                                    className={cn(
+                                      "font-display tabular-nums",
+                                      scoreColor(athlete.currentSkills![key])
+                                    )}
+                                  >
+                                    {athlete.currentSkills![key]}
+                                  </span>
+                                </div>
                               </div>
-                            </div>
-                          ))}
+                            ))}
+                          </div>
                         </div>
                       ) : null}
 

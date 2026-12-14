@@ -31,6 +31,8 @@ export type AthleteMetrics = {
   active: boolean
   statusReason: string
   careerEndYear: number | null
+  primeAge?: number
+  formFactor?: number
   sampleAwards: string[]
   sampleMajors: string[]
 }
@@ -51,9 +53,10 @@ export type Athlete = {
   currentScore: number | null
   currentSkills: {
     standing: number
-    attention: number
+    form: number
     pedigree: number
   } | null
+  currentStandingMeta?: SkillMeta | null
   active: boolean
   statusReason: string
 }

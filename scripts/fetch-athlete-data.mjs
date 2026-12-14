@@ -395,6 +395,54 @@ function overallFromSkills(skills) {
   return Math.min(100, Math.max(1, Math.round(values.reduce((a, b) => a + b, 0) / values.length)))
 }
 
+/** Typical prime age by sport — used to estimate current level vs career peak. */
+const SPORT_PEAK_AGE = {
+  Football: 28,
+  Tennis: 26,
+  Basketball: 28,
+  Athletics: 27,
+  Swimming: 24,
+  "Alpine Skiing": 27,
+  "Formula 1": 30,
+  MMA: 30,
+  Boxing: 29,
+  Cycling: 28,
+  Golf: 32,
+  Gymnastics: 20,
+  Volleyball: 27,
+  Handball: 28,
+  Cricket: 30,
+  Baseball: 28,
+  "American Football": 28,
+  Rugby: 28,
+  "Ice Hockey": 27,
+  "Figure Skating": 22,
+  Badminton: 26,
+  "Table Tennis": 25,
+  Judo: 26,
+  Diving: 23,
+  Biathlon: 28,
+  "Cross-Country Skiing": 28,
+  NASCAR: 32,
+}
+
+/**
+ * Form factor relative to career prime.
+ * ~1.0 near prime, declines after (and is slightly lower while still rising).
+ */
+function primeFormFactor(age, sport) {
+  if (age == null || !Number.isFinite(age)) return 0.75
+  const peakAge = SPORT_PEAK_AGE[sport] ?? 27
+  if (age <= peakAge) {
+    // Rise from ~0.55 at 18 toward 1.0 at peak.
+    const t = Math.max(0, Math.min(1, (age - 18) / Math.max(1, peakAge - 18)))
+    return 0.55 + 0.45 * t
+  }
+  const yearsPast = age - peakAge
+  // ~5.5% drop per year after prime, floor at 0.28 so veterans aren't zeroed.
+  return Math.max(0.28, 1 - yearsPast * 0.055)
+}
+
 async function main() {
   if (!fs.existsSync(rosterPath)) {
     throw new Error(`Missing ${rosterPath}`)
@@ -556,35 +604,91 @@ async function main() {
       awardScores[index] * 0.65 + majorScores[index] * 0.35
     )
 
-    // Peak uses best historical ranking when known; otherwise career accolades.
+    // Peak = career-high quality. Do NOT use current pageviews here —
+    // fame today would otherwise make veterans look like they're still at peak.
     const peakStanding = peakStandingFromRank ?? accoladesProxy
-    // Current uses live ranking feeds when known; active athletes without a feed
-    // fall back to recent attention blended with pedigree.
-    const currentStanding =
-      currentStandingFromRank ??
-      Math.round(attentionScores[index] * 0.55 + accoladesProxy * 0.45)
+    const formFactor = primeFormFactor(athlete.metrics.age, athlete.sport)
+    const peakAge = SPORT_PEAK_AGE[athlete.sport] ?? 27
 
     const skills = {
       standing: peakStanding,
       accolades: awardScores[index],
       majors: majorScores[index],
       notability: notabilityScores[index],
-      attention: attentionScores[index],
+      // Store age-curve "prime signal" in the attention slot for peak breakdown
+      // (historical peak form = 100 at prime age model).
+      attention: Math.min(100, Math.max(1, Math.round(100 * Math.min(1, formFactor + (1 - formFactor) * 0.15)))),
       longevity: longevityScores[index],
     }
+    // For peak index, treat prime-era form as fully realized (100), not today's curve.
+    const peakSkills = {
+      standing: peakStanding,
+      accolades: awardScores[index],
+      majors: majorScores[index],
+      notability: notabilityScores[index],
+      prime: 100,
+      longevity: longevityScores[index],
+    }
+    const peakScore = overallFromSkills(peakSkills)
 
-    const careerIndex = overallFromSkills(skills)
+    // Current level: live ranking if available, otherwise peak scaled by age curve,
+    // with a small recent-attention nudge (capped so fame ≠ form).
+    const attentionNudge = Math.round(attentionScores[index] * 0.12)
+    let currentStanding
+    let standingMeta
+    if (currentStandingFromRank != null) {
+      currentStanding = currentStandingFromRank
+      standingMeta = {
+        metric: "current_world_rank",
+        value: athlete.metrics.worldRank,
+        source: athlete.metrics.worldRankSource,
+      }
+    } else {
+      currentStanding = Math.min(
+        100,
+        Math.max(1, Math.round(peakStanding * formFactor + attentionNudge * 0.25))
+      )
+      standingMeta = {
+        metric: "age_curve_from_peak",
+        value: Number(formFactor.toFixed(3)),
+        source: `No live ranking feed; current standing = peak standing × sport age curve (prime ≈ ${peakAge}).`,
+      }
+    }
+
+    const currentForm = Math.min(
+      100,
+      Math.max(1, Math.round(100 * formFactor + attentionNudge * 0.35))
+    )
+    const currentPedigree = Math.min(
+      100,
+      Math.max(1, Math.round(accoladesProxy * (0.55 + 0.45 * formFactor)))
+    )
+
     const currentSkills = athlete.metrics.active
       ? {
           standing: currentStanding,
-          attention: attentionScores[index],
-          pedigree: accoladesProxy,
+          form: currentForm,
+          pedigree: currentPedigree,
         }
       : null
-    const rawCurrent = currentSkills ? overallFromSkills(currentSkills) : null
-    // Peak is the highest level reached: career index, floored at current form.
-    const peakScore = Math.max(careerIndex, rawCurrent ?? 0)
-    const currentScore = rawCurrent
+    let currentScore = currentSkills ? overallFromSkills(currentSkills) : null
+    // Past prime: current must stay below peak (fame/pageviews cannot erase aging).
+    if (
+      currentScore != null &&
+      athlete.metrics.age != null &&
+      athlete.metrics.age > peakAge + 1
+    ) {
+      const ceiling = Math.max(
+        1,
+        Math.round(peakScore * Math.min(0.97, formFactor + 0.08))
+      )
+      currentScore = Math.min(currentScore, ceiling, peakScore - 1)
+    } else if (currentScore != null) {
+      currentScore = Math.min(currentScore, peakScore)
+    }
+
+    // Keep UI skill bars on peak dimensions; expose today's curve in meta.
+    skills.attention = attentionScores[index]
 
     const skillMeta = {
       standing: peakStandingFromRank
@@ -617,7 +721,8 @@ async function main() {
       attention: {
         metric: "wikipedia_pageviews_90d",
         value: athlete.metrics.pageviews90d,
-        source: "Wikimedia Pageviews API (en.wikipedia, last ~90 days)",
+        source:
+          "Wikimedia Pageviews API — used only as a small nudge for current form, not for peak.",
       },
       longevity: {
         metric: "career_years_proxy",
@@ -634,13 +739,18 @@ async function main() {
       club: athlete.club,
       wikidataId: athlete.wikidataId,
       wikipediaTitle: athlete.wikipediaTitle,
-      metrics: athlete.metrics,
+      metrics: {
+        ...athlete.metrics,
+        primeAge: peakAge,
+        formFactor: Number(formFactor.toFixed(3)),
+      },
       skills,
       skillMeta,
       score: peakScore,
       peakScore,
       currentScore,
       currentSkills,
+      currentStandingMeta: athlete.metrics.active ? standingMeta : null,
       active: athlete.metrics.active,
       statusReason: athlete.metrics.statusReason,
     }
@@ -652,19 +762,19 @@ async function main() {
     generatedAt: new Date().toISOString(),
     formula: {
       overall:
-        "Peak level averages standing, accolades, majors, notability, attention, longevity (equal weights). Current level (active athletes only) averages current standing, attention, and pedigree.",
+        "Peak is a career-high index. Current is an age-adjusted form estimate for active athletes and is forced below peak after prime age — pageview fame alone cannot keep veterans at all-time level.",
       peak:
-        "Peak standing uses best Wikidata ranking (P1352) when present; otherwise an accolades proxy. Peak level is max(career index, current level). Ranking list is sorted by peakScore.",
+        "Peak averages peak standing, accolades, majors, notability, a full prime-era signal (100), and longevity. Peak standing uses best Wikidata P1352 rank when present; otherwise accolades. Sorted by peakScore.",
       current:
-        "Shown only when the athlete is treated as active. Current standing prefers live ATP/F1 rank; otherwise attention + pedigree. Inactive if Wikidata has death date, work-period end, or only ended club memberships.",
+        "Active only. Uses live ATP/F1 rank when available; otherwise peak standing × sport-specific age curve (e.g. football prime ≈ 28, ~5.5% drop per year after). Small Wikipedia attention nudge only. After prime+1 year, current is capped below peak.",
       normalization:
-        "Accolades, majors, notability, and attention use log1p min-max across the roster. Longevity uses linear min-max. Standing uses log rank conversion.",
+        "Accolades, majors, notability, and pageviews use log1p min-max across the roster. Longevity uses linear min-max. Standing uses log rank conversion.",
       dimensions: {
-        standing: "Peak: best Wikidata P1352 rank or accolades proxy. Current: ATP/F1 rank or attention/pedigree mix.",
+        standing: "Peak: best Wikidata P1352 or accolades proxy. Current: live rank or age-curved peak standing.",
         accolades: "Count of Wikidata award_received (P166).",
         majors: "Subset of awards whose English labels match major-title patterns.",
         notability: "Number of Wikidata sitelinks.",
-        attention: "Sum of English Wikipedia pageviews over ~90 days.",
+        attention: "Pageviews shown for context; only a small nudge to current form, not peak.",
         longevity: "Years since age 18 from Wikidata birth date, capped at 30.",
       },
     },
