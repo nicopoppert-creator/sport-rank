@@ -370,17 +370,34 @@ async function main() {
     let rankListSize = null
 
     const nameKey = athlete.name.toLowerCase()
-    if (athlete.sport === "Tennis" && atp.has(nameKey)) {
-      const hit = atp.get(nameKey)
+    const nameKeyPlain = nameKey
+      .replace(/\bjr\.?\b/g, "")
+      .replace(/\s+/g, " ")
+      .trim()
+    if (athlete.sport === "Tennis" && (atp.has(nameKey) || atp.has(nameKeyPlain))) {
+      const hit = atp.get(nameKey) || atp.get(nameKeyPlain)
       worldRank = hit.rank
       worldRankSource = hit.source
       rankListSize = Math.max(atp.size, 200)
-    } else if (athlete.sport === "Formula 1" && f1.has(nameKey)) {
-      const hit = f1.get(nameKey)
-      worldRank = hit.rank
-      worldRankPoints = hit.points
-      worldRankSource = hit.source
-      rankListSize = hit.listSize
+    } else if (athlete.sport === "Formula 1") {
+      let hit = f1.get(nameKey) || f1.get(nameKeyPlain)
+      if (!hit) {
+        for (const [driverName, row] of f1.entries()) {
+          if (
+            nameKeyPlain.includes(driverName) ||
+            driverName.includes(nameKeyPlain)
+          ) {
+            hit = row
+            break
+          }
+        }
+      }
+      if (hit) {
+        worldRank = hit.rank
+        worldRankPoints = hit.points
+        worldRankSource = hit.source
+        rankListSize = hit.listSize
+      }
     } else if (athlete.wikidataId) {
       // ATP rows also include wikidata ids
       for (const hit of atp.values()) {
