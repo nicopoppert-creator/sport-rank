@@ -1,7 +1,15 @@
 "use client"
 
 import { useDeferredValue, useMemo, useState } from "react"
-import { ChevronDown, Database, Search, Sparkles, Trophy, Users } from "lucide-react"
+import {
+  ChevronDown,
+  Database,
+  Search,
+  Sparkles,
+  Swords,
+  Trophy,
+  Users,
+} from "lucide-react"
 
 import { Badge } from "@/components/ui/badge"
 import { Button } from "@/components/ui/button"
@@ -14,6 +22,7 @@ import {
   SelectValue,
 } from "@/components/ui/select"
 import { Separator } from "@/components/ui/separator"
+import { AthleteCompare } from "@/components/athlete-compare"
 import { AthleteMediaPanel } from "@/components/athlete-media-panel"
 import { AthletePortrait } from "@/components/athlete-portrait"
 import { FanComments } from "@/components/fan-comments"
@@ -32,7 +41,7 @@ import {
 } from "@/lib/athletes"
 import { cn } from "cn"
 
-type BoardMode = "data" | "community" | "mine"
+type BoardMode = "data" | "community" | "mine" | "compare"
 
 function scoreColor(score: number): string {
   if (score >= 90) return "text-emerald-700"
@@ -60,7 +69,14 @@ export function RankingBoard() {
   const [sport, setSport] = useState<string>("all")
   const [sortBy, setSortBy] = useState<SortKey>("peak")
   const [expandedId, setExpandedId] = useState<string | null>(null)
+  const [compareLeftId, setCompareLeftId] = useState<string | null>(null)
   const deferredQuery = useDeferredValue(query)
+
+  function openCompare(athleteId: string) {
+    setCompareLeftId(athleteId)
+    setBoardMode("compare")
+    setExpandedId(null)
+  }
 
   const sports = useMemo(() => uniqueSports(allAthletes), [])
 
@@ -117,6 +133,7 @@ export function RankingBoard() {
         {(
           [
             ["data", "Open data"],
+            ["compare", "Compare"],
             ["community", "Community"],
             ["mine", "Rank yourself"],
           ] as const
@@ -133,12 +150,17 @@ export function RankingBoard() {
             onClick={() => setBoardMode(id)}
           >
             {id === "community" ? <Users className="size-4" /> : null}
+            {id === "compare" ? <Swords className="size-4" /> : null}
             {label}
           </Button>
         ))}
       </div>
 
-      {boardMode !== "data" ? (
+      {boardMode === "compare" ? (
+        <AthleteCompare initialLeftId={compareLeftId} />
+      ) : null}
+
+      {boardMode === "community" || boardMode === "mine" ? (
         <VisitorRankingPanel mode={boardMode} />
       ) : null}
 
@@ -361,6 +383,19 @@ export function RankingBoard() {
                             </a>
                           </>
                         ) : null}
+                        <Button
+                          type="button"
+                          size="sm"
+                          variant="outline"
+                          className="ml-auto border-emerald-800/20 bg-white text-emerald-900 hover:bg-emerald-50"
+                          onClick={(event) => {
+                            event.stopPropagation()
+                            openCompare(athlete.id)
+                          }}
+                        >
+                          <Swords className="size-3.5" />
+                          Compare
+                        </Button>
                       </div>
 
                       {(athlete.bio ||
