@@ -53,6 +53,9 @@ export type Athlete = {
   peakGame?: string | null
   peakMomentSource?: string | null
   youtubeChannelId?: string | null
+  /** Wikimedia portrait thumbnail (Wikipedia page image or Wikidata P18). */
+  imageUrl?: string | null
+  imageSource?: string | null
   metrics: AthleteMetrics
   skills: Record<SkillKey, number>
   skillMeta: Record<SkillKey, SkillMeta>

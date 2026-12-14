@@ -15,6 +15,7 @@ import {
 } from "@/components/ui/select"
 import { Separator } from "@/components/ui/separator"
 import { AthleteMediaPanel } from "@/components/athlete-media-panel"
+import { AthletePortrait } from "@/components/athlete-portrait"
 import { FanComments } from "@/components/fan-comments"
 import { VisitorRankingPanel } from "@/components/visitor-ranking-panel"
 import {
@@ -252,17 +253,7 @@ export function RankingBoard() {
                   onClick={() => setExpandedId(isOpen ? null : athlete.id)}
                   aria-expanded={isOpen}
                 >
-                  <div
-                    className={cn(
-                      "font-display flex size-11 shrink-0 items-center justify-center rounded-xl text-lg tabular-nums sm:size-12 sm:text-xl",
-                      athlete.rank === 1 && "bg-emerald-800 text-emerald-50",
-                      athlete.rank === 2 && "bg-teal-700 text-teal-50",
-                      athlete.rank === 3 && "bg-stone-700 text-stone-50",
-                      athlete.rank > 3 && "bg-stone-100 text-stone-700"
-                    )}
-                  >
-                    {athlete.rank}
-                  </div>
+                  <AthletePortrait athlete={athlete} rank={athlete.rank} />
 
                   <div className="min-w-0 flex-1">
                     <div className="flex flex-wrap items-center gap-2">
@@ -374,36 +365,56 @@ export function RankingBoard() {
 
                       {(athlete.bio ||
                         athlete.peakYear ||
-                        athlete.peakGame) && (
+                        athlete.peakGame ||
+                        athlete.imageUrl) && (
                         <div className="rounded-xl border border-emerald-900/10 bg-emerald-50/50 px-3 py-3 sm:px-4">
-                          {athlete.bio ? (
-                            <p className="text-sm leading-relaxed text-stone-700">
-                              {athlete.bio}
-                            </p>
-                          ) : null}
-                          {(athlete.peakYear || athlete.peakGame) && (
-                            <div
-                              className={cn(
-                                "text-sm text-stone-700",
-                                athlete.bio && "mt-3 border-t border-emerald-900/10 pt-3"
-                              )}
-                            >
-                              <p className="font-medium text-emerald-950">
-                                Peak moment
-                                {athlete.peakYear ? ` · ${athlete.peakYear}` : ""}
-                              </p>
-                              {athlete.peakGame ? (
-                                <p className="mt-1 text-stone-700">
-                                  {athlete.peakGame}
+                          <div className="flex gap-3 sm:gap-4">
+                            {athlete.imageUrl ? (
+                              <AthletePortrait
+                                athlete={athlete}
+                                size="lg"
+                                className="hidden sm:block"
+                              />
+                            ) : null}
+                            <div className="min-w-0 flex-1">
+                              {athlete.bio ? (
+                                <p className="text-sm leading-relaxed text-stone-700">
+                                  {athlete.bio}
                                 </p>
                               ) : null}
-                              {athlete.peakMomentSource ? (
-                                <p className="mt-1 text-xs text-stone-500">
-                                  Source: {athlete.peakMomentSource}
+                              {(athlete.peakYear || athlete.peakGame) && (
+                                <div
+                                  className={cn(
+                                    "text-sm text-stone-700",
+                                    athlete.bio &&
+                                      "mt-3 border-t border-emerald-900/10 pt-3"
+                                  )}
+                                >
+                                  <p className="font-medium text-emerald-950">
+                                    Peak moment
+                                    {athlete.peakYear
+                                      ? ` · ${athlete.peakYear}`
+                                      : ""}
+                                  </p>
+                                  {athlete.peakGame ? (
+                                    <p className="mt-1 text-stone-700">
+                                      {athlete.peakGame}
+                                    </p>
+                                  ) : null}
+                                  {athlete.peakMomentSource ? (
+                                    <p className="mt-1 text-xs text-stone-500">
+                                      Source: {athlete.peakMomentSource}
+                                    </p>
+                                  ) : null}
+                                </div>
+                              )}
+                              {athlete.imageSource ? (
+                                <p className="mt-2 text-[11px] text-stone-500">
+                                  Photo: {athlete.imageSource}
                                 </p>
                               ) : null}
                             </div>
-                          )}
+                          </div>
                         </div>
                       )}
 

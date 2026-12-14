@@ -32,6 +32,7 @@ Average of current standing (live ATP/F1 rank, ESPN NBA/WNBA PPG or football lea
 
 Each athlete card also shows:
 
+- a **portrait** when Wikipedia/Wikidata has one (`npm run fetch-images`)
 - a short **bio** (English Wikipedia intro extract, else Wikidata description)
 - **peak year** and **signature game/event** for every athlete (curated finals where known, else dated majors / Wikidata, else rising-star season estimate). Refresh with `npm run apply-peaks`.
 - **current news** headlines (Google News RSS, loaded when you expand a card)

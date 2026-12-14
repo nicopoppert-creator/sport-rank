@@ -3,6 +3,7 @@
 import { useEffect, useMemo, useState, useTransition } from "react"
 import { ArrowDown, ArrowUp, Plus, Trash2, Users } from "lucide-react"
 
+import { AthletePortrait } from "@/components/athlete-portrait"
 import { Badge } from "@/components/ui/badge"
 import { Button } from "@/components/ui/button"
 import { Input } from "@/components/ui/input"
@@ -178,9 +179,12 @@ export function VisitorRankingPanel({
                   key={entry.athleteId}
                   className="flex items-center gap-3 rounded-2xl border border-stone-200 bg-white px-3 py-3 sm:px-4"
                 >
-                  <div className="flex size-9 shrink-0 items-center justify-center rounded-full bg-stone-100 text-sm font-semibold text-stone-700">
-                    {index + 1}
-                  </div>
+                  <AthletePortrait
+                    athlete={athlete}
+                    rank={index + 1}
+                    size="sm"
+                    className="rounded-full"
+                  />
                   <div className="min-w-0 flex-1">
                     <p className="truncate font-medium text-stone-900">
                       {athlete.name}
@@ -272,16 +276,19 @@ export function VisitorRankingPanel({
                   onClick={() => addAthlete(athlete.id)}
                   className="flex w-full items-center justify-between gap-3 px-3 py-2 text-left text-sm hover:bg-stone-50"
                 >
-                  <span>
-                    <span className="font-medium text-stone-900">
-                      {athlete.name}
-                    </span>
-                    <span className="text-stone-500">
-                      {" "}
-                      · {athlete.sport} · {athlete.country}
+                  <span className="flex min-w-0 items-center gap-2">
+                    <AthletePortrait athlete={athlete} size="sm" />
+                    <span className="min-w-0">
+                      <span className="font-medium text-stone-900">
+                        {athlete.name}
+                      </span>
+                      <span className="text-stone-500">
+                        {" "}
+                        · {athlete.sport} · {athlete.country}
+                      </span>
                     </span>
                   </span>
-                  <Plus className="size-4 text-emerald-700" />
+                  <Plus className="size-4 shrink-0 text-emerald-700" />
                 </button>
               </li>
             ))}
@@ -303,12 +310,7 @@ export function VisitorRankingPanel({
                 key={id}
                 className="flex items-center gap-2 rounded-2xl border border-stone-200 bg-white px-3 py-3 sm:gap-3 sm:px-4"
               >
-                <Badge
-                  variant="secondary"
-                  className="min-w-8 justify-center rounded-full"
-                >
-                  {index + 1}
-                </Badge>
+                <AthletePortrait athlete={athlete} rank={index + 1} size="sm" />
                 <div className="min-w-0 flex-1">
                   <p className="truncate font-medium text-stone-900">
                     {athlete.name}
