@@ -3166,7 +3166,12 @@
         }
       ],
       "majorPoints": 32,
-      "majorCount": 4
+      "majorCount": 4,
+      "peakMoment": {
+        "year": 2024,
+        "game": "Australian Open men's singles final",
+        "source": "ATP / ITF"
+      }
     },
     "swiatek": {
       "majors": [
@@ -3180,7 +3185,12 @@
         }
       ],
       "majorPoints": 40,
-      "majorCount": 5
+      "majorCount": 5,
+      "peakMoment": {
+        "year": 2022,
+        "game": "French Open women's singles final",
+        "source": "WTA / ITF"
+      }
     },
     "serena": {
       "majors": [
@@ -3213,7 +3223,12 @@
         }
       ],
       "majorPoints": 8,
-      "majorCount": 1
+      "majorCount": 1,
+      "peakMoment": {
+        "year": 2023,
+        "game": "US Open women's singles final",
+        "source": "WTA / USTA"
+      }
     },
     "sabalenka": {
       "majors": [
@@ -3227,7 +3242,12 @@
         }
       ],
       "majorPoints": 24,
-      "majorCount": 3
+      "majorCount": 3,
+      "peakMoment": {
+        "year": 2023,
+        "game": "Australian Open women's singles final",
+        "source": "WTA / ITF"
+      }
     },
     "verstappen": {
       "majors": [
@@ -3298,7 +3318,12 @@
         }
       ],
       "majorPoints": 30,
-      "majorCount": 3
+      "majorCount": 3,
+      "peakMoment": {
+        "year": 1991,
+        "game": "Brazilian Grand Prix / world championship season",
+        "source": "FIA Formula 1"
+      }
     },
     "norris": {
       "majors": [
@@ -3312,7 +3337,12 @@
         }
       ],
       "majorPoints": 24,
-      "majorCount": 8
+      "majorCount": 8,
+      "peakMoment": {
+        "year": 2024,
+        "game": "Miami Grand Prix (first Formula 1 win)",
+        "source": "FIA Formula 1"
+      }
     },
     "leclerc": {
       "majors": [
@@ -3326,7 +3356,12 @@
         }
       ],
       "majorPoints": 24,
-      "majorCount": 8
+      "majorCount": 8,
+      "peakMoment": {
+        "year": 2019,
+        "game": "Belgian Grand Prix (first Formula 1 win)",
+        "source": "FIA Formula 1"
+      }
     },
     "piastri": {
       "majors": [
@@ -3340,7 +3375,12 @@
         }
       ],
       "majorPoints": 9,
-      "majorCount": 3
+      "majorCount": 3,
+      "peakMoment": {
+        "year": 2024,
+        "game": "Hungarian Grand Prix (first Formula 1 win)",
+        "source": "FIA Formula 1"
+      }
     },
     "russell": {
       "majors": [
@@ -3354,7 +3394,12 @@
         }
       ],
       "majorPoints": 9,
-      "majorCount": 3
+      "majorCount": 3,
+      "peakMoment": {
+        "year": 2022,
+        "game": "S\u00e3o Paulo Grand Prix (first Formula 1 win)",
+        "source": "FIA Formula 1"
+      }
     },
     "phelps": {
       "majors": [
@@ -3387,7 +3432,12 @@
         }
       ],
       "majorPoints": 54,
-      "majorCount": 9
+      "majorCount": 9,
+      "peakMoment": {
+        "year": 2021,
+        "game": "Olympic 800 m freestyle final (Tokyo)",
+        "source": "IOC"
+      }
     },
     "biles": {
       "majors": [
@@ -3409,7 +3459,12 @@
         }
       ],
       "majorPoints": 157,
-      "majorCount": 30
+      "majorCount": 30,
+      "peakMoment": {
+        "year": 2016,
+        "game": "Olympic all-around final (Rio)",
+        "source": "IOC"
+      }
     },
     "bolt": {
       "majors": [
@@ -3536,7 +3591,12 @@
         }
       ],
       "majorPoints": 24,
-      "majorCount": 4
+      "majorCount": 4,
+      "peakMoment": {
+        "year": 2024,
+        "game": "Olympic 400 m individual medley final (Paris)",
+        "source": "IOC"
+      }
     },
     "mcintosh": {
       "majors": [
@@ -3550,7 +3610,492 @@
         }
       ],
       "majorPoints": 18,
-      "majorCount": 3
+      "majorCount": 3,
+      "peakMoment": {
+        "year": 2024,
+        "game": "Olympic 200 m butterfly final (Paris)",
+        "source": "IOC"
+      }
+    },
+    "ali": {
+      "majors": [],
+      "majorPoints": 0,
+      "majorCount": 0,
+      "peakMoment": {
+        "year": 1974,
+        "game": "The Rumble in the Jungle vs George Foreman (Kinshasa)",
+        "source": "Boxing records"
+      }
+    },
+    "tiger": {
+      "majors": [],
+      "majorPoints": 0,
+      "majorCount": 0,
+      "peakMoment": {
+        "year": 2000,
+        "game": "US Open (Pebble Beach) \u2014 major season peak",
+        "source": "USGA"
+      }
+    },
+    "stroll": {
+      "majors": [],
+      "majorPoints": 0,
+      "majorCount": 0,
+      "peakMoment": {
+        "year": 2020,
+        "game": "Turkish Grand Prix podium season peak",
+        "source": "FIA Formula 1"
+      }
+    },
+    "tsunoda": {
+      "majors": [],
+      "majorPoints": 0,
+      "majorCount": 0,
+      "peakMoment": {
+        "year": 2021,
+        "game": "Abu Dhabi Grand Prix (rookie points haul)",
+        "source": "FIA Formula 1"
+      }
+    },
+    "lawson": {
+      "majors": [],
+      "majorPoints": 0,
+      "majorCount": 0,
+      "peakMoment": {
+        "year": 2024,
+        "game": "United States Grand Prix weekend (RB stand-in peak)",
+        "source": "FIA Formula 1"
+      }
+    },
+    "gidsel": {
+      "majors": [],
+      "majorPoints": 0,
+      "majorCount": 0,
+      "peakMoment": {
+        "year": 2024,
+        "game": "Olympic men's handball final (Paris)",
+        "source": "IOC"
+      }
+    },
+    "zion": {
+      "majors": [],
+      "majorPoints": 0,
+      "majorCount": 0,
+      "peakMoment": {
+        "year": 2020,
+        "game": "NBA All-Star / breakout Pelicans season",
+        "source": "NBA"
+      }
+    },
+    "morant": {
+      "majors": [],
+      "majorPoints": 0,
+      "majorCount": 0,
+      "peakMoment": {
+        "year": 2022,
+        "game": "NBA playoff series vs Golden State Warriors",
+        "source": "NBA"
+      }
+    },
+    "cade": {
+      "majors": [],
+      "majorPoints": 0,
+      "majorCount": 0,
+      "peakMoment": {
+        "year": 2022,
+        "game": "NBA Rookie of the Year season peak",
+        "source": "NBA"
+      }
+    },
+    "paolo": {
+      "majors": [],
+      "majorPoints": 0,
+      "majorCount": 0,
+      "peakMoment": {
+        "year": 2023,
+        "game": "NBA Rookie of the Year season peak",
+        "source": "NBA"
+      }
+    },
+    "scottie": {
+      "majors": [],
+      "majorPoints": 0,
+      "majorCount": 0,
+      "peakMoment": {
+        "year": 2022,
+        "game": "NBA Rookie of the Year season",
+        "source": "NBA"
+      }
+    },
+    "haliburton": {
+      "majors": [],
+      "majorPoints": 0,
+      "majorCount": 0,
+      "peakMoment": {
+        "year": 2024,
+        "game": "NBA Eastern Conference finals (Pacers)",
+        "source": "NBA"
+      }
+    },
+    "lamelo": {
+      "majors": [],
+      "majorPoints": 0,
+      "majorCount": 0,
+      "peakMoment": {
+        "year": 2021,
+        "game": "NBA Rookie of the Year season",
+        "source": "NBA"
+      }
+    },
+    "elliott": {
+      "majors": [],
+      "majorPoints": 0,
+      "majorCount": 0,
+      "peakMoment": {
+        "year": 2020,
+        "game": "NASCAR Cup Series championship-clinching race",
+        "source": "NASCAR"
+      }
+    },
+    "evenepoel": {
+      "majors": [],
+      "majorPoints": 0,
+      "majorCount": 0,
+      "peakMoment": {
+        "year": 2022,
+        "game": "Vuelta a Espa\u00f1a overall victory",
+        "source": "UCI"
+      }
+    },
+    "pidcock": {
+      "majors": [],
+      "majorPoints": 0,
+      "majorCount": 0,
+      "peakMoment": {
+        "year": 2022,
+        "game": "Strade Bianche / Olympic MTB gold season",
+        "source": "UCI / IOC"
+      }
+    },
+    "milan": {
+      "majors": [],
+      "majorPoints": 0,
+      "majorCount": 0,
+      "peakMoment": {
+        "year": 2024,
+        "game": "Tour de France stage sprint wins",
+        "source": "ASO / UCI"
+      }
+    },
+    "isak": {
+      "majors": [],
+      "majorPoints": 0,
+      "majorCount": 0,
+      "peakMoment": {
+        "year": 2024,
+        "game": "Premier League breakout season (Newcastle)",
+        "source": "Premier League"
+      }
+    },
+    "michael-olise": {
+      "majors": [],
+      "majorPoints": 0,
+      "majorCount": 0,
+      "peakMoment": {
+        "year": 2024,
+        "game": "UEFA Champions League nights with Bayern Munich",
+        "source": "UEFA"
+      }
+    },
+    "bol": {
+      "majors": [],
+      "majorPoints": 0,
+      "majorCount": 0,
+      "peakMoment": {
+        "year": 2023,
+        "game": "World Championship 400 m hurdles final",
+        "source": "World Athletics"
+      }
+    },
+    "topuria": {
+      "majors": [],
+      "majorPoints": 0,
+      "majorCount": 0,
+      "peakMoment": {
+        "year": 2024,
+        "game": "UFC featherweight title fight vs Alexander Volkanovski",
+        "source": "UFC"
+      }
+    },
+    "ko": {
+      "majors": [],
+      "majorPoints": 0,
+      "majorCount": 0,
+      "peakMoment": {
+        "year": 2015,
+        "game": "Evian Championship major win / world No. 1 season",
+        "source": "LPGA"
+      }
+    },
+    "scheffler": {
+      "majors": [],
+      "majorPoints": 0,
+      "majorCount": 0,
+      "peakMoment": {
+        "year": 2024,
+        "game": "Masters Tournament victory (Augusta)",
+        "source": "Masters / PGA Tour"
+      }
+    },
+    "nelly": {
+      "majors": [],
+      "majorPoints": 0,
+      "majorCount": 0,
+      "peakMoment": {
+        "year": 2021,
+        "game": "Women's PGA Championship major win",
+        "source": "LPGA"
+      }
+    },
+    "rice-d": {
+      "majors": [],
+      "majorPoints": 0,
+      "majorCount": 0,
+      "peakMoment": {
+        "year": 2023,
+        "game": "UEFA Europa Conference League final (West Ham)",
+        "source": "UEFA"
+      }
+    },
+    "havertz": {
+      "majors": [],
+      "majorPoints": 0,
+      "majorCount": 0,
+      "peakMoment": {
+        "year": 2021,
+        "game": "UEFA Champions League final vs Manchester City",
+        "source": "UEFA"
+      }
+    },
+    "alvarez": {
+      "majors": [],
+      "majorPoints": 0,
+      "majorCount": 0,
+      "peakMoment": {
+        "year": 2022,
+        "game": "FIFA World Cup final vs France (Lusail)",
+        "source": "FIFA"
+      }
+    },
+    "kvaratskhelia": {
+      "majors": [],
+      "majorPoints": 0,
+      "majorCount": 0,
+      "peakMoment": {
+        "year": 2023,
+        "game": "Serie A title season with Napoli",
+        "source": "Lega Serie A"
+      }
+    },
+    "camavinga": {
+      "majors": [],
+      "majorPoints": 0,
+      "majorCount": 0,
+      "peakMoment": {
+        "year": 2022,
+        "game": "UEFA Champions League final vs Liverpool (Paris)",
+        "source": "UEFA"
+      }
+    },
+    "gabriel-martinelli": {
+      "majors": [],
+      "majorPoints": 0,
+      "majorCount": 0,
+      "peakMoment": {
+        "year": 2023,
+        "game": "Premier League title race season with Arsenal",
+        "source": "Premier League"
+      }
+    },
+    "saliba": {
+      "majors": [],
+      "majorPoints": 0,
+      "majorCount": 0,
+      "peakMoment": {
+        "year": 2023,
+        "game": "Premier League title race season with Arsenal",
+        "source": "Premier League"
+      }
+    },
+    "palmer": {
+      "majors": [],
+      "majorPoints": 0,
+      "majorCount": 0,
+      "peakMoment": {
+        "year": 2024,
+        "game": "Premier League breakout season (Chelsea)",
+        "source": "Premier League"
+      }
+    },
+    "tchouameni": {
+      "majors": [],
+      "majorPoints": 0,
+      "majorCount": 0,
+      "peakMoment": {
+        "year": 2022,
+        "game": "FIFA World Cup final vs Argentina",
+        "source": "FIFA"
+      }
+    },
+    "guler": {
+      "majors": [],
+      "majorPoints": 0,
+      "majorCount": 0,
+      "peakMoment": {
+        "year": 2024,
+        "game": "UEFA Champions League nights with Real Madrid",
+        "source": "UEFA"
+      }
+    },
+    "doue": {
+      "majors": [],
+      "majorPoints": 0,
+      "majorCount": 0,
+      "peakMoment": {
+        "year": 2025,
+        "game": "UEFA Champions League final with PSG",
+        "source": "UEFA"
+      }
+    },
+    "russo": {
+      "majors": [],
+      "majorPoints": 0,
+      "majorCount": 0,
+      "peakMoment": {
+        "year": 2022,
+        "game": "UEFA Women's Euro final (England)",
+        "source": "UEFA"
+      }
+    },
+    "shaw": {
+      "majors": [],
+      "majorPoints": 0,
+      "majorCount": 0,
+      "peakMoment": {
+        "year": 2022,
+        "game": "UEFA Women's Euro final (England)",
+        "source": "UEFA"
+      }
+    },
+    "bonmati2": {
+      "majors": [],
+      "majorPoints": 0,
+      "majorCount": 0,
+      "peakMoment": {
+        "year": 2023,
+        "game": "FIFA Women's World Cup final",
+        "source": "FIFA"
+      }
+    },
+    "richardson": {
+      "majors": [],
+      "majorPoints": 0,
+      "majorCount": 0,
+      "peakMoment": {
+        "year": 2023,
+        "game": "World Championship 100 m final",
+        "source": "World Athletics"
+      }
+    },
+    "gout": {
+      "majors": [],
+      "majorPoints": 0,
+      "majorCount": 0,
+      "peakMoment": {
+        "year": 2024,
+        "game": "Olympic 200 m final (Paris)",
+        "source": "IOC"
+      }
+    },
+    "alfred": {
+      "majors": [],
+      "majorPoints": 0,
+      "majorCount": 0,
+      "peakMoment": {
+        "year": 2024,
+        "game": "Olympic 100 m final (Paris)",
+        "source": "IOC"
+      }
+    },
+    "harimoto": {
+      "majors": [],
+      "majorPoints": 0,
+      "majorCount": 0,
+      "peakMoment": {
+        "year": 2021,
+        "game": "Olympic team table tennis medal run (Tokyo)",
+        "source": "IOC"
+      }
+    },
+    "tatis": {
+      "majors": [],
+      "majorPoints": 0,
+      "majorCount": 0,
+      "peakMoment": {
+        "year": 2021,
+        "game": "MLB All-Star / Padres breakout season",
+        "source": "MLB"
+      }
+    },
+    "valieva3": {
+      "majors": [],
+      "majorPoints": 0,
+      "majorCount": 0,
+      "peakMoment": {
+        "year": 2022,
+        "game": "Olympic team event (Beijing)",
+        "source": "IOC"
+      }
+    },
+    "adam-peaty": {
+      "majors": [],
+      "majorPoints": 0,
+      "majorCount": 0,
+      "peakMoment": {
+        "year": 2016,
+        "game": "Olympic 100 m breaststroke final (Rio)",
+        "source": "IOC"
+      }
+    },
+    "yuna-kim": {
+      "majors": [],
+      "majorPoints": 0,
+      "majorCount": 0,
+      "peakMoment": {
+        "year": 2010,
+        "game": "Olympic ladies' singles free skate (Vancouver)",
+        "source": "IOC"
+      }
+    },
+    "michael-johnson": {
+      "majors": [],
+      "majorPoints": 0,
+      "majorCount": 0,
+      "peakMoment": {
+        "year": 1996,
+        "game": "Olympic 200 m / 400 m finals (Atlanta)",
+        "source": "IOC"
+      }
+    },
+    "ronaldo-nazario": {
+      "majors": [],
+      "majorPoints": 0,
+      "majorCount": 0,
+      "peakMoment": {
+        "year": 2002,
+        "game": "FIFA World Cup final vs Germany",
+        "source": "FIFA"
+      }
     }
   }
 }

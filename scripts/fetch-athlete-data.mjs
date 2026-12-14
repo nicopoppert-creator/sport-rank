@@ -387,15 +387,26 @@ function resolvePeakMoment({ catalogEntry, entity, awardLabels, sport, birthYear
     }
   }
 
-  // Soft fallback: sport prime age year from birth date.
+  // Soft fallback: sport prime-age year from birth date.
+  // Rising stars whose modelled prime is still in the future get the current season
+  // labeled as an emerging peak (instead of leaving peak blank).
   if (birthYear) {
     const prime = SPORT_PEAK_AGE[sport] ?? 27
-    const year = birthYear + prime
-    if (year <= new Date().getUTCFullYear()) {
+    const currentYear = new Date().getUTCFullYear()
+    const modelled = birthYear + prime
+    const earliest = birthYear + 16
+    if (currentYear >= earliest) {
+      const year = Math.min(currentYear, modelled)
       return {
         year,
-        game: `Estimated prime-age season (${sport})`,
-        source: "Derived from birth year + sport prime-age model (no dated major found)",
+        game:
+          modelled > currentYear
+            ? `Emerging peak season (${sport})`
+            : `Estimated prime-age season (${sport})`,
+        source:
+          modelled > currentYear
+            ? "Derived from birth year + sport prime-age model (career still rising)"
+            : "Derived from birth year + sport prime-age model (no dated major found)",
       }
     }
   }

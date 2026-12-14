@@ -12872,14 +12872,6 @@
     "wikidataId": "Q108395082"
   },
   {
-    "id": "michelangelo",
-    "name": "Michelangelo",
-    "sport": "Surfing",
-    "country": "Unknown",
-    "club": null,
-    "wikidataId": "Q323920"
-  },
-  {
     "id": "sanoe-lake",
     "name": "Sanoe Lake",
     "sport": "Surfing",
@@ -12974,14 +12966,6 @@
     "country": "United States",
     "club": null,
     "wikidataId": "Q364406"
-  },
-  {
-    "id": "patsy-walker",
-    "name": "Patsy Walker",
-    "sport": "Surfing",
-    "country": "United States",
-    "club": null,
-    "wikidataId": "Q1051167"
   },
   {
     "id": "tom-carroll",
@@ -13605,7 +13589,7 @@
     "sport": "Swimming",
     "country": "United Kingdom",
     "club": null,
-    "wikidataId": "Q16198904"
+    "wikidataId": "Q19360214"
   },
   {
     "id": "yuna-kim",

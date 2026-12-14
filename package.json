@@ -8,8 +8,9 @@
     "start": "next start --hostname 127.0.0.1 --port 3417",
     "lint": "eslint",
     "build-titles": "python3 scripts/build-title-catalog.py",
+    "apply-peaks": "npm run build-titles && node scripts/apply-peak-moments.mjs",
     "expand-roster": "node scripts/expand-roster.mjs",
-    "fetch-data": "npm run build-titles && node scripts/fetch-athlete-data.mjs"
+    "fetch-data": "npm run build-titles && node scripts/fetch-athlete-data.mjs && node scripts/apply-peak-moments.mjs"
   },
   "dependencies": {
     "@base-ui/react": "^1.9.0",

@@ -540,6 +540,302 @@ PEAK_MOMENTS = {
         "game": "Olympic 100 m butterfly final (Beijing, 8 golds)",
         "source": "IOC",
     },
+    # Fill gaps for rising / undated-catalog athletes
+    "leclerc": {
+        "year": 2019,
+        "game": "Belgian Grand Prix (first Formula 1 win)",
+        "source": "FIA Formula 1",
+    },
+    "norris": {
+        "year": 2024,
+        "game": "Miami Grand Prix (first Formula 1 win)",
+        "source": "FIA Formula 1",
+    },
+    "russell": {
+        "year": 2022,
+        "game": "São Paulo Grand Prix (first Formula 1 win)",
+        "source": "FIA Formula 1",
+    },
+    "piastri": {
+        "year": 2024,
+        "game": "Hungarian Grand Prix (first Formula 1 win)",
+        "source": "FIA Formula 1",
+    },
+    "stroll": {
+        "year": 2020,
+        "game": "Turkish Grand Prix podium season peak",
+        "source": "FIA Formula 1",
+    },
+    "tsunoda": {
+        "year": 2021,
+        "game": "Abu Dhabi Grand Prix (rookie points haul)",
+        "source": "FIA Formula 1",
+    },
+    "lawson": {
+        "year": 2024,
+        "game": "United States Grand Prix weekend (RB stand-in peak)",
+        "source": "FIA Formula 1",
+    },
+    "mcintosh": {
+        "year": 2024,
+        "game": "Olympic 200 m butterfly final (Paris)",
+        "source": "IOC",
+    },
+    "marchand": {
+        "year": 2024,
+        "game": "Olympic 400 m individual medley final (Paris)",
+        "source": "IOC",
+    },
+    "gidsel": {
+        "year": 2024,
+        "game": "Olympic men's handball final (Paris)",
+        "source": "IOC",
+    },
+    "zion": {
+        "year": 2020,
+        "game": "NBA All-Star / breakout Pelicans season",
+        "source": "NBA",
+    },
+    "morant": {
+        "year": 2022,
+        "game": "NBA playoff series vs Golden State Warriors",
+        "source": "NBA",
+    },
+    "cade": {
+        "year": 2022,
+        "game": "NBA Rookie of the Year season peak",
+        "source": "NBA",
+    },
+    "paolo": {
+        "year": 2023,
+        "game": "NBA Rookie of the Year season peak",
+        "source": "NBA",
+    },
+    "scottie": {
+        "year": 2022,
+        "game": "NBA Rookie of the Year season",
+        "source": "NBA",
+    },
+    "haliburton": {
+        "year": 2024,
+        "game": "NBA Eastern Conference finals (Pacers)",
+        "source": "NBA",
+    },
+    "lamelo": {
+        "year": 2021,
+        "game": "NBA Rookie of the Year season",
+        "source": "NBA",
+    },
+    "elliott": {
+        "year": 2020,
+        "game": "NASCAR Cup Series championship-clinching race",
+        "source": "NASCAR",
+    },
+    "evenepoel": {
+        "year": 2022,
+        "game": "Vuelta a España overall victory",
+        "source": "UCI",
+    },
+    "pidcock": {
+        "year": 2022,
+        "game": "Strade Bianche / Olympic MTB gold season",
+        "source": "UCI / IOC",
+    },
+    "milan": {
+        "year": 2024,
+        "game": "Tour de France stage sprint wins",
+        "source": "ASO / UCI",
+    },
+    "isak": {
+        "year": 2024,
+        "game": "Premier League breakout season (Newcastle)",
+        "source": "Premier League",
+    },
+    "michael-olise": {
+        "year": 2024,
+        "game": "UEFA Champions League nights with Bayern Munich",
+        "source": "UEFA",
+    },
+    "bol": {
+        "year": 2023,
+        "game": "World Championship 400 m hurdles final",
+        "source": "World Athletics",
+    },
+    "topuria": {
+        "year": 2024,
+        "game": "UFC featherweight title fight vs Alexander Volkanovski",
+        "source": "UFC",
+    },
+    "ko": {
+        "year": 2015,
+        "game": "Evian Championship major win / world No. 1 season",
+        "source": "LPGA",
+    },
+    "scheffler": {
+        "year": 2024,
+        "game": "Masters Tournament victory (Augusta)",
+        "source": "Masters / PGA Tour",
+    },
+    "nelly": {
+        "year": 2021,
+        "game": "Women's PGA Championship major win",
+        "source": "LPGA",
+    },
+    "rice-d": {
+        "year": 2023,
+        "game": "UEFA Europa Conference League final (West Ham)",
+        "source": "UEFA",
+    },
+    "havertz": {
+        "year": 2021,
+        "game": "UEFA Champions League final vs Manchester City",
+        "source": "UEFA",
+    },
+    "alvarez": {
+        "year": 2022,
+        "game": "FIFA World Cup final vs France (Lusail)",
+        "source": "FIFA",
+    },
+    "kvaratskhelia": {
+        "year": 2023,
+        "game": "Serie A title season with Napoli",
+        "source": "Lega Serie A",
+    },
+    "camavinga": {
+        "year": 2022,
+        "game": "UEFA Champions League final vs Liverpool (Paris)",
+        "source": "UEFA",
+    },
+    "gabriel-martinelli": {
+        "year": 2023,
+        "game": "Premier League title race season with Arsenal",
+        "source": "Premier League",
+    },
+    "saliba": {
+        "year": 2023,
+        "game": "Premier League title race season with Arsenal",
+        "source": "Premier League",
+    },
+    "palmer": {
+        "year": 2024,
+        "game": "Premier League breakout season (Chelsea)",
+        "source": "Premier League",
+    },
+    "tchouameni": {
+        "year": 2022,
+        "game": "FIFA World Cup final vs Argentina",
+        "source": "FIFA",
+    },
+    "guler": {
+        "year": 2024,
+        "game": "UEFA Champions League nights with Real Madrid",
+        "source": "UEFA",
+    },
+    "doue": {
+        "year": 2025,
+        "game": "UEFA Champions League final with PSG",
+        "source": "UEFA",
+    },
+    "russo": {
+        "year": 2022,
+        "game": "UEFA Women's Euro final (England)",
+        "source": "UEFA",
+    },
+    "shaw": {
+        "year": 2022,
+        "game": "UEFA Women's Euro final (England)",
+        "source": "UEFA",
+    },
+    "bonmati2": {
+        "year": 2023,
+        "game": "FIFA Women's World Cup final",
+        "source": "FIFA",
+    },
+    "richardson": {
+        "year": 2023,
+        "game": "World Championship 100 m final",
+        "source": "World Athletics",
+    },
+    "gout": {
+        "year": 2024,
+        "game": "Olympic 200 m final (Paris)",
+        "source": "IOC",
+    },
+    "alfred": {
+        "year": 2024,
+        "game": "Olympic 100 m final (Paris)",
+        "source": "IOC",
+    },
+    "harimoto": {
+        "year": 2021,
+        "game": "Olympic team table tennis medal run (Tokyo)",
+        "source": "IOC",
+    },
+    "tatis": {
+        "year": 2021,
+        "game": "MLB All-Star / Padres breakout season",
+        "source": "MLB",
+    },
+    "valieva3": {
+        "year": 2022,
+        "game": "Olympic team event (Beijing)",
+        "source": "IOC",
+    },
+    "sinner": {
+        "year": 2024,
+        "game": "Australian Open men's singles final",
+        "source": "ATP / ITF",
+    },
+    "swiatek": {
+        "year": 2022,
+        "game": "French Open women's singles final",
+        "source": "WTA / ITF",
+    },
+    "gauff": {
+        "year": 2023,
+        "game": "US Open women's singles final",
+        "source": "WTA / USTA",
+    },
+    "sabalenka": {
+        "year": 2023,
+        "game": "Australian Open women's singles final",
+        "source": "WTA / ITF",
+    },
+    "ledecky": {
+        "year": 2021,
+        "game": "Olympic 800 m freestyle final (Tokyo)",
+        "source": "IOC",
+    },
+    "biles": {
+        "year": 2016,
+        "game": "Olympic all-around final (Rio)",
+        "source": "IOC",
+    },
+    "senna": {
+        "year": 1991,
+        "game": "Brazilian Grand Prix / world championship season",
+        "source": "FIA Formula 1",
+    },
+    "adam-peaty": {
+        "year": 2016,
+        "game": "Olympic 100 m breaststroke final (Rio)",
+        "source": "IOC",
+    },
+    "yuna-kim": {
+        "year": 2010,
+        "game": "Olympic ladies' singles free skate (Vancouver)",
+        "source": "IOC",
+    },
+    "michael-johnson": {
+        "year": 1996,
+        "game": "Olympic 200 m / 400 m finals (Atlanta)",
+        "source": "IOC",
+    },
+    "ronaldo-nazario": {
+        "year": 2002,
+        "game": "FIFA World Cup final vs Germany",
+        "source": "FIFA",
+    },
 }
 
 
@@ -636,6 +932,19 @@ for athlete_id, majors_raw in athletes.items():
     if peak_moment:
         entry["peakMoment"] = peak_moment
     catalog["athletes"][athlete_id] = entry
+
+# Peak-only entries for athletes who are not yet in the majors list.
+for athlete_id, peak in PEAK_MOMENTS.items():
+    existing = catalog["athletes"].get(athlete_id)
+    if existing is None:
+        catalog["athletes"][athlete_id] = {
+            "majors": [],
+            "majorPoints": 0,
+            "majorCount": 0,
+            "peakMoment": peak,
+        }
+    elif not existing.get("peakMoment"):
+        existing["peakMoment"] = peak
 
 payload = json.dumps(catalog, indent=2) + "\n"
 out = ROOT / "data" / "title-catalog.json"

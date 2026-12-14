@@ -33,7 +33,7 @@ Average of current standing (live ATP/F1 rank, or peak standing × sport age cur
 Each athlete card also shows:
 
 - a short **bio** (English Wikipedia intro extract, else Wikidata description)
-- **peak year** and **signature game/event** (curated finals for stars, else highest-weight dated major / Wikidata award or ranking year)
+- **peak year** and **signature game/event** for every athlete (curated finals where known, else dated majors / Wikidata, else rising-star season estimate). Refresh with `npm run apply-peaks`.
 - **current news** headlines (Google News RSS, loaded when you expand a card)
 - **YouTube** links (channel feed when Wikidata has P2397, otherwise highlight/peak-moment search links)
 - **merch** shop links (Amazon search + Fanatics / official-store search). Set `AMAZON_ASSOCIATE_TAG` (and optionally `AMAZON_MARKETPLACE=de|com|uk`) as an app secret to earn Amazon Associates commissions on clicks that convert.
