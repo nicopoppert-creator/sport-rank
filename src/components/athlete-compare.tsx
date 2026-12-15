@@ -13,6 +13,7 @@ import {
   statusLabel,
   type Athlete,
 } from "@/lib/athletes"
+import { CRAFT_DISCLAIMER, getSportCraft } from "@/lib/sport-craft"
 import { cn } from "cn"
 
 function scoreColor(score: number): string {
@@ -393,6 +394,36 @@ export function AthleteCompare({
               rightName={right.name}
             />
           ))}
+          {left.sport === right.sport ? (
+            <>
+              <p className="pt-2 text-center text-xs font-medium tracking-wide text-stone-500 uppercase">
+                {left.sport} craft
+              </p>
+              <p className="text-center text-[11px] text-stone-400">
+                {CRAFT_DISCLAIMER}
+              </p>
+              {(() => {
+                const leftCraft = getSportCraft(left)
+                const rightCraft = new Map(
+                  getSportCraft(right).map((c) => [c.key, c.score])
+                )
+                return leftCraft.map((craft) => (
+                  <DualMetric
+                    key={craft.key}
+                    label={craft.label}
+                    left={craft.score}
+                    right={rightCraft.get(craft.key) ?? null}
+                    leftName={left.name}
+                    rightName={right.name}
+                  />
+                ))
+              })()}
+            </>
+          ) : (
+            <p className="rounded-xl border border-dashed border-stone-300 bg-stone-50 px-3 py-3 text-center text-xs text-stone-500">
+              Sport craft compares only when both athletes share the same sport.
+            </p>
+          )}
         </div>
       ) : (
         <p className="rounded-2xl border border-dashed border-stone-300 bg-white/50 px-4 py-10 text-center text-sm text-stone-500">

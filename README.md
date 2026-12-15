@@ -2,6 +2,13 @@
 
 Cross-sport athlete ranking with scores from **1–100**, computed from **open data** plus a curated major-title catalog (not hand-scored opinions).
 
+## Sport craft (per sport)
+
+Expanded athlete cards also show a **sport craft** profile — technique/style
+dimensions that change by sport (e.g. Tennis: Serve, Forehand, Backhand, Volley,
+Court Sense, Tactics, Nerves). These are modeled from open ranking/title signals
+and **never** feed Peak, Current, or Sports Icon.
+
 ## Peak vs Current vs Sports Icon
 
 Every athlete shows:

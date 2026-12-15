@@ -40,6 +40,7 @@ import {
   statusLabel,
   uniqueSports,
 } from "@/lib/athletes"
+import { CRAFT_DISCLAIMER, getSportCraft } from "@/lib/sport-craft"
 import { cn } from "cn"
 
 type BoardMode = "data" | "community" | "mine" | "compare"
@@ -225,6 +226,13 @@ export function RankingBoard() {
                     </li>
                   ))}
                 </ul>
+                <p className="pt-1 text-stone-500">{CRAFT_DISCLAIMER}</p>
+                <p className="text-stone-500">
+                  Sport craft examples: Tennis (Serve, Forehand, Backhand,
+                  Volley, Court Sense, Tactics, Nerves); Football (Finishing,
+                  Passing, Defending, Athleticism, Vision, Leadership,
+                  Composure); Basketball and Formula 1 have their own sets.
+                </p>
               </>
             ) : (
               <p>Loading ranking formula…</p>
@@ -679,6 +687,48 @@ export function RankingBoard() {
                               </div>
                             )
                           })}
+                        </div>
+                        <p className="pt-2 text-xs font-medium tracking-wide text-stone-500 uppercase">
+                          {athlete.sport} craft
+                        </p>
+                        <p className="text-[11px] leading-relaxed text-stone-400">
+                          {CRAFT_DISCLAIMER}
+                        </p>
+                        <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4">
+                          {getSportCraft(athlete).map((craft) => (
+                            <div
+                              key={craft.key}
+                              className="rounded-xl border border-teal-900/10 bg-teal-50/40 px-3 py-3"
+                            >
+                              <div className="mb-2 flex items-center justify-between text-sm">
+                                <span className="font-medium text-stone-700">
+                                  {craft.label}
+                                </span>
+                                <span
+                                  className={cn(
+                                    "font-display tabular-nums",
+                                    scoreColor(craft.score)
+                                  )}
+                                >
+                                  {craft.score}
+                                </span>
+                              </div>
+                              <div className="h-1.5 overflow-hidden rounded-full bg-stone-200">
+                                <div
+                                  className={cn(
+                                    "h-full rounded-full transition-[width] duration-700 ease-out",
+                                    barColor(craft.score)
+                                  )}
+                                  style={{
+                                    width: isOpen ? `${craft.score}%` : "0%",
+                                  }}
+                                />
+                              </div>
+                              <p className="mt-2 text-xs leading-relaxed text-stone-400">
+                                {craft.note}
+                              </p>
+                            </div>
+                          ))}
                         </div>
                       </div>
 
