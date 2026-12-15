@@ -11,7 +11,8 @@
     "apply-peaks": "npm run build-titles && node scripts/apply-peak-moments.mjs",
     "expand-roster": "node scripts/expand-roster.mjs",
     "fetch-images": "node scripts/fetch-athlete-images.mjs",
-    "fetch-data": "npm run build-titles && node scripts/fetch-athlete-data.mjs && node scripts/apply-peak-moments.mjs && node scripts/fetch-athlete-images.mjs"
+    "shard-athletes": "node scripts/shard-athletes.mjs",
+    "fetch-data": "npm run build-titles && node scripts/fetch-athlete-data.mjs && node scripts/apply-peak-moments.mjs && node scripts/fetch-athlete-images.mjs && node scripts/shard-athletes.mjs"
   },
   "dependencies": {
     "@base-ui/react": "^1.9.0",

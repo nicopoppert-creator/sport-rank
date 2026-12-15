@@ -7,7 +7,9 @@ import {
   sanitizeDisplayName,
 } from "@/lib/visitor-rankings"
 import {
+  consumeWriteBudget,
   newVisitorId,
+  requireVisitorId,
   sameOriginWriteAllowed,
   visitorCookie,
   withVisitorCookie,
@@ -58,6 +60,33 @@ export async function POST(request: Request) {
     return NextResponse.json({ error: "forbidden" }, { status: 403 })
   }
 
+  const visitorId = requireVisitorId(request)
+  if (!visitorId) {
+    return NextResponse.json(
+      {
+        error: "session_required",
+        hint: "Open Rank yourself once, then save your list.",
+      },
+      { status: 401 }
+    )
+  }
+
+  const withinIpBudget = await consumeWriteBudget(
+    request,
+    "visitor_rankings",
+    30,
+    1000 * 60 * 60 * 24
+  )
+  if (!withinIpBudget) {
+    return NextResponse.json(
+      {
+        error: "rate_limited",
+        hint: "Too many ranking saves from this network today.",
+      },
+      { status: 429 }
+    )
+  }
+
   let body: unknown
   try {
     body = await request.json()
@@ -75,7 +104,6 @@ export async function POST(request: Request) {
     )
   }
 
-  const visitorId = visitorCookie(request) || newVisitorId()
   await sql(
     `insert into visitor_rankings (visitor_id, display_name, athlete_ids, updated_at)
      values ($1, $2, $3, now())

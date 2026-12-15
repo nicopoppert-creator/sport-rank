@@ -3,7 +3,9 @@ import { NextResponse } from "next/server"
 import { athletes } from "@/lib/athletes-data"
 import { sql } from "@/lib/db"
 import {
+  consumeWriteBudget,
   newVisitorId,
+  requireVisitorId,
   sameOriginWriteAllowed,
   sanitizeDisplayName,
   visitorCookie,
@@ -73,6 +75,30 @@ export async function POST(request: Request) {
     return NextResponse.json({ error: "forbidden" }, { status: 403 })
   }
 
+  const visitorId = requireVisitorId(request)
+  if (!visitorId) {
+    return NextResponse.json(
+      {
+        error: "session_required",
+        hint: "Open the athlete card once, then post your comment.",
+      },
+      { status: 401 }
+    )
+  }
+
+  const withinIpBudget = await consumeWriteBudget(
+    request,
+    "fan_comments",
+    40,
+    1000 * 60 * 60 * 24
+  )
+  if (!withinIpBudget) {
+    return NextResponse.json(
+      { error: "rate_limited", hint: "Too many comments from this network today." },
+      { status: 429 }
+    )
+  }
+
   let body: unknown
   try {
     body = await request.json()
@@ -99,8 +125,6 @@ export async function POST(request: Request) {
       { status: 400 }
     )
   }
-
-  const visitorId = visitorCookie(request) || newVisitorId()
 
   // Soft rate limit: max 8 comments per visitor per athlete per day.
   const recent = await sql<{ count: string | number }>(

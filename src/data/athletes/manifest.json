@@ -1,0 +1,117 @@
+{
+  "generatedAt": "2026-12-14T22:16:21.790Z",
+  "formula": {
+    "overall": "Peak is a career-high index. Current is an age-adjusted form estimate for active athletes and is forced below peak after prime age — pageview fame alone cannot keep veterans at all-time level.",
+    "peak": "Peak averages peak standing, accolades, majors, notability, a full prime-era signal (100), and longevity. Majors use a curated title catalog (FIFA/UEFA/NBA/ATP/etc.) plus Wikidata. Peak standing uses P1352 when present; otherwise notability+majors+awards. Sorted by peakScore. Each athlete also carries a bio plus peak year / signature game when sources allow.",
+    "current": "Active only. Uses live ATP/F1 rank, ESPN NBA/WNBA PPG leaders, or ESPN football league/UCL goal ranks when available; otherwise peak standing × sport-specific age curve (e.g. football prime ≈ 28, ~5.5% drop per year after). Small Wikipedia attention nudge only. After prime+1 year, current is capped below peak.",
+    "normalization": "Accolades, major points, notability, and pageviews use log1p min-max across the roster. Longevity uses linear min-max. Standing uses log rank conversion.",
+    "dimensions": {
+      "standing": "Peak: best Wikidata P1352, else blend of notability + major titles + awards. Current: live rank or age-curved peak standing.",
+      "accolades": "Count of Wikidata award_received (P166).",
+      "majors": "Weighted major titles from curated catalog (with sources) and/or Wikidata major-pattern awards.",
+      "notability": "Number of Wikidata sitelinks.",
+      "attention": "Pageviews shown for context; only a small nudge to current form, not peak.",
+      "longevity": "Years since age 18 from Wikidata birth date, capped at 30."
+    }
+  },
+  "sources": [
+    {
+      "name": "Curated major-title catalog",
+      "license": "Project data (each title cites FIFA/UEFA/NBA/ATP/IOC/etc.)",
+      "url": "/title-catalog.json",
+      "usedFor": [
+        "World Cups, Champions Leagues, Ballons d'Or, NBA titles, Grand Slams, F1 championships, Olympic golds",
+        "signature peak games / years for curated stars"
+      ]
+    },
+    {
+      "name": "Wikidata",
+      "license": "CC0-1.0",
+      "url": "https://www.wikidata.org/",
+      "usedFor": [
+        "awards",
+        "birth/death dates",
+        "work period",
+        "club memberships",
+        "peak rankings (P1352)",
+        "sitelinks",
+        "descriptions",
+        "entity ids"
+      ]
+    },
+    {
+      "name": "English Wikipedia",
+      "license": "CC BY-SA 4.0",
+      "url": "https://en.wikipedia.org/",
+      "usedFor": [
+        "short athlete bios (intro extracts)"
+      ]
+    },
+    {
+      "name": "Wikimedia Pageviews API",
+      "license": "Terms of Use",
+      "url": "https://wikimedia.org/api/rest_v1/",
+      "usedFor": [
+        "90-day English Wikipedia attention / current form proxy"
+      ]
+    },
+    {
+      "name": "ATP singles ranking table",
+      "license": "CC0-1.0 (Commons tabular data; upstream ATP Tour)",
+      "url": "https://commons.wikimedia.org/wiki/Data:ATP_singles_ranking.tab",
+      "usedFor": [
+        "tennis current world standing"
+      ]
+    },
+    {
+      "name": "Jolpica F1 API",
+      "license": "Ergast-compatible open API",
+      "url": "https://api.jolpi.ca/ergast/f1/current/driverStandings.json",
+      "usedFor": [
+        "Formula 1 current world standing"
+      ]
+    },
+    {
+      "name": "ESPN Sports Core API",
+      "license": "ESPN public sports data (fair use / attribution)",
+      "url": "https://sports.core.api.espn.com/",
+      "usedFor": [
+        "NBA & WNBA points-per-game leaders (current basketball standing)",
+        "Premier League, La Liga, Bundesliga, Serie A, Ligue 1, MLS, and UCL goal leaders (current football standing)"
+      ]
+    },
+    {
+      "name": "English Wikipedia / Wikimedia Commons portraits",
+      "license": "Varies by file (often CC BY-SA); attribution via source page",
+      "url": "https://en.wikipedia.org/",
+      "usedFor": [
+        "athlete portrait thumbnails on ranking cards"
+      ]
+    }
+  ],
+  "parts": [
+    "part-000.json",
+    "part-001.json",
+    "part-002.json",
+    "part-003.json",
+    "part-004.json",
+    "part-005.json",
+    "part-006.json",
+    "part-007.json",
+    "part-008.json",
+    "part-009.json",
+    "part-010.json",
+    "part-011.json",
+    "part-012.json",
+    "part-013.json",
+    "part-014.json",
+    "part-015.json",
+    "part-016.json",
+    "part-017.json",
+    "part-018.json",
+    "part-019.json",
+    "part-020.json",
+    "part-021.json"
+  ],
+  "athleteCount": 1702
+}

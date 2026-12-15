@@ -1,9 +1,9 @@
 import "server-only"
 
-import generated from "@/data/athletes.generated.json"
 import type { Athlete, AthletesBundle } from "@/lib/athletes"
+import { athletesBundle } from "@/lib/athletes-shards.generated"
 
-export const dataBundle = generated as AthletesBundle
+export const dataBundle: AthletesBundle = athletesBundle
 export const athletes = dataBundle.athletes as Athlete[]
 
 export function findAthleteById(id: string): Athlete | undefined {
