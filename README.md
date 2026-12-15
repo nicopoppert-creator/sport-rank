@@ -64,10 +64,10 @@ Each athlete card also shows:
 - [Jolpica F1 API](https://api.jolpi.ca/ergast/f1/current/driverStandings.json)
 - [ESPN Sports Core API](https://sports.core.api.espn.com/) — NBA/WNBA PPG leaders; top scorers in big-five leagues, MLS, and UCL
 
-Import every active **Bundesliga** squad player from ESPN (`ger.1`):
+Import every active squad from an ESPN soccer league (Bundesliga `ger.1`, Premier League `eng.1`, …):
 
 ```bash
-npm run import-bundesliga
+npm run import-bundesliga        # or: npm run import-premier-league
 node scripts/fetch-athlete-data.mjs --only-missing
 npm run apply-peaks
 npm run fetch-images

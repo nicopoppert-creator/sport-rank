@@ -1119,7 +1119,7 @@ async function main() {
         usedFor: [
           "NBA & WNBA points-per-game leaders (current basketball standing)",
           "Premier League, La Liga, Bundesliga, Serie A, Ligue 1, MLS, and UCL goal leaders (current football standing)",
-          "Bundesliga (ger.1) club rosters for squad import",
+          "Bundesliga (ger.1) and Premier League (eng.1) club rosters for squad import",
         ],
       },
     ],
@@ -1132,13 +1132,15 @@ async function main() {
   fs.writeFileSync(
     rosterPath,
     JSON.stringify(
-      roster.map(({ id, name, sport, country, club, wikidataId }) => ({
+      roster.map(({ id, name, sport, country, club, wikidataId, espnId, source }) => ({
         id,
         name,
         sport,
         country,
         club,
         wikidataId,
+        ...(espnId ? { espnId } : {}),
+        ...(source ? { source } : {}),
       })),
       null,
       2

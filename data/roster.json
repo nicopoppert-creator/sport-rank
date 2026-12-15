@@ -2652,7 +2652,7 @@
     "name": "Leon Goretzka",
     "sport": "Football",
     "country": "Germany",
-    "club": "Bayern Munich",
+    "club": "Aston Villa",
     "wikidataId": "Q520721"
   },
   {
@@ -2676,7 +2676,7 @@
     "name": "Alejandro Garnacho",
     "sport": "Football",
     "country": "Argentina",
-    "club": "Manchester United",
+    "club": "Aston Villa",
     "wikidataId": "Q111366053"
   },
   {
@@ -2764,7 +2764,7 @@
     "name": "Bradley Barcola",
     "sport": "Football",
     "country": "France",
-    "club": "Paris Saint-Germain",
+    "club": "Liverpool",
     "wikidataId": "Q99670930"
   },
   {
@@ -3204,7 +3204,7 @@
     "name": "Kaoru Mitoma",
     "sport": "Football",
     "country": "Japan",
-    "club": "Brighton",
+    "club": "Brighton & Hove Albion",
     "wikidataId": "Q44395063"
   },
   {
@@ -17878,5 +17878,5955 @@
     "country": "Unknown",
     "club": "Werder Bremen",
     "wikidataId": "Q140855166"
+  },
+  {
+    "id": "fraser-forster",
+    "name": "Fraser Forster",
+    "sport": "Football",
+    "country": "England",
+    "club": "AFC Bournemouth",
+    "wikidataId": "Q348813",
+    "espnId": "93193",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "michele-di-gregorio",
+    "name": "Michele Di Gregorio",
+    "sport": "Football",
+    "country": "Italy",
+    "club": "AFC Bournemouth",
+    "wikidataId": "Q42317168",
+    "espnId": "240055",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "djordje-petrovic",
+    "name": "Djordje Petrovic",
+    "sport": "Football",
+    "country": "Serbia",
+    "club": "AFC Bournemouth",
+    "wikidataId": "Q137822515",
+    "espnId": "289824",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "mack-allan",
+    "name": "Mack Allan",
+    "sport": "Football",
+    "country": "Unknown",
+    "club": "AFC Bournemouth",
+    "wikidataId": null,
+    "espnId": "3130136",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "adam-smith",
+    "name": "Adam Smith",
+    "sport": "Football",
+    "country": "England",
+    "club": "AFC Bournemouth",
+    "wikidataId": "Q59065",
+    "espnId": "122268",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "max-aarons",
+    "name": "Max Aarons",
+    "sport": "Football",
+    "country": "England",
+    "club": "AFC Bournemouth",
+    "wikidataId": "Q56641599",
+    "espnId": "243725",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "james-hill",
+    "name": "James Hill",
+    "sport": "Football",
+    "country": "England",
+    "club": "AFC Bournemouth",
+    "wikidataId": "Q6136046",
+    "espnId": "279155",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "julian-araujo",
+    "name": "Julián Araujo",
+    "sport": "Football",
+    "country": "Mexico",
+    "club": "AFC Bournemouth",
+    "wikidataId": "Q57242266",
+    "espnId": "280764",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "bafode-diakite",
+    "name": "Bafodé Diakité",
+    "sport": "Football",
+    "country": "France",
+    "club": "AFC Bournemouth",
+    "wikidataId": "Q59528545",
+    "espnId": "282675",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "adrien-truffert",
+    "name": "Adrien Truffert",
+    "sport": "Football",
+    "country": "France",
+    "club": "AFC Bournemouth",
+    "wikidataId": "Q98198106",
+    "espnId": "305684",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "julio-soler",
+    "name": "Julio Soler",
+    "sport": "Football",
+    "country": "Argentina",
+    "club": "AFC Bournemouth",
+    "wikidataId": "Q121142176",
+    "espnId": "339797",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "antonio-silva",
+    "name": "António Silva",
+    "sport": "Football",
+    "country": "Portugal",
+    "club": "AFC Bournemouth",
+    "wikidataId": "Q42797748",
+    "espnId": "346588",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "veljko-milosavljevic",
+    "name": "Veljko Milosavljevic",
+    "sport": "Football",
+    "country": "Serbia",
+    "club": "AFC Bournemouth",
+    "wikidataId": "Q123150301",
+    "espnId": "377736",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "harold-ikenna-william",
+    "name": "Harold Ikenna William",
+    "sport": "Football",
+    "country": "Unknown",
+    "club": "AFC Bournemouth",
+    "wikidataId": null,
+    "espnId": "5336099",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "david-brooks",
+    "name": "David Brooks",
+    "sport": "Football",
+    "country": "Wales",
+    "club": "AFC Bournemouth",
+    "wikidataId": "Q1173839",
+    "espnId": "72487",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "ryan-christie",
+    "name": "Ryan Christie",
+    "sport": "Football",
+    "country": "Scotland",
+    "club": "AFC Bournemouth",
+    "wikidataId": "Q16236700",
+    "espnId": "93435",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "tyler-adams",
+    "name": "Tyler Adams",
+    "sport": "Football",
+    "country": "USA",
+    "club": "AFC Bournemouth",
+    "wikidataId": "Q19871581",
+    "espnId": "222776",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "lewis-cook",
+    "name": "Lewis Cook",
+    "sport": "Football",
+    "country": "England",
+    "club": "AFC Bournemouth",
+    "wikidataId": "Q17496370",
+    "espnId": "223452",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "marcus-tavernier",
+    "name": "Marcus Tavernier",
+    "sport": "Football",
+    "country": "England",
+    "club": "AFC Bournemouth",
+    "wikidataId": "Q37996874",
+    "espnId": "243364",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "juanlu-sanchez",
+    "name": "Juanlu Sanchez",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "AFC Bournemouth",
+    "wikidataId": "Q110164175",
+    "espnId": "303804",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "alex-scott",
+    "name": "Alex Scott",
+    "sport": "Football",
+    "country": "England",
+    "club": "AFC Bournemouth",
+    "wikidataId": "Q434354",
+    "espnId": "314790",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "alex-toth",
+    "name": "Alex Tóth",
+    "sport": "Football",
+    "country": "Hungary",
+    "club": "AFC Bournemouth",
+    "wikidataId": "Q125570083",
+    "espnId": "360149",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "malcom-dacosta",
+    "name": "Malcom Dacosta",
+    "sport": "Football",
+    "country": "Ecuador",
+    "club": "AFC Bournemouth",
+    "wikidataId": "Q132661246",
+    "espnId": "415281",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "charlie-stevens",
+    "name": "Charlie Stevens",
+    "sport": "Football",
+    "country": "Wales",
+    "club": "AFC Bournemouth",
+    "wikidataId": "Q16337359",
+    "espnId": "417995",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "evanilson",
+    "name": "Evanilson",
+    "sport": "Football",
+    "country": "Brazil",
+    "club": "AFC Bournemouth",
+    "wikidataId": "Q69975567",
+    "espnId": "102368",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "justin-kluivert",
+    "name": "Justin Kluivert",
+    "sport": "Football",
+    "country": "Netherlands",
+    "club": "AFC Bournemouth",
+    "wikidataId": "Q26934107",
+    "espnId": "245916",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "amine-adli",
+    "name": "Amine Adli",
+    "sport": "Football",
+    "country": "Morocco",
+    "club": "AFC Bournemouth",
+    "wikidataId": "Q66586702",
+    "espnId": "291613",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "daniel-jebbison",
+    "name": "Daniel Jebbison",
+    "sport": "Football",
+    "country": "Canada",
+    "club": "AFC Bournemouth",
+    "wikidataId": "Q106766809",
+    "espnId": "312182",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "ben-gannon-doak",
+    "name": "Ben Gannon-Doak",
+    "sport": "Football",
+    "country": "Scotland",
+    "club": "AFC Bournemouth",
+    "wikidataId": "Q110739094",
+    "espnId": "332948",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "alvaro-rodriguez",
+    "name": "Álvaro Rodríguez",
+    "sport": "Football",
+    "country": "Uruguay",
+    "club": "AFC Bournemouth",
+    "wikidataId": "Q114901851",
+    "espnId": "353151",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "rayan",
+    "name": "Rayan",
+    "sport": "Football",
+    "country": "Brazil",
+    "club": "AFC Bournemouth",
+    "wikidataId": "Q3420585",
+    "espnId": "357719",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "junior-kroupi",
+    "name": "Junior Kroupi",
+    "sport": "Football",
+    "country": "France",
+    "club": "AFC Bournemouth",
+    "wikidataId": null,
+    "espnId": "361809",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "kepa-arrizabalaga",
+    "name": "Kepa Arrizabalaga",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "Arsenal",
+    "wikidataId": "Q3195361",
+    "espnId": "169532",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "david-raya",
+    "name": "David Raya",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "Arsenal",
+    "wikidataId": "Q19665907",
+    "espnId": "196176",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "illan-meslier",
+    "name": "Illan Meslier",
+    "sport": "Football",
+    "country": "France",
+    "club": "Arsenal",
+    "wikidataId": "Q56249966",
+    "espnId": "265921",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "jack-porter",
+    "name": "Jack Porter",
+    "sport": "Football",
+    "country": "England",
+    "club": "Arsenal",
+    "wikidataId": "Q130407434",
+    "espnId": "390095",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "ezri-konsa",
+    "name": "Ezri Konsa",
+    "sport": "Football",
+    "country": "England",
+    "club": "Arsenal",
+    "wikidataId": "Q27063854",
+    "espnId": "231859",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "gabriel-magalhaes",
+    "name": "Gabriel Magalhães",
+    "sport": "Football",
+    "country": "Brazil",
+    "club": "Arsenal",
+    "wikidataId": "Q116269059",
+    "espnId": "236322",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "ben-white",
+    "name": "Ben White",
+    "sport": "Football",
+    "country": "England",
+    "club": "Arsenal",
+    "wikidataId": "Q27839155",
+    "espnId": "241077",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "jurrien-timber",
+    "name": "Jurriën Timber",
+    "sport": "Football",
+    "country": "Netherlands",
+    "club": "Arsenal",
+    "wikidataId": "Q53952196",
+    "espnId": "282716",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "piero-hincapie",
+    "name": "Piero Hincapié",
+    "sport": "Football",
+    "country": "Ecuador",
+    "club": "Arsenal",
+    "wikidataId": "Q101053044",
+    "espnId": "292062",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "riccardo-calafiori",
+    "name": "Riccardo Calafiori",
+    "sport": "Football",
+    "country": "Italy",
+    "club": "Arsenal",
+    "wikidataId": "Q97999586",
+    "espnId": "298329",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "cristhian-mosquera",
+    "name": "Cristhian Mosquera",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "Arsenal",
+    "wikidataId": "Q110458872",
+    "espnId": "328497",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "myles-lewis-skelly",
+    "name": "Myles Lewis-Skelly",
+    "sport": "Football",
+    "country": "England",
+    "club": "Arsenal",
+    "wikidataId": "Q118571844",
+    "espnId": "352758",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "marcell-washington",
+    "name": "Marcell Washington",
+    "sport": "Football",
+    "country": "England",
+    "club": "Arsenal",
+    "wikidataId": null,
+    "espnId": "399893",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "marli-salmon",
+    "name": "Marli Salmon",
+    "sport": "Football",
+    "country": "England",
+    "club": "Arsenal",
+    "wikidataId": "Q135615356",
+    "espnId": "400284",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "josh-ogunnaike",
+    "name": "Josh Ogunnaike",
+    "sport": "Football",
+    "country": "England",
+    "club": "Arsenal",
+    "wikidataId": null,
+    "espnId": "400750",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "mikel-merino",
+    "name": "Mikel Merino",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "Arsenal",
+    "wikidataId": "Q17612631",
+    "espnId": "209581",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "bruno-guimaraes",
+    "name": "Bruno Guimarães",
+    "sport": "Football",
+    "country": "Brazil",
+    "club": "Arsenal",
+    "wikidataId": "Q58323172",
+    "espnId": "218522",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "martin-zubimendi",
+    "name": "Martín Zubimendi",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "Arsenal",
+    "wikidataId": "Q63384759",
+    "espnId": "287266",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "theo-julienne",
+    "name": "Theo Julienne",
+    "sport": "Football",
+    "country": "England",
+    "club": "Arsenal",
+    "wikidataId": "Q141489193",
+    "espnId": "393424",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "maalik-hashi",
+    "name": "Maalik Hashi",
+    "sport": "Football",
+    "country": "England",
+    "club": "Arsenal",
+    "wikidataId": "Q142063331",
+    "espnId": "399007",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "ife-ibrahim",
+    "name": "Ife Ibrahim",
+    "sport": "Football",
+    "country": "England",
+    "club": "Arsenal",
+    "wikidataId": "Q137920955",
+    "espnId": "399894",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "viktor-gyokeres",
+    "name": "Viktor Gyökeres",
+    "sport": "Football",
+    "country": "Sweden",
+    "club": "Arsenal",
+    "wikidataId": "Q47075606",
+    "espnId": "258906",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "noni-madueke",
+    "name": "Noni Madueke",
+    "sport": "Football",
+    "country": "England",
+    "club": "Arsenal",
+    "wikidataId": "Q66801705",
+    "espnId": "293236",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "christos-tzolis",
+    "name": "Christos Tzolis",
+    "sport": "Football",
+    "country": "Greece",
+    "club": "Arsenal",
+    "wikidataId": "Q96182871",
+    "espnId": "303793",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "ceadach-o’neill",
+    "name": "Ceadach O’Neill",
+    "sport": "Football",
+    "country": "Northern Ireland",
+    "club": "Arsenal",
+    "wikidataId": "Q127703410",
+    "espnId": "381341",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "andre-annous",
+    "name": "Andre Annous",
+    "sport": "Football",
+    "country": "England",
+    "club": "Arsenal",
+    "wikidataId": null,
+    "espnId": "390975",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "max-dowman",
+    "name": "Max Dowman",
+    "sport": "Football",
+    "country": "England",
+    "club": "Arsenal",
+    "wikidataId": "Q130442747",
+    "espnId": "397263",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "marco-bizot",
+    "name": "Marco Bizot",
+    "sport": "Football",
+    "country": "Netherlands",
+    "club": "Aston Villa",
+    "wikidataId": "Q218937",
+    "espnId": "132233",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "james-wright",
+    "name": "James Wright",
+    "sport": "Football",
+    "country": "England",
+    "club": "Aston Villa",
+    "wikidataId": "Q3161056",
+    "espnId": "235319",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "zion-suzuki",
+    "name": "Zion Suzuki",
+    "sport": "Football",
+    "country": "Japan",
+    "club": "Aston Villa",
+    "wikidataId": "Q67498669",
+    "espnId": "265958",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "owen-asemota",
+    "name": "Owen Asemota",
+    "sport": "Football",
+    "country": "England",
+    "club": "Aston Villa",
+    "wikidataId": null,
+    "espnId": "409310",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "tyrone-mings",
+    "name": "Tyrone Mings",
+    "sport": "Football",
+    "country": "England",
+    "club": "Aston Villa",
+    "wikidataId": "Q16235643",
+    "espnId": "181312",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "victor-lindelof",
+    "name": "Victor Lindelöf",
+    "sport": "Football",
+    "country": "Sweden",
+    "club": "Aston Villa",
+    "wikidataId": "Q4125587",
+    "espnId": "204679",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "matty-cash",
+    "name": "Matty Cash",
+    "sport": "Football",
+    "country": "Poland",
+    "club": "Aston Villa",
+    "wikidataId": "Q23041943",
+    "espnId": "234698",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "aaron-wan-bissaka",
+    "name": "Aaron Wan-Bissaka",
+    "sport": "Football",
+    "country": "Congo DR",
+    "club": "Aston Villa",
+    "wikidataId": "Q50137347",
+    "espnId": "250945",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "pau-torres",
+    "name": "Pau Torres",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "Aston Villa",
+    "wikidataId": "Q43384100",
+    "espnId": "251100",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "taylor-harwood-bellis",
+    "name": "Taylor Harwood-Bellis",
+    "sport": "Football",
+    "country": "England",
+    "club": "Aston Villa",
+    "wikidataId": "Q68485418",
+    "espnId": "281121",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "ian-maatsen",
+    "name": "Ian Maatsen",
+    "sport": "Football",
+    "country": "Netherlands",
+    "club": "Aston Villa",
+    "wikidataId": "Q69495231",
+    "espnId": "281125",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "matteo-ruggeri",
+    "name": "Matteo Ruggeri",
+    "sport": "Football",
+    "country": "Italy",
+    "club": "Aston Villa",
+    "wikidataId": "Q97365426",
+    "espnId": "297229",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "modou-cisse",
+    "name": "Modou Cissé",
+    "sport": "Football",
+    "country": "Senegal",
+    "club": "Aston Villa",
+    "wikidataId": null,
+    "espnId": "392682",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "ross-barkley",
+    "name": "Ross Barkley",
+    "sport": "Football",
+    "country": "England",
+    "club": "Aston Villa",
+    "wikidataId": "Q326240",
+    "espnId": "152469",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "john-mcginn",
+    "name": "John McGinn",
+    "sport": "Football",
+    "country": "Scotland",
+    "club": "Aston Villa",
+    "wikidataId": "Q10547335",
+    "espnId": "162843",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "emiliano-buendia",
+    "name": "Emiliano Buendía",
+    "sport": "Football",
+    "country": "Argentina",
+    "club": "Aston Villa",
+    "wikidataId": "Q18637343",
+    "espnId": "214375",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "boubacar-kamara",
+    "name": "Boubacar Kamara",
+    "sport": "Football",
+    "country": "France",
+    "club": "Aston Villa",
+    "wikidataId": "Q29962926",
+    "espnId": "250936",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "joao-gomes",
+    "name": "João Gomes",
+    "sport": "Football",
+    "country": "Brazil",
+    "club": "Aston Villa",
+    "wikidataId": "Q107605286",
+    "espnId": "301524",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "amadou-onana",
+    "name": "Amadou Onana",
+    "sport": "Football",
+    "country": "Belgium",
+    "club": "Aston Villa",
+    "wikidataId": "Q99328435",
+    "espnId": "304799",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "lamare-bogarde",
+    "name": "Lamare Bogarde",
+    "sport": "Football",
+    "country": "Netherlands",
+    "club": "Aston Villa",
+    "wikidataId": "Q104737263",
+    "espnId": "310607",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "george-hemmings",
+    "name": "George Hemmings",
+    "sport": "Football",
+    "country": "England",
+    "club": "Aston Villa",
+    "wikidataId": "Q137570377",
+    "espnId": "366248",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "johan-manzambi",
+    "name": "Johan Manzambi",
+    "sport": "Football",
+    "country": "Switzerland",
+    "club": "Aston Villa",
+    "wikidataId": "Q125376751",
+    "espnId": "386992",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "tammy-abraham",
+    "name": "Tammy Abraham",
+    "sport": "Football",
+    "country": "England",
+    "club": "Aston Villa",
+    "wikidataId": "Q24050378",
+    "espnId": "236209",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "nicolas-jackson",
+    "name": "Nicolas Jackson",
+    "sport": "Football",
+    "country": "Senegal",
+    "club": "Aston Villa",
+    "wikidataId": "Q100144350",
+    "espnId": "308524",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "alysson",
+    "name": "Alysson",
+    "sport": "Football",
+    "country": "Brazil",
+    "club": "Aston Villa",
+    "wikidataId": "Q129905714",
+    "espnId": "382839",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "ibrahim-mbaye",
+    "name": "Ibrahim Mbaye",
+    "sport": "Football",
+    "country": "Senegal",
+    "club": "Aston Villa",
+    "wikidataId": "Q129088593",
+    "espnId": "388522",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "brian-madjo",
+    "name": "Brian Madjo",
+    "sport": "Football",
+    "country": "England",
+    "club": "Aston Villa",
+    "wikidataId": "Q133462797",
+    "espnId": "401451",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "ellery-balcombe",
+    "name": "Ellery Balcombe",
+    "sport": "Football",
+    "country": "England",
+    "club": "Brentford",
+    "wikidataId": "Q104761621",
+    "espnId": "249527",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "caoimhin-kelleher",
+    "name": "Caoimhín Kelleher",
+    "sport": "Football",
+    "country": "Republic of Ireland",
+    "club": "Brentford",
+    "wikidataId": "Q64627435",
+    "espnId": "275599",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "hakon-valdimarsson",
+    "name": "Hákon Valdimarsson",
+    "sport": "Football",
+    "country": "Iceland",
+    "club": "Brentford",
+    "wikidataId": "Q107863326",
+    "espnId": "311527",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "kristoffer-ajer",
+    "name": "Kristoffer Ajer",
+    "sport": "Football",
+    "country": "Norway",
+    "club": "Brentford",
+    "wikidataId": "Q18157457",
+    "espnId": "206173",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "rico-henry",
+    "name": "Rico Henry",
+    "sport": "Football",
+    "country": "Jamaica",
+    "club": "Brentford",
+    "wikidataId": "Q18637460",
+    "espnId": "206761",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "sepp-van-den-berg",
+    "name": "Sepp van den Berg",
+    "sport": "Football",
+    "country": "Netherlands",
+    "club": "Brentford",
+    "wikidataId": "Q50398907",
+    "espnId": "270507",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "nathan-collins",
+    "name": "Nathan Collins",
+    "sport": "Football",
+    "country": "Republic of Ireland",
+    "club": "Brentford",
+    "wikidataId": "Q116477190",
+    "espnId": "279780",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "aaron-hickey",
+    "name": "Aaron Hickey",
+    "sport": "Football",
+    "country": "Scotland",
+    "club": "Brentford",
+    "wikidataId": "Q64010525",
+    "espnId": "283940",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "michael-kayode",
+    "name": "Michael Kayode",
+    "sport": "Football",
+    "country": "Italy",
+    "club": "Brentford",
+    "wikidataId": "Q120668096",
+    "espnId": "356640",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "el-hadji-malick-diouf",
+    "name": "El Hadji Malick Diouf",
+    "sport": "Football",
+    "country": "Senegal",
+    "club": "Brentford",
+    "wikidataId": "Q123479947",
+    "espnId": "359796",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "kim-ji-soo",
+    "name": "Kim Ji-Soo",
+    "sport": "Football",
+    "country": "South Korea",
+    "club": "Brentford",
+    "wikidataId": "Q19830013",
+    "espnId": "362203",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "benjamin-fredrick",
+    "name": "Benjamin Fredrick",
+    "sport": "Football",
+    "country": "Nigeria",
+    "club": "Brentford",
+    "wikidataId": "Q118957173",
+    "espnId": "362266",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "jannik-schuster",
+    "name": "Jannik Schuster",
+    "sport": "Football",
+    "country": "Austria",
+    "club": "Brentford",
+    "wikidataId": "Q123149162",
+    "espnId": "376683",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "vitaly-janelt",
+    "name": "Vitaly Janelt",
+    "sport": "Football",
+    "country": "Germany",
+    "club": "Brentford",
+    "wikidataId": "Q26212017",
+    "espnId": "225564",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "mathias-jensen",
+    "name": "Mathias Jensen",
+    "sport": "Football",
+    "country": "Denmark",
+    "club": "Brentford",
+    "wikidataId": "Q21264946",
+    "espnId": "227472",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "mamadou-sangare",
+    "name": "Mamadou Sangare",
+    "sport": "Football",
+    "country": "Mali",
+    "club": "Brentford",
+    "wikidataId": "Q99296828",
+    "espnId": "228547",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "fabio-carvalho",
+    "name": "Fábio Carvalho",
+    "sport": "Football",
+    "country": "Portugal",
+    "club": "Brentford",
+    "wikidataId": "Q104784711",
+    "espnId": "231049",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "josh-dasilva",
+    "name": "Josh Dasilva",
+    "sport": "Football",
+    "country": "England",
+    "club": "Brentford",
+    "wikidataId": "Q36696872",
+    "espnId": "246309",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "mikkel-damsgaard",
+    "name": "Mikkel Damsgaard",
+    "sport": "Football",
+    "country": "Denmark",
+    "club": "Brentford",
+    "wikidataId": "Q45034698",
+    "espnId": "308932",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "kevin-schade",
+    "name": "Kevin Schade",
+    "sport": "Football",
+    "country": "Germany",
+    "club": "Brentford",
+    "wikidataId": "Q103845834",
+    "espnId": "310958",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "antoni-milambo",
+    "name": "Antoni Milambo",
+    "sport": "Football",
+    "country": "Netherlands",
+    "club": "Brentford",
+    "wikidataId": "Q108067127",
+    "espnId": "321081",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "yehor-yarmoliuk",
+    "name": "Yehor Yarmoliuk",
+    "sport": "Football",
+    "country": "Ukraine",
+    "club": "Brentford",
+    "wikidataId": null,
+    "espnId": "342029",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "callum-wilson",
+    "name": "Callum Wilson",
+    "sport": "Football",
+    "country": "England",
+    "club": "Brentford",
+    "wikidataId": "Q5022998",
+    "espnId": "138924",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "keane-lewis-potter",
+    "name": "Keane Lewis-Potter",
+    "sport": "Football",
+    "country": "England",
+    "club": "Brentford",
+    "wikidataId": "Q62269289",
+    "espnId": "284490",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "igor-thiago",
+    "name": "Igor Thiago",
+    "sport": "Football",
+    "country": "Brazil",
+    "club": "Brentford",
+    "wikidataId": "Q83639138",
+    "espnId": "301894",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "jaidon-anthony",
+    "name": "Jaidon Anthony",
+    "sport": "Football",
+    "country": "England",
+    "club": "Brentford",
+    "wikidataId": "Q103417114",
+    "espnId": "307657",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "dango-ouattara",
+    "name": "Dango Ouattara",
+    "sport": "Football",
+    "country": "Burkina Faso",
+    "club": "Brentford",
+    "wikidataId": "Q108000402",
+    "espnId": "315530",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "gustavo-nunes",
+    "name": "Gustavo Nunes",
+    "sport": "Football",
+    "country": "Brazil",
+    "club": "Brentford",
+    "wikidataId": "Q125179502",
+    "espnId": "366004",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "kaye-furo",
+    "name": "Kaye Furo",
+    "sport": "Football",
+    "country": "Belgium",
+    "club": "Brentford",
+    "wikidataId": "Q121602801",
+    "espnId": "394418",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "jason-steele",
+    "name": "Jason Steele",
+    "sport": "Football",
+    "country": "England",
+    "club": "Brighton & Hove Albion",
+    "wikidataId": "Q509809",
+    "espnId": "111114",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "steven-hall",
+    "name": "Steven Hall",
+    "sport": "Football",
+    "country": "Australia",
+    "club": "Brighton & Hove Albion",
+    "wikidataId": "Q3499227",
+    "espnId": "182573",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "tom-mcgill",
+    "name": "Tom McGill",
+    "sport": "Football",
+    "country": "Canada",
+    "club": "Brighton & Hove Albion",
+    "wikidataId": "Q98925668",
+    "espnId": "248761",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "bart-verbruggen",
+    "name": "Bart Verbruggen",
+    "sport": "Football",
+    "country": "Netherlands",
+    "club": "Brighton & Hove Albion",
+    "wikidataId": "Q98682558",
+    "espnId": "291609",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "lewis-dunk",
+    "name": "Lewis Dunk",
+    "sport": "Football",
+    "country": "England",
+    "club": "Brighton & Hove Albion",
+    "wikidataId": "Q6536506",
+    "espnId": "147106",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "olivier-boscagli",
+    "name": "Olivier Boscagli",
+    "sport": "Football",
+    "country": "France",
+    "club": "Brighton & Hove Albion",
+    "wikidataId": "Q19968607",
+    "espnId": "216017",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "ferdi-kadioglu",
+    "name": "Ferdi Kadioglu",
+    "sport": "Football",
+    "country": "Türkiye",
+    "club": "Brighton & Hove Albion",
+    "wikidataId": "Q26719541",
+    "espnId": "238318",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "pascal-struijk",
+    "name": "Pascal Struijk",
+    "sport": "Football",
+    "country": "Netherlands",
+    "club": "Brighton & Hove Albion",
+    "wikidataId": "Q78218410",
+    "espnId": "246771",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "costinha",
+    "name": "Costinha",
+    "sport": "Football",
+    "country": "Portugal",
+    "club": "Brighton & Hove Albion",
+    "wikidataId": "Q311087",
+    "espnId": "274285",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "michael-svoboda",
+    "name": "Michael Svoboda",
+    "sport": "Football",
+    "country": "Austria",
+    "club": "Brighton & Hove Albion",
+    "wikidataId": "Q55813157",
+    "espnId": "289942",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "maxim-de-cuyper",
+    "name": "Maxim De Cuyper",
+    "sport": "Football",
+    "country": "Belgium",
+    "club": "Brighton & Hove Albion",
+    "wikidataId": "Q85928265",
+    "espnId": "301327",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "jaouen-hadjam",
+    "name": "Jaouen Hadjam",
+    "sport": "Football",
+    "country": "Algeria",
+    "club": "Brighton & Hove Albion",
+    "wikidataId": "Q98561102",
+    "espnId": "306033",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "luka-vuskovic",
+    "name": "Luka Vuskovic",
+    "sport": "Football",
+    "country": "Croatia",
+    "club": "Brighton & Hove Albion",
+    "wikidataId": "Q115162374",
+    "espnId": "364962",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "pascal-gross",
+    "name": "Pascal Gross",
+    "sport": "Football",
+    "country": "Germany",
+    "club": "Brighton & Hove Albion",
+    "wikidataId": "Q509489",
+    "espnId": "132659",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "diego-gomez",
+    "name": "Diego Gómez",
+    "sport": "Football",
+    "country": "Paraguay",
+    "club": "Brighton & Hove Albion",
+    "wikidataId": "Q114450609",
+    "espnId": "192278",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "matt-oriley",
+    "name": "Matt O'Riley",
+    "sport": "Football",
+    "country": "Denmark",
+    "club": "Brighton & Hove Albion",
+    "wikidataId": "Q35829599",
+    "espnId": "261087",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "mats-wieffer",
+    "name": "Mats Wieffer",
+    "sport": "Football",
+    "country": "Netherlands",
+    "club": "Brighton & Hove Albion",
+    "wikidataId": "Q58767078",
+    "espnId": "282186",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "yasin-ayari",
+    "name": "Yasin Ayari",
+    "sport": "Football",
+    "country": "Sweden",
+    "club": "Brighton & Hove Albion",
+    "wikidataId": "Q103979811",
+    "espnId": "304242",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "jack-hinshelwood",
+    "name": "Jack Hinshelwood",
+    "sport": "Football",
+    "country": "England",
+    "club": "Brighton & Hove Albion",
+    "wikidataId": "Q118791841",
+    "espnId": "328011",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "malick-yalcouye",
+    "name": "Malick Yalcouyé",
+    "sport": "Football",
+    "country": "Mali",
+    "club": "Brighton & Hove Albion",
+    "wikidataId": "Q124734146",
+    "espnId": "359097",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "chema-andres",
+    "name": "Chema Andrés",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "Brighton & Hove Albion",
+    "wikidataId": "Q127932393",
+    "espnId": "387489",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "nehemiah-oriola",
+    "name": "Nehemiah Oriola",
+    "sport": "Football",
+    "country": "England",
+    "club": "Brighton & Hove Albion",
+    "wikidataId": "Q137189904",
+    "espnId": "399697",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "shane-nti",
+    "name": "Shane Nti",
+    "sport": "Football",
+    "country": "Unknown",
+    "club": "Brighton & Hove Albion",
+    "wikidataId": null,
+    "espnId": "411697",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "younes-ibrahim",
+    "name": "Younes Ibrahim",
+    "sport": "Football",
+    "country": "Australia",
+    "club": "Brighton & Hove Albion",
+    "wikidataId": "Q141478491",
+    "espnId": "413274",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "georginio-rutter",
+    "name": "Georginio Rutter",
+    "sport": "Football",
+    "country": "France",
+    "club": "Brighton & Hove Albion",
+    "wikidataId": "Q74051767",
+    "espnId": "278061",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "evan-ferguson",
+    "name": "Evan Ferguson",
+    "sport": "Football",
+    "country": "Scotland",
+    "club": "Brighton & Hove Albion",
+    "wikidataId": "Q68650133",
+    "espnId": "289645",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "femi-azeez",
+    "name": "Femi Azeez",
+    "sport": "Football",
+    "country": "England",
+    "club": "Brighton & Hove Albion",
+    "wikidataId": "Q105789835",
+    "espnId": "308402",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "promise-david",
+    "name": "Promise David",
+    "sport": "Football",
+    "country": "Canada",
+    "club": "Brighton & Hove Albion",
+    "wikidataId": "Q112988067",
+    "espnId": "318522",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "yankuba-minteh",
+    "name": "Yankuba Minteh",
+    "sport": "Football",
+    "country": "Gambia",
+    "club": "Brighton & Hove Albion",
+    "wikidataId": "Q115399505",
+    "espnId": "348787",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "stefanos-tzimas",
+    "name": "Stefanos Tzimas",
+    "sport": "Football",
+    "country": "Greece",
+    "club": "Brighton & Hove Albion",
+    "wikidataId": "Q115973968",
+    "espnId": "357165",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "ibrahim-osman",
+    "name": "Ibrahim Osman",
+    "sport": "Football",
+    "country": "Ghana",
+    "club": "Brighton & Hove Albion",
+    "wikidataId": "Q106291937",
+    "espnId": "359400",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "charalambos-kostoulas",
+    "name": "Charalambos Kostoulas",
+    "sport": "Football",
+    "country": "Greece",
+    "club": "Brighton & Hove Albion",
+    "wikidataId": "Q117360254",
+    "espnId": "387655",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "zadok-yohanna",
+    "name": "Zadok Yohanna",
+    "sport": "Football",
+    "country": "Nigeria",
+    "club": "Brighton & Hove Albion",
+    "wikidataId": "Q135491767",
+    "espnId": "407059",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "emiliano-martinez",
+    "name": "Emiliano Martínez",
+    "sport": "Football",
+    "country": "Argentina",
+    "club": "Chelsea",
+    "wikidataId": "Q3275904",
+    "espnId": "158626",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "gaga-slonina",
+    "name": "Gaga Slonina",
+    "sport": "Football",
+    "country": "USA",
+    "club": "Chelsea",
+    "wikidataId": "Q86218147",
+    "espnId": "286774",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "teddy-sharman-lowe",
+    "name": "Teddy Sharman-Lowe",
+    "sport": "Football",
+    "country": "England",
+    "club": "Chelsea",
+    "wikidataId": "Q98970365",
+    "espnId": "300049",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "mike-penders",
+    "name": "Mike Penders",
+    "sport": "Football",
+    "country": "Belgium",
+    "club": "Chelsea",
+    "wikidataId": "Q113515002",
+    "espnId": "332343",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "reece-james",
+    "name": "Reece James",
+    "sport": "Football",
+    "country": "England",
+    "club": "Chelsea",
+    "wikidataId": "Q39076401",
+    "espnId": "189007",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "maxence-lacroix",
+    "name": "Maxence Lacroix",
+    "sport": "Football",
+    "country": "France",
+    "club": "Chelsea",
+    "wikidataId": "Q60286976",
+    "espnId": "265918",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "wesley-fofana",
+    "name": "Wesley Fofana",
+    "sport": "Football",
+    "country": "France",
+    "club": "Chelsea",
+    "wikidataId": "Q3043618",
+    "espnId": "270190",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "levi-colwill",
+    "name": "Levi Colwill",
+    "sport": "Football",
+    "country": "England",
+    "club": "Chelsea",
+    "wikidataId": "Q107766903",
+    "espnId": "296410",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "pep-chavarria",
+    "name": "Pep Chavarría",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "Chelsea",
+    "wikidataId": "Q96040600",
+    "espnId": "300331",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "malo-gusto",
+    "name": "Malo Gusto",
+    "sport": "Football",
+    "country": "France",
+    "club": "Chelsea",
+    "wikidataId": "Q78752401",
+    "espnId": "308947",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "jorrel-hato",
+    "name": "Jorrel Hato",
+    "sport": "Football",
+    "country": "Netherlands",
+    "club": "Chelsea",
+    "wikidataId": "Q115059438",
+    "espnId": "353951",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "marco-palestra",
+    "name": "Marco Palestra",
+    "sport": "Football",
+    "country": "Italy",
+    "club": "Chelsea",
+    "wikidataId": "Q123825412",
+    "espnId": "362486",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "aaron-anselmino",
+    "name": "Aaron Anselmino",
+    "sport": "Football",
+    "country": "Argentina",
+    "club": "Chelsea",
+    "wikidataId": "Q123227962",
+    "espnId": "363218",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "josh-acheampong",
+    "name": "Josh Acheampong",
+    "sport": "Football",
+    "country": "England",
+    "club": "Chelsea",
+    "wikidataId": "Q123411792",
+    "espnId": "368317",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "olutayo-subuloye",
+    "name": "Olutayo Subuloye",
+    "sport": "Football",
+    "country": "England",
+    "club": "Chelsea",
+    "wikidataId": "Q141950721",
+    "espnId": "408508",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "jordan-henderson",
+    "name": "Jordan Henderson",
+    "sport": "Football",
+    "country": "England",
+    "club": "Chelsea",
+    "wikidataId": "Q273715",
+    "espnId": "127262",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "morgan-rogers",
+    "name": "Morgan Rogers",
+    "sport": "Football",
+    "country": "England",
+    "club": "Chelsea",
+    "wikidataId": "Q61598452",
+    "espnId": "265653",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "moises-caicedo",
+    "name": "Moisés Caicedo",
+    "sport": "Football",
+    "country": "Ecuador",
+    "club": "Chelsea",
+    "wikidataId": "Q87715532",
+    "espnId": "289877",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "romeo-lavia",
+    "name": "Romeo Lavia",
+    "sport": "Football",
+    "country": "Belgium",
+    "club": "Chelsea",
+    "wikidataId": "Q108649714",
+    "espnId": "308217",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "valentin-barco",
+    "name": "Valentín Barco",
+    "sport": "Football",
+    "country": "Argentina",
+    "club": "Chelsea",
+    "wikidataId": "Q107542811",
+    "espnId": "320760",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "geovany-quenda",
+    "name": "Geovany Quenda",
+    "sport": "Football",
+    "country": "Portugal",
+    "club": "Chelsea",
+    "wikidataId": "Q123499230",
+    "espnId": "376274",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "mahdi-nicoll-jazuli",
+    "name": "Mahdi Nicoll-Jazuli",
+    "sport": "Football",
+    "country": "England",
+    "club": "Chelsea",
+    "wikidataId": "Q136678208",
+    "espnId": "399562",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "reggie-watson",
+    "name": "Reggie Watson",
+    "sport": "Football",
+    "country": "England",
+    "club": "Chelsea",
+    "wikidataId": "Q140775528",
+    "espnId": "399564",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "danny-welbeck",
+    "name": "Danny Welbeck",
+    "sport": "Football",
+    "country": "England",
+    "club": "Chelsea",
+    "wikidataId": "Q188457",
+    "espnId": "115271",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "pedro-neto",
+    "name": "Pedro Neto",
+    "sport": "Football",
+    "country": "Portugal",
+    "club": "Chelsea",
+    "wikidataId": "Q30036972",
+    "espnId": "256115",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "joao-pedro",
+    "name": "João Pedro",
+    "sport": "Football",
+    "country": "Brazil",
+    "club": "Chelsea",
+    "wikidataId": "Q64005114",
+    "espnId": "284960",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "emmanuel-emegha",
+    "name": "Emmanuel Emegha",
+    "sport": "Football",
+    "country": "Netherlands",
+    "club": "Chelsea",
+    "wikidataId": "Q99352518",
+    "espnId": "304871",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "jamie-gittens",
+    "name": "Jamie Gittens",
+    "sport": "Football",
+    "country": "England",
+    "club": "Chelsea",
+    "wikidataId": "Q111627959",
+    "espnId": "339879",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "estevao",
+    "name": "Estêvão",
+    "sport": "Football",
+    "country": "Brazil",
+    "club": "Chelsea",
+    "wikidataId": "Q1370812",
+    "espnId": "376481",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "daniel-bentley",
+    "name": "Daniel Bentley",
+    "sport": "Football",
+    "country": "England",
+    "club": "Coventry City",
+    "wikidataId": "Q5216541",
+    "espnId": "143007",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "ben-wilson",
+    "name": "Ben Wilson",
+    "sport": "Football",
+    "country": "England",
+    "club": "Coventry City",
+    "wikidataId": "Q113110028",
+    "espnId": "169619",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "carl-rushworth",
+    "name": "Carl Rushworth",
+    "sport": "Football",
+    "country": "England",
+    "club": "Coventry City",
+    "wikidataId": "Q107985580",
+    "espnId": "307069",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "jake-bidwell",
+    "name": "Jake Bidwell",
+    "sport": "Football",
+    "country": "England",
+    "club": "Coventry City",
+    "wikidataId": "Q1678818",
+    "espnId": "143533",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "jay-da-silva",
+    "name": "Jay Da Silva",
+    "sport": "Football",
+    "country": "Wales",
+    "club": "Coventry City",
+    "wikidataId": null,
+    "espnId": "206172",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "ethan-pinnock",
+    "name": "Ethan Pinnock",
+    "sport": "Football",
+    "country": "Jamaica",
+    "club": "Coventry City",
+    "wikidataId": "Q36999329",
+    "espnId": "241093",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "joel-latibeaudiere",
+    "name": "Joel Latibeaudiere",
+    "sport": "Football",
+    "country": "Jamaica",
+    "club": "Coventry City",
+    "wikidataId": "Q30729099",
+    "espnId": "260168",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "luke-woolfenden",
+    "name": "Luke Woolfenden",
+    "sport": "Football",
+    "country": "England",
+    "club": "Coventry City",
+    "wikidataId": "Q35554570",
+    "espnId": "261083",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "milan-van-ewijk",
+    "name": "Milan van Ewijk",
+    "sport": "Football",
+    "country": "Netherlands",
+    "club": "Coventry City",
+    "wikidataId": "Q66124842",
+    "espnId": "281139",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "kaine-kesler-hayden",
+    "name": "Kaine Kesler Hayden",
+    "sport": "Football",
+    "country": "England",
+    "club": "Coventry City",
+    "wikidataId": "Q104733764",
+    "espnId": "294308",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "bobby-thomas",
+    "name": "Bobby Thomas",
+    "sport": "Football",
+    "country": "England",
+    "club": "Coventry City",
+    "wikidataId": "Q97059250",
+    "espnId": "303931",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "aurele-amenda",
+    "name": "Aurèle Amenda",
+    "sport": "Football",
+    "country": "Switzerland",
+    "club": "Coventry City",
+    "wikidataId": "Q111805882",
+    "espnId": "319404",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "stephen-mfuni",
+    "name": "Stephen Mfuni",
+    "sport": "Football",
+    "country": "England",
+    "club": "Coventry City",
+    "wikidataId": "Q134547817",
+    "espnId": "374220",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "matt-grimes",
+    "name": "Matt Grimes",
+    "sport": "Football",
+    "country": "England",
+    "club": "Coventry City",
+    "wikidataId": "Q16236759",
+    "espnId": "191337",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "gustavo-hamer",
+    "name": "Gustavo Hamer",
+    "sport": "Football",
+    "country": "Netherlands",
+    "club": "Coventry City",
+    "wikidataId": "Q27995477",
+    "espnId": "236912",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "ephron-mason-clark",
+    "name": "Ephron Mason-Clark",
+    "sport": "Football",
+    "country": "Jamaica",
+    "club": "Coventry City",
+    "wikidataId": "Q27107132",
+    "espnId": "246954",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "victor-torp",
+    "name": "Victor Torp",
+    "sport": "Football",
+    "country": "Denmark",
+    "club": "Coventry City",
+    "wikidataId": "Q100144433",
+    "espnId": "256015",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "frank-onyeka",
+    "name": "Frank Onyeka",
+    "sport": "Football",
+    "country": "Nigeria",
+    "club": "Coventry City",
+    "wikidataId": "Q56292818",
+    "espnId": "258491",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "josh-eccles",
+    "name": "Josh Eccles",
+    "sport": "Football",
+    "country": "England",
+    "club": "Coventry City",
+    "wikidataId": "Q58754102",
+    "espnId": "277614",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "jack-rudoni",
+    "name": "Jack Rudoni",
+    "sport": "Football",
+    "country": "England",
+    "club": "Coventry City",
+    "wikidataId": "Q78488478",
+    "espnId": "286967",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "tatsuhiro-sakamoto",
+    "name": "Tatsuhiro Sakamoto",
+    "sport": "Football",
+    "country": "Japan",
+    "club": "Coventry City",
+    "wikidataId": "Q62085112",
+    "espnId": "302002",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "caleb-yirenkyi",
+    "name": "Caleb Yirenkyi",
+    "sport": "Football",
+    "country": "Ghana",
+    "club": "Coventry City",
+    "wikidataId": "Q130337999",
+    "espnId": "387659",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "taiwo-awoniyi",
+    "name": "Taiwo Awoniyi",
+    "sport": "Football",
+    "country": "Nigeria",
+    "club": "Coventry City",
+    "wikidataId": "Q20932574",
+    "espnId": "194686",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "haji-wright",
+    "name": "Haji Wright",
+    "sport": "Football",
+    "country": "USA",
+    "club": "Coventry City",
+    "wikidataId": "Q19787021",
+    "espnId": "220474",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "brandon-thomas-asante",
+    "name": "Brandon Thomas-Asante",
+    "sport": "Football",
+    "country": "Ghana",
+    "club": "Coventry City",
+    "wikidataId": "Q26251815",
+    "espnId": "240495",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "yann-gboho",
+    "name": "Yann Gboho",
+    "sport": "Football",
+    "country": "France",
+    "club": "Coventry City",
+    "wikidataId": "Q66107406",
+    "espnId": "277383",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "ellis-simms",
+    "name": "Ellis Simms",
+    "sport": "Football",
+    "country": "England",
+    "club": "Coventry City",
+    "wikidataId": "Q105062238",
+    "espnId": "282647",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "loum-tchaouna",
+    "name": "Loum Tchaouna",
+    "sport": "Football",
+    "country": "France",
+    "club": "Coventry City",
+    "wikidataId": "Q108703725",
+    "espnId": "324541",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "sidiki-cherif",
+    "name": "Sidiki Cherif",
+    "sport": "Football",
+    "country": "France",
+    "club": "Coventry City",
+    "wikidataId": "Q124219755",
+    "espnId": "366817",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "walter-benitez",
+    "name": "Walter Benítez",
+    "sport": "Football",
+    "country": "Argentina",
+    "club": "Crystal Palace",
+    "wikidataId": "Q17064018",
+    "espnId": "195738",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "remi-matthews",
+    "name": "Remi Matthews",
+    "sport": "Football",
+    "country": "England",
+    "club": "Crystal Palace",
+    "wikidataId": "Q21061926",
+    "espnId": "205981",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "dean-henderson",
+    "name": "Dean Henderson",
+    "sport": "Football",
+    "country": "England",
+    "club": "Crystal Palace",
+    "wikidataId": "Q28059260",
+    "espnId": "234172",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "lucca-benetton",
+    "name": "Lucca Benetton",
+    "sport": "Football",
+    "country": "Unknown",
+    "club": "Crystal Palace",
+    "wikidataId": null,
+    "espnId": "3114844",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "ben-chilwell",
+    "name": "Ben Chilwell",
+    "sport": "Football",
+    "country": "England",
+    "club": "Crystal Palace",
+    "wikidataId": "Q21621029",
+    "espnId": "225426",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "axel-disasi",
+    "name": "Axel Disasi",
+    "sport": "Football",
+    "country": "France",
+    "club": "Crystal Palace",
+    "wikidataId": "Q23887767",
+    "espnId": "231718",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "takehiro-tomiyasu",
+    "name": "Takehiro Tomiyasu",
+    "sport": "Football",
+    "country": "Japan",
+    "club": "Crystal Palace",
+    "wikidataId": "Q21286402",
+    "espnId": "238004",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "chris-richards",
+    "name": "Chris Richards",
+    "sport": "Football",
+    "country": "USA",
+    "club": "Crystal Palace",
+    "wikidataId": "Q60839691",
+    "espnId": "272585",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "oscar-mingueza",
+    "name": "Óscar Mingueza",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "Crystal Palace",
+    "wikidataId": "Q102292155",
+    "espnId": "276546",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "tyrick-mitchell",
+    "name": "Tyrick Mitchell",
+    "sport": "Football",
+    "country": "England",
+    "club": "Crystal Palace",
+    "wikidataId": "Q96943831",
+    "espnId": "300853",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "chadi-riad",
+    "name": "Chadi Riad",
+    "sport": "Football",
+    "country": "Morocco",
+    "club": "Crystal Palace",
+    "wikidataId": "Q104784108",
+    "espnId": "307870",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "anan-khalaili",
+    "name": "Anan Khalaili",
+    "sport": "Football",
+    "country": "Israel",
+    "club": "Crystal Palace",
+    "wikidataId": "Q118206666",
+    "espnId": "332648",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "caleb-kporha",
+    "name": "Caleb Kporha",
+    "sport": "Football",
+    "country": "England",
+    "club": "Crystal Palace",
+    "wikidataId": "Q131109014",
+    "espnId": "358084",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "jaydee-canvot",
+    "name": "Jaydee Canvot",
+    "sport": "Football",
+    "country": "France",
+    "club": "Crystal Palace",
+    "wikidataId": "Q129404148",
+    "espnId": "386252",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "honest-ahanor",
+    "name": "Honest Ahanor",
+    "sport": "Football",
+    "country": "Italy",
+    "club": "Crystal Palace",
+    "wikidataId": "Q129796620",
+    "espnId": "388605",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "george-king",
+    "name": "George King",
+    "sport": "Football",
+    "country": "England",
+    "club": "Crystal Palace",
+    "wikidataId": "Q5541344",
+    "espnId": "400110",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "dean-benamar",
+    "name": "Dean Benamar",
+    "sport": "Football",
+    "country": "England",
+    "club": "Crystal Palace",
+    "wikidataId": "Q137452927",
+    "espnId": "403867",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "charlie-walker-smith",
+    "name": "Charlie Walker-Smith",
+    "sport": "Football",
+    "country": "Wales",
+    "club": "Crystal Palace",
+    "wikidataId": null,
+    "espnId": "409810",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "nathanael-james-kalembo",
+    "name": "Nathanael James Kalembo",
+    "sport": "Football",
+    "country": "Unknown",
+    "club": "Crystal Palace",
+    "wikidataId": null,
+    "espnId": "3141489",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "will-hughes",
+    "name": "Will Hughes",
+    "sport": "Football",
+    "country": "England",
+    "club": "Crystal Palace",
+    "wikidataId": "Q133920",
+    "espnId": "168421",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "jefferson-lerma",
+    "name": "Jefferson Lerma",
+    "sport": "Football",
+    "country": "Colombia",
+    "club": "Crystal Palace",
+    "wikidataId": "Q16300824",
+    "espnId": "197399",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "daichi-kamada",
+    "name": "Daichi Kamada",
+    "sport": "Football",
+    "country": "Japan",
+    "club": "Crystal Palace",
+    "wikidataId": "Q20039495",
+    "espnId": "219362",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "cheick-doucoure",
+    "name": "Cheick Doucouré",
+    "sport": "Football",
+    "country": "Mali",
+    "club": "Crystal Palace",
+    "wikidataId": "Q47490408",
+    "espnId": "266628",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "quinten-timber",
+    "name": "Quinten Timber",
+    "sport": "Football",
+    "country": "Netherlands",
+    "club": "Crystal Palace",
+    "wikidataId": "Q53996595",
+    "espnId": "282230",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "yeremy-pino",
+    "name": "Yéremy Pino",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "Crystal Palace",
+    "wikidataId": "Q100735281",
+    "espnId": "297370",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "dario-osorio",
+    "name": "Darío Osorio",
+    "sport": "Football",
+    "country": "Chile",
+    "club": "Crystal Palace",
+    "wikidataId": "Q110805295",
+    "espnId": "315668",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "adam-wharton",
+    "name": "Adam Wharton",
+    "sport": "Football",
+    "country": "England",
+    "club": "Crystal Palace",
+    "wikidataId": "Q113488911",
+    "espnId": "333419",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "sebastian-williams",
+    "name": "Sebastian Williams",
+    "sport": "Football",
+    "country": "England",
+    "club": "Crystal Palace",
+    "wikidataId": "Q137784679",
+    "espnId": "380963",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "ismaila-sarr",
+    "name": "Ismaïla Sarr",
+    "sport": "Football",
+    "country": "Senegal",
+    "club": "Crystal Palace",
+    "wikidataId": "Q26924482",
+    "espnId": "241012",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "jean-philippe-mateta",
+    "name": "Jean-Philippe Mateta",
+    "sport": "Football",
+    "country": "France",
+    "club": "Crystal Palace",
+    "wikidataId": "Q26964668",
+    "espnId": "241187",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "jørgen-strand-larsen",
+    "name": "Jørgen Strand Larsen",
+    "sport": "Football",
+    "country": "Norway",
+    "club": "Crystal Palace",
+    "wikidataId": "Q28933132",
+    "espnId": "252747",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "eddie-nketiah",
+    "name": "Eddie Nketiah",
+    "sport": "Football",
+    "country": "England",
+    "club": "Crystal Palace",
+    "wikidataId": "Q41259115",
+    "espnId": "259486",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "dwight-mcneil",
+    "name": "Dwight McNeil",
+    "sport": "Football",
+    "country": "England",
+    "club": "Crystal Palace",
+    "wikidataId": "Q53652291",
+    "espnId": "273495",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "evann-guessand",
+    "name": "Evann Guessand",
+    "sport": "Football",
+    "country": "Ivory Coast",
+    "club": "Crystal Palace",
+    "wikidataId": "Q98593672",
+    "espnId": "288924",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "zavier-gozo",
+    "name": "Zavier Gozo",
+    "sport": "Football",
+    "country": "USA",
+    "club": "Crystal Palace",
+    "wikidataId": "Q123090257",
+    "espnId": "374519",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "mark-travers",
+    "name": "Mark Travers",
+    "sport": "Football",
+    "country": "Republic of Ireland",
+    "club": "Everton",
+    "wikidataId": "Q59913688",
+    "espnId": "7441",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "tom-king",
+    "name": "Tom King",
+    "sport": "Football",
+    "country": "Wales",
+    "club": "Everton",
+    "wikidataId": "Q123600895",
+    "espnId": "148515",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "jordan-pickford",
+    "name": "Jordan Pickford",
+    "sport": "Football",
+    "country": "England",
+    "club": "Everton",
+    "wikidataId": "Q13014035",
+    "espnId": "159443",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "michael-keane",
+    "name": "Michael Keane",
+    "sport": "Football",
+    "country": "England",
+    "club": "Everton",
+    "wikidataId": "Q80712",
+    "espnId": "4946",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "james-tarkowski",
+    "name": "James Tarkowski",
+    "sport": "Football",
+    "country": "England",
+    "club": "Everton",
+    "wikidataId": "Q6144020",
+    "espnId": "155226",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "vitaliy-mykolenko",
+    "name": "Vitaliy Mykolenko",
+    "sport": "Football",
+    "country": "Ukraine",
+    "club": "Everton",
+    "wikidataId": "Q37875995",
+    "espnId": "262594",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "jake-obrien",
+    "name": "Jake O'Brien",
+    "sport": "Football",
+    "country": "Republic of Ireland",
+    "club": "Everton",
+    "wikidataId": "Q110565461",
+    "espnId": "283586",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "jarrad-branthwaite",
+    "name": "Jarrad Branthwaite",
+    "sport": "Football",
+    "country": "England",
+    "club": "Everton",
+    "wikidataId": "Q70780349",
+    "espnId": "286965",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "jack-grealish",
+    "name": "Jack Grealish",
+    "sport": "Football",
+    "country": "England",
+    "club": "Everton",
+    "wikidataId": "Q16056053",
+    "espnId": "172850",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "christian-nørgaard",
+    "name": "Christian Nørgaard",
+    "sport": "Football",
+    "country": "Denmark",
+    "club": "Everton",
+    "wikidataId": "Q5109980",
+    "espnId": "178077",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "ainsley-maitland-niles",
+    "name": "Ainsley Maitland-Niles",
+    "sport": "Football",
+    "country": "England",
+    "club": "Everton",
+    "wikidataId": "Q18614641",
+    "espnId": "214402",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "kiernan-dewsbury-hall",
+    "name": "Kiernan Dewsbury-Hall",
+    "sport": "Football",
+    "country": "England",
+    "club": "Everton",
+    "wikidataId": "Q83632882",
+    "espnId": "252389",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "james-garner",
+    "name": "James Garner",
+    "sport": "Football",
+    "country": "England",
+    "club": "Everton",
+    "wikidataId": "Q61908191",
+    "espnId": "276220",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "hayden-hackney",
+    "name": "Hayden Hackney",
+    "sport": "Football",
+    "country": "England",
+    "club": "Everton",
+    "wikidataId": "Q104764328",
+    "espnId": "282978",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "charly-alcaraz",
+    "name": "Charly Alcaraz",
+    "sport": "Football",
+    "country": "Argentina",
+    "club": "Everton",
+    "wikidataId": "Q88130791",
+    "espnId": "302162",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "merlin-rohl",
+    "name": "Merlin Röhl",
+    "sport": "Football",
+    "country": "Germany",
+    "club": "Everton",
+    "wikidataId": "Q99752352",
+    "espnId": "311963",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "harrison-armstrong",
+    "name": "Harrison Armstrong",
+    "sport": "Football",
+    "country": "England",
+    "club": "Everton",
+    "wikidataId": "Q129702132",
+    "espnId": "378458",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "harvey-foster",
+    "name": "Harvey Foster",
+    "sport": "Football",
+    "country": "England",
+    "club": "Everton",
+    "wikidataId": null,
+    "espnId": "392052",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "malik-olayiwola",
+    "name": "Malik Olayiwola",
+    "sport": "Football",
+    "country": "England",
+    "club": "Everton",
+    "wikidataId": null,
+    "espnId": "410322",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "brennan-johnson",
+    "name": "Brennan Johnson",
+    "sport": "Football",
+    "country": "Wales",
+    "club": "Everton",
+    "wikidataId": "Q66108160",
+    "espnId": "291307",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "thierno-barry",
+    "name": "Thierno Barry",
+    "sport": "Football",
+    "country": "France",
+    "club": "Everton",
+    "wikidataId": "Q108413798",
+    "espnId": "301166",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "tyler-dibling",
+    "name": "Tyler Dibling",
+    "sport": "Football",
+    "country": "England",
+    "club": "Everton",
+    "wikidataId": "Q115973966",
+    "espnId": "340640",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "braiden-graham",
+    "name": "Braiden Graham",
+    "sport": "Football",
+    "country": "Northern Ireland",
+    "club": "Everton",
+    "wikidataId": "Q123554514",
+    "espnId": "367559",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "tyrique-george",
+    "name": "Tyrique George",
+    "sport": "Football",
+    "country": "England",
+    "club": "Everton",
+    "wikidataId": "Q123002942",
+    "espnId": "368864",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "benjamin-lecomte",
+    "name": "Benjamin Lecomte",
+    "sport": "Football",
+    "country": "France",
+    "club": "Fulham",
+    "wikidataId": "Q2070900",
+    "espnId": "149517",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "bernd-leno",
+    "name": "Bernd Leno",
+    "sport": "Football",
+    "country": "Germany",
+    "club": "Fulham",
+    "wikidataId": "Q309966",
+    "espnId": "153765",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "alex-borto",
+    "name": "Alex Borto",
+    "sport": "Football",
+    "country": "USA",
+    "club": "Fulham",
+    "wikidataId": "Q141321320",
+    "espnId": "362553",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "dino-kaiser",
+    "name": "Dino Kaiser",
+    "sport": "Football",
+    "country": "England",
+    "club": "Fulham",
+    "wikidataId": null,
+    "espnId": "379392",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "kenny-tete",
+    "name": "Kenny Tete",
+    "sport": "Football",
+    "country": "Netherlands",
+    "club": "Fulham",
+    "wikidataId": "Q14495103",
+    "espnId": "190974",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "joachim-andersen",
+    "name": "Joachim Andersen",
+    "sport": "Football",
+    "country": "Denmark",
+    "club": "Fulham",
+    "wikidataId": "Q15943423",
+    "espnId": "196081",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "timothy-castagne",
+    "name": "Timothy Castagne",
+    "sport": "Football",
+    "country": "Belgium",
+    "club": "Fulham",
+    "wikidataId": "Q18041089",
+    "espnId": "197163",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "antonee-robinson",
+    "name": "Antonee Robinson",
+    "sport": "Football",
+    "country": "USA",
+    "club": "Fulham",
+    "wikidataId": "Q35778151",
+    "espnId": "222396",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "jorge-cuenca",
+    "name": "Jorge Cuenca",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "Fulham",
+    "wikidataId": "Q28972640",
+    "espnId": "252031",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "calvin-bassey",
+    "name": "Calvin Bassey",
+    "sport": "Football",
+    "country": "Nigeria",
+    "club": "Fulham",
+    "wikidataId": "Q97059010",
+    "espnId": "263110",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "david-affengruber",
+    "name": "David Affengruber",
+    "sport": "Football",
+    "country": "Austria",
+    "club": "Fulham",
+    "wikidataId": "Q65948590",
+    "espnId": "313230",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "cesar-palacios",
+    "name": "César Palacios",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "Fulham",
+    "wikidataId": "Q3780249",
+    "espnId": "12172",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "dan-casey",
+    "name": "Dan Casey",
+    "sport": "Football",
+    "country": "England",
+    "club": "Fulham",
+    "wikidataId": "Q106684900",
+    "espnId": "127035",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "tom-cairney",
+    "name": "Tom Cairney",
+    "sport": "Football",
+    "country": "Scotland",
+    "club": "Fulham",
+    "wikidataId": "Q1061904",
+    "espnId": "140033",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "harrison-reed",
+    "name": "Harrison Reed",
+    "sport": "Football",
+    "country": "England",
+    "club": "Fulham",
+    "wikidataId": "Q15054978",
+    "espnId": "193246",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "sander-berge",
+    "name": "Sander Berge",
+    "sport": "Football",
+    "country": "Norway",
+    "club": "Fulham",
+    "wikidataId": "Q20675980",
+    "espnId": "218998",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "ryan-sessegnon",
+    "name": "Ryan Sessegnon",
+    "sport": "Football",
+    "country": "England",
+    "club": "Fulham",
+    "wikidataId": "Q26250297",
+    "espnId": "241328",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "emile-smith-rowe",
+    "name": "Emile Smith Rowe",
+    "sport": "Football",
+    "country": "England",
+    "club": "Fulham",
+    "wikidataId": "Q55820249",
+    "espnId": "266697",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "oscar-bobb",
+    "name": "Oscar Bobb",
+    "sport": "Football",
+    "country": "Norway",
+    "club": "Fulham",
+    "wikidataId": "Q110466658",
+    "espnId": "307111",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "shea-charles",
+    "name": "Shea Charles",
+    "sport": "Football",
+    "country": "Northern Ireland",
+    "club": "Fulham",
+    "wikidataId": "Q112214607",
+    "espnId": "324164",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "hugo-larsson",
+    "name": "Hugo Larsson",
+    "sport": "Football",
+    "country": "Sweden",
+    "club": "Fulham",
+    "wikidataId": "Q111586862",
+    "espnId": "336460",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "manuel-angel",
+    "name": "Manuel Ángel",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "Fulham",
+    "wikidataId": "Q56811042",
+    "espnId": "364812",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "chibuzo-nwoko",
+    "name": "Chibuzo Nwoko",
+    "sport": "Football",
+    "country": "England",
+    "club": "Fulham",
+    "wikidataId": "Q141582821",
+    "espnId": "365351",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "josh-king",
+    "name": "Josh King",
+    "sport": "Football",
+    "country": "England",
+    "club": "Fulham",
+    "wikidataId": "Q436237",
+    "espnId": "409541",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "gonzalo-garcia",
+    "name": "Gonzalo García",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "Fulham",
+    "wikidataId": "Q102804166",
+    "espnId": "87297",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "alex-iwobi",
+    "name": "Alex Iwobi",
+    "sport": "Football",
+    "country": "Nigeria",
+    "club": "Fulham",
+    "wikidataId": "Q21091691",
+    "espnId": "175063",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "rodrigo-muniz",
+    "name": "Rodrigo Muniz",
+    "sport": "Football",
+    "country": "Brazil",
+    "club": "Fulham",
+    "wikidataId": "Q97097982",
+    "espnId": "301525",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "kevin",
+    "name": "Kevin",
+    "sport": "Football",
+    "country": "Brazil",
+    "club": "Fulham",
+    "wikidataId": "Q605834",
+    "espnId": "330764",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "jonah-kusi-asare",
+    "name": "Jonah Kusi-Asare",
+    "sport": "Football",
+    "country": "Sweden",
+    "club": "Fulham",
+    "wikidataId": "Q122227001",
+    "espnId": "369363",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "macauley-zepa",
+    "name": "Macauley Zepa",
+    "sport": "Football",
+    "country": "France",
+    "club": "Fulham",
+    "wikidataId": null,
+    "espnId": "392697",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "jack-butland",
+    "name": "Jack Butland",
+    "sport": "Football",
+    "country": "England",
+    "club": "Hull City",
+    "wikidataId": "Q313089",
+    "espnId": "157933",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "dillon-phillips",
+    "name": "Dillon Phillips",
+    "sport": "Football",
+    "country": "England",
+    "club": "Hull City",
+    "wikidataId": "Q17496506",
+    "espnId": "191603",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "konstantinos-tzolakis",
+    "name": "Konstantinos Tzolakis",
+    "sport": "Football",
+    "country": "Greece",
+    "club": "Hull City",
+    "wikidataId": "Q67228775",
+    "espnId": "284199",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "archie-howard",
+    "name": "Archie Howard",
+    "sport": "Football",
+    "country": "England",
+    "club": "Hull City",
+    "wikidataId": "Q56811899",
+    "espnId": "414372",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "john-egan",
+    "name": "John Egan",
+    "sport": "Football",
+    "country": "Republic of Ireland",
+    "club": "Hull City",
+    "wikidataId": "Q150332",
+    "espnId": "168424",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "semi-ajayi",
+    "name": "Semi Ajayi",
+    "sport": "Football",
+    "country": "Nigeria",
+    "club": "Hull City",
+    "wikidataId": "Q21592164",
+    "espnId": "178051",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "matt-targett",
+    "name": "Matt Targett",
+    "sport": "Football",
+    "country": "England",
+    "club": "Hull City",
+    "wikidataId": "Q18128628",
+    "espnId": "192929",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "paddy-mcnair",
+    "name": "Paddy McNair",
+    "sport": "Football",
+    "country": "Northern Ireland",
+    "club": "Hull City",
+    "wikidataId": "Q18142105",
+    "espnId": "210139",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "lewie-coyle",
+    "name": "Lewie Coyle",
+    "sport": "Football",
+    "country": "England",
+    "club": "Hull City",
+    "wikidataId": "Q22003774",
+    "espnId": "231826",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "ryan-giles",
+    "name": "Ryan Giles",
+    "sport": "Football",
+    "country": "England",
+    "club": "Hull City",
+    "wikidataId": "Q59914064",
+    "espnId": "243576",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "brooke-norton-cuffy",
+    "name": "Brooke Norton-Cuffy",
+    "sport": "Football",
+    "country": "England",
+    "club": "Hull City",
+    "wikidataId": "Q110654763",
+    "espnId": "311173",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "charlie-hughes",
+    "name": "Charlie Hughes",
+    "sport": "Football",
+    "country": "England",
+    "club": "Hull City",
+    "wikidataId": "Q116413058",
+    "espnId": "326187",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "nobel-mendy",
+    "name": "Nobel Mendy",
+    "sport": "Football",
+    "country": "Senegal",
+    "club": "Hull City",
+    "wikidataId": "Q116053269",
+    "espnId": "356212",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "lucas-herrington",
+    "name": "Lucas Herrington",
+    "sport": "Football",
+    "country": "Australia",
+    "club": "Hull City",
+    "wikidataId": "Q133105064",
+    "espnId": "392320",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "matt-crooks",
+    "name": "Matt Crooks",
+    "sport": "Football",
+    "country": "England",
+    "club": "Hull City",
+    "wikidataId": "Q17496496",
+    "espnId": "153613",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "kieran-dowell",
+    "name": "Kieran Dowell",
+    "sport": "Football",
+    "country": "England",
+    "club": "Hull City",
+    "wikidataId": "Q18627270",
+    "espnId": "194114",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "abdulkadir-omur",
+    "name": "Abdülkadir Ömür",
+    "sport": "Football",
+    "country": "Türkiye",
+    "club": "Hull City",
+    "wikidataId": "Q27832286",
+    "espnId": "239750",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "regan-slater",
+    "name": "Regan Slater",
+    "sport": "Football",
+    "country": "England",
+    "club": "Hull City",
+    "wikidataId": "Q48545157",
+    "espnId": "249851",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "hidemasa-morita",
+    "name": "Hidemasa Morita",
+    "sport": "Football",
+    "country": "Japan",
+    "club": "Hull City",
+    "wikidataId": "Q56254739",
+    "espnId": "270752",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "lucas-gourna-douath",
+    "name": "Lucas Gourna-Douath",
+    "sport": "Football",
+    "country": "France",
+    "club": "Hull City",
+    "wikidataId": "Q97349304",
+    "espnId": "303338",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "eliot-matazo",
+    "name": "Eliot Matazo",
+    "sport": "Football",
+    "country": "Belgium",
+    "club": "Hull City",
+    "wikidataId": "Q98829607",
+    "espnId": "306055",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "darko-gyabi",
+    "name": "Darko Gyabi",
+    "sport": "Football",
+    "country": "England",
+    "club": "Hull City",
+    "wikidataId": "Q112801051",
+    "espnId": "308216",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "tim-iroegbunam",
+    "name": "Tim Iroegbunam",
+    "sport": "Football",
+    "country": "England",
+    "club": "Hull City",
+    "wikidataId": "Q111027477",
+    "espnId": "310599",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "oscar-zambrano",
+    "name": "Óscar Zambrano",
+    "sport": "Football",
+    "country": "Ecuador",
+    "club": "Hull City",
+    "wikidataId": "Q113467730",
+    "espnId": "328740",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "jens-hjerto-dahl",
+    "name": "Jens Hjerto Dahl",
+    "sport": "Football",
+    "country": "Norway",
+    "club": "Hull City",
+    "wikidataId": "Q119997086",
+    "espnId": "354149",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "elliot-stroud",
+    "name": "Elliot Stroud",
+    "sport": "Football",
+    "country": "Sweden",
+    "club": "Hull City",
+    "wikidataId": "Q117789805",
+    "espnId": "357145",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "christos-mouzakitis",
+    "name": "Christos Mouzakitis",
+    "sport": "Football",
+    "country": "Greece",
+    "club": "Hull City",
+    "wikidataId": "Q126031006",
+    "espnId": "387657",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "oliver-mcburnie",
+    "name": "Oliver McBurnie",
+    "sport": "Football",
+    "country": "Scotland",
+    "club": "Hull City",
+    "wikidataId": "Q16239659",
+    "espnId": "193010",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "sorba-thomas",
+    "name": "Sorba Thomas",
+    "sport": "Football",
+    "country": "Wales",
+    "club": "Hull City",
+    "wikidataId": "Q105482087",
+    "espnId": "250478",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "joe-gelhardt",
+    "name": "Joe Gelhardt",
+    "sport": "Football",
+    "country": "England",
+    "club": "Hull City",
+    "wikidataId": "Q62209358",
+    "espnId": "277531",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "mohamed-ali-cho",
+    "name": "Mohamed-Ali Cho",
+    "sport": "Football",
+    "country": "France",
+    "club": "Hull City",
+    "wikidataId": "Q98777530",
+    "espnId": "306557",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "mohamed-belloumi",
+    "name": "Mohamed Belloumi",
+    "sport": "Football",
+    "country": "Algeria",
+    "club": "Hull City",
+    "wikidataId": "Q107294602",
+    "espnId": "320417",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "ilyas-ansah",
+    "name": "Ilyas Ansah",
+    "sport": "Football",
+    "country": "Germany",
+    "club": "Hull City",
+    "wikidataId": "Q124260632",
+    "espnId": "366363",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "robinio-vaz",
+    "name": "Robinio Vaz",
+    "sport": "Football",
+    "country": "France",
+    "club": "Hull City",
+    "wikidataId": "Q131826846",
+    "espnId": "377894",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "david-button",
+    "name": "David Button",
+    "sport": "Football",
+    "country": "England",
+    "club": "Ipswich Town",
+    "wikidataId": "Q1173879",
+    "espnId": "111337",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "christian-walton",
+    "name": "Christian Walton",
+    "sport": "Football",
+    "country": "England",
+    "club": "Ipswich Town",
+    "wikidataId": "Q18387424",
+    "espnId": "168746",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "alex-palmer",
+    "name": "Alex Palmer",
+    "sport": "Football",
+    "country": "England",
+    "club": "Ipswich Town",
+    "wikidataId": "Q60733809",
+    "espnId": "219390",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "kjell-scherpen",
+    "name": "Kjell Scherpen",
+    "sport": "Football",
+    "country": "Netherlands",
+    "club": "Ipswich Town",
+    "wikidataId": "Q42913004",
+    "espnId": "246244",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "darnell-furlong",
+    "name": "Darnell Furlong",
+    "sport": "Football",
+    "country": "England",
+    "club": "Ipswich Town",
+    "wikidataId": "Q19356677",
+    "espnId": "215075",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "issa-diop",
+    "name": "Issa Diop",
+    "sport": "Football",
+    "country": "Morocco",
+    "club": "Ipswich Town",
+    "wikidataId": "Q21621180",
+    "espnId": "230963",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "dara-oshea",
+    "name": "Dara O'Shea",
+    "sport": "Football",
+    "country": "Republic of Ireland",
+    "club": "Ipswich Town",
+    "wikidataId": "Q56331751",
+    "espnId": "243440",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "cedric-kipre",
+    "name": "Cedric Kipre",
+    "sport": "Football",
+    "country": "France",
+    "club": "Ipswich Town",
+    "wikidataId": "Q33129919",
+    "espnId": "243648",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "leif-davis",
+    "name": "Leif Davis",
+    "sport": "Football",
+    "country": "England",
+    "club": "Ipswich Town",
+    "wikidataId": "Q60194671",
+    "espnId": "283086",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "jacob-greaves",
+    "name": "Jacob Greaves",
+    "sport": "Football",
+    "country": "England",
+    "club": "Ipswich Town",
+    "wikidataId": "Q66685109",
+    "espnId": "291174",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "abdoul-ouattara",
+    "name": "Abdoul Ouattara",
+    "sport": "Football",
+    "country": "France",
+    "club": "Ipswich Town",
+    "wikidataId": "Q131366878",
+    "espnId": "336794",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "julio-enciso",
+    "name": "Julio Enciso",
+    "sport": "Football",
+    "country": "Paraguay",
+    "club": "Ipswich Town",
+    "wikidataId": "Q85872272",
+    "espnId": "20975",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "jack-taylor",
+    "name": "Jack Taylor",
+    "sport": "Football",
+    "country": "England",
+    "club": "Ipswich Town",
+    "wikidataId": "Q541351",
+    "espnId": "139744",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "sasa-lukic",
+    "name": "Sasa Lukic",
+    "sport": "Football",
+    "country": "Serbia",
+    "club": "Ipswich Town",
+    "wikidataId": "Q19594166",
+    "espnId": "222300",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "exequiel-palacios",
+    "name": "Exequiel Palacios",
+    "sport": "Football",
+    "country": "Argentina",
+    "club": "Ipswich Town",
+    "wikidataId": "Q19345715",
+    "espnId": "228393",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "azor-matusiwa",
+    "name": "Azor Matusiwa",
+    "sport": "Football",
+    "country": "Netherlands",
+    "club": "Ipswich Town",
+    "wikidataId": "Q27908084",
+    "espnId": "246825",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "florentino",
+    "name": "Florentino",
+    "sport": "Football",
+    "country": "Portugal",
+    "club": "Ipswich Town",
+    "wikidataId": "Q20872217",
+    "espnId": "256607",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "marcelino-nunez",
+    "name": "Marcelino Núñez",
+    "sport": "Football",
+    "country": "Chile",
+    "club": "Ipswich Town",
+    "wikidataId": "Q87447048",
+    "espnId": "301554",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "kasey-mcateer",
+    "name": "Kasey McAteer",
+    "sport": "Football",
+    "country": "England",
+    "club": "Ipswich Town",
+    "wikidataId": "Q110086287",
+    "espnId": "307073",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "anis-mehmeti",
+    "name": "Anis Mehmeti",
+    "sport": "Football",
+    "country": "Albania",
+    "club": "Ipswich Town",
+    "wikidataId": "Q101310788",
+    "espnId": "308891",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "matthew-charles-compton",
+    "name": "Matthew Charles Compton",
+    "sport": "Football",
+    "country": "Unknown",
+    "club": "Ipswich Town",
+    "wikidataId": null,
+    "espnId": "3132863",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "chuba-akpom",
+    "name": "Chuba Akpom",
+    "sport": "Football",
+    "country": "England",
+    "club": "Ipswich Town",
+    "wikidataId": "Q13467456",
+    "espnId": "181092",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "zian-flemming",
+    "name": "Zian Flemming",
+    "sport": "Football",
+    "country": "Netherlands",
+    "club": "Ipswich Town",
+    "wikidataId": "Q40451970",
+    "espnId": "261598",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "jack-clarke",
+    "name": "Jack Clarke",
+    "sport": "Football",
+    "country": "England",
+    "club": "Ipswich Town",
+    "wikidataId": "Q57078908",
+    "espnId": "269343",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "daizen-maeda",
+    "name": "Daizen Maeda",
+    "sport": "Football",
+    "country": "Japan",
+    "club": "Ipswich Town",
+    "wikidataId": "Q27990906",
+    "espnId": "286347",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "jaden-philogene",
+    "name": "Jaden Philogene",
+    "sport": "Football",
+    "country": "England",
+    "club": "Ipswich Town",
+    "wikidataId": "Q106916429",
+    "espnId": "295370",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "fatawu-issahaku",
+    "name": "Fatawu Issahaku",
+    "sport": "Football",
+    "country": "Ghana",
+    "club": "Ipswich Town",
+    "wikidataId": null,
+    "espnId": "318680",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "emersonn",
+    "name": "Emersonn",
+    "sport": "Football",
+    "country": "Brazil",
+    "club": "Ipswich Town",
+    "wikidataId": "Q117089936",
+    "espnId": "322654",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "sindre-walle-egeli",
+    "name": "Sindre Walle Egeli",
+    "sport": "Football",
+    "country": "Norway",
+    "club": "Ipswich Town",
+    "wikidataId": "Q116464263",
+    "espnId": "330045",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "alex-cairns",
+    "name": "Alex Cairns",
+    "sport": "Football",
+    "country": "England",
+    "club": "Leeds United",
+    "wikidataId": "Q4716779",
+    "espnId": "164148",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "michael-zetterer",
+    "name": "Michael Zetterer",
+    "sport": "Football",
+    "country": "Germany",
+    "club": "Leeds United",
+    "wikidataId": "Q17124764",
+    "espnId": "184550",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "james-trafford",
+    "name": "James Trafford",
+    "sport": "Football",
+    "country": "England",
+    "club": "Leeds United",
+    "wikidataId": "Q107985608",
+    "espnId": "307118",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "darryl-ombang",
+    "name": "Darryl Ombang",
+    "sport": "Football",
+    "country": "England",
+    "club": "Leeds United",
+    "wikidataId": "Q142540915",
+    "espnId": "346913",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "rory-mahady",
+    "name": "Rory Mahady",
+    "sport": "Football",
+    "country": "Scotland",
+    "club": "Leeds United",
+    "wikidataId": "Q132732272",
+    "espnId": "407583",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "nico-elvedi",
+    "name": "Nico Elvedi",
+    "sport": "Football",
+    "country": "Switzerland",
+    "club": "Leeds United",
+    "wikidataId": "Q18637339",
+    "espnId": "212237",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "james-justin",
+    "name": "James Justin",
+    "sport": "Football",
+    "country": "England",
+    "club": "Leeds United",
+    "wikidataId": "Q26251403",
+    "espnId": "231863",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "joe-rodon",
+    "name": "Joe Rodon",
+    "sport": "Football",
+    "country": "Wales",
+    "club": "Leeds United",
+    "wikidataId": "Q47658470",
+    "espnId": "232325",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "jayden-bogle",
+    "name": "Jayden Bogle",
+    "sport": "Football",
+    "country": "England",
+    "club": "Leeds United",
+    "wikidataId": "Q56223640",
+    "espnId": "243408",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "gabriel-gudmundsson",
+    "name": "Gabriel Gudmundsson",
+    "sport": "Football",
+    "country": "Sweden",
+    "club": "Leeds United",
+    "wikidataId": "Q29318963",
+    "espnId": "250166",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "melvin-bard",
+    "name": "Melvin Bard",
+    "sport": "Football",
+    "country": "France",
+    "club": "Leeds United",
+    "wikidataId": "Q55865078",
+    "espnId": "265923",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "jaka-bijol",
+    "name": "Jaka Bijol",
+    "sport": "Football",
+    "country": "Slovenia",
+    "club": "Leeds United",
+    "wikidataId": "Q47088780",
+    "espnId": "274649",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "tarik-muharemovic",
+    "name": "Tarik Muharemovic",
+    "sport": "Football",
+    "country": "Bosnia and Herzegovina",
+    "club": "Leeds United",
+    "wikidataId": "Q106620882",
+    "espnId": "318390",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "jayden-lienou",
+    "name": "Jayden Lienou",
+    "sport": "Football",
+    "country": "Wales",
+    "club": "Leeds United",
+    "wikidataId": "Q140047230",
+    "espnId": "408959",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "ilia-gruev",
+    "name": "Ilia Gruev",
+    "sport": "Football",
+    "country": "Bulgaria",
+    "club": "Leeds United",
+    "wikidataId": "Q66433945",
+    "espnId": "30116",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "ethan-ampadu",
+    "name": "Ethan Ampadu",
+    "sport": "Football",
+    "country": "Wales",
+    "club": "Leeds United",
+    "wikidataId": "Q26250324",
+    "espnId": "241317",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "sean-longstaff",
+    "name": "Sean Longstaff",
+    "sport": "Football",
+    "country": "England",
+    "club": "Leeds United",
+    "wikidataId": "Q28542599",
+    "espnId": "251658",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "ao-tanaka",
+    "name": "Ao Tanaka",
+    "sport": "Football",
+    "country": "Japan",
+    "club": "Leeds United",
+    "wikidataId": "Q27920148",
+    "espnId": "253173",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "brenden-aaronson",
+    "name": "Brenden Aaronson",
+    "sport": "Football",
+    "country": "USA",
+    "club": "Leeds United",
+    "wikidataId": "Q33129609",
+    "espnId": "259653",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "anton-stach",
+    "name": "Anton Stach",
+    "sport": "Football",
+    "country": "Germany",
+    "club": "Leeds United",
+    "wikidataId": "Q66712655",
+    "espnId": "304802",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "rhys-chadwick",
+    "name": "Rhys Chadwick",
+    "sport": "Football",
+    "country": "England",
+    "club": "Leeds United",
+    "wikidataId": "Q142541003",
+    "espnId": "407584",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "alfie-cresswell",
+    "name": "Alfie Cresswell",
+    "sport": "Football",
+    "country": "England",
+    "club": "Leeds United",
+    "wikidataId": "Q142540786",
+    "espnId": "408489",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "callum-mills",
+    "name": "Callum Mills",
+    "sport": "Football",
+    "country": "England",
+    "club": "Leeds United",
+    "wikidataId": "Q21622053",
+    "espnId": "409924",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "harry-wilson",
+    "name": "Harry Wilson",
+    "sport": "Football",
+    "country": "Wales",
+    "club": "Leeds United",
+    "wikidataId": "Q2476368",
+    "espnId": "194801",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "dominic-calvert-lewin",
+    "name": "Dominic Calvert-Lewin",
+    "sport": "Football",
+    "country": "England",
+    "club": "Leeds United",
+    "wikidataId": "Q19956709",
+    "espnId": "197717",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "daniel-james",
+    "name": "Daniel James",
+    "sport": "Football",
+    "country": "Wales",
+    "club": "Leeds United",
+    "wikidataId": "Q30689579",
+    "espnId": "203072",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "lukas-nmecha",
+    "name": "Lukas Nmecha",
+    "sport": "Football",
+    "country": "Germany",
+    "club": "Leeds United",
+    "wikidataId": "Q39082413",
+    "espnId": "258956",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "noah-okafor",
+    "name": "Noah Okafor",
+    "sport": "Football",
+    "country": "Switzerland",
+    "club": "Leeds United",
+    "wikidataId": "Q55286732",
+    "espnId": "270641",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "jean-matteo-bahoya",
+    "name": "Jean-Mattéo Bahoya",
+    "sport": "Football",
+    "country": "France",
+    "club": "Leeds United",
+    "wikidataId": "Q116052667",
+    "espnId": "346662",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "freddie-woodman",
+    "name": "Freddie Woodman",
+    "sport": "Football",
+    "country": "England",
+    "club": "Liverpool",
+    "wikidataId": "Q20127322",
+    "espnId": "194121",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "alisson-becker",
+    "name": "Alisson Becker",
+    "sport": "Football",
+    "country": "Brazil",
+    "club": "Liverpool",
+    "wikidataId": "Q18237361",
+    "espnId": "196876",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "giorgi-mamardashvili",
+    "name": "Giorgi Mamardashvili",
+    "sport": "Football",
+    "country": "Georgia",
+    "club": "Liverpool",
+    "wikidataId": "Q99529077",
+    "espnId": "274742",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "vitezslav-jaros",
+    "name": "Vitezslav Jaros",
+    "sport": "Football",
+    "country": "Czechia",
+    "club": "Liverpool",
+    "wikidataId": "Q112503285",
+    "espnId": "289840",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "harvey-davies",
+    "name": "Harvey Davies",
+    "sport": "Football",
+    "country": "England",
+    "club": "Liverpool",
+    "wikidataId": "Q115145113",
+    "espnId": "315879",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "luke-chambers",
+    "name": "Luke Chambers",
+    "sport": "Football",
+    "country": "England",
+    "club": "Liverpool",
+    "wikidataId": "Q653228",
+    "espnId": "32572",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "joe-gomez",
+    "name": "Joe Gomez",
+    "sport": "Football",
+    "country": "England",
+    "club": "Liverpool",
+    "wikidataId": "Q17505113",
+    "espnId": "102053",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "kostas-tsimikas",
+    "name": "Kostas Tsimikas",
+    "sport": "Football",
+    "country": "Greece",
+    "club": "Liverpool",
+    "wikidataId": "Q22005877",
+    "espnId": "226177",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "conor-bradley",
+    "name": "Conor Bradley",
+    "sport": "Football",
+    "country": "Northern Ireland",
+    "club": "Liverpool",
+    "wikidataId": "Q107031318",
+    "espnId": "250183",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "ronald-araujo",
+    "name": "Ronald Araujo",
+    "sport": "Football",
+    "country": "Uruguay",
+    "club": "Liverpool",
+    "wikidataId": "Q56332606",
+    "espnId": "270821",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "jeremie-frimpong",
+    "name": "Jeremie Frimpong",
+    "sport": "Football",
+    "country": "Netherlands",
+    "club": "Liverpool",
+    "wikidataId": "Q67198835",
+    "espnId": "281119",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "milos-kerkez",
+    "name": "Milos Kerkez",
+    "sport": "Football",
+    "country": "Hungary",
+    "club": "Liverpool",
+    "wikidataId": "Q110874376",
+    "espnId": "323110",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "jeremy-jacquet",
+    "name": "Jérémy Jacquet",
+    "sport": "Football",
+    "country": "France",
+    "club": "Liverpool",
+    "wikidataId": "Q124283398",
+    "espnId": "355980",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "wellity-lucky",
+    "name": "Wellity Lucky",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "Liverpool",
+    "wikidataId": "Q118727330",
+    "espnId": "379855",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "giovanni-leoni",
+    "name": "Giovanni Leoni",
+    "sport": "Football",
+    "country": "Italy",
+    "club": "Liverpool",
+    "wikidataId": "Q126361834",
+    "espnId": "380082",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "talla-ndiaye",
+    "name": "Talla Ndiaye",
+    "sport": "Football",
+    "country": "Senegal",
+    "club": "Liverpool",
+    "wikidataId": "Q77425628",
+    "espnId": "414255",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "alexis-mac-allister",
+    "name": "Alexis Mac Allister",
+    "sport": "Football",
+    "country": "Argentina",
+    "club": "Liverpool",
+    "wikidataId": "Q33297140",
+    "espnId": "249299",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "dominik-szoboszlai",
+    "name": "Dominik Szoboszlai",
+    "sport": "Football",
+    "country": "Hungary",
+    "club": "Liverpool",
+    "wikidataId": "Q30134278",
+    "espnId": "257206",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "ryan-gravenberch",
+    "name": "Ryan Gravenberch",
+    "sport": "Football",
+    "country": "Netherlands",
+    "club": "Liverpool",
+    "wikidataId": "Q56257870",
+    "espnId": "274632",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "james-mcconnell",
+    "name": "James McConnell",
+    "sport": "Football",
+    "country": "England",
+    "club": "Liverpool",
+    "wikidataId": "Q10486842",
+    "espnId": "326230",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "trey-nyoni",
+    "name": "Trey Nyoni",
+    "sport": "Football",
+    "country": "England",
+    "club": "Liverpool",
+    "wikidataId": "Q123367931",
+    "espnId": "356075",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "michael-laffey",
+    "name": "Michael Laffey",
+    "sport": "Football",
+    "country": "England",
+    "club": "Liverpool",
+    "wikidataId": "Q142063286",
+    "espnId": "380624",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "federico-chiesa",
+    "name": "Federico Chiesa",
+    "sport": "Football",
+    "country": "Italy",
+    "club": "Liverpool",
+    "wikidataId": "Q26704703",
+    "espnId": "234306",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "cody-gakpo",
+    "name": "Cody Gakpo",
+    "sport": "Football",
+    "country": "Netherlands",
+    "club": "Liverpool",
+    "wikidataId": "Q28801927",
+    "espnId": "249524",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "hugo-ekitike",
+    "name": "Hugo Ekitike",
+    "sport": "Football",
+    "country": "France",
+    "club": "Liverpool",
+    "wikidataId": "Q100602910",
+    "espnId": "304901",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "lewis-koumas",
+    "name": "Lewis Koumas",
+    "sport": "Football",
+    "country": "Wales",
+    "club": "Liverpool",
+    "wikidataId": "Q118725657",
+    "espnId": "350661",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "jayden-danns",
+    "name": "Jayden Danns",
+    "sport": "Football",
+    "country": "England",
+    "club": "Liverpool",
+    "wikidataId": "Q118724922",
+    "espnId": "354737",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "rio-ngumoha",
+    "name": "Rio Ngumoha",
+    "sport": "Football",
+    "country": "England",
+    "club": "Liverpool",
+    "wikidataId": "Q131466230",
+    "espnId": "379588",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "joshua-lambie",
+    "name": "Joshua Lambie",
+    "sport": "Football",
+    "country": "England",
+    "club": "Liverpool",
+    "wikidataId": null,
+    "espnId": "395890",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "victor-munoz",
+    "name": "Víctor Muñoz",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "Liverpool",
+    "wikidataId": "Q381780",
+    "espnId": "397545",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "geronimo-rulli",
+    "name": "Gerónimo Rulli",
+    "sport": "Football",
+    "country": "Argentina",
+    "club": "Manchester City",
+    "wikidataId": "Q5879014",
+    "espnId": "167192",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "marcus-bettinelli",
+    "name": "Marcus Bettinelli",
+    "sport": "Football",
+    "country": "England",
+    "club": "Manchester City",
+    "wikidataId": "Q16200385",
+    "espnId": "177545",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "gianluigi-donnarumma",
+    "name": "Gianluigi Donnarumma",
+    "sport": "Football",
+    "country": "Italy",
+    "club": "Manchester City",
+    "wikidataId": "Q20830808",
+    "espnId": "217092",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "max-edgar-chabot",
+    "name": "Max-Edgar Chabot",
+    "sport": "Football",
+    "country": "France",
+    "club": "Manchester City",
+    "wikidataId": "Q141106274",
+    "espnId": "413855",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "marc-guehi",
+    "name": "Marc Guéhi",
+    "sport": "Football",
+    "country": "England",
+    "club": "Manchester City",
+    "wikidataId": "Q44737396",
+    "espnId": "265907",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "rayan-ait-nouri",
+    "name": "Rayan Aït-Nouri",
+    "sport": "Football",
+    "country": "Algeria",
+    "club": "Manchester City",
+    "wikidataId": "Q50825738",
+    "espnId": "272512",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "josko-gvardiol",
+    "name": "Josko Gvardiol",
+    "sport": "Football",
+    "country": "Croatia",
+    "club": "Manchester City",
+    "wikidataId": "Q73400656",
+    "espnId": "299910",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "rico-lewis",
+    "name": "Rico Lewis",
+    "sport": "Football",
+    "country": "England",
+    "club": "Manchester City",
+    "wikidataId": "Q113509374",
+    "espnId": "325564",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "nico-oreilly",
+    "name": "Nico O'Reilly",
+    "sport": "Football",
+    "country": "England",
+    "club": "Manchester City",
+    "wikidataId": "Q118645253",
+    "espnId": "328464",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "vitor-reis",
+    "name": "Vitor Reis",
+    "sport": "Football",
+    "country": "Brazil",
+    "club": "Manchester City",
+    "wikidataId": "Q18637086",
+    "espnId": "361434",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "abdukodir-khusanov",
+    "name": "Abdukodir Khusanov",
+    "sport": "Football",
+    "country": "Uzbekistan",
+    "club": "Manchester City",
+    "wikidataId": "Q111479885",
+    "espnId": "362211",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "kaden-braithwaite",
+    "name": "Kaden Braithwaite",
+    "sport": "Football",
+    "country": "England",
+    "club": "Manchester City",
+    "wikidataId": "Q130360009",
+    "espnId": "390094",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "mateo-kovacic",
+    "name": "Mateo Kovacic",
+    "sport": "Football",
+    "country": "Croatia",
+    "club": "Manchester City",
+    "wikidataId": "Q701297",
+    "espnId": "154595",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "elliot-anderson",
+    "name": "Elliot Anderson",
+    "sport": "Football",
+    "country": "England",
+    "club": "Manchester City",
+    "wikidataId": "Q104762954",
+    "espnId": "238472",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "enzo-fernandez",
+    "name": "Enzo Fernández",
+    "sport": "Football",
+    "country": "Argentina",
+    "club": "Manchester City",
+    "wikidataId": "Q96105248",
+    "espnId": "285450",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "rayan-cherki",
+    "name": "Rayan Cherki",
+    "sport": "Football",
+    "country": "France",
+    "club": "Manchester City",
+    "wikidataId": "Q64736321",
+    "espnId": "298008",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "matheus-nunes",
+    "name": "Matheus Nunes",
+    "sport": "Football",
+    "country": "Portugal",
+    "club": "Manchester City",
+    "wikidataId": "Q96211488",
+    "espnId": "303785",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "ayyoub-bouaddi",
+    "name": "Ayyoub Bouaddi",
+    "sport": "Football",
+    "country": "Morocco",
+    "club": "Manchester City",
+    "wikidataId": "Q122971833",
+    "espnId": "373927",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "floyd-samba",
+    "name": "Floyd Samba",
+    "sport": "Football",
+    "country": "England",
+    "club": "Manchester City",
+    "wikidataId": "Q139889492",
+    "espnId": "410320",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "dexter-oliver",
+    "name": "Dexter Oliver",
+    "sport": "Football",
+    "country": "Unknown",
+    "club": "Manchester City",
+    "wikidataId": "Q28871317",
+    "espnId": "3129530",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "iliman-ndiaye",
+    "name": "Iliman Ndiaye",
+    "sport": "Football",
+    "country": "Senegal",
+    "club": "Manchester City",
+    "wikidataId": "Q105956269",
+    "espnId": "268641",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "antoine-semenyo",
+    "name": "Antoine Semenyo",
+    "sport": "Football",
+    "country": "Ghana",
+    "club": "Manchester City",
+    "wikidataId": "Q52990659",
+    "espnId": "273292",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "jeremy-doku",
+    "name": "Jérémy Doku",
+    "sport": "Football",
+    "country": "Belgium",
+    "club": "Manchester City",
+    "wikidataId": "Q59209505",
+    "espnId": "283672",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "allan-elias",
+    "name": "Allan Elias",
+    "sport": "Football",
+    "country": "Brazil",
+    "club": "Manchester City",
+    "wikidataId": "Q132307478",
+    "espnId": "382966",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "ryan-mcaidoo",
+    "name": "Ryan McAidoo",
+    "sport": "Football",
+    "country": "England",
+    "club": "Manchester City",
+    "wikidataId": "Q136668030",
+    "espnId": "395463",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "tom-heaton",
+    "name": "Tom Heaton",
+    "sport": "Football",
+    "country": "England",
+    "club": "Manchester United",
+    "wikidataId": "Q357912",
+    "espnId": "42250",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "karl-darlow",
+    "name": "Karl Darlow",
+    "sport": "Football",
+    "country": "Wales",
+    "club": "Manchester United",
+    "wikidataId": "Q1730695",
+    "espnId": "130877",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "senne-lammens",
+    "name": "Senne Lammens",
+    "sport": "Football",
+    "country": "Belgium",
+    "club": "Manchester United",
+    "wikidataId": "Q98100512",
+    "espnId": "301425",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "dermot-mee",
+    "name": "Dermot Mee",
+    "sport": "Football",
+    "country": "Northern Ireland",
+    "club": "Manchester United",
+    "wikidataId": "Q134080600",
+    "espnId": "325550",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "luke-shaw",
+    "name": "Luke Shaw",
+    "sport": "Football",
+    "country": "England",
+    "club": "Manchester United",
+    "wikidataId": "Q93563",
+    "espnId": "167127",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "lisandro-martinez",
+    "name": "Lisandro Martínez",
+    "sport": "Football",
+    "country": "Argentina",
+    "club": "Manchester United",
+    "wikidataId": "Q30881092",
+    "espnId": "233937",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "diogo-dalot",
+    "name": "Diogo Dalot",
+    "sport": "Football",
+    "country": "Portugal",
+    "club": "Manchester United",
+    "wikidataId": "Q26255506",
+    "espnId": "238902",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "matthijs-de-ligt",
+    "name": "Matthijs de Ligt",
+    "sport": "Football",
+    "country": "Netherlands",
+    "club": "Manchester United",
+    "wikidataId": "Q26259982",
+    "espnId": "239349",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "noussair-mazraoui",
+    "name": "Noussair Mazraoui",
+    "sport": "Football",
+    "country": "Morocco",
+    "club": "Manchester United",
+    "wikidataId": "Q26266244",
+    "espnId": "239350",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "leny-yoro",
+    "name": "Leny Yoro",
+    "sport": "Football",
+    "country": "France",
+    "club": "Manchester United",
+    "wikidataId": "Q112039295",
+    "espnId": "340206",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "ayden-heaven",
+    "name": "Ayden Heaven",
+    "sport": "Football",
+    "country": "England",
+    "club": "Manchester United",
+    "wikidataId": "Q130319703",
+    "espnId": "356044",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "harry-amass",
+    "name": "Harry Amass",
+    "sport": "Football",
+    "country": "England",
+    "club": "Manchester United",
+    "wikidataId": "Q119971486",
+    "espnId": "356940",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "patrick-dorgu",
+    "name": "Patrick Dorgu",
+    "sport": "Football",
+    "country": "Denmark",
+    "club": "Manchester United",
+    "wikidataId": "Q121903982",
+    "espnId": "366781",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "daniel-armer",
+    "name": "Daniel Armer",
+    "sport": "Football",
+    "country": "Scotland",
+    "club": "Manchester United",
+    "wikidataId": "Q142063304",
+    "espnId": "381055",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "jaydan-kamason",
+    "name": "Jaydan Kamason",
+    "sport": "Football",
+    "country": "England",
+    "club": "Manchester United",
+    "wikidataId": "Q134017281",
+    "espnId": "386199",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "reece-munro",
+    "name": "Reece Munro",
+    "sport": "Football",
+    "country": "England",
+    "club": "Manchester United",
+    "wikidataId": null,
+    "espnId": "397133",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "youri-tielemans",
+    "name": "Youri Tielemans",
+    "sport": "Football",
+    "country": "Belgium",
+    "club": "Manchester United",
+    "wikidataId": "Q14327453",
+    "espnId": "193297",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "jack-fletcher",
+    "name": "Jack Fletcher",
+    "sport": "Football",
+    "country": "England",
+    "club": "Manchester United",
+    "wikidataId": "Q129631946",
+    "espnId": "205081",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "mason-mount",
+    "name": "Mason Mount",
+    "sport": "Football",
+    "country": "England",
+    "club": "Manchester United",
+    "wikidataId": "Q38000669",
+    "espnId": "231167",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "manuel-ugarte",
+    "name": "Manuel Ugarte",
+    "sport": "Football",
+    "country": "Uruguay",
+    "club": "Manchester United",
+    "wikidataId": "Q27960175",
+    "espnId": "241468",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "andrey-santos",
+    "name": "Andrey Santos",
+    "sport": "Football",
+    "country": "Brazil",
+    "club": "Manchester United",
+    "wikidataId": "Q106171073",
+    "espnId": "314858",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "carlos-baleba",
+    "name": "Carlos Baleba",
+    "sport": "Football",
+    "country": "Cameroon",
+    "club": "Manchester United",
+    "wikidataId": "Q113472432",
+    "espnId": "338814",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "jim-thwaites",
+    "name": "Jim Thwaites",
+    "sport": "Football",
+    "country": "England",
+    "club": "Manchester United",
+    "wikidataId": "Q134606239",
+    "espnId": "381057",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "tyler-fletcher",
+    "name": "Tyler Fletcher",
+    "sport": "Football",
+    "country": "Scotland",
+    "club": "Manchester United",
+    "wikidataId": "Q137384640",
+    "espnId": "393138",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "matheus-cunha",
+    "name": "Matheus Cunha",
+    "sport": "Football",
+    "country": "Brazil",
+    "club": "Manchester United",
+    "wikidataId": "Q35831063",
+    "espnId": "259902",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "bryan-mbeumo",
+    "name": "Bryan Mbeumo",
+    "sport": "Football",
+    "country": "Cameroon",
+    "club": "Manchester United",
+    "wikidataId": "Q49561427",
+    "espnId": "271170",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "joshua-zirkzee",
+    "name": "Joshua Zirkzee",
+    "sport": "Football",
+    "country": "Netherlands",
+    "club": "Manchester United",
+    "wikidataId": "Q65675442",
+    "espnId": "276327",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "benjamin-sesko",
+    "name": "Benjamin Sesko",
+    "sport": "Football",
+    "country": "Slovenia",
+    "club": "Manchester United",
+    "wikidataId": "Q65950315",
+    "espnId": "289155",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "amad-diallo",
+    "name": "Amad Diallo",
+    "sport": "Football",
+    "country": "Ivory Coast",
+    "club": "Manchester United",
+    "wikidataId": "Q72603655",
+    "espnId": "291630",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "shea-lacey",
+    "name": "Shea Lacey",
+    "sport": "Football",
+    "country": "England",
+    "club": "Manchester United",
+    "wikidataId": "Q117207006",
+    "espnId": "358180",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "tynan-thompson",
+    "name": "Tynan Thompson",
+    "sport": "Football",
+    "country": "England",
+    "club": "Manchester United",
+    "wikidataId": "Q137343216",
+    "espnId": "397881",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "mark-gillespie",
+    "name": "Mark Gillespie",
+    "sport": "Football",
+    "country": "England",
+    "club": "Newcastle United",
+    "wikidataId": "Q6767750",
+    "espnId": "141705",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "nick-pope",
+    "name": "Nick Pope",
+    "sport": "Football",
+    "country": "England",
+    "club": "Newcastle United",
+    "wikidataId": "Q15999945",
+    "espnId": "161715",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "lukas-hornicek",
+    "name": "Lukás Hornícek",
+    "sport": "Football",
+    "country": "Czechia",
+    "club": "Newcastle United",
+    "wikidataId": "Q100271491",
+    "espnId": "319267",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "ewen-jaouen",
+    "name": "Ewen Jaouen",
+    "sport": "Football",
+    "country": "France",
+    "club": "Newcastle United",
+    "wikidataId": "Q133248014",
+    "espnId": "347523",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "lewis-hall",
+    "name": "Lewis Hall",
+    "sport": "Football",
+    "country": "England",
+    "club": "Newcastle United",
+    "wikidataId": "Q110487162",
+    "espnId": "106139",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "fabian-schar",
+    "name": "Fabian Schär",
+    "sport": "Football",
+    "country": "Switzerland",
+    "club": "Newcastle United",
+    "wikidataId": "Q673691",
+    "espnId": "179233",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "dan-burn",
+    "name": "Dan Burn",
+    "sport": "Football",
+    "country": "England",
+    "club": "Newcastle United",
+    "wikidataId": "Q5213217",
+    "espnId": "198138",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "sven-botman",
+    "name": "Sven Botman",
+    "sport": "Football",
+    "country": "Netherlands",
+    "club": "Newcastle United",
+    "wikidataId": "Q56183905",
+    "espnId": "274633",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "tino-livramento",
+    "name": "Tino Livramento",
+    "sport": "Football",
+    "country": "England",
+    "club": "Newcastle United",
+    "wikidataId": "Q107930811",
+    "espnId": "299641",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "malick-thiaw",
+    "name": "Malick Thiaw",
+    "sport": "Football",
+    "country": "Germany",
+    "club": "Newcastle United",
+    "wikidataId": "Q87268125",
+    "espnId": "303444",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "amar-dedic",
+    "name": "Amar Dedic",
+    "sport": "Football",
+    "country": "Bosnia and Herzegovina",
+    "club": "Newcastle United",
+    "wikidataId": "Q65948595",
+    "espnId": "308979",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "miodrag-pivas",
+    "name": "Miodrag Pivas",
+    "sport": "Football",
+    "country": "Serbia",
+    "club": "Newcastle United",
+    "wikidataId": "Q127867854",
+    "espnId": "346776",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "jacob-murphy",
+    "name": "Jacob Murphy",
+    "sport": "Football",
+    "country": "England",
+    "club": "Newcastle United",
+    "wikidataId": "Q15622117",
+    "espnId": "172836",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "joelinton",
+    "name": "Joelinton",
+    "sport": "Football",
+    "country": "Brazil",
+    "club": "Newcastle United",
+    "wikidataId": "Q20047360",
+    "espnId": "202232",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "harvey-barnes",
+    "name": "Harvey Barnes",
+    "sport": "Football",
+    "country": "England",
+    "club": "Newcastle United",
+    "wikidataId": "Q27974879",
+    "espnId": "243386",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "joe-willock",
+    "name": "Joe Willock",
+    "sport": "Football",
+    "country": "England",
+    "club": "Newcastle United",
+    "wikidataId": "Q40471152",
+    "espnId": "259517",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "jacob-ramsey",
+    "name": "Jacob Ramsey",
+    "sport": "Football",
+    "country": "England",
+    "club": "Newcastle United",
+    "wikidataId": "Q63228677",
+    "espnId": "286090",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "nico-gonzalez",
+    "name": "Nico González",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "Newcastle United",
+    "wikidataId": "Q43381082",
+    "espnId": "323986",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "lewis-miley",
+    "name": "Lewis Miley",
+    "sport": "Football",
+    "country": "England",
+    "club": "Newcastle United",
+    "wikidataId": "Q118780753",
+    "espnId": "349078",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "sean-steur",
+    "name": "Sean Steur",
+    "sport": "Football",
+    "country": "Netherlands",
+    "club": "Newcastle United",
+    "wikidataId": "Q129887028",
+    "espnId": "384372",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "aladji-bamba",
+    "name": "Aladji Bamba",
+    "sport": "Football",
+    "country": "France",
+    "club": "Newcastle United",
+    "wikidataId": "Q135891358",
+    "espnId": "396630",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "mason-miley",
+    "name": "Mason Miley",
+    "sport": "Football",
+    "country": "England",
+    "club": "Newcastle United",
+    "wikidataId": null,
+    "espnId": "416448",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "yoane-wissa",
+    "name": "Yoane Wissa",
+    "sport": "Football",
+    "country": "Congo DR",
+    "club": "Newcastle United",
+    "wikidataId": "Q28101965",
+    "espnId": "224077",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "anthony-elanga",
+    "name": "Anthony Elanga",
+    "sport": "Football",
+    "country": "Sweden",
+    "club": "Newcastle United",
+    "wikidataId": "Q106805131",
+    "espnId": "296622",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "william-osula",
+    "name": "William Osula",
+    "sport": "Football",
+    "country": "Denmark",
+    "club": "Newcastle United",
+    "wikidataId": "Q111464601",
+    "espnId": "319431",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "bazoumana-toure",
+    "name": "Bazoumana Touré",
+    "sport": "Football",
+    "country": "Ivory Coast",
+    "club": "Newcastle United",
+    "wikidataId": "Q125805788",
+    "espnId": "359108",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "matias-fernandez-pardo",
+    "name": "Matias Fernandez-Pardo",
+    "sport": "Football",
+    "country": "Belgium",
+    "club": "Newcastle United",
+    "wikidataId": "Q117041294",
+    "espnId": "359651",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "vakho-salia",
+    "name": "Vakho Salia",
+    "sport": "Football",
+    "country": "Georgia",
+    "club": "Newcastle United",
+    "wikidataId": null,
+    "espnId": "385593",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "kyran-thompson",
+    "name": "Kyran Thompson",
+    "sport": "Football",
+    "country": "England",
+    "club": "Newcastle United",
+    "wikidataId": null,
+    "espnId": "414116",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "michael-mills",
+    "name": "Michael Mills",
+    "sport": "Football",
+    "country": "England",
+    "club": "Newcastle United",
+    "wikidataId": "Q54305169",
+    "espnId": "418769",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "afner-bernardinho-ca",
+    "name": "Afner Bernardinho Cá",
+    "sport": "Football",
+    "country": "Unknown",
+    "club": "Newcastle United",
+    "wikidataId": null,
+    "espnId": "3129126",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "matz-sels",
+    "name": "Matz Sels",
+    "sport": "Football",
+    "country": "Belgium",
+    "club": "Nottingham Forest",
+    "wikidataId": "Q6792066",
+    "espnId": "179497",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "john-victor",
+    "name": "John Victor",
+    "sport": "Football",
+    "country": "Brazil",
+    "club": "Nottingham Forest",
+    "wikidataId": "Q66685965",
+    "espnId": "233241",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "steven-benda",
+    "name": "Steven Benda",
+    "sport": "Football",
+    "country": "Germany",
+    "club": "Nottingham Forest",
+    "wikidataId": "Q70276774",
+    "espnId": "266846",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "daniel-munoz",
+    "name": "Daniel Muñoz",
+    "sport": "Football",
+    "country": "Colombia",
+    "club": "Nottingham Forest",
+    "wikidataId": "Q56703599",
+    "espnId": "146679",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "ola-aina",
+    "name": "Ola Aina",
+    "sport": "Football",
+    "country": "Nigeria",
+    "club": "Nottingham Forest",
+    "wikidataId": "Q20730338",
+    "espnId": "206227",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "nikola-milenkovic",
+    "name": "Nikola Milenkovic",
+    "sport": "Football",
+    "country": "Serbia",
+    "club": "Nottingham Forest",
+    "wikidataId": "Q23887939",
+    "espnId": "238990",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "neco-williams",
+    "name": "Neco Williams",
+    "sport": "Football",
+    "country": "Wales",
+    "club": "Nottingham Forest",
+    "wikidataId": "Q72921909",
+    "espnId": "291638",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "luca-netz",
+    "name": "Luca Netz",
+    "sport": "Football",
+    "country": "Germany",
+    "club": "Nottingham Forest",
+    "wikidataId": "Q96678379",
+    "espnId": "303765",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "jair-cunha",
+    "name": "Jair Cunha",
+    "sport": "Football",
+    "country": "Brazil",
+    "club": "Nottingham Forest",
+    "wikidataId": "Q123383036",
+    "espnId": "338876",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "murillo",
+    "name": "Murillo",
+    "sport": "Football",
+    "country": "Brazil",
+    "club": "Nottingham Forest",
+    "wikidataId": "Q973477",
+    "espnId": "338894",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "ousmane-diomande",
+    "name": "Ousmane Diomande",
+    "sport": "Football",
+    "country": "Ivory Coast",
+    "club": "Nottingham Forest",
+    "wikidataId": "Q116753805",
+    "espnId": "343964",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "nicolo-savona",
+    "name": "Nicolò Savona",
+    "sport": "Football",
+    "country": "Italy",
+    "club": "Nottingham Forest",
+    "wikidataId": "Q115751484",
+    "espnId": "388024",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "ibrahim-sangare",
+    "name": "Ibrahim Sangaré",
+    "sport": "Football",
+    "country": "Ivory Coast",
+    "club": "Nottingham Forest",
+    "wikidataId": "Q27832634",
+    "espnId": "213718",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "xaver-schlager",
+    "name": "Xaver Schlager",
+    "sport": "Football",
+    "country": "Austria",
+    "club": "Nottingham Forest",
+    "wikidataId": "Q20190657",
+    "espnId": "238886",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "ryan-yates",
+    "name": "Ryan Yates",
+    "sport": "Football",
+    "country": "England",
+    "club": "Nottingham Forest",
+    "wikidataId": "Q28794002",
+    "espnId": "241253",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "morgan-gibbs-white",
+    "name": "Morgan Gibbs-White",
+    "sport": "Football",
+    "country": "England",
+    "club": "Nottingham Forest",
+    "wikidataId": "Q28147578",
+    "espnId": "243396",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "nicolas-dominguez",
+    "name": "Nicolás Domínguez",
+    "sport": "Football",
+    "country": "Argentina",
+    "club": "Nottingham Forest",
+    "wikidataId": "Q29419531",
+    "espnId": "254118",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "james-mcatee",
+    "name": "James McAtee",
+    "sport": "Football",
+    "country": "England",
+    "club": "Nottingham Forest",
+    "wikidataId": "Q108653498",
+    "espnId": "298518",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "grady-mcdonnell",
+    "name": "Grady Mcdonnell",
+    "sport": "Football",
+    "country": "Unknown",
+    "club": "Nottingham Forest",
+    "wikidataId": "Q124429026",
+    "espnId": "413887",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "chris-wood",
+    "name": "Chris Wood",
+    "sport": "Football",
+    "country": "New Zealand",
+    "club": "Nottingham Forest",
+    "wikidataId": "Q74548",
+    "espnId": "134190",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "callum-hudson-odoi",
+    "name": "Callum Hudson-Odoi",
+    "sport": "Football",
+    "country": "England",
+    "club": "Nottingham Forest",
+    "wikidataId": "Q42396622",
+    "espnId": "261419",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "dan-ndoye",
+    "name": "Dan Ndoye",
+    "sport": "Football",
+    "country": "Switzerland",
+    "club": "Nottingham Forest",
+    "wikidataId": "Q61439485",
+    "espnId": "275842",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "igor-jesus",
+    "name": "Igor Jesus",
+    "sport": "Football",
+    "country": "Brazil",
+    "club": "Nottingham Forest",
+    "wikidataId": "Q65030995",
+    "espnId": "287869",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "arnaud-kalimuendo",
+    "name": "Arnaud Kalimuendo",
+    "sport": "Football",
+    "country": "France",
+    "club": "Nottingham Forest",
+    "wikidataId": "Q70068408",
+    "espnId": "296321",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "liam-delap",
+    "name": "Liam Delap",
+    "sport": "Football",
+    "country": "England",
+    "club": "Nottingham Forest",
+    "wikidataId": "Q99584177",
+    "espnId": "307114",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "simon-moore",
+    "name": "Simon Moore",
+    "sport": "Football",
+    "country": "England",
+    "club": "Sunderland",
+    "wikidataId": "Q106768668",
+    "espnId": "138481",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "joseph-cowan",
+    "name": "Joseph Cowan",
+    "sport": "Football",
+    "country": "England",
+    "club": "Sunderland",
+    "wikidataId": null,
+    "espnId": "289988",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "robin-roefs",
+    "name": "Robin Roefs",
+    "sport": "Football",
+    "country": "Netherlands",
+    "club": "Sunderland",
+    "wikidataId": "Q122789696",
+    "espnId": "301449",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "melker-ellborg",
+    "name": "Melker Ellborg",
+    "sport": "Football",
+    "country": "Sweden",
+    "club": "Sunderland",
+    "wikidataId": "Q74222613",
+    "espnId": "307800",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "thomas-meunier",
+    "name": "Thomas Meunier",
+    "sport": "Football",
+    "country": "Belgium",
+    "club": "Sunderland",
+    "wikidataId": "Q2036160",
+    "espnId": "166473",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "nordi-mukiele",
+    "name": "Nordi Mukiele",
+    "sport": "Football",
+    "country": "France",
+    "club": "Sunderland",
+    "wikidataId": "Q20745071",
+    "espnId": "214188",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "omar-alderete",
+    "name": "Omar Alderete",
+    "sport": "Football",
+    "country": "Paraguay",
+    "club": "Sunderland",
+    "wikidataId": "Q41800131",
+    "espnId": "215401",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "reinildo-mandava",
+    "name": "Reinildo Mandava",
+    "sport": "Football",
+    "country": "Mozambique",
+    "club": "Sunderland",
+    "wikidataId": "Q24451748",
+    "espnId": "230081",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "jenson-arron-jones",
+    "name": "Jenson Arron Jones",
+    "sport": "Football",
+    "country": "England",
+    "club": "Sunderland",
+    "wikidataId": null,
+    "espnId": "243578",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "kevin-danso",
+    "name": "Kevin Danso",
+    "sport": "Football",
+    "country": "Austria",
+    "club": "Sunderland",
+    "wikidataId": "Q28868192",
+    "espnId": "250543",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "danny-ballard",
+    "name": "Danny Ballard",
+    "sport": "Football",
+    "country": "Northern Ireland",
+    "club": "Sunderland",
+    "wikidataId": null,
+    "espnId": "282645",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "trai-hume",
+    "name": "Trai Hume",
+    "sport": "Football",
+    "country": "Northern Ireland",
+    "club": "Sunderland",
+    "wikidataId": "Q110425651",
+    "espnId": "290207",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "dayann-methalie",
+    "name": "Dayann Methalie",
+    "sport": "Football",
+    "country": "France",
+    "club": "Sunderland",
+    "wikidataId": "Q135855436",
+    "espnId": "388070",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "archie-lightfoot",
+    "name": "Archie Lightfoot",
+    "sport": "Football",
+    "country": "Unknown",
+    "club": "Sunderland",
+    "wikidataId": "Q142540801",
+    "espnId": "3111011",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "granit-xhaka",
+    "name": "Granit Xhaka",
+    "sport": "Football",
+    "country": "Switzerland",
+    "club": "Sunderland",
+    "wikidataId": "Q514427",
+    "espnId": "149981",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "luke-onien",
+    "name": "Luke O'Nien",
+    "sport": "Football",
+    "country": "England",
+    "club": "Sunderland",
+    "wikidataId": "Q16236417",
+    "espnId": "191574",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "alan-browne",
+    "name": "Alan Browne",
+    "sport": "Football",
+    "country": "Republic of Ireland",
+    "club": "Sunderland",
+    "wikidataId": "Q16229852",
+    "espnId": "197627",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "jack-whittaker",
+    "name": "Jack Whittaker",
+    "sport": "Football",
+    "country": "England",
+    "club": "Sunderland",
+    "wikidataId": "Q142540983",
+    "espnId": "236211",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "enzo-le-fee",
+    "name": "Enzo Le Fée",
+    "sport": "Football",
+    "country": "France",
+    "club": "Sunderland",
+    "wikidataId": "Q64009974",
+    "espnId": "288340",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "habib-diarra",
+    "name": "Habib Diarra",
+    "sport": "Football",
+    "country": "Senegal",
+    "club": "Sunderland",
+    "wikidataId": "Q108924143",
+    "espnId": "324991",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "noah-sadiki",
+    "name": "Noah Sadiki",
+    "sport": "Football",
+    "country": "Congo DR",
+    "club": "Sunderland",
+    "wikidataId": "Q112112992",
+    "espnId": "340240",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "chris-rigg",
+    "name": "Chris Rigg",
+    "sport": "Football",
+    "country": "England",
+    "club": "Sunderland",
+    "wikidataId": "Q116077683",
+    "espnId": "356295",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "jules-ahoka",
+    "name": "Jules Ahoka",
+    "sport": "Football",
+    "country": "Unknown",
+    "club": "Sunderland",
+    "wikidataId": "Q140986989",
+    "espnId": "410687",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "tom-proctor",
+    "name": "Tom Proctor",
+    "sport": "Football",
+    "country": "Unknown",
+    "club": "Sunderland",
+    "wikidataId": "Q141915569",
+    "espnId": "3111010",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "juan-angulo",
+    "name": "Juan Angulo",
+    "sport": "Football",
+    "country": "Ecuador",
+    "club": "Sunderland",
+    "wikidataId": null,
+    "espnId": "48106",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "wilson-isidor",
+    "name": "Wilson Isidor",
+    "sport": "Football",
+    "country": "Haiti",
+    "club": "Sunderland",
+    "wikidataId": "Q58484930",
+    "espnId": "265915",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "brian-brobbey",
+    "name": "Brian Brobbey",
+    "sport": "Football",
+    "country": "Netherlands",
+    "club": "Sunderland",
+    "wikidataId": "Q57456997",
+    "espnId": "282229",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "nilson-angulo",
+    "name": "Nilson Angulo",
+    "sport": "Football",
+    "country": "Ecuador",
+    "club": "Sunderland",
+    "wikidataId": "Q109301509",
+    "espnId": "318090",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "romaine-mundle",
+    "name": "Romaine Mundle",
+    "sport": "Football",
+    "country": "England",
+    "club": "Sunderland",
+    "wikidataId": "Q121032499",
+    "espnId": "323084",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "malick-fofana",
+    "name": "Malick Fofana",
+    "sport": "Football",
+    "country": "Belgium",
+    "club": "Sunderland",
+    "wikidataId": "Q113133054",
+    "espnId": "340645",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "chemsdine-talbi",
+    "name": "Chemsdine Talbi",
+    "sport": "Football",
+    "country": "Morocco",
+    "club": "Sunderland",
+    "wikidataId": "Q113510254",
+    "espnId": "360062",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "tymur-tutierov",
+    "name": "Tymur Tutierov",
+    "sport": "Football",
+    "country": "Ukraine",
+    "club": "Sunderland",
+    "wikidataId": null,
+    "espnId": "387460",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "trey-ogunsuyi",
+    "name": "Trey Ogunsuyi",
+    "sport": "Football",
+    "country": "Belgium",
+    "club": "Sunderland",
+    "wikidataId": null,
+    "espnId": "392107",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "jocelin-ta-bi",
+    "name": "Jocelin Ta Bi",
+    "sport": "Football",
+    "country": "Ivory Coast",
+    "club": "Sunderland",
+    "wikidataId": "Q137796970",
+    "espnId": "417825",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "felix-scott",
+    "name": "Felix Scott",
+    "sport": "Football",
+    "country": "Unknown",
+    "club": "Sunderland",
+    "wikidataId": "Q141915563",
+    "espnId": "3111009",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "martin-dubravka",
+    "name": "Martin Dúbravka",
+    "sport": "Football",
+    "country": "Slovakia",
+    "club": "Tottenham Hotspur",
+    "wikidataId": "Q510401",
+    "espnId": "126703",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "brandon-austin",
+    "name": "Brandon Austin",
+    "sport": "Football",
+    "country": "England",
+    "club": "Tottenham Hotspur",
+    "wikidataId": "Q107316392",
+    "espnId": "259942",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "antonin-kinsky",
+    "name": "Antonín Kinsky",
+    "sport": "Football",
+    "country": "Czechia",
+    "club": "Tottenham Hotspur",
+    "wikidataId": "Q532988",
+    "espnId": "324393",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "luca-gunter",
+    "name": "Luca Gunter",
+    "sport": "Football",
+    "country": "England",
+    "club": "Tottenham Hotspur",
+    "wikidataId": "Q140472015",
+    "espnId": "359158",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "ben-davies",
+    "name": "Ben Davies",
+    "sport": "Football",
+    "country": "Wales",
+    "club": "Tottenham Hotspur",
+    "wikidataId": "Q93555",
+    "espnId": "6327",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "andy-robertson",
+    "name": "Andy Robertson",
+    "sport": "Football",
+    "country": "Scotland",
+    "club": "Tottenham Hotspur",
+    "wikidataId": "Q15915040",
+    "espnId": "104943",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "tosin-adarabioyo",
+    "name": "Tosin Adarabioyo",
+    "sport": "Football",
+    "country": "England",
+    "club": "Tottenham Hotspur",
+    "wikidataId": "Q21620666",
+    "espnId": "231198",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "marcos-senesi",
+    "name": "Marcos Senesi",
+    "sport": "Football",
+    "country": "Argentina",
+    "club": "Tottenham Hotspur",
+    "wikidataId": "Q23413053",
+    "espnId": "233945",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "pedro-porro",
+    "name": "Pedro Porro",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "Tottenham Hotspur",
+    "wikidataId": "Q44080929",
+    "espnId": "268533",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "jan-paul-van-hecke",
+    "name": "Jan Paul van Hecke",
+    "sport": "Football",
+    "country": "Netherlands",
+    "club": "Tottenham Hotspur",
+    "wikidataId": "Q66828825",
+    "espnId": "282583",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "destiny-udogie",
+    "name": "Destiny Udogie",
+    "sport": "Football",
+    "country": "Italy",
+    "club": "Tottenham Hotspur",
+    "wikidataId": "Q73825355",
+    "espnId": "290076",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "micky-van-de-ven",
+    "name": "Micky van de Ven",
+    "sport": "Football",
+    "country": "Netherlands",
+    "club": "Tottenham Hotspur",
+    "wikidataId": "Q69812902",
+    "espnId": "296512",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "james-maddison",
+    "name": "James Maddison",
+    "sport": "Football",
+    "country": "England",
+    "club": "Tottenham Hotspur",
+    "wikidataId": "Q17517177",
+    "espnId": "194450",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "rodrigo-bentancur",
+    "name": "Rodrigo Bentancur",
+    "sport": "Football",
+    "country": "Uruguay",
+    "club": "Tottenham Hotspur",
+    "wikidataId": "Q18817134",
+    "espnId": "215772",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "sandro-tonali",
+    "name": "Sandro Tonali",
+    "sport": "Football",
+    "country": "Italy",
+    "club": "Tottenham Hotspur",
+    "wikidataId": "Q43402334",
+    "espnId": "261047",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "mohammed-kudus",
+    "name": "Mohammed Kudus",
+    "sport": "Football",
+    "country": "Ghana",
+    "club": "Tottenham Hotspur",
+    "wikidataId": "Q56877051",
+    "espnId": "266599",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "conor-gallagher",
+    "name": "Conor Gallagher",
+    "sport": "Football",
+    "country": "England",
+    "club": "Tottenham Hotspur",
+    "wikidataId": "Q44737408",
+    "espnId": "266696",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "dejan-kulusevski",
+    "name": "Dejan Kulusevski",
+    "sport": "Football",
+    "country": "Sweden",
+    "club": "Tottenham Hotspur",
+    "wikidataId": "Q59914139",
+    "espnId": "272695",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "mykhailo-mudryk",
+    "name": "Mykhailo Mudryk",
+    "sport": "Football",
+    "country": "Ukraine",
+    "club": "Tottenham Hotspur",
+    "wikidataId": "Q58494476",
+    "espnId": "299911",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "archie-gray",
+    "name": "Archie Gray",
+    "sport": "Football",
+    "country": "England",
+    "club": "Tottenham Hotspur",
+    "wikidataId": "Q2860156",
+    "espnId": "328050",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "xavi-simons",
+    "name": "Xavi Simons",
+    "sport": "Football",
+    "country": "Netherlands",
+    "club": "Tottenham Hotspur",
+    "wikidataId": "Q65925174",
+    "espnId": "332962",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "mateus-fernandes",
+    "name": "Mateus Fernandes",
+    "sport": "Football",
+    "country": "Portugal",
+    "club": "Tottenham Hotspur",
+    "wikidataId": "Q114870703",
+    "espnId": "346820",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "lucas-bergvall",
+    "name": "Lucas Bergvall",
+    "sport": "Football",
+    "country": "Sweden",
+    "club": "Tottenham Hotspur",
+    "wikidataId": "Q115371638",
+    "espnId": "356379",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "callum-olusesi",
+    "name": "Callum Olusesi",
+    "sport": "Football",
+    "country": "England",
+    "club": "Tottenham Hotspur",
+    "wikidataId": "Q131573499",
+    "espnId": "372016",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "luca-williams-barnett",
+    "name": "Luca Williams-Barnett",
+    "sport": "Football",
+    "country": "England",
+    "club": "Tottenham Hotspur",
+    "wikidataId": "Q133455007",
+    "espnId": "395939",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "richarlison",
+    "name": "Richarlison",
+    "sport": "Football",
+    "country": "Brazil",
+    "club": "Tottenham Hotspur",
+    "wikidataId": "Q20806743",
+    "espnId": "156799",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "dominic-solanke",
+    "name": "Dominic Solanke",
+    "sport": "Football",
+    "country": "England",
+    "club": "Tottenham Hotspur",
+    "wikidataId": "Q18336397",
+    "espnId": "194115",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "omar-marmoush",
+    "name": "Omar Marmoush",
+    "sport": "Football",
+    "country": "Egypt",
+    "club": "Tottenham Hotspur",
+    "wikidataId": "Q28065104",
+    "espnId": "303745",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "savio",
+    "name": "Sávio",
+    "sport": "Football",
+    "country": "Brazil",
+    "club": "Tottenham Hotspur",
+    "wikidataId": "Q302",
+    "espnId": "304470",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "mathys-tel",
+    "name": "Mathys Tel",
+    "sport": "Football",
+    "country": "France",
+    "club": "Tottenham Hotspur",
+    "wikidataId": "Q108106700",
+    "espnId": "325042",
+    "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "wilson-odobert",
+    "name": "Wilson Odobert",
+    "sport": "Football",
+    "country": "France",
+    "club": "Tottenham Hotspur",
+    "wikidataId": "Q113464781",
+    "espnId": "345687",
+    "source": "espn-premier-league-roster"
   }
 ]
