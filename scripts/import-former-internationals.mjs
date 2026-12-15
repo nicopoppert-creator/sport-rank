@@ -75,6 +75,13 @@ const NATIONS = {
     // Senegal men/women
     teams: ["Q207441", "Q776363"],
   },
+  morocco: {
+    label: "Morocco",
+    defaultCountry: "Morocco",
+    source: "wikidata-moroccan-former-internationals",
+    // Morocco men/women
+    teams: ["Q207337", "Q1810721"],
+  },
 }
 
 const key = (process.argv[2] || "").toLowerCase()
