@@ -40,7 +40,12 @@ import {
   statusLabel,
   uniqueSports,
 } from "@/lib/athletes"
-import { CRAFT_DISCLAIMER, getSportCraft } from "@/lib/sport-craft"
+import {
+  CRAFT_DISCLAIMER,
+  CRAFT_SPORTS,
+  craftSchemaForSport,
+  getSportCraft,
+} from "@/lib/sport-craft"
 import { cn } from "cn"
 
 type BoardMode = "data" | "community" | "mine" | "compare"
@@ -266,11 +271,20 @@ export function RankingBoard() {
                 </ul>
                 <p className="pt-1 text-stone-500">{CRAFT_DISCLAIMER}</p>
                 <p className="text-stone-500">
-                  Sport craft examples: Tennis (Serve, Forehand, Backhand,
-                  Volley, Court Sense, Tactics, Nerves); Football (Right Foot,
-                  Left Foot, Passing, Shot, Finishing, Positioning, Heading,
-                  Dribbling, Tackling, Pace); Basketball and Formula 1 have
-                  their own sets.
+                  Every sport has its own craft set (
+                  {CRAFT_SPORTS.length} sports) — for example Tennis (
+                  {craftSchemaForSport("Tennis")
+                    .map((s) => s.label)
+                    .join(", ")}
+                  ), Football (
+                  {craftSchemaForSport("Football")
+                    .map((s) => s.label)
+                    .join(", ")}
+                  ), Biathlon (
+                  {craftSchemaForSport("Biathlon")
+                    .map((s) => s.label)
+                    .join(", ")}
+                  ).
                 </p>
               </>
             ) : (
