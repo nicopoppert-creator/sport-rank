@@ -1127,7 +1127,7 @@ async function main() {
         license: "CC0-1.0",
         url: "https://www.wikidata.org/",
         usedFor: [
-          "Former internationals (Germany/East Germany, France, Italy, England, Spain, Brazil; men/women) without an open national-team membership",
+          "Former internationals (Germany/East Germany, France, Italy, England, Spain, Brazil, Argentina; men/women) without an open national-team membership",
         ],
       },
     ],

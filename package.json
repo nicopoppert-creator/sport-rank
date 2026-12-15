@@ -23,6 +23,7 @@
     "import-english-former-internationals": "node scripts/import-former-internationals.mjs england",
     "import-spanish-former-internationals": "node scripts/import-former-internationals.mjs spain",
     "import-brazilian-former-internationals": "node scripts/import-former-internationals.mjs brazil",
+    "import-argentine-former-internationals": "node scripts/import-former-internationals.mjs argentina",
     "import-espn-league": "node scripts/import-espn-league.mjs",
     "fetch-images": "node scripts/fetch-athlete-images.mjs",
     "shard-athletes": "node scripts/shard-athletes.mjs",
