@@ -43,7 +43,7 @@ next-env.d.ts
 # local API response cache from npm run fetch-data
 /data/cache/
 
-# Monolithic snapshot is sharded into src/data/athletes/part-*.json for publish/review
+# Monolithic snapshot is sharded into public/data/athletes/ for static hosting
 /src/data/athletes.generated.json
 
 # local PGlite database for visitor rankings

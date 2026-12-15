@@ -80,7 +80,8 @@ export function RankingBoard() {
     let cancelled = false
     ;(async () => {
       try {
-        const metaRes = await fetch("/api/athletes")
+        // Static shards under /data/athletes — avoids a giant prerendered API page.
+        const metaRes = await fetch("/data/athletes/manifest.json")
         if (!metaRes.ok) {
           throw new Error(`Could not load athletes (${metaRes.status})`)
         }
@@ -103,7 +104,7 @@ export function RankingBoard() {
           const chunks = await Promise.all(
             slice.map(async (part) => {
               const res = await fetch(
-                `/api/athletes/part/${encodeURIComponent(part)}`
+                `/data/athletes/${encodeURIComponent(part)}`
               )
               if (!res.ok) {
                 throw new Error(`Could not load ${part} (${res.status})`)

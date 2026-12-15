@@ -1,11 +1,23 @@
 import "server-only"
 
-import { dataBundle } from "@/lib/athletes-data"
+import { readFileSync } from "node:fs"
+import path from "node:path"
 
-const scores = dataBundle.athletes.map((athlete) => athlete.score)
-
-export const athletesMeta = {
-  count: dataBundle.athletes.length,
-  avgIndex: Math.round(scores.reduce((sum, score) => sum + score, 0) / scores.length),
-  generatedAt: dataBundle.generatedAt,
+type AthletesMeta = {
+  count: number
+  avgIndex: number
+  generatedAt: string
 }
+
+function loadMeta(): AthletesMeta {
+  const filePath = path.join(
+    process.cwd(),
+    "public",
+    "data",
+    "athletes",
+    "meta.json"
+  )
+  return JSON.parse(readFileSync(filePath, "utf8")) as AthletesMeta
+}
+
+export const athletesMeta: AthletesMeta = loadMeta()

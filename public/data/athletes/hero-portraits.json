@@ -1,0 +1,434 @@
+[
+  {
+    "id": "messi",
+    "name": "Lionel Messi",
+    "sport": "Football",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Leo_Messi_Argentina_v_Egypt_7_July_2026-1.jpg/250px-Leo_Messi_Argentina_v_Egypt_7_July_2026-1.jpg"
+  },
+  {
+    "id": "federer",
+    "name": "Roger Federer",
+    "sport": "Tennis",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Roger_Federer_2015_%28cropped%29.jpg/250px-Roger_Federer_2015_%28cropped%29.jpg"
+  },
+  {
+    "id": "jordan",
+    "name": "Michael Jordan",
+    "sport": "Basketball",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Michael_Jordan_in_2014.jpg/250px-Michael_Jordan_in_2014.jpg"
+  },
+  {
+    "id": "bolt",
+    "name": "Usain Bolt",
+    "sport": "Athletics",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/25th_Laureus_World_Sports_Awards_-_Red_Carpet_-_Usain_Bolt_-_240422_190142_%28cropped%29.jpg/250px-25th_Laureus_World_Sports_Awards_-_Red_Carpet_-_Usain_Bolt_-_240422_190142_%28cropped%29.jpg"
+  },
+  {
+    "id": "schumacher",
+    "name": "Michael Schumacher",
+    "sport": "Formula 1",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Michael_Schumacher%2C_September_2005.jpg/250px-Michael_Schumacher%2C_September_2005.jpg"
+  },
+  {
+    "id": "biles",
+    "name": "Simone Biles",
+    "sport": "Gymnastics",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/Simone_Biles_National_Team_2024.jpg/250px-Simone_Biles_National_Team_2024.jpg"
+  },
+  {
+    "id": "phelps",
+    "name": "Michael Phelps",
+    "sport": "Swimming",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Michael_Phelps_Rio_Olympics_2016.jpg/250px-Michael_Phelps_Rio_Olympics_2016.jpg"
+  },
+  {
+    "id": "tiger-woods",
+    "name": "Tiger Woods",
+    "sport": "Golf",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/President_Donald_Trump_hosts_a_reception_honoring_Black_History_Month_%2854341713089%29_%28cropped%29.jpg/250px-President_Donald_Trump_hosts_a_reception_honoring_Black_History_Month_%2854341713089%29_%28cropped%29.jpg"
+  },
+  {
+    "id": "ovechkin",
+    "name": "Alexander Ovechkin",
+    "sport": "Ice Hockey",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Alexander_Ovechkin_%2849479646361%29_%281%29.jpg/250px-Alexander_Ovechkin_%2849479646361%29_%281%29.jpg"
+  },
+  {
+    "id": "hansen3",
+    "name": "Nikola Karabatić",
+    "sport": "Handball",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/NikolaKarabatic.jpg/250px-NikolaKarabatic.jpg"
+  },
+  {
+    "id": "chen-l",
+    "name": "Chen Long",
+    "sport": "Badminton",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Chen_Long_%28CHN%29.jpg/250px-Chen_Long_%28CHN%29.jpg"
+  },
+  {
+    "id": "bob-hope",
+    "name": "Bob Hope",
+    "sport": "Boxing",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Bob_Hope_1969_Publicity_Photo.jpg/250px-Bob_Hope_1969_Publicity_Photo.jpg"
+  },
+  {
+    "id": "jacques-rogge",
+    "name": "Jacques Rogge",
+    "sport": "Rugby",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/14-01-10-tbh-263-jacques-rogge.jpg/250px-14-01-10-tbh-263-jacques-rogge.jpg"
+  },
+  {
+    "id": "vonn",
+    "name": "Lindsey Vonn",
+    "sport": "Alpine Skiing",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/25th_Laureus_World_Sports_Awards_-_Red_Carpet_-_Lindsey_Vonn_-_240422_181204_%28cropped%29.jpg/250px-25th_Laureus_World_Sports_Awards_-_Red_Carpet_-_Lindsey_Vonn_-_240422_181204_%28cropped%29.jpg"
+  },
+  {
+    "id": "merckx",
+    "name": "Eddy Merckx",
+    "sport": "Cycling",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/Eddy_Merckx_en_1971.jpg/250px-Eddy_Merckx_en_1971.jpg"
+  },
+  {
+    "id": "bjorndalen",
+    "name": "Ole Einar Bjørndalen",
+    "sport": "Biathlon",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Bjoerndalen_cutout.JPG/250px-Bjoerndalen_cutout.JPG"
+  },
+  {
+    "id": "aaron-rodgers",
+    "name": "Aaron Rodgers",
+    "sport": "American Football",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/AaronRodgersSteelers_%28cropped%29.jpg/250px-AaronRodgersSteelers_%28cropped%29.jpg"
+  },
+  {
+    "id": "ma-long",
+    "name": "Ma Long",
+    "sport": "Table Tennis",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Ma_Long_ATTC2017_29.jpeg/250px-Ma_Long_ATTC2017_29.jpeg"
+  },
+  {
+    "id": "bjoergen",
+    "name": "Marit Bjørgen",
+    "sport": "Cross-Country Skiing",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/Marit_Bj%C3%B8rgen.jpg/250px-Marit_Bj%C3%B8rgen.jpg"
+  },
+  {
+    "id": "lionel-conacher",
+    "name": "Lionel Conacher",
+    "sport": "Wrestling",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/Lionel_Conacher_crosse.jpg/250px-Lionel_Conacher_crosse.jpg"
+  },
+  {
+    "id": "mcgregor",
+    "name": "Conor McGregor",
+    "sport": "MMA",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Conor_McGregor_2025.jpeg/250px-Conor_McGregor_2025.jpeg"
+  },
+  {
+    "id": "ruth",
+    "name": "Babe Ruth",
+    "sport": "Baseball",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/Babe_Ruth2.jpg/250px-Babe_Ruth2.jpg"
+  },
+  {
+    "id": "sachin",
+    "name": "Sachin Tendulkar",
+    "sport": "Cricket",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/The_cricket_legend_Sachin_Tendulkar_at_the_Oval_Maidan_in_Mumbai_During_the_Duke_and_Duchess_of_Cambridge_Visit%2826271019082%29.jpg/250px-The_cricket_legend_Sachin_Tendulkar_at_the_Oval_Maidan_in_Mumbai_During_the_Duke_and_Duchess_of_Cambridge_Visit%2826271019082%29.jpg"
+  },
+  {
+    "id": "danielle-scott-arruda",
+    "name": "Danielle Scott-Arruda",
+    "sport": "Volleyball",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/Danielle_Scott-Arruda_1.jpg/250px-Danielle_Scott-Arruda_1.jpg"
+  },
+  {
+    "id": "serena",
+    "name": "Serena Williams",
+    "sport": "Tennis",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Serena-Smiling-2020.png/250px-Serena-Smiling-2020.png"
+  },
+  {
+    "id": "ronaldo",
+    "name": "Cristiano Ronaldo",
+    "sport": "Football",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Cristiano_Ronaldo_Croatia_v_Portugal_2_July_2026-075_%28cropped%29.jpg/250px-Cristiano_Ronaldo_Croatia_v_Portugal_2_July_2026-075_%28cropped%29.jpg"
+  },
+  {
+    "id": "djokovic",
+    "name": "Novak Djokovic",
+    "sport": "Tennis",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/Novak_Djokovic_Paris_2024_Olympic_Games_%28cropped%29.jpg/250px-Novak_Djokovic_Paris_2024_Olympic_Games_%28cropped%29.jpg"
+  },
+  {
+    "id": "nadal",
+    "name": "Rafael Nadal",
+    "sport": "Tennis",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/Rafael_Nadal_en_2024_%28cropped%29.jpg/250px-Rafael_Nadal_en_2024_%28cropped%29.jpg"
+  },
+  {
+    "id": "lebron",
+    "name": "LeBron James",
+    "sport": "Basketball",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/LeBron_James_%2851959977144%29_%28cropped2%29.jpg/250px-LeBron_James_%2851959977144%29_%28cropped2%29.jpg"
+  },
+  {
+    "id": "kobe",
+    "name": "Kobe Bryant",
+    "sport": "Basketball",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Kobe_Bryant_Dec_2014.jpg/250px-Kobe_Bryant_Dec_2014.jpg"
+  },
+  {
+    "id": "hamilton",
+    "name": "Lewis Hamilton",
+    "sport": "Formula 1",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Prime_Minister_Keir_Starmer_meets_Sir_Lewis_Hamilton_%2854566928382%29_%28cropped%29.jpg/250px-Prime_Minister_Keir_Starmer_meets_Sir_Lewis_Hamilton_%2854566928382%29_%28cropped%29.jpg"
+  },
+  {
+    "id": "pele",
+    "name": "Pelé",
+    "sport": "Football",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Pele_con_brasil_%28cropped%29.jpg/250px-Pele_con_brasil_%28cropped%29.jpg"
+  },
+  {
+    "id": "salah",
+    "name": "Mohamed Salah",
+    "sport": "Football",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Mohamed_Salah_Argentina_v_Egypt_7_July_2026-163_%28cropped%29.jpg/250px-Mohamed_Salah_Argentina_v_Egypt_7_July_2026-163_%28cropped%29.jpg"
+  },
+  {
+    "id": "didier-drogba",
+    "name": "Didier Drogba",
+    "sport": "Football",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Didier_Drogba_%282019%29_%28cropped2%29.jpg/250px-Didier_Drogba_%282019%29_%28cropped2%29.jpg"
+  },
+  {
+    "id": "shaq",
+    "name": "Shaquille O'Neal",
+    "sport": "Basketball",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/TechCrunch_Disrupt_2023_-_Day_1_%28cropped%29.jpg/250px-TechCrunch_Disrupt_2023_-_Day_1_%28cropped%29.jpg"
+  },
+  {
+    "id": "putellas",
+    "name": "Alexia Putellas",
+    "sport": "Football",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/Alexia_Putellas_trofeo_UWCL_2026.jpg/250px-Alexia_Putellas_trofeo_UWCL_2026.jpg"
+  },
+  {
+    "id": "alcaraz",
+    "name": "Carlos Alcaraz",
+    "sport": "Tennis",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/25th_Laureus_World_Sports_Awards_-_Red_Carpet_-_Carlos_Alcaraz_-_240422_192324_%28cropped%29.jpg/250px-25th_Laureus_World_Sports_Awards_-_Red_Carpet_-_Carlos_Alcaraz_-_240422_192324_%28cropped%29.jpg"
+  },
+  {
+    "id": "modric",
+    "name": "Luka Modrić",
+    "sport": "Football",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Luka_Modric_Croatia_v_Portugal_2_July_2026-055.jpg/250px-Luka_Modric_Croatia_v_Portugal_2_July_2026-055.jpg"
+  },
+  {
+    "id": "swiatek",
+    "name": "Iga Świątek",
+    "sport": "Tennis",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Iga_Swiatek_2023_Cropped_%2B_Retouched.jpg/250px-Iga_Swiatek_2023_Cropped_%2B_Retouched.jpg"
+  },
+  {
+    "id": "mbappe",
+    "name": "Kylian Mbappé",
+    "sport": "Football",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Kylian_Mbappe_France_v_Senegal_16_June_2026-391_%28cropped%29.jpg/250px-Kylian_Mbappe_France_v_Senegal_16_June_2026-391_%28cropped%29.jpg"
+  },
+  {
+    "id": "lewandowski",
+    "name": "Robert Lewandowski",
+    "sport": "Football",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Robert_Lewandowski_NYCFC_v_Chicago_25_July_2026-383.jpg/250px-Robert_Lewandowski_NYCFC_v_Chicago_25_July_2026-383.jpg"
+  },
+  {
+    "id": "benzema",
+    "name": "Karim Benzema",
+    "sport": "Football",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Karim_Benzema_vs._FC_Schalke_04_%2816647992937%29.jpg/250px-Karim_Benzema_vs._FC_Schalke_04_%2816647992937%29.jpg"
+  },
+  {
+    "id": "bonmati",
+    "name": "Aitana Bonmatí",
+    "sport": "Football",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/25th_Laureus_World_Sports_Awards_-_240422_214032.jpg/250px-25th_Laureus_World_Sports_Awards_-_240422_214032.jpg"
+  },
+  {
+    "id": "iniesta",
+    "name": "Andrés Iniesta",
+    "sport": "Football",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/Andr%C3%A9s_Iniesta_Argentina_v_Spain_19_July_2026-034_%28cropped%29.jpg/250px-Andr%C3%A9s_Iniesta_Argentina_v_Spain_19_July_2026-034_%28cropped%29.jpg"
+  },
+  {
+    "id": "sinner",
+    "name": "Jannik Sinner",
+    "sport": "Tennis",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Jannik_Sinner_2025_US_Open.jpg/250px-Jannik_Sinner_2025_US_Open.jpg"
+  },
+  {
+    "id": "wilson-ajuan",
+    "name": "A'ja Wilson",
+    "sport": "Basketball",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/A%27ja_Wilson_%2853756794398%29_%28cropped%29.jpg/250px-A%27ja_Wilson_%2853756794398%29_%28cropped%29.jpg"
+  },
+  {
+    "id": "sabalenka",
+    "name": "Aryna Sabalenka",
+    "sport": "Tennis",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Aryna_Sabalenka_Miami_Open_Final.jpg/250px-Aryna_Sabalenka_Miami_Open_Final.jpg"
+  },
+  {
+    "id": "curry",
+    "name": "Stephen Curry",
+    "sport": "Basketball",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/Stephen_Curry%2C_Olympic_Games_2024_%28cropped%29.jpg/250px-Stephen_Curry%2C_Olympic_Games_2024_%28cropped%29.jpg"
+  },
+  {
+    "id": "xavi",
+    "name": "Xavi Hernández",
+    "sport": "Football",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Xavi%2C_Persepolis_vs._Al_Sadd%2C_20190520_02_%28cropped%29.jpg/250px-Xavi%2C_Persepolis_vs._Al_Sadd%2C_20190520_02_%28cropped%29.jpg"
+  },
+  {
+    "id": "zidane",
+    "name": "Zinedine Zidane",
+    "sport": "Football",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/Zinedine_Zidane_by_Tasnim_03.jpg/250px-Zinedine_Zidane_by_Tasnim_03.jpg"
+  },
+  {
+    "id": "ledecky",
+    "name": "Katie Ledecky",
+    "sport": "Swimming",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Katie_Ledecky_at_the_2023_Golden_Goggle_Awards_%28cropped%29.jpg/250px-Katie_Ledecky_at_the_2023_Golden_Goggle_Awards_%28cropped%29.jpg"
+  },
+  {
+    "id": "verstappen",
+    "name": "Max Verstappen",
+    "sport": "Formula 1",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/2024-08-25_Motorsport%2C_Formel_1%2C_Gro%C3%9Fer_Preis_der_Niederlande_2024_STP_3973_by_Stepro_%28medium_crop%29.jpg/250px-2024-08-25_Motorsport%2C_Formel_1%2C_Gro%C3%9Fer_Preis_der_Niederlande_2024_STP_3973_by_Stepro_%28medium_crop%29.jpg"
+  },
+  {
+    "id": "neymar",
+    "name": "Neymar Jr",
+    "sport": "Football",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Neymar_Junior_Brazil_V_Morocco_13_June_2026-40.jpg/250px-Neymar_Junior_Brazil_V_Morocco_13_June_2026-40.jpg"
+  },
+  {
+    "id": "andre-onana",
+    "name": "André Onana",
+    "sport": "Football",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/Andr%C3%A9_Onana.jpg/250px-Andr%C3%A9_Onana.jpg"
+  },
+  {
+    "id": "joao-paulo",
+    "name": "João Paulo",
+    "sport": "Football",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/ADAMELLO_-_PAPA_-_Giovanni_Paolo_II_-_panoramio_%28cropped%29.jpg/250px-ADAMELLO_-_PAPA_-_Giovanni_Paolo_II_-_panoramio_%28cropped%29.jpg"
+  },
+  {
+    "id": "senna",
+    "name": "Ayrton Senna",
+    "sport": "Formula 1",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Ayrton_Senna_Pesawat_RC_Cropped.jpg/250px-Ayrton_Senna_Pesawat_RC_Cropped.jpg"
+  },
+  {
+    "id": "ronaldo-2",
+    "name": "Ronaldo",
+    "sport": "Football",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/12.12.2025_%E2%80%93_Cerim%C3%B4nia_de_lan%C3%A7amento_do_SBT_News_-_54980664160_%28cropped2%29.jpg/250px-12.12.2025_%E2%80%93_Cerim%C3%B4nia_de_lan%C3%A7amento_do_SBT_News_-_54980664160_%28cropped2%29.jpg"
+  },
+  {
+    "id": "osimhen",
+    "name": "Victor Osimhen",
+    "sport": "Football",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Victor-osimhen-nigeria-2024-3-4.jpg/250px-Victor-osimhen-nigeria-2024-3-4.jpg"
+  },
+  {
+    "id": "borg",
+    "name": "Björn Borg",
+    "sport": "Tennis",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Bjorn_Borg_en_2014.jpg/250px-Bjorn_Borg_en_2014.jpg"
+  },
+  {
+    "id": "auriemma-player",
+    "name": "Diana Taurasi",
+    "sport": "Basketball",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Diana_Taurasi_2024_%28cropped%29.jpg/250px-Diana_Taurasi_2024_%28cropped%29.jpg"
+  },
+  {
+    "id": "haaland",
+    "name": "Erling Haaland",
+    "sport": "Football",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/Erling_Braut_Haaland_Norway.jpg/250px-Erling_Braut_Haaland_Norway.jpg"
+  },
+  {
+    "id": "yamal",
+    "name": "Lamine Yamal",
+    "sport": "Football",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/Lamine_Yamal_France_v_Spain_7.24.26-142.jpg/250px-Lamine_Yamal_France_v_Spain_7.24.26-142.jpg"
+  },
+  {
+    "id": "ronaldinho",
+    "name": "Ronaldinho",
+    "sport": "Football",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/12.12.2025_%E2%80%93_Cerim%C3%B4nia_de_lan%C3%A7amento_do_SBT_News_-_54980664160_%28cropped2%29.jpg/250px-12.12.2025_%E2%80%93_Cerim%C3%B4nia_de_lan%C3%A7amento_do_SBT_News_-_54980664160_%28cropped2%29.jpg"
+  },
+  {
+    "id": "ballesteros",
+    "name": "Seve Ballesteros",
+    "sport": "Golf",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Seve_Ballesteros_2006-07-19_%28cropped%29.jpg/250px-Seve_Ballesteros_2006-07-19_%28cropped%29.jpg"
+  },
+  {
+    "id": "marta",
+    "name": "Marta",
+    "sport": "Football",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/NC_Courage_vs_Orlando_Pride_%28Jun_2024%29_073_%28cropped%29.jpg/250px-NC_Courage_vs_Orlando_Pride_%28Jun_2024%29_073_%28cropped%29.jpg"
+  },
+  {
+    "id": "rapinoe",
+    "name": "Megan Rapinoe",
+    "sport": "Football",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Megan_Rapinoe_%2848675274817%29_%28cropped%29.jpg/250px-Megan_Rapinoe_%2848675274817%29_%28cropped%29.jpg"
+  },
+  {
+    "id": "rodri",
+    "name": "Rodri",
+    "sport": "Football",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/Rodri_Argentina_v_Spain_19_July_2026-187_%28cropped%29.jpg/250px-Rodri_Argentina_v_Spain_19_July_2026-187_%28cropped%29.jpg"
+  },
+  {
+    "id": "david-beckham",
+    "name": "David Beckham",
+    "sport": "Football",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/David_Beckham_UNICEF_%28cropped2%29.jpg/250px-David_Beckham_UNICEF_%28cropped2%29.jpg"
+  },
+  {
+    "id": "maradona",
+    "name": "Diego Maradona",
+    "sport": "Football",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/Argentina_celebrando_copa_%28cropped%29.jpg/250px-Argentina_celebrando_copa_%28cropped%29.jpg"
+  },
+  {
+    "id": "jennifer-capriati",
+    "name": "Jennifer Capriati",
+    "sport": "Tennis",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/Jennifer_Capriati_Wimbledon_2004.jpg/250px-Jennifer_Capriati_Wimbledon_2004.jpg"
+  },
+  {
+    "id": "kerr-b",
+    "name": "Breanna Stewart",
+    "sport": "Basketball",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Breanna_Stewart_12_United_States_20260910_%281%29_%28cropped%29.JPG/250px-Breanna_Stewart_12_United_States_20260910_%281%29_%28cropped%29.JPG"
+  },
+  {
+    "id": "kane",
+    "name": "Harry Kane",
+    "sport": "Football",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Harry_Kane_England_v_Ghana_23_June_2026-219_%28cropped%29.jpg/250px-Harry_Kane_England_v_Ghana_23_June_2026-219_%28cropped%29.jpg"
+  }
+]
