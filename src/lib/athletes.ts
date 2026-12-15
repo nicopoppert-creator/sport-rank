@@ -1,5 +1,5 @@
 export type SportSkillKey = "standing" | "accolades" | "majors"
-export type IconSkillKey = "notability" | "attention" | "longevity"
+export type IconSkillKey = "brand" | "notability" | "attention" | "longevity"
 export type SkillKey = SportSkillKey | IconSkillKey
 
 export type SkillMeta = {
@@ -30,6 +30,8 @@ export type AthleteMetrics = {
   careerEndYear: number | null
   primeAge?: number
   formFactor?: number
+  brandScore?: number
+  brandName?: string | null
   sampleAwards: string[]
   sampleMajors: string[]
 }
@@ -91,6 +93,7 @@ export const SKILL_LABELS: Record<SkillKey, string> = {
   standing: "World Standing",
   accolades: "Accolades",
   majors: "Major Titles",
+  brand: "Brand Power",
   notability: "Notability",
   attention: "Public Attention",
   longevity: "Longevity",
@@ -102,6 +105,7 @@ export const SPORT_SKILL_KEYS: SportSkillKey[] = [
   "majors",
 ]
 export const ICON_SKILL_KEYS: IconSkillKey[] = [
+  "brand",
   "notability",
   "attention",
   "longevity",

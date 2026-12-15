@@ -33,9 +33,16 @@ function main() {
 
   const fed = athletes.find((a) => a.id === "federer")
   const djok = athletes.find((a) => a.id === "djokovic")
+  const jordan = athletes.find((a) => a.id === "jordan")
+  const topIcon = [...athletes]
+    .sort((a, b) => b.iconScore - a.iconScore || a.name.localeCompare(b.name))
+    .slice(0, 5)
+    .map((a) => `${a.name}=${a.iconScore}`)
+    .join(", ")
   console.log(
-    `Recomputed ${athletes.length} athletes. Federer peak=${fed?.peakScore} now=${fed?.currentScore ?? "—"} icon=${fed?.iconScore}; Djokovic peak=${djok?.peakScore} now=${djok?.currentScore ?? "—"} icon=${djok?.iconScore}`
+    `Recomputed ${athletes.length} athletes. Federer peak=${fed?.peakScore} now=${fed?.currentScore ?? "—"} icon=${fed?.iconScore}; Djokovic peak=${djok?.peakScore} now=${djok?.currentScore ?? "—"} icon=${djok?.iconScore}; Jordan icon=${jordan?.iconScore} brand=${jordan?.metrics?.brandScore}`
   )
+  console.log(`Top Icon: ${topIcon}`)
 
   const shard = spawnSync("node", ["scripts/shard-athletes.mjs"], {
     cwd: root,

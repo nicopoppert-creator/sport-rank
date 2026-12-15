@@ -31,16 +31,17 @@ Accolades (Wikidata P166) are shown on the card but **do not** feed Peak — hon
 
 ### Sports Icon (fame / influence)
 
-Separate index for cultural weight:
+Separate index for cultural and commercial weight — **not** Peak:
 
 | Weight | Signal |
 | --- | --- |
-| 35% | Public attention (English Wikipedia pageviews, ~90 days) |
-| 30% | Notability (Wikidata sitelinks) |
-| 15% | Longevity (years since age 18, capped at 30) |
-| 20% | Soft sporting influence (majors + peak standing) |
+| 40% | Brand power (`data/brand-catalog.json`, e.g. Jordan Brand = 100) |
+| 22% | Notability (Wikidata sitelinks) |
+| 15% | Public attention (English Wikipedia pageviews, ~90 days) |
+| 10% | Longevity (years since age 18, capped at 30) |
+| 13% | Soft sporting influence (majors + peak standing) |
 
-Sort by **Sports Icon** in the board when you want fame, not pure sporting rank.
+Athletes without a curated brand entry get a soft sitelinks proxy **capped below mega-brands**, so recent Wikipedia traffic cannot outrank Jordan Brand. Sort by **Sports Icon** when you want fame and commercial gravity, not pure sporting rank.
 
 ### Bio, peak moment, news & video
 
@@ -56,6 +57,7 @@ Each athlete card also shows:
 ## Data sources
 
 - Curated major-title catalog (`data/title-catalog.json`) — each title cites FIFA, UEFA, NBA, ATP, IOC, etc.
+- Curated brand catalog (`data/brand-catalog.json`) — athlete brand / cultural-icon power for Sports Icon
 - [Wikidata](https://www.wikidata.org/) (CC0)
 - [Wikimedia Pageviews API](https://wikimedia.org/api/rest_v1/)
 - [ATP singles ranking table on Commons](https://commons.wikimedia.org/wiki/Data:ATP_singles_ranking.tab) (CC0; upstream ATP Tour)

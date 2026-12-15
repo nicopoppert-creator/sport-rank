@@ -636,7 +636,7 @@ export function RankingBoard() {
                         <p className="pt-1 text-xs font-medium tracking-wide text-stone-500 uppercase">
                           Sports Icon dimensions (fame / influence)
                         </p>
-                        <div className="grid gap-3 sm:grid-cols-3">
+                        <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
                           {ICON_SKILL_KEYS.map((key) => {
                             const value = athlete.skills[key]
                             const meta = athlete.skillMeta[key]

@@ -1,0 +1,114 @@
+{
+  "version": 1,
+  "note": "Curated athlete brand / cultural-icon power for Sports Icon. Score 1–100 reflects lasting commercial brand, advertising gravity, and cultural influence — not recent Wikipedia traffic. Athletes missing here get a soft sitelinks proxy capped well below mega-brands.",
+  "athletes": {
+    "jordan": {
+      "brandScore": 100,
+      "brand": "Jordan Brand (Nike)",
+      "note": "Largest athlete-driven sports apparel brand; Air Jordan remains the category-defining sneaker line decades after retirement.",
+      "source": "Nike / Jordan Brand public reporting; Forbes athlete-brand rankings"
+    },
+    "ali": {
+      "brandScore": 96,
+      "brand": "Muhammad Ali cultural brand",
+      "note": "Global cultural icon beyond boxing — licensing, documentary, and name recognition across generations.",
+      "source": "Ali estate / cultural-icon consensus rankings"
+    },
+    "ronaldo": {
+      "brandScore": 90,
+      "brand": "CR7",
+      "note": "One of the strongest living athlete personal brands (apparel, hotels, social reach).",
+      "source": "Forbes highest-paid athletes; CR7 brand portfolio"
+    },
+    "messi": {
+      "brandScore": 86,
+      "brand": "Messi personal brand",
+      "note": "Elite global endorsements and cultural reach; slightly behind the largest apparel empires.",
+      "source": "Forbes highest-paid athletes; endorsement market"
+    },
+    "tiger-woods": {
+      "brandScore": 88,
+      "brand": "Tiger Woods / TGR",
+      "note": "Long-running premium endorsements and course/design brand; defined modern golf marketing.",
+      "source": "Forbes; Nike / TGR brand history"
+    },
+    "lebron": {
+      "brandScore": 84,
+      "brand": "LeBron James / Uninterrupted / SpringHill",
+      "note": "Nike signature line plus media companies; top active basketball commercial brand.",
+      "source": "Forbes; Nike LeBron line"
+    },
+    "federer": {
+      "brandScore": 83,
+      "brand": "Roger Federer / RF",
+      "note": "Premium lifestyle endorsements (Rolex, Uniqlo, Credit Suisse era) with lasting RF mark.",
+      "source": "Forbes; Uniqlo RF partnership"
+    },
+    "serena": {
+      "brandScore": 82,
+      "brand": "Serena Williams / S by Serena",
+      "note": "Fashion and venture brand with outsized cultural influence beyond tennis results.",
+      "source": "Forbes; S by Serena"
+    },
+    "bolt": {
+      "brandScore": 80,
+      "brand": "Usain Bolt",
+      "note": "Global sprint icon with enduring advertising value after retirement.",
+      "source": "Olympic commercial rankings; endorsement history"
+    },
+    "brady": {
+      "brandScore": 79,
+      "brand": "Tom Brady / TB12",
+      "note": "Premium athletic and lifestyle brand built across a long NFL peak.",
+      "source": "Forbes; TB12"
+    },
+    "hamilton": {
+      "brandScore": 78,
+      "brand": "Lewis Hamilton",
+      "note": "Fashion and activism-linked personal brand atop F1 commercial reach.",
+      "source": "Forbes; fashion collaborations"
+    },
+    "kobe": {
+      "brandScore": 81,
+      "brand": "Kobe Bryant / Mamba",
+      "note": "Mamba Mentality and Nike Kobe line remain culturally potent after his career.",
+      "source": "Nike Kobe; cultural impact reporting"
+    },
+    "shaq": {
+      "brandScore": 77,
+      "brand": "Shaquille O'Neal",
+      "note": "Mass-market endorsements and entertainment brand longevity.",
+      "source": "Forbes; endorsement portfolio"
+    },
+    "mcgregor": {
+      "brandScore": 76,
+      "brand": "Conor McGregor / Proper Twelve",
+      "note": "Combat-sports commercial peak with spirits and apparel ventures.",
+      "source": "Forbes; Proper Twelve"
+    },
+    "pele": {
+      "brandScore": 85,
+      "brand": "Pelé",
+      "note": "Foundational global football icon whose name remains a commercial and cultural mark.",
+      "source": "Historical brand / FIFA cultural rankings"
+    },
+    "nadal": {
+      "brandScore": 74,
+      "brand": "Rafa Nadal",
+      "note": "Strong academy and apparel partnerships; lasting clay-era icon status.",
+      "source": "Forbes; Rafa Nadal Academy"
+    },
+    "djokovic": {
+      "brandScore": 72,
+      "brand": "Novak Djokovic",
+      "note": "High athletic fame with a solid but smaller lifestyle/brand footprint than Federer/Jordan.",
+      "source": "Forbes; endorsement market"
+    },
+    "schumacher": {
+      "brandScore": 75,
+      "brand": "Michael Schumacher",
+      "note": "Legacy F1 commercial icon with enduring name recognition.",
+      "source": "Historical F1 commercial rankings"
+    }
+  }
+}

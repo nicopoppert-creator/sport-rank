@@ -1,8 +1,47 @@
 /**
  * Shared Field Index scoring.
  * Peak / Current = pure sporting factors only.
- * Sports Icon = popularity, reach, cultural staying power, soft sporting influence.
+ * Sports Icon = brand power, popularity, reach, cultural staying power.
  */
+
+import fs from "node:fs"
+import path from "node:path"
+import { fileURLToPath } from "node:url"
+
+const __dirname = path.dirname(fileURLToPath(import.meta.url))
+const brandCatalogPath = path.join(__dirname, "..", "..", "data", "brand-catalog.json")
+
+let brandCatalogCache = null
+
+export function loadBrandCatalog() {
+  if (brandCatalogCache) return brandCatalogCache
+  if (!fs.existsSync(brandCatalogPath)) {
+    brandCatalogCache = { athletes: {} }
+    return brandCatalogCache
+  }
+  brandCatalogCache = JSON.parse(fs.readFileSync(brandCatalogPath, "utf8"))
+  return brandCatalogCache
+}
+
+/** Soft proxy when no curated brand entry — capped so mega-brands still win. */
+export function brandScoreFor(athleteId, notabilityScore, catalog = loadBrandCatalog()) {
+  const entry = catalog?.athletes?.[athleteId]
+  if (entry?.brandScore != null) {
+    return {
+      score: clampScore(entry.brandScore),
+      brand: entry.brand || null,
+      source: entry.source || "Curated brand catalog",
+      curated: true,
+    }
+  }
+  // Sitelinks-only proxy, hard-capped below Jordan-tier brands.
+  return {
+    score: clampScore(Math.min(58, notabilityScore * 0.62)),
+    brand: null,
+    source: "No curated brand entry; soft sitelinks proxy (capped below mega-brands)",
+    curated: false,
+  }
+}
 
 export const SPORT_PEAK_AGE = {
   Football: 28,
@@ -42,9 +81,9 @@ export const FORMULA = {
   current:
     "Active athletes only (retired = —). With a live ATP/F1/ESPN feed, Current is mostly that standing (70%) plus soft age-curve form and title pedigree — no pageview nudge and no harsh age ceiling that ignores the live rank. Without a live feed, Current = peak standing × sport age curve. Always capped at Peak.",
   icon:
-    "Sports Icon blends public attention / pageviews (35%), notability / sitelinks (30%), longevity (15%), and soft sporting influence from majors + peak standing (20%). Use it for fame and cultural weight — not for pure sporting rank.",
+    "Sports Icon is cultural/commercial weight — not Peak. Brand power (40%, curated catalog e.g. Jordan Brand) leads, then notability/sitelinks (22%), recent pageviews (15%), longevity (10%), and soft sporting influence (13%). Recent Wikipedia traffic alone cannot outrank the largest athlete brands.",
   normalization:
-    "Awards, major points, sitelinks, and pageviews use log1p min-max across the roster. Longevity uses linear min-max. Standing uses log rank conversion.",
+    "Awards, major points, sitelinks, and pageviews use log1p min-max across the roster. Longevity uses linear min-max. Standing uses log rank conversion. Brand uses curated scores (or a capped sitelinks proxy).",
   dimensions: {
     standing:
       "Peak: best Wikidata P1352, else majors + awards (no fame). Current: live rank or age-curved peak standing.",
@@ -52,8 +91,11 @@ export const FORMULA = {
       "Count of Wikidata award_received (P166) — shown for context; not used in Peak (honorary/media awards would distort pure sport rank).",
     majors:
       "Weighted major titles from curated catalog (FIFA/UEFA/NBA/ATP/IOC/…) and/or Wikidata major-pattern awards. Primary Peak driver (65%).",
-    notability: "Wikidata sitelinks — Sports Icon only (global recognition).",
-    attention: "Wikipedia pageviews (~90 days) — Sports Icon only (popularity / commercial reach proxy).",
+    brand:
+      "Curated athlete brand / cultural-icon power (Jordan Brand, CR7, …). Missing entries use a soft sitelinks proxy capped below mega-brands.",
+    notability: "Wikidata sitelinks — Sports Icon (global recognition).",
+    attention:
+      "Wikipedia pageviews (~90 days) — Sports Icon only; lower weight so retired mega-brands are not beaten by short-term traffic.",
     longevity: "Years since age 18 (capped at 30) — Sports Icon cultural staying power, not Peak.",
   },
 }
@@ -144,10 +186,13 @@ export function scoreAthlete(athlete, index, norms) {
   const formFactor = primeFormFactor(metrics.age, athlete.sport)
   const peakAge = SPORT_PEAK_AGE[athlete.sport] ?? 27
 
+  const brand = brandScoreFor(athlete.id, notabilityScores[index], norms.brandCatalog)
+
   const skills = {
     standing: peakStanding,
     accolades: awardScores[index],
     majors: majorScores[index],
+    brand: brand.score,
     notability: notabilityScores[index],
     attention: attentionScores[index],
     longevity: longevityScores[index],
@@ -160,13 +205,14 @@ export function scoreAthlete(athlete, index, norms) {
     [majorScores[index], 0.65],
   ])
 
-  // Sports Icon — popularity, reach, staying power, soft sporting influence.
+  // Sports Icon — brand first, then recognition; pageviews cannot bury Jordan-tier brands.
   const iconScore = weightedScore([
-    [attentionScores[index], 0.35],
-    [notabilityScores[index], 0.3],
-    [longevityScores[index], 0.15],
-    [majorScores[index], 0.1],
-    [peakStanding, 0.1],
+    [brand.score, 0.4],
+    [notabilityScores[index], 0.22],
+    [attentionScores[index], 0.15],
+    [longevityScores[index], 0.1],
+    [majorScores[index], 0.08],
+    [peakStanding, 0.05],
   ])
 
   const sportPedigree = clampScore(
@@ -259,6 +305,11 @@ export function scoreAthlete(athlete, index, norms) {
           ? `Curated title catalog (${metrics.catalogMajorCount} titles, weighted) supplemented by Wikidata majors (${metrics.wikidataMajorCount})`
           : "Wikidata P166 labels matched to major-title patterns",
     },
+    brand: {
+      metric: brand.curated ? "curated_brand_score" : "brand_proxy",
+      value: brand.brand || brand.score,
+      source: brand.source,
+    },
     notability: {
       metric: "wikidata_sitelinks",
       value: metrics.sitelinks,
@@ -267,7 +318,8 @@ export function scoreAthlete(athlete, index, norms) {
     attention: {
       metric: "wikipedia_pageviews_90d",
       value: metrics.pageviews90d,
-      source: "Wikimedia Pageviews API — Sports Icon only (not Peak/Current)",
+      source:
+        "Wikimedia Pageviews API — Sports Icon only; lower weight than brand power",
     },
     longevity: {
       metric: "career_years_proxy",
@@ -292,6 +344,8 @@ export function scoreAthlete(athlete, index, norms) {
       ...metrics,
       primeAge: peakAge,
       formFactor: Number(formFactor.toFixed(3)),
+      brandScore: brand.score,
+      brandName: brand.brand,
     },
   }
 }
@@ -303,6 +357,7 @@ export function scoreRoster(athletes) {
     notabilityScores: logMinMax(athletes.map((a) => a.metrics.sitelinks)),
     attentionScores: logMinMax(athletes.map((a) => a.metrics.pageviews90d)),
     longevityScores: linearMinMax(athletes.map((a) => a.metrics.careerYears)),
+    brandCatalog: loadBrandCatalog(),
   }
 
   return athletes.map((athlete, index) => {

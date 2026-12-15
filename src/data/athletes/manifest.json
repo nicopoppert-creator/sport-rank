@@ -1,17 +1,18 @@
 {
-  "generatedAt": "2026-12-15T07:27:03.600Z",
+  "generatedAt": "2026-12-15T07:34:57.147Z",
   "formula": {
     "overall": "Peak and Current are pure sporting indexes (titles, world standing, competitive awards, live form). Sports Icon is a separate cultural score for popularity, reach, and influence — it never feeds Peak or Current.",
     "peak": "Peak is a weighted sporting career-high: major titles (65%) and peak world standing (35%). Wikidata accolades are shown for context but do not feed Peak (too many honorary / media awards). No Wikipedia fame, sitelinks, or longevity. Peak standing uses Wikidata P1352 when present; otherwise majors + awards only. Sorted by peakScore by default.",
     "current": "Active athletes only (retired = —). With a live ATP/F1/ESPN feed, Current is mostly that standing (70%) plus soft age-curve form and title pedigree — no pageview nudge and no harsh age ceiling that ignores the live rank. Without a live feed, Current = peak standing × sport age curve. Always capped at Peak.",
-    "icon": "Sports Icon blends public attention / pageviews (35%), notability / sitelinks (30%), longevity (15%), and soft sporting influence from majors + peak standing (20%). Use it for fame and cultural weight — not for pure sporting rank.",
-    "normalization": "Awards, major points, sitelinks, and pageviews use log1p min-max across the roster. Longevity uses linear min-max. Standing uses log rank conversion.",
+    "icon": "Sports Icon is cultural/commercial weight — not Peak. Brand power (40%, curated catalog e.g. Jordan Brand) leads, then notability/sitelinks (22%), recent pageviews (15%), longevity (10%), and soft sporting influence (13%). Recent Wikipedia traffic alone cannot outrank the largest athlete brands.",
+    "normalization": "Awards, major points, sitelinks, and pageviews use log1p min-max across the roster. Longevity uses linear min-max. Standing uses log rank conversion. Brand uses curated scores (or a capped sitelinks proxy).",
     "dimensions": {
       "standing": "Peak: best Wikidata P1352, else majors + awards (no fame). Current: live rank or age-curved peak standing.",
       "accolades": "Count of Wikidata award_received (P166) — shown for context; not used in Peak (honorary/media awards would distort pure sport rank).",
       "majors": "Weighted major titles from curated catalog (FIFA/UEFA/NBA/ATP/IOC/…) and/or Wikidata major-pattern awards. Primary Peak driver (65%).",
-      "notability": "Wikidata sitelinks — Sports Icon only (global recognition).",
-      "attention": "Wikipedia pageviews (~90 days) — Sports Icon only (popularity / commercial reach proxy).",
+      "brand": "Curated athlete brand / cultural-icon power (Jordan Brand, CR7, …). Missing entries use a soft sitelinks proxy capped below mega-brands.",
+      "notability": "Wikidata sitelinks — Sports Icon (global recognition).",
+      "attention": "Wikipedia pageviews (~90 days) — Sports Icon only; lower weight so retired mega-brands are not beaten by short-term traffic.",
       "longevity": "Years since age 18 (capped at 30) — Sports Icon cultural staying power, not Peak."
     }
   },
