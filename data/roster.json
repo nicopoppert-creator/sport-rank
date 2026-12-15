@@ -940,7 +940,7 @@
     "name": "Mohamed Salah",
     "sport": "Football",
     "country": "Egypt",
-    "club": "Liverpool",
+    "club": "Trabzonspor",
     "wikidataId": "Q1354960"
   },
   {
@@ -2812,7 +2812,7 @@
     "name": "Romelu Lukaku",
     "sport": "Football",
     "country": "Belgium",
-    "club": "Napoli",
+    "club": "Fenerbahce",
     "wikidataId": "Q313316"
   },
   {
@@ -25564,7 +25564,7 @@
     "name": "Adama Traoré",
     "sport": "Football",
     "country": "Spain",
-    "club": "Deportivo",
+    "club": "Genclerbirligi",
     "wikidataId": "Q110918343",
     "espnId": "220626",
     "source": "espn-la-liga-roster"
@@ -36798,5 +36798,6135 @@
     "wikidataId": "Q140855795",
     "espnId": "3111599",
     "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "paulo-victor",
+    "name": "Paulo Victor",
+    "sport": "Football",
+    "country": "Brazil",
+    "club": "Alanyaspor",
+    "wikidataId": "Q2626310",
+    "espnId": "143774",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "mert-bayram",
+    "name": "Mert Bayram",
+    "sport": "Football",
+    "country": "Türkiye",
+    "club": "Alanyaspor",
+    "wikidataId": "Q123202628",
+    "espnId": "387503",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "mahmut-can-kara",
+    "name": "Mahmut Can Kara",
+    "sport": "Football",
+    "country": "Türkiye",
+    "club": "Alanyaspor",
+    "wikidataId": "Q138296476",
+    "espnId": "418442",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "yasin-songultekin",
+    "name": "Yasin Songültekin",
+    "sport": "Football",
+    "country": "Unknown",
+    "club": "Alanyaspor",
+    "wikidataId": "Q136089819",
+    "espnId": "5335094",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "fidan-aliti",
+    "name": "Fidan Aliti",
+    "sport": "Football",
+    "country": "Kosovo",
+    "club": "Alanyaspor",
+    "wikidataId": "Q16934893",
+    "espnId": "202173",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "florent-hadergjonaj",
+    "name": "Florent Hadergjonaj",
+    "sport": "Football",
+    "country": "Kosovo",
+    "club": "Alanyaspor",
+    "wikidataId": "Q17612369",
+    "espnId": "212334",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "fatih-aksoy",
+    "name": "Fatih Aksoy",
+    "sport": "Football",
+    "country": "Türkiye",
+    "club": "Alanyaspor",
+    "wikidataId": "Q44746147",
+    "espnId": "240971",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "nuno-lima",
+    "name": "Nuno Lima",
+    "sport": "Football",
+    "country": "Portugal",
+    "club": "Alanyaspor",
+    "wikidataId": "Q110770689",
+    "espnId": "324561",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "bedirhan-ozyurt",
+    "name": "Bedirhan Özyurt",
+    "sport": "Football",
+    "country": "Türkiye",
+    "club": "Alanyaspor",
+    "wikidataId": "Q123203071",
+    "espnId": "337894",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "sahin-dik",
+    "name": "Sahin Dik",
+    "sport": "Football",
+    "country": "Türkiye",
+    "club": "Alanyaspor",
+    "wikidataId": "Q123182457",
+    "espnId": "340656",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "semih-doganay",
+    "name": "Semih Doganay",
+    "sport": "Football",
+    "country": "Türkiye",
+    "club": "Alanyaspor",
+    "wikidataId": null,
+    "espnId": "415260",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "bilal-demirag",
+    "name": "Bilal Demirağ",
+    "sport": "Football",
+    "country": "Unknown",
+    "club": "Alanyaspor",
+    "wikidataId": "Q134302445",
+    "espnId": "3126775",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "eymen-karatas",
+    "name": "Eymen Karataş",
+    "sport": "Football",
+    "country": "Unknown",
+    "club": "Alanyaspor",
+    "wikidataId": null,
+    "espnId": "3128639",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "oguz-baran-arslan",
+    "name": "Oğuz Baran Arslan",
+    "sport": "Football",
+    "country": "Unknown",
+    "club": "Alanyaspor",
+    "wikidataId": null,
+    "espnId": "5326660",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "kartal-kaan-yigit",
+    "name": "Kartal Kaan Yiğit",
+    "sport": "Football",
+    "country": "Unknown",
+    "club": "Alanyaspor",
+    "wikidataId": null,
+    "espnId": "5326661",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "emre-demir",
+    "name": "Emre Demir",
+    "sport": "Football",
+    "country": "Türkiye",
+    "club": "Alanyaspor",
+    "wikidataId": "Q64010502",
+    "espnId": "238638",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "ianis-hagi",
+    "name": "Ianis Hagi",
+    "sport": "Football",
+    "country": "Romania",
+    "club": "Alanyaspor",
+    "wikidataId": "Q17045723",
+    "espnId": "240062",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "paolo-fernandes",
+    "name": "Paolo Fernandes",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "Alanyaspor",
+    "wikidataId": "Q36206629",
+    "espnId": "259139",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "enes-keskin",
+    "name": "Enes Keskin",
+    "sport": "Football",
+    "country": "Türkiye",
+    "club": "Alanyaspor",
+    "wikidataId": "Q116778763",
+    "espnId": "290205",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "gaius-makouta",
+    "name": "Gaïus Makouta",
+    "sport": "Football",
+    "country": "Congo",
+    "club": "Alanyaspor",
+    "wikidataId": "Q30303400",
+    "espnId": "297014",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "maestro",
+    "name": "Maestro",
+    "sport": "Football",
+    "country": "Angola",
+    "club": "Alanyaspor",
+    "wikidataId": "Q3842946",
+    "espnId": "297033",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "yusuf-ozdemir",
+    "name": "Yusuf Ozdemir",
+    "sport": "Football",
+    "country": "Türkiye",
+    "club": "Alanyaspor",
+    "wikidataId": "Q106856501",
+    "espnId": "308850",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "izzet-celik",
+    "name": "Izzet Celik",
+    "sport": "Football",
+    "country": "Türkiye",
+    "club": "Alanyaspor",
+    "wikidataId": "Q108701837",
+    "espnId": "322811",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "baran-gezek",
+    "name": "Baran Gezek",
+    "sport": "Football",
+    "country": "Türkiye",
+    "club": "Alanyaspor",
+    "wikidataId": "Q119938213",
+    "espnId": "346891",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "arouna-kigbafory-soro",
+    "name": "Arouna Kigbafory Soro",
+    "sport": "Football",
+    "country": "Unknown",
+    "club": "Alanyaspor",
+    "wikidataId": null,
+    "espnId": "3126750",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "gabriel-katimba-chipessi-paulino",
+    "name": "Gabriel Katimba Chipessi Paulino",
+    "sport": "Football",
+    "country": "Unknown",
+    "club": "Alanyaspor",
+    "wikidataId": null,
+    "espnId": "5335095",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "tuna-korkmaz",
+    "name": "Tuna Korkmaz",
+    "sport": "Football",
+    "country": "Unknown",
+    "club": "Alanyaspor",
+    "wikidataId": null,
+    "espnId": "5335219",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "meschack-elia",
+    "name": "Meschack Elia",
+    "sport": "Football",
+    "country": "Congo DR",
+    "club": "Alanyaspor",
+    "wikidataId": "Q22162731",
+    "espnId": "232492",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "hwang-ui-jo",
+    "name": "Hwang Ui-Jo",
+    "sport": "Football",
+    "country": "South Korea",
+    "club": "Alanyaspor",
+    "wikidataId": "Q14320553",
+    "espnId": "236628",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "ruan",
+    "name": "Ruan",
+    "sport": "Football",
+    "country": "Brazil",
+    "club": "Alanyaspor",
+    "wikidataId": "Q1108111",
+    "espnId": "349018",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "ivan-cedric",
+    "name": "Iván Cédric",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "Alanyaspor",
+    "wikidataId": "Q121364066",
+    "espnId": "362717",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "ibrahim-kaya",
+    "name": "Ibrahim Kaya",
+    "sport": "Football",
+    "country": "Türkiye",
+    "club": "Alanyaspor",
+    "wikidataId": "Q126224016",
+    "espnId": "387821",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "arda-usluoglu",
+    "name": "Arda Usluoglu",
+    "sport": "Football",
+    "country": "Unknown",
+    "club": "Alanyaspor",
+    "wikidataId": "Q123202451",
+    "espnId": "392055",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "omar-ben-ali",
+    "name": "Omar Ben Ali",
+    "sport": "Football",
+    "country": "Tunisia",
+    "club": "Alanyaspor",
+    "wikidataId": "Q141494274",
+    "espnId": "397071",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "huseyin-sen",
+    "name": "Hüseyin Sen",
+    "sport": "Football",
+    "country": "Türkiye",
+    "club": "Alanyaspor",
+    "wikidataId": "Q136565471",
+    "espnId": "399023",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "alban-lafont",
+    "name": "Alban Lafont",
+    "sport": "Football",
+    "country": "Ivory Coast",
+    "club": "Amed SFK",
+    "wikidataId": "Q21590318",
+    "espnId": "231282",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "mustafa-burak-boznan",
+    "name": "Mustafa Burak Boznan",
+    "sport": "Football",
+    "country": "Türkiye",
+    "club": "Amed SFK",
+    "wikidataId": null,
+    "espnId": "297997",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "yakup-girisen",
+    "name": "Yakup Gi̇Ri̇Şen",
+    "sport": "Football",
+    "country": "Unknown",
+    "club": "Amed SFK",
+    "wikidataId": null,
+    "espnId": "3105618",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "david-bates",
+    "name": "David Bates",
+    "sport": "Football",
+    "country": "Scotland",
+    "club": "Amed SFK",
+    "wikidataId": "Q104211763",
+    "espnId": "190262",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "kahraman-demirtapa",
+    "name": "Kahraman Demirtapa",
+    "sport": "Football",
+    "country": "Türkiye",
+    "club": "Amed SFK",
+    "wikidataId": null,
+    "espnId": "240381",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "umut-meras",
+    "name": "Umut Meras",
+    "sport": "Football",
+    "country": "Türkiye",
+    "club": "Amed SFK",
+    "wikidataId": "Q23063266",
+    "espnId": "272195",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "mehmet-yesil",
+    "name": "Mehmet Yesil",
+    "sport": "Football",
+    "country": "Türkiye",
+    "club": "Amed SFK",
+    "wikidataId": "Q26721617",
+    "espnId": "275141",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "lumbardh-dellova",
+    "name": "Lumbardh Dellova",
+    "sport": "Football",
+    "country": "Kosovo",
+    "club": "Amed SFK",
+    "wikidataId": "Q107139948",
+    "espnId": "289594",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "ali-bulbul",
+    "name": "Ali Bülbül",
+    "sport": "Football",
+    "country": "Türkiye",
+    "club": "Amed SFK",
+    "wikidataId": "Q89628696",
+    "espnId": "345238",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "amadou-cisse",
+    "name": "Amadou Cissé",
+    "sport": "Football",
+    "country": "Guinea",
+    "club": "Amed SFK",
+    "wikidataId": "Q522401",
+    "espnId": "397220",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "mirac-acer",
+    "name": "Miraç Acer",
+    "sport": "Football",
+    "country": "Unknown",
+    "club": "Amed SFK",
+    "wikidataId": "Q123203086",
+    "espnId": "3105616",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "gokhan-gul",
+    "name": "Gökhan Gül",
+    "sport": "Football",
+    "country": "Germany",
+    "club": "Amed SFK",
+    "wikidataId": "Q26211959",
+    "espnId": "108251",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "dia-saba",
+    "name": "Dia Saba",
+    "sport": "Football",
+    "country": "Israel",
+    "club": "Amed SFK",
+    "wikidataId": "Q15229440",
+    "espnId": "168385",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "furkan-soyalp",
+    "name": "Furkan Soyalp",
+    "sport": "Football",
+    "country": "Türkiye",
+    "club": "Amed SFK",
+    "wikidataId": "Q15057751",
+    "espnId": "204793",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "rayan-raveloson",
+    "name": "Rayan Raveloson",
+    "sport": "Football",
+    "country": "Madagascar",
+    "club": "Amed SFK",
+    "wikidataId": "Q24005769",
+    "espnId": "213101",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "cem-ustundag",
+    "name": "Cem Üstündag",
+    "sport": "Football",
+    "country": "Austria",
+    "club": "Amed SFK",
+    "wikidataId": "Q113465769",
+    "espnId": "345431",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "berk-kizildemir",
+    "name": "Berk Kizildemir",
+    "sport": "Football",
+    "country": "Türkiye",
+    "club": "Amed SFK",
+    "wikidataId": "Q134523795",
+    "espnId": "350957",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "rayan-lutin",
+    "name": "Rayan Lutin",
+    "sport": "Football",
+    "country": "France",
+    "club": "Amed SFK",
+    "wikidataId": "Q125019187",
+    "espnId": "356967",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "mohamed-khalil",
+    "name": "Mohamed Khalil",
+    "sport": "Football",
+    "country": "Germany",
+    "club": "Amed SFK",
+    "wikidataId": "Q112367190",
+    "espnId": "380373",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "huseyin-ulgut",
+    "name": "Hüseyin Ülgüt",
+    "sport": "Football",
+    "country": "Unknown",
+    "club": "Amed SFK",
+    "wikidataId": "Q138003300",
+    "espnId": "3105624",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "yira-sor",
+    "name": "Yira Sor",
+    "sport": "Football",
+    "country": "Nigeria",
+    "club": "Amed SFK",
+    "wikidataId": "Q64364360",
+    "espnId": "288476",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "samuel-ballet",
+    "name": "Samuel Ballet",
+    "sport": "Football",
+    "country": "Switzerland",
+    "club": "Amed SFK",
+    "wikidataId": "Q87137355",
+    "espnId": "296553",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "ermal-krasniqi",
+    "name": "Ermal Krasniqi",
+    "sport": "Football",
+    "country": "Kosovo",
+    "club": "Amed SFK",
+    "wikidataId": "Q113626508",
+    "espnId": "342759",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "gift-orban",
+    "name": "Gift Orban",
+    "sport": "Football",
+    "country": "Nigeria",
+    "club": "Amed SFK",
+    "wikidataId": "Q112963287",
+    "espnId": "356402",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "dilhan-demir",
+    "name": "Dilhan Demir",
+    "sport": "Football",
+    "country": "Germany",
+    "club": "Amed SFK",
+    "wikidataId": "Q136089789",
+    "espnId": "408537",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "muhammed-hasan-yıldırım",
+    "name": "Muhammed Hasan Yıldırım",
+    "sport": "Football",
+    "country": "Unknown",
+    "club": "Amed SFK",
+    "wikidataId": "Q126221668",
+    "espnId": "3105622",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "ismail-duyu",
+    "name": "İsmail Duyu",
+    "sport": "Football",
+    "country": "Unknown",
+    "club": "Amed SFK",
+    "wikidataId": null,
+    "espnId": "3145223",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "ismail-akıncı",
+    "name": "İsmail Akıncı",
+    "sport": "Football",
+    "country": "Unknown",
+    "club": "Amed SFK",
+    "wikidataId": null,
+    "espnId": "5335126",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "alexander-nubel",
+    "name": "Alexander Nübel",
+    "sport": "Football",
+    "country": "Germany",
+    "club": "Besiktas",
+    "wikidataId": "Q20435178",
+    "espnId": "205750",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "dogan-alemdar",
+    "name": "Dogan Alemdar",
+    "sport": "Football",
+    "country": "Türkiye",
+    "club": "Besiktas",
+    "wikidataId": "Q66817415",
+    "espnId": "278790",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "emir-yasar",
+    "name": "Emir Yasar",
+    "sport": "Football",
+    "country": "Türkiye",
+    "club": "Besiktas",
+    "wikidataId": "Q129506404",
+    "espnId": "368542",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "amir-murillo",
+    "name": "Amir Murillo",
+    "sport": "Football",
+    "country": "Panama",
+    "club": "Besiktas",
+    "wikidataId": "Q27805413",
+    "espnId": "216420",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "emir-han-topcu",
+    "name": "Emir Han Topcu",
+    "sport": "Football",
+    "country": "Türkiye",
+    "club": "Besiktas",
+    "wikidataId": "Q55200567",
+    "espnId": "280711",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "tiago-djalo",
+    "name": "Tiago Djaló",
+    "sport": "Football",
+    "country": "Portugal",
+    "club": "Besiktas",
+    "wikidataId": "Q50349931",
+    "espnId": "283682",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "ridvan-yilmaz",
+    "name": "Ridvan Yilmaz",
+    "sport": "Football",
+    "country": "Türkiye",
+    "club": "Besiktas",
+    "wikidataId": "Q63073360",
+    "espnId": "283691",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "emmanuel-agbadou",
+    "name": "Emmanuel Agbadou",
+    "sport": "Football",
+    "country": "Ivory Coast",
+    "club": "Besiktas",
+    "wikidataId": "Q69523791",
+    "espnId": "308449",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "umit-akdag",
+    "name": "Umit Akdag",
+    "sport": "Football",
+    "country": "Romania",
+    "club": "Besiktas",
+    "wikidataId": "Q123182314",
+    "espnId": "340741",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "kassoum-ouattara",
+    "name": "Kassoum Ouattara",
+    "sport": "Football",
+    "country": "France",
+    "club": "Besiktas",
+    "wikidataId": "Q118353095",
+    "espnId": "345243",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "yasin-ozcan",
+    "name": "Yasin Ozcan",
+    "sport": "Football",
+    "country": "Türkiye",
+    "club": "Besiktas",
+    "wikidataId": "Q115688303",
+    "espnId": "346213",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "taylan-bulut",
+    "name": "Taylan Bulut",
+    "sport": "Football",
+    "country": "Germany",
+    "club": "Besiktas",
+    "wikidataId": "Q118873004",
+    "espnId": "372033",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "mustafa-yortac",
+    "name": "Mustafa Yortaç",
+    "sport": "Football",
+    "country": "Unknown",
+    "club": "Besiktas",
+    "wikidataId": null,
+    "espnId": "388235",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "wilfred-ndidi",
+    "name": "Wilfred Ndidi",
+    "sport": "Football",
+    "country": "Nigeria",
+    "club": "Besiktas",
+    "wikidataId": "Q19587938",
+    "espnId": "187638",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "milot-rashica",
+    "name": "Milot Rashica",
+    "sport": "Football",
+    "country": "Kosovo",
+    "club": "Besiktas",
+    "wikidataId": "Q20744140",
+    "espnId": "220705",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "salih-ozcan",
+    "name": "Salih Özcan",
+    "sport": "Football",
+    "country": "Türkiye",
+    "club": "Besiktas",
+    "wikidataId": "Q26965570",
+    "espnId": "225563",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "orkun-kokcu",
+    "name": "Orkun Kökçü",
+    "sport": "Football",
+    "country": "Türkiye",
+    "club": "Besiktas",
+    "wikidataId": "Q56788302",
+    "espnId": "272700",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "kartal-kayra-yilmaz",
+    "name": "Kartal Kayra Yilmaz",
+    "sport": "Football",
+    "country": "Türkiye",
+    "club": "Besiktas",
+    "wikidataId": null,
+    "espnId": "283930",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "junior-olaitan",
+    "name": "Junior Olaitan",
+    "sport": "Football",
+    "country": "Benin",
+    "club": "Besiktas",
+    "wikidataId": "Q111475349",
+    "espnId": "319985",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "fabio-miretti",
+    "name": "Fabio Miretti",
+    "sport": "Football",
+    "country": "Italy",
+    "club": "Besiktas",
+    "wikidataId": "Q105477844",
+    "espnId": "323975",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "ozan-sevim",
+    "name": "Ozan Sevim",
+    "sport": "Football",
+    "country": "Unknown",
+    "club": "Besiktas",
+    "wikidataId": "Q136547034",
+    "espnId": "3107403",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "leandro-trossard",
+    "name": "Leandro Trossard",
+    "sport": "Football",
+    "country": "Belgium",
+    "club": "Besiktas",
+    "wikidataId": "Q6509762",
+    "espnId": "174980",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "vaclav-cerny",
+    "name": "Václav Cerný",
+    "sport": "Football",
+    "country": "Czechia",
+    "club": "Besiktas",
+    "wikidataId": "Q326624",
+    "espnId": "217476",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "dusan-vlahovic",
+    "name": "Dusan Vlahovic",
+    "sport": "Football",
+    "country": "Serbia",
+    "club": "Besiktas",
+    "wikidataId": "Q23762815",
+    "espnId": "235677",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "oh-hyeon-gyu",
+    "name": "Oh Hyeon-Gyu",
+    "sport": "Football",
+    "country": "South Korea",
+    "club": "Besiktas",
+    "wikidataId": "Q63344470",
+    "espnId": "302434",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "ernest-poku",
+    "name": "Ernest Poku",
+    "sport": "Football",
+    "country": "Netherlands",
+    "club": "Besiktas",
+    "wikidataId": "Q106955899",
+    "espnId": "318534",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "semih-kilicsoy",
+    "name": "Semih Kiliçsoy",
+    "sport": "Football",
+    "country": "Türkiye",
+    "club": "Besiktas",
+    "wikidataId": "Q116920755",
+    "espnId": "345212",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "mustafa-hekimoglu",
+    "name": "Mustafa Hekimoglu",
+    "sport": "Football",
+    "country": "Türkiye",
+    "club": "Besiktas",
+    "wikidataId": "Q123851951",
+    "espnId": "368543",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "ilhan-fakili",
+    "name": "Ilhan Fakili",
+    "sport": "Football",
+    "country": "France",
+    "club": "Besiktas",
+    "wikidataId": "Q125826135",
+    "espnId": "384290",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "ahmet-bircan",
+    "name": "Ahmet Bircan",
+    "sport": "Football",
+    "country": "Türkiye",
+    "club": "Besiktas",
+    "wikidataId": "Q108790546",
+    "espnId": "416475",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "yahia-fofana",
+    "name": "Yahia Fofana",
+    "sport": "Football",
+    "country": "Ivory Coast",
+    "club": "Caykur Rizespor",
+    "wikidataId": "Q105161343",
+    "espnId": "261595",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "zafer-gorgen",
+    "name": "Zafer Görgen",
+    "sport": "Football",
+    "country": "Türkiye",
+    "club": "Caykur Rizespor",
+    "wikidataId": "Q66771448",
+    "espnId": "292144",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "efe-dogan",
+    "name": "Efe Dogan",
+    "sport": "Football",
+    "country": "Türkiye",
+    "club": "Caykur Rizespor",
+    "wikidataId": "Q123202443",
+    "espnId": "400055",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "hasan-yagız-done",
+    "name": "Hasan Yağız Döne",
+    "sport": "Football",
+    "country": "Unknown",
+    "club": "Caykur Rizespor",
+    "wikidataId": null,
+    "espnId": "3128768",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "tayyib-talha-sanuc",
+    "name": "Tayyib Talha Sanuc",
+    "sport": "Football",
+    "country": "Türkiye",
+    "club": "Caykur Rizespor",
+    "wikidataId": "Q30193978",
+    "espnId": "245506",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "attila-mocsi",
+    "name": "Attila Mocsi",
+    "sport": "Football",
+    "country": "Hungary",
+    "club": "Caykur Rizespor",
+    "wikidataId": "Q55357694",
+    "espnId": "260782",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "modibo-sagnan",
+    "name": "Modibo Sagnan",
+    "sport": "Football",
+    "country": "Mali",
+    "club": "Caykur Rizespor",
+    "wikidataId": "Q47523443",
+    "espnId": "266162",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "khusniddin-alikulov",
+    "name": "Khusniddin Alikulov",
+    "sport": "Football",
+    "country": "Uzbekistan",
+    "club": "Caykur Rizespor",
+    "wikidataId": null,
+    "espnId": "303122",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "taha-sahin",
+    "name": "Taha Sahin",
+    "sport": "Football",
+    "country": "Türkiye",
+    "club": "Caykur Rizespor",
+    "wikidataId": "Q119450470",
+    "espnId": "367665",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "siaka-bakayoko",
+    "name": "Siaka Bakayoko",
+    "sport": "Football",
+    "country": "France",
+    "club": "Caykur Rizespor",
+    "wikidataId": "Q135772389",
+    "espnId": "373422",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "zakaria-ariss",
+    "name": "Zakaria Ariss",
+    "sport": "Football",
+    "country": "Morocco",
+    "club": "Caykur Rizespor",
+    "wikidataId": "Q135844243",
+    "espnId": "388794",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "umut-erdem",
+    "name": "Umut Erdem",
+    "sport": "Football",
+    "country": "Unknown",
+    "club": "Caykur Rizespor",
+    "wikidataId": "Q123202835",
+    "espnId": "3126864",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "ahmet-efe-atalay",
+    "name": "Ahmet Efe Atalay",
+    "sport": "Football",
+    "country": "Unknown",
+    "club": "Caykur Rizespor",
+    "wikidataId": "Q136289794",
+    "espnId": "5335088",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "taylan-antalyali",
+    "name": "Taylan Antalyali",
+    "sport": "Football",
+    "country": "Türkiye",
+    "club": "Caykur Rizespor",
+    "wikidataId": "Q2397796",
+    "espnId": "218618",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "qazim-laci",
+    "name": "Qazim Laçi",
+    "sport": "Football",
+    "country": "Albania",
+    "club": "Caykur Rizespor",
+    "wikidataId": "Q20993793",
+    "espnId": "226180",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "moussa-diakite",
+    "name": "Moussa Diakité",
+    "sport": "Football",
+    "country": "Mali",
+    "club": "Caykur Rizespor",
+    "wikidataId": "Q124259304",
+    "espnId": "228546",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "dal-varesanovic",
+    "name": "Dal Varesanovic",
+    "sport": "Football",
+    "country": "Bosnia and Herzegovina",
+    "club": "Caykur Rizespor",
+    "wikidataId": "Q106678273",
+    "espnId": "291634",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "can-bozdogan",
+    "name": "Can Bozdogan",
+    "sport": "Football",
+    "country": "Germany",
+    "club": "Caykur Rizespor",
+    "wikidataId": "Q96279157",
+    "espnId": "303790",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "mithat-pala",
+    "name": "Mithat Pala",
+    "sport": "Football",
+    "country": "Türkiye",
+    "club": "Caykur Rizespor",
+    "wikidataId": "Q98199924",
+    "espnId": "306808",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "emirhan-yilmaz",
+    "name": "Emirhan Yilmaz",
+    "sport": "Football",
+    "country": "Unknown",
+    "club": "Caykur Rizespor",
+    "wikidataId": "Q136565583",
+    "espnId": "365752",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "bayram-capoglu",
+    "name": "Bayram Capoglu",
+    "sport": "Football",
+    "country": "Türkiye",
+    "club": "Caykur Rizespor",
+    "wikidataId": null,
+    "espnId": "410908",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "emir-coban",
+    "name": "Emir Coban",
+    "sport": "Football",
+    "country": "Türkiye",
+    "club": "Caykur Rizespor",
+    "wikidataId": "Q471985",
+    "espnId": "413227",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "yakup-ayan",
+    "name": "Yakup Ayan",
+    "sport": "Football",
+    "country": "Türkiye",
+    "club": "Caykur Rizespor",
+    "wikidataId": "Q136337176",
+    "espnId": "413228",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "yunus-emre-kolay",
+    "name": "Yunus Emre Kolay",
+    "sport": "Football",
+    "country": "Unknown",
+    "club": "Caykur Rizespor",
+    "wikidataId": "Q136289800",
+    "espnId": "5335089",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "berkay-kuk",
+    "name": "Berkay Kuk",
+    "sport": "Football",
+    "country": "Unknown",
+    "club": "Caykur Rizespor",
+    "wikidataId": null,
+    "espnId": "5335194",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "ali-sowe",
+    "name": "Ali Sowe",
+    "sport": "Football",
+    "country": "Gambia",
+    "club": "Caykur Rizespor",
+    "wikidataId": "Q14774514",
+    "espnId": "174010",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "ahmed-kutucu",
+    "name": "Ahmed Kutucu",
+    "sport": "Football",
+    "country": "Türkiye",
+    "club": "Caykur Rizespor",
+    "wikidataId": "Q59641577",
+    "espnId": "266562",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "valentin-mihaila",
+    "name": "Valentin Mihaila",
+    "sport": "Football",
+    "country": "Romania",
+    "club": "Caykur Rizespor",
+    "wikidataId": "Q55820235",
+    "espnId": "267008",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "gennaro-borrelli",
+    "name": "Gennaro Borrelli",
+    "sport": "Football",
+    "country": "Italy",
+    "club": "Caykur Rizespor",
+    "wikidataId": "Q69997215",
+    "espnId": "286948",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "ibrahim-olawoyin",
+    "name": "Ibrahim Olawoyin",
+    "sport": "Football",
+    "country": "Nigeria",
+    "club": "Caykur Rizespor",
+    "wikidataId": "Q90013872",
+    "espnId": "299572",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "adedire-mebude",
+    "name": "Adedire Mebude",
+    "sport": "Football",
+    "country": "Scotland",
+    "club": "Caykur Rizespor",
+    "wikidataId": "Q116820057",
+    "espnId": "328463",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "emrecan-bulut",
+    "name": "Emrecan Bulut",
+    "sport": "Football",
+    "country": "Türkiye",
+    "club": "Caykur Rizespor",
+    "wikidataId": "Q119980462",
+    "espnId": "365404",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "iustin-doicaru",
+    "name": "Iustin Doicaru",
+    "sport": "Football",
+    "country": "Romania",
+    "club": "Caykur Rizespor",
+    "wikidataId": "Q123422510",
+    "espnId": "375314",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "mustafa-coskun-tosun",
+    "name": "Mustafa Coşkun Tosun",
+    "sport": "Football",
+    "country": "Unknown",
+    "club": "Caykur Rizespor",
+    "wikidataId": null,
+    "espnId": "3127782",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "ertugrul-taskiran",
+    "name": "Ertugrul Taskiran",
+    "sport": "Football",
+    "country": "Türkiye",
+    "club": "Erzurum BB",
+    "wikidataId": "Q947940",
+    "espnId": "153939",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "matija-orbanic",
+    "name": "Matija Orbanic",
+    "sport": "Football",
+    "country": "Croatia",
+    "club": "Erzurum BB",
+    "wikidataId": "Q135443325",
+    "espnId": "290282",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "erkan-anapa",
+    "name": "Erkan Anapa",
+    "sport": "Football",
+    "country": "Türkiye",
+    "club": "Erzurum BB",
+    "wikidataId": "Q123182455",
+    "espnId": "322837",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "evren-celik",
+    "name": "Evren Çelik",
+    "sport": "Football",
+    "country": "Unknown",
+    "club": "Erzurum BB",
+    "wikidataId": "Q136559570",
+    "espnId": "3124159",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "ali-sahin",
+    "name": "Ali Şahin",
+    "sport": "Football",
+    "country": "Unknown",
+    "club": "Erzurum BB",
+    "wikidataId": "Q90222444",
+    "espnId": "3124170",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "serefhan-saglık",
+    "name": "Şerefhan Sağlık",
+    "sport": "Football",
+    "country": "Unknown",
+    "club": "Erzurum BB",
+    "wikidataId": "Q134302516",
+    "espnId": "5335100",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "mustafa-yumlu",
+    "name": "Mustafa Yumlu",
+    "sport": "Football",
+    "country": "Türkiye",
+    "club": "Erzurum BB",
+    "wikidataId": "Q509828",
+    "espnId": "152836",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "orhan-ovacikli",
+    "name": "Orhan Ovacikli",
+    "sport": "Football",
+    "country": "Türkiye",
+    "club": "Erzurum BB",
+    "wikidataId": "Q1513366",
+    "espnId": "203903",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "nihad-mujakic",
+    "name": "Nihad Mujakic",
+    "sport": "Football",
+    "country": "Bosnia and Herzegovina",
+    "club": "Erzurum BB",
+    "wikidataId": "Q50623645",
+    "espnId": "257942",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "festy-ebosele",
+    "name": "Festy Ebosele",
+    "sport": "Football",
+    "country": "Republic of Ireland",
+    "club": "Erzurum BB",
+    "wikidataId": "Q106456490",
+    "espnId": "290106",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "guram-giorbelidze",
+    "name": "Guram Giorbelidze",
+    "sport": "Football",
+    "country": "Georgia",
+    "club": "Erzurum BB",
+    "wikidataId": "Q71984435",
+    "espnId": "305852",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "cengizhan-bayrak",
+    "name": "Cengizhan Bayrak",
+    "sport": "Football",
+    "country": "Türkiye",
+    "club": "Erzurum BB",
+    "wikidataId": "Q123182378",
+    "espnId": "307195",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "amar-gerxhaliu",
+    "name": "Amar Gerxhaliu",
+    "sport": "Football",
+    "country": "Kosovo",
+    "club": "Erzurum BB",
+    "wikidataId": "Q116604758",
+    "espnId": "347624",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "taha-ibrahim-rencber",
+    "name": "Taha İbrahim Rençber",
+    "sport": "Football",
+    "country": "Unknown",
+    "club": "Erzurum BB",
+    "wikidataId": "Q136297622",
+    "espnId": "3106688",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "omer-arda-kara",
+    "name": "Ömer Arda Kara",
+    "sport": "Football",
+    "country": "Unknown",
+    "club": "Erzurum BB",
+    "wikidataId": "Q136297652",
+    "espnId": "3124161",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "yakup-kırtay",
+    "name": "Yakup Kırtay",
+    "sport": "Football",
+    "country": "Unknown",
+    "club": "Erzurum BB",
+    "wikidataId": "Q123182382",
+    "espnId": "3124162",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "emre-erdem",
+    "name": "Emre Erdem",
+    "sport": "Football",
+    "country": "Unknown",
+    "club": "Erzurum BB",
+    "wikidataId": "Q123202446",
+    "espnId": "3124167",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "martin-rodriguez",
+    "name": "Martín Rodríguez",
+    "sport": "Football",
+    "country": "Chile",
+    "club": "Erzurum BB",
+    "wikidataId": "Q6002866",
+    "espnId": "160974",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "miguel-cardoso",
+    "name": "Miguel Cardoso",
+    "sport": "Football",
+    "country": "Portugal",
+    "club": "Erzurum BB",
+    "wikidataId": "Q30612224",
+    "espnId": "214311",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "elisha-owusu",
+    "name": "Elisha Owusu",
+    "sport": "Football",
+    "country": "Ghana",
+    "club": "Erzurum BB",
+    "wikidataId": "Q55934972",
+    "espnId": "266057",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "sefa-akgun",
+    "name": "Sefa Akgün",
+    "sport": "Football",
+    "country": "Türkiye",
+    "club": "Erzurum BB",
+    "wikidataId": "Q60050540",
+    "espnId": "266572",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "brandon-baiye",
+    "name": "Brandon Baiye",
+    "sport": "Football",
+    "country": "Belgium",
+    "club": "Erzurum BB",
+    "wikidataId": "Q55846020",
+    "espnId": "276264",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "lawrence-agyekum",
+    "name": "Lawrence Agyekum",
+    "sport": "Football",
+    "country": "Ghana",
+    "club": "Erzurum BB",
+    "wikidataId": "Q107449898",
+    "espnId": "334129",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "emirhan-acar",
+    "name": "Emirhan Acar",
+    "sport": "Football",
+    "country": "Unknown",
+    "club": "Erzurum BB",
+    "wikidataId": "Q136260298",
+    "espnId": "3104895",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "mamadou-ba",
+    "name": "Mamadou Ba",
+    "sport": "Football",
+    "country": "Unknown",
+    "club": "Erzurum BB",
+    "wikidataId": "Q198704",
+    "espnId": "3124169",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "eren-tozlu",
+    "name": "Eren Tozlu",
+    "sport": "Football",
+    "country": "Türkiye",
+    "club": "Erzurum BB",
+    "wikidataId": "Q1349998",
+    "espnId": "180758",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "gyrano-kerk",
+    "name": "Gyrano Kerk",
+    "sport": "Football",
+    "country": "Suriname",
+    "club": "Erzurum BB",
+    "wikidataId": "Q18199174",
+    "espnId": "199663",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "ibrahim-diabate",
+    "name": "Ibrahim Diabate",
+    "sport": "Football",
+    "country": "Ivory Coast",
+    "club": "Erzurum BB",
+    "wikidataId": "Q104709472",
+    "espnId": "308726",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "mustafa-fettahoglu",
+    "name": "Mustafa Fettahoglu",
+    "sport": "Football",
+    "country": "Türkiye",
+    "club": "Erzurum BB",
+    "wikidataId": "Q123202461",
+    "espnId": "308833",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "nariman-akhundzade",
+    "name": "Nariman Akhundzade",
+    "sport": "Football",
+    "country": "Azerbaijan",
+    "club": "Erzurum BB",
+    "wikidataId": "Q123528361",
+    "espnId": "346634",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "almamy-traore",
+    "name": "Almamy Traore",
+    "sport": "Football",
+    "country": "Unknown",
+    "club": "Erzurum BB",
+    "wikidataId": "Q138296477",
+    "espnId": "5335085",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "emre-bilgin",
+    "name": "Emre Bilgin",
+    "sport": "Football",
+    "country": "Türkiye",
+    "club": "Eyupspor",
+    "wikidataId": "Q2709448",
+    "espnId": "164414",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "horatiu-moldovan",
+    "name": "Horatiu Moldovan",
+    "sport": "Football",
+    "country": "Romania",
+    "club": "Eyupspor",
+    "wikidataId": "Q64733000",
+    "espnId": "285799",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "kerim-yerlikaya",
+    "name": "Kerim Yerlikaya",
+    "sport": "Football",
+    "country": "Türkiye",
+    "club": "Eyupspor",
+    "wikidataId": null,
+    "espnId": "416482",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "umut-keseci",
+    "name": "Umut Keseci",
+    "sport": "Football",
+    "country": "Türkiye",
+    "club": "Eyupspor",
+    "wikidataId": "Q123202627",
+    "espnId": "418730",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "kaan-suslu",
+    "name": "Kaan Süslü",
+    "sport": "Football",
+    "country": "Unknown",
+    "club": "Eyupspor",
+    "wikidataId": null,
+    "espnId": "5335345",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "arda-yavuz",
+    "name": "Arda Yavuz",
+    "sport": "Football",
+    "country": "Türkiye",
+    "club": "Eyupspor",
+    "wikidataId": "Q125807338",
+    "espnId": "123069",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "jawad-el-yamiq",
+    "name": "Jawad El Yamiq",
+    "sport": "Football",
+    "country": "Morocco",
+    "club": "Eyupspor",
+    "wikidataId": "Q28856040",
+    "espnId": "232461",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "zak-jules",
+    "name": "Zak Jules",
+    "sport": "Football",
+    "country": "Scotland",
+    "club": "Eyupspor",
+    "wikidataId": "Q28600232",
+    "espnId": "241321",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "anil-yasar",
+    "name": "Anil Yasar",
+    "sport": "Football",
+    "country": "Türkiye",
+    "club": "Eyupspor",
+    "wikidataId": "Q116586923",
+    "espnId": "322822",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "yigit-demir",
+    "name": "Yiğit Demir",
+    "sport": "Football",
+    "country": "Türkiye",
+    "club": "Eyupspor",
+    "wikidataId": "Q134303000",
+    "espnId": "340186",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "simone-giordano",
+    "name": "Simone Giordano",
+    "sport": "Football",
+    "country": "Italy",
+    "club": "Eyupspor",
+    "wikidataId": "Q110289769",
+    "espnId": "345759",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "talha-ulvan",
+    "name": "Talha Ülvan",
+    "sport": "Football",
+    "country": "Türkiye",
+    "club": "Eyupspor",
+    "wikidataId": "Q112245068",
+    "espnId": "346890",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "berhan-satli",
+    "name": "Berhan Satli",
+    "sport": "Football",
+    "country": "Türkiye",
+    "club": "Eyupspor",
+    "wikidataId": null,
+    "espnId": "415391",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "burak-isik",
+    "name": "Burak Isik",
+    "sport": "Football",
+    "country": "Türkiye",
+    "club": "Eyupspor",
+    "wikidataId": "Q136289806",
+    "espnId": "415392",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "yunus-tuzluoglu",
+    "name": "Yunus Tuzluoglu",
+    "sport": "Football",
+    "country": "Türkiye",
+    "club": "Eyupspor",
+    "wikidataId": null,
+    "espnId": "416483",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "levent-deniz",
+    "name": "Levent Deniz",
+    "sport": "Football",
+    "country": "Türkiye",
+    "club": "Eyupspor",
+    "wikidataId": null,
+    "espnId": "416485",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "diabel-ndoye",
+    "name": "Diabel Ndoye",
+    "sport": "Football",
+    "country": "Senegal",
+    "club": "Eyupspor",
+    "wikidataId": "Q138018366",
+    "espnId": "418612",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "musa-eren-karakas",
+    "name": "Musa Eren Karakaş",
+    "sport": "Football",
+    "country": "Unknown",
+    "club": "Eyupspor",
+    "wikidataId": "Q136592031",
+    "espnId": "3127368",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "ertugrul-bedir",
+    "name": "Ertuğrul Bedir",
+    "sport": "Football",
+    "country": "Unknown",
+    "club": "Eyupspor",
+    "wikidataId": null,
+    "espnId": "5335101",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "sabri-burak-bilgic",
+    "name": "Sabri Burak Bilgiç",
+    "sport": "Football",
+    "country": "Unknown",
+    "club": "Eyupspor",
+    "wikidataId": null,
+    "espnId": "5335346",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "alan-aktas",
+    "name": "Alan Aktaş",
+    "sport": "Football",
+    "country": "Unknown",
+    "club": "Eyupspor",
+    "wikidataId": null,
+    "espnId": "5335347",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "tashkin-ilter",
+    "name": "Tashkin Ilter",
+    "sport": "Football",
+    "country": "Azerbaijan",
+    "club": "Eyupspor",
+    "wikidataId": null,
+    "espnId": "196296",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "abdelhamid-sabiri",
+    "name": "Abdelhamid Sabiri",
+    "sport": "Football",
+    "country": "Morocco",
+    "club": "Eyupspor",
+    "wikidataId": "Q28549795",
+    "espnId": "252293",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "chandrel-geraud-massanga",
+    "name": "Chandrel Géraud Massanga",
+    "sport": "Football",
+    "country": "Congo",
+    "club": "Eyupspor",
+    "wikidataId": null,
+    "espnId": "318659",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "hamza-akman",
+    "name": "Hamza Akman",
+    "sport": "Football",
+    "country": "Türkiye",
+    "club": "Eyupspor",
+    "wikidataId": "Q113513563",
+    "espnId": "340085",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "david-costa",
+    "name": "David Costa",
+    "sport": "Football",
+    "country": "Portugal",
+    "club": "Eyupspor",
+    "wikidataId": "Q104521348",
+    "espnId": "373611",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "charles-andre-raux-yao",
+    "name": "Charles-Andre Raux Yao",
+    "sport": "Football",
+    "country": "France",
+    "club": "Eyupspor",
+    "wikidataId": "Q137799255",
+    "espnId": "378017",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "christ-sadia",
+    "name": "Christ Sadia",
+    "sport": "Football",
+    "country": "Unknown",
+    "club": "Eyupspor",
+    "wikidataId": null,
+    "espnId": "410757",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "omer-ay",
+    "name": "Ömer Ay",
+    "sport": "Football",
+    "country": "Türkiye",
+    "club": "Eyupspor",
+    "wikidataId": "Q297449",
+    "espnId": "416489",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "abdou-sy",
+    "name": "Abdou Sy",
+    "sport": "Football",
+    "country": "Senegal",
+    "club": "Eyupspor",
+    "wikidataId": "Q100930432",
+    "espnId": "418611",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "alemdar-aktas",
+    "name": "Alemdar Aktaş",
+    "sport": "Football",
+    "country": "Unknown",
+    "club": "Eyupspor",
+    "wikidataId": null,
+    "espnId": "5335341",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "utku-deniz-duztas",
+    "name": "Utku Deniz Düztaş",
+    "sport": "Football",
+    "country": "Unknown",
+    "club": "Eyupspor",
+    "wikidataId": null,
+    "espnId": "5335343",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "dogukan-uzgul",
+    "name": "Doğukan Üzgül",
+    "sport": "Football",
+    "country": "Unknown",
+    "club": "Eyupspor",
+    "wikidataId": null,
+    "espnId": "5335344",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "kaan-gencoglu",
+    "name": "Kaan Gençoğlu",
+    "sport": "Football",
+    "country": "Unknown",
+    "club": "Eyupspor",
+    "wikidataId": null,
+    "espnId": "5335348",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "ahmet-mirhat-avcı",
+    "name": "Ahmet Mirhat Avcı",
+    "sport": "Football",
+    "country": "Unknown",
+    "club": "Eyupspor",
+    "wikidataId": null,
+    "espnId": "5335349",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "bilal-boutobba",
+    "name": "Bilal Boutobba",
+    "sport": "Football",
+    "country": "France",
+    "club": "Eyupspor",
+    "wikidataId": "Q18639945",
+    "espnId": "214690",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "konrad-michalak",
+    "name": "Konrad Michalak",
+    "sport": "Football",
+    "country": "Poland",
+    "club": "Eyupspor",
+    "wikidataId": "Q29002812",
+    "espnId": "249364",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "mete-demir",
+    "name": "Mete Demir",
+    "sport": "Football",
+    "country": "Türkiye",
+    "club": "Eyupspor",
+    "wikidataId": "Q137505699",
+    "espnId": "259114",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "lenny-pintor",
+    "name": "Lenny Pintor",
+    "sport": "Football",
+    "country": "France",
+    "club": "Eyupspor",
+    "wikidataId": "Q45940576",
+    "espnId": "266284",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "yusuf-barasi",
+    "name": "Yusuf Barasi",
+    "sport": "Football",
+    "country": "Türkiye",
+    "club": "Eyupspor",
+    "wikidataId": "Q83791604",
+    "espnId": "284718",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "ahmed-abdullahi",
+    "name": "Ahmed Abdullahi",
+    "sport": "Football",
+    "country": "Nigeria",
+    "club": "Eyupspor",
+    "wikidataId": "Q117061559",
+    "espnId": "359150",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "emir-yalcin",
+    "name": "Emir Yalcin",
+    "sport": "Football",
+    "country": "Türkiye",
+    "club": "Eyupspor",
+    "wikidataId": null,
+    "espnId": "416480",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "omer-ceyhan",
+    "name": "Ömer Ceyhan",
+    "sport": "Football",
+    "country": "Türkiye",
+    "club": "Eyupspor",
+    "wikidataId": null,
+    "espnId": "416481",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "ridvan-canibek",
+    "name": "Ridvan Canibek",
+    "sport": "Football",
+    "country": "Türkiye",
+    "club": "Eyupspor",
+    "wikidataId": null,
+    "espnId": "416490",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "halil-ibrahim-balta",
+    "name": "Halil İbrahim Balta",
+    "sport": "Football",
+    "country": "Unknown",
+    "club": "Eyupspor",
+    "wikidataId": null,
+    "espnId": "5326778",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "ramazan-mızrak",
+    "name": "Ramazan Mızrak",
+    "sport": "Football",
+    "country": "Unknown",
+    "club": "Eyupspor",
+    "wikidataId": null,
+    "espnId": "5335342",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "mert-gunok",
+    "name": "Mert Günok",
+    "sport": "Football",
+    "country": "Türkiye",
+    "club": "Fenerbahce",
+    "wikidataId": "Q1401328",
+    "espnId": "124880",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "ederson-2",
+    "name": "Ederson",
+    "sport": "Football",
+    "country": "Brazil",
+    "club": "Fenerbahce",
+    "wikidataId": "Q59150057",
+    "espnId": "176948",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "tarik-cetin",
+    "name": "Tarik Cetin",
+    "sport": "Football",
+    "country": "Türkiye",
+    "club": "Fenerbahce",
+    "wikidataId": "Q64825285",
+    "espnId": "275128",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "kuzey-sapaz",
+    "name": "Kuzey Sapaz",
+    "sport": "Football",
+    "country": "Unknown",
+    "club": "Fenerbahce",
+    "wikidataId": "Q137477255",
+    "espnId": "3126788",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "nathan-ake",
+    "name": "Nathan Aké",
+    "sport": "Football",
+    "country": "Netherlands",
+    "club": "Fenerbahce",
+    "wikidataId": "Q1755683",
+    "espnId": "159248",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "milan-skriniar",
+    "name": "Milan Skriniar",
+    "sport": "Football",
+    "country": "Slovakia",
+    "club": "Fenerbahce",
+    "wikidataId": "Q891520",
+    "espnId": "175195",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "nelson-semedo",
+    "name": "Nélson Semedo",
+    "sport": "Football",
+    "country": "Portugal",
+    "club": "Fenerbahce",
+    "wikidataId": "Q16235823",
+    "espnId": "222670",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "mert-muldur",
+    "name": "Mert Müldür",
+    "sport": "Football",
+    "country": "Türkiye",
+    "club": "Fenerbahce",
+    "wikidataId": "Q53394040",
+    "espnId": "266002",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "munir-mercan",
+    "name": "Munir Mercan",
+    "sport": "Football",
+    "country": "Türkiye",
+    "club": "Fenerbahce",
+    "wikidataId": "Q66391676",
+    "espnId": "290511",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "jayden-oosterwolde",
+    "name": "Jayden Oosterwolde",
+    "sport": "Football",
+    "country": "Netherlands",
+    "club": "Fenerbahce",
+    "wikidataId": "Q99243784",
+    "espnId": "304866",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "archie-brown",
+    "name": "Archie Brown",
+    "sport": "Football",
+    "country": "England",
+    "club": "Fenerbahce",
+    "wikidataId": "Q107542019",
+    "espnId": "320982",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "kojo-peprah-oppong",
+    "name": "Kojo Peprah Oppong",
+    "sport": "Football",
+    "country": "Ghana",
+    "club": "Fenerbahce",
+    "wikidataId": "Q117848823",
+    "espnId": "357205",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "ognjen-mimovic",
+    "name": "Ognjen Mimovic",
+    "sport": "Football",
+    "country": "Serbia",
+    "club": "Fenerbahce",
+    "wikidataId": "Q124434067",
+    "espnId": "380332",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "ngolo-kante",
+    "name": "N'Golo Kanté",
+    "sport": "Football",
+    "country": "France",
+    "club": "Fenerbahce",
+    "wikidataId": "Q16665941",
+    "espnId": "173556",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "marco-asensio",
+    "name": "Marco Asensio",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "Fenerbahce",
+    "wikidataId": "Q16148978",
+    "espnId": "195821",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "irfan-can-kahveci",
+    "name": "Irfan Can Kahveci",
+    "sport": "Football",
+    "country": "Türkiye",
+    "club": "Fenerbahce",
+    "wikidataId": "Q17708749",
+    "espnId": "211923",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "matteo-guendouzi",
+    "name": "Matteo Guendouzi",
+    "sport": "Football",
+    "country": "France",
+    "club": "Fenerbahce",
+    "wikidataId": "Q27663808",
+    "espnId": "248676",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "mert-yandas",
+    "name": "Mert Yandas",
+    "sport": "Football",
+    "country": "Türkiye",
+    "club": "Fenerbahce",
+    "wikidataId": "Q16937968",
+    "espnId": "261302",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "ismail-yuksek",
+    "name": "Ismail Yüksek",
+    "sport": "Football",
+    "country": "Türkiye",
+    "club": "Fenerbahce",
+    "wikidataId": "Q97320541",
+    "espnId": "305629",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "bartug-elmaz",
+    "name": "Bartug Elmaz",
+    "sport": "Football",
+    "country": "Türkiye",
+    "club": "Fenerbahce",
+    "wikidataId": "Q104429781",
+    "espnId": "311984",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "vedat-muriqi",
+    "name": "Vedat Muriqi",
+    "sport": "Football",
+    "country": "Kosovo",
+    "club": "Fenerbahce",
+    "wikidataId": "Q15620192",
+    "espnId": "240209",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "mason-greenwood",
+    "name": "Mason Greenwood",
+    "sport": "Football",
+    "country": "England",
+    "club": "Fenerbahce",
+    "wikidataId": "Q61986758",
+    "espnId": "276221",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "kerem-akturkoglu",
+    "name": "Kerem Aktürkoglu",
+    "sport": "Football",
+    "country": "Türkiye",
+    "club": "Fenerbahce",
+    "wikidataId": "Q97725322",
+    "espnId": "306789",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "oguz-aydin",
+    "name": "Oguz Aydin",
+    "sport": "Football",
+    "country": "Türkiye",
+    "club": "Fenerbahce",
+    "wikidataId": "Q109282705",
+    "espnId": "322813",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "nene-dorgeles",
+    "name": "Nene Dorgeles",
+    "sport": "Football",
+    "country": "Mali",
+    "club": "Fenerbahce",
+    "wikidataId": "Q105459235",
+    "espnId": "329486",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "alaettin-ekici",
+    "name": "Alaettin Ekici",
+    "sport": "Football",
+    "country": "Türkiye",
+    "club": "Fenerbahce",
+    "wikidataId": "Q136902544",
+    "espnId": "416476",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "gunay-guvenc",
+    "name": "Günay Güvenc",
+    "sport": "Football",
+    "country": "Türkiye",
+    "club": "Galatasaray",
+    "wikidataId": "Q1560186",
+    "espnId": "217267",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "ugurcan-cakir",
+    "name": "Ugurcan Çakir",
+    "sport": "Football",
+    "country": "Türkiye",
+    "club": "Galatasaray",
+    "wikidataId": "Q19610875",
+    "espnId": "222922",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "jankat-yilmaz",
+    "name": "Jankat Yilmaz",
+    "sport": "Football",
+    "country": "Türkiye",
+    "club": "Galatasaray",
+    "wikidataId": "Q119155019",
+    "espnId": "324895",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "enes-buyuk",
+    "name": "Enes Büyük",
+    "sport": "Football",
+    "country": "Türkiye",
+    "club": "Galatasaray",
+    "wikidataId": null,
+    "espnId": "407654",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "arda-yilmaz",
+    "name": "Arda Yilmaz",
+    "sport": "Football",
+    "country": "Türkiye",
+    "club": "Galatasaray",
+    "wikidataId": "Q136006827",
+    "espnId": "415732",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "kaan-ayhan",
+    "name": "Kaan Ayhan",
+    "sport": "Football",
+    "country": "Türkiye",
+    "club": "Galatasaray",
+    "wikidataId": "Q3191617",
+    "espnId": "159146",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "abdulkerim-bardakci",
+    "name": "Abdülkerim Bardakçi",
+    "sport": "Football",
+    "country": "Türkiye",
+    "club": "Galatasaray",
+    "wikidataId": "Q318069",
+    "espnId": "193149",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "davinson-sanchez",
+    "name": "Davinson Sánchez",
+    "sport": "Football",
+    "country": "Colombia",
+    "club": "Galatasaray",
+    "wikidataId": "Q20737387",
+    "espnId": "197105",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "ismail-jakobs",
+    "name": "Ismail Jakobs",
+    "sport": "Football",
+    "country": "Senegal",
+    "club": "Galatasaray",
+    "wikidataId": "Q74178822",
+    "espnId": "268796",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "wilfried-singo",
+    "name": "Wilfried Singo",
+    "sport": "Football",
+    "country": "Ivory Coast",
+    "club": "Galatasaray",
+    "wikidataId": "Q78255759",
+    "espnId": "286569",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "eren-elmali",
+    "name": "Eren Elmali",
+    "sport": "Football",
+    "country": "Türkiye",
+    "club": "Galatasaray",
+    "wikidataId": "Q98262284",
+    "espnId": "287678",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "kazimcan-karatas",
+    "name": "Kazimcan Karatas",
+    "sport": "Football",
+    "country": "Türkiye",
+    "club": "Galatasaray",
+    "wikidataId": "Q109442379",
+    "espnId": "301345",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "el-chadaille-bitshiabu",
+    "name": "El Chadaille Bitshiabu",
+    "sport": "Football",
+    "country": "France",
+    "club": "Galatasaray",
+    "wikidataId": "Q110211916",
+    "espnId": "304740",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "arda-unyay",
+    "name": "Arda Ünyay",
+    "sport": "Football",
+    "country": "Türkiye",
+    "club": "Galatasaray",
+    "wikidataId": "Q119217732",
+    "espnId": "357512",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "ilkay-gundogan",
+    "name": "Ilkay Gündogan",
+    "sport": "Football",
+    "country": "Germany",
+    "club": "Galatasaray",
+    "wikidataId": "Q161089",
+    "espnId": "131424",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "mario-lemina",
+    "name": "Mario Lemina",
+    "sport": "Football",
+    "country": "Gabon",
+    "club": "Galatasaray",
+    "wikidataId": "Q13780454",
+    "espnId": "181729",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "lucas-torreira",
+    "name": "Lucas Torreira",
+    "sport": "Football",
+    "country": "Uruguay",
+    "club": "Galatasaray",
+    "wikidataId": "Q16302330",
+    "espnId": "212973",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "gabriel-sara",
+    "name": "Gabriel Sara",
+    "sport": "Football",
+    "country": "Brazil",
+    "club": "Galatasaray",
+    "wikidataId": "Q86493810",
+    "espnId": "268478",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "lesley-ugochukwu",
+    "name": "Lesley Ugochukwu",
+    "sport": "Football",
+    "country": "France",
+    "club": "Galatasaray",
+    "wikidataId": "Q106366721",
+    "espnId": "309563",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "eyup-aydin",
+    "name": "Eyüp Aydin",
+    "sport": "Football",
+    "country": "Türkiye",
+    "club": "Galatasaray",
+    "wikidataId": "Q108273908",
+    "espnId": "346757",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "alexey-batrakov",
+    "name": "Alexey Batrakov",
+    "sport": "Football",
+    "country": "Russia",
+    "club": "Galatasaray",
+    "wikidataId": "Q125247410",
+    "espnId": "355113",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "furkan-kocak",
+    "name": "Furkan Koçak",
+    "sport": "Football",
+    "country": "Türkiye",
+    "club": "Galatasaray",
+    "wikidataId": "Q140472044",
+    "espnId": "400113",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "renato-nhaga",
+    "name": "Renato Nhaga",
+    "sport": "Football",
+    "country": "Guinea-Bissau",
+    "club": "Galatasaray",
+    "wikidataId": "Q135394784",
+    "espnId": "402986",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "eyup-karasu",
+    "name": "Eyüp Karasu",
+    "sport": "Football",
+    "country": "Türkiye",
+    "club": "Galatasaray",
+    "wikidataId": null,
+    "espnId": "415122",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "leroy-sane",
+    "name": "Leroy Sané",
+    "sport": "Football",
+    "country": "Germany",
+    "club": "Galatasaray",
+    "wikidataId": "Q16499882",
+    "espnId": "202641",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "roland-sallai",
+    "name": "Roland Sallai",
+    "sport": "Football",
+    "country": "Hungary",
+    "club": "Galatasaray",
+    "wikidataId": "Q18217954",
+    "espnId": "219444",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "rafael-leao",
+    "name": "Rafael Leão",
+    "sport": "Football",
+    "country": "Portugal",
+    "club": "Galatasaray",
+    "wikidataId": "Q30055335",
+    "espnId": "258917",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "yunus-akgun",
+    "name": "Yunus Akgün",
+    "sport": "Football",
+    "country": "Türkiye",
+    "club": "Galatasaray",
+    "wikidataId": "Q56043430",
+    "espnId": "266575",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "baris-alper-yilmaz",
+    "name": "Baris Alper Yilmaz",
+    "sport": "Football",
+    "country": "Türkiye",
+    "club": "Galatasaray",
+    "wikidataId": "Q107352615",
+    "espnId": "322538",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "deniz-gul",
+    "name": "Deniz Gül",
+    "sport": "Football",
+    "country": "Türkiye",
+    "club": "Galatasaray",
+    "wikidataId": "Q123174990",
+    "espnId": "350513",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "berat-lus",
+    "name": "Berat Lus",
+    "sport": "Football",
+    "country": "Unknown",
+    "club": "Galatasaray",
+    "wikidataId": "Q131539476",
+    "espnId": "392690",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "can-guner",
+    "name": "Can Güner",
+    "sport": "Football",
+    "country": "Argentina",
+    "club": "Galatasaray",
+    "wikidataId": "Q116493838",
+    "espnId": "403895",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "ada-yuzgec",
+    "name": "Ada Yüzgec",
+    "sport": "Football",
+    "country": "Türkiye",
+    "club": "Galatasaray",
+    "wikidataId": "Q140069463",
+    "espnId": "407331",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "mehmet-ataberk-dadadeniz",
+    "name": "Mehmet Ataberk Dadadeniz",
+    "sport": "Football",
+    "country": "Türkiye",
+    "club": "Gaziantep FK",
+    "wikidataId": null,
+    "espnId": "259520",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "kacper-tobiasz",
+    "name": "Kacper Tobiasz",
+    "sport": "Football",
+    "country": "Poland",
+    "club": "Gaziantep FK",
+    "wikidataId": "Q109311565",
+    "espnId": "320305",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "ibrahim-alk305s",
+    "name": "Ibrahim Alk&#305;S",
+    "sport": "Football",
+    "country": "Türkiye",
+    "club": "Gaziantep FK",
+    "wikidataId": null,
+    "espnId": "404758",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "cemilhan-aslan",
+    "name": "Cemilhan Aslan",
+    "sport": "Football",
+    "country": "Türkiye",
+    "club": "Gaziantep FK",
+    "wikidataId": "Q137477256",
+    "espnId": "415406",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "luis-perez",
+    "name": "Luis Pérez",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "Gaziantep FK",
+    "wikidataId": "Q1876511",
+    "espnId": "110633",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "myenty-abena",
+    "name": "Myenty Abena",
+    "sport": "Football",
+    "country": "Suriname",
+    "club": "Gaziantep FK",
+    "wikidataId": "Q27825050",
+    "espnId": "200981",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "deian-sorescu",
+    "name": "Deian Sorescu",
+    "sport": "Football",
+    "country": "Romania",
+    "club": "Gaziantep FK",
+    "wikidataId": "Q24450472",
+    "espnId": "240542",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "nazim-sangare",
+    "name": "Nazim Sangaré",
+    "sport": "Football",
+    "country": "Türkiye",
+    "club": "Gaziantep FK",
+    "wikidataId": "Q27063857",
+    "espnId": "261361",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "arda-kizildag",
+    "name": "Arda Kizildag",
+    "sport": "Football",
+    "country": "Türkiye",
+    "club": "Gaziantep FK",
+    "wikidataId": "Q66764105",
+    "espnId": "292078",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "kerim-calhanoglu",
+    "name": "Kerim Çalhanoglu",
+    "sport": "Football",
+    "country": "Germany",
+    "club": "Gaziantep FK",
+    "wikidataId": "Q100025380",
+    "espnId": "310965",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "efe-sarikaya",
+    "name": "Efe Sarikaya",
+    "sport": "Football",
+    "country": "Türkiye",
+    "club": "Gaziantep FK",
+    "wikidataId": "Q116586941",
+    "espnId": "337078",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "abakar-sylla",
+    "name": "Abakar Sylla",
+    "sport": "Football",
+    "country": "Ivory Coast",
+    "club": "Gaziantep FK",
+    "wikidataId": "Q112115276",
+    "espnId": "340239",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "mehmet-kalkan",
+    "name": "Mehmet Kalkan",
+    "sport": "Football",
+    "country": "Türkiye",
+    "club": "Gaziantep FK",
+    "wikidataId": "Q136565558",
+    "espnId": "397456",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "sabahattin-destici",
+    "name": "Sabahattin Destici",
+    "sport": "Football",
+    "country": "Unknown",
+    "club": "Gaziantep FK",
+    "wikidataId": "Q123228762",
+    "espnId": "3115974",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "ahmet-eren-sırma",
+    "name": "Ahmet Eren Sırma",
+    "sport": "Football",
+    "country": "Unknown",
+    "club": "Gaziantep FK",
+    "wikidataId": null,
+    "espnId": "5327544",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "mahmut-fırat-kıratlı",
+    "name": "Mahmut Fırat Kıratlı",
+    "sport": "Football",
+    "country": "Unknown",
+    "club": "Gaziantep FK",
+    "wikidataId": null,
+    "espnId": "5335103",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "yahya-bulut-kaya",
+    "name": "Yahya Bulut Kaya",
+    "sport": "Football",
+    "country": "Unknown",
+    "club": "Gaziantep FK",
+    "wikidataId": null,
+    "espnId": "5335208",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "alexandru-maxim",
+    "name": "Alexandru Maxim",
+    "sport": "Football",
+    "country": "Romania",
+    "club": "Gaziantep FK",
+    "wikidataId": "Q1893192",
+    "espnId": "173816",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "juninho-bacuna",
+    "name": "Juninho Bacuna",
+    "sport": "Football",
+    "country": "Curaçao",
+    "club": "Gaziantep FK",
+    "wikidataId": "Q19280531",
+    "espnId": "216287",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "ulrich-meleke",
+    "name": "Ulrich Meleke",
+    "sport": "Football",
+    "country": "Unknown",
+    "club": "Gaziantep FK",
+    "wikidataId": "Q105080382",
+    "espnId": "257066",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "drissa-camara",
+    "name": "Drissa Camara",
+    "sport": "Football",
+    "country": "Ivory Coast",
+    "club": "Gaziantep FK",
+    "wikidataId": "Q59914505",
+    "espnId": "281531",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "mirza-cihan",
+    "name": "Mirza Cihan",
+    "sport": "Football",
+    "country": "Türkiye",
+    "club": "Gaziantep FK",
+    "wikidataId": "Q102068688",
+    "espnId": "308860",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "kacper-kozlowski",
+    "name": "Kacper Kozlowski",
+    "sport": "Football",
+    "country": "Poland",
+    "club": "Gaziantep FK",
+    "wikidataId": "Q65973532",
+    "espnId": "316281",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "ogun-ozcicek",
+    "name": "Ogün Özçiçek",
+    "sport": "Football",
+    "country": "Türkiye",
+    "club": "Gaziantep FK",
+    "wikidataId": "Q123182235",
+    "espnId": "325025",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "victor-gidado",
+    "name": "Victor Gidado",
+    "sport": "Football",
+    "country": "Nigeria",
+    "club": "Gaziantep FK",
+    "wikidataId": "Q137799254",
+    "espnId": "385702",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "karamba-gassama",
+    "name": "Karamba Gassama",
+    "sport": "Football",
+    "country": "Gambia",
+    "club": "Gaziantep FK",
+    "wikidataId": "Q137799253",
+    "espnId": "405892",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "mervan-mujdeci",
+    "name": "Mervan Müjdeci",
+    "sport": "Football",
+    "country": "Türkiye",
+    "club": "Gaziantep FK",
+    "wikidataId": "Q138003294",
+    "espnId": "414328",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "mehmet-ali-genc",
+    "name": "Mehmet Ali Genç",
+    "sport": "Football",
+    "country": "Unknown",
+    "club": "Gaziantep FK",
+    "wikidataId": null,
+    "espnId": "5326618",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "abdullah-samet-bodur",
+    "name": "Abdullah Samet Bodur",
+    "sport": "Football",
+    "country": "Unknown",
+    "club": "Gaziantep FK",
+    "wikidataId": null,
+    "espnId": "5335209",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "serdar-dursun",
+    "name": "Serdar Dursun",
+    "sport": "Football",
+    "country": "Türkiye",
+    "club": "Gaziantep FK",
+    "wikidataId": "Q1263511",
+    "espnId": "240580",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "halil-dervisoglu",
+    "name": "Halil Dervisoglu",
+    "sport": "Football",
+    "country": "Türkiye",
+    "club": "Gaziantep FK",
+    "wikidataId": "Q53252754",
+    "espnId": "273296",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "fuat-bavuk",
+    "name": "Fuat Bavuk",
+    "sport": "Football",
+    "country": "Türkiye",
+    "club": "Gaziantep FK",
+    "wikidataId": "Q118929097",
+    "espnId": "296839",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "sontje-hansen",
+    "name": "Sontje Hansen",
+    "sport": "Football",
+    "country": "Curaçao",
+    "club": "Gaziantep FK",
+    "wikidataId": "Q64224437",
+    "espnId": "297299",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "trivante-stewart",
+    "name": "Trivante Stewart",
+    "sport": "Football",
+    "country": "Jamaica",
+    "club": "Gaziantep FK",
+    "wikidataId": "Q117304289",
+    "espnId": "354198",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "ali-osman-kalin",
+    "name": "Ali Osman Kalin",
+    "sport": "Football",
+    "country": "Türkiye",
+    "club": "Gaziantep FK",
+    "wikidataId": "Q136089783",
+    "espnId": "403697",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "muhammet-akmelek",
+    "name": "Muhammet Akmelek",
+    "sport": "Football",
+    "country": "Türkiye",
+    "club": "Gaziantep FK",
+    "wikidataId": "Q136644003",
+    "espnId": "415407",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "kadir-gumus",
+    "name": "Kadir Gümüş",
+    "sport": "Football",
+    "country": "Unknown",
+    "club": "Gaziantep FK",
+    "wikidataId": null,
+    "espnId": "5335102",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "gokhan-akkan",
+    "name": "Gökhan Akkan",
+    "sport": "Football",
+    "country": "Türkiye",
+    "club": "Genclerbirligi",
+    "wikidataId": "Q1559253",
+    "espnId": "240203",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "irfan-can-egribayat",
+    "name": "Irfan Can Egribayat",
+    "sport": "Football",
+    "country": "Türkiye",
+    "club": "Genclerbirligi",
+    "wikidataId": "Q22342440",
+    "espnId": "241797",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "berk-deniz-cukurcu",
+    "name": "Berk Deniz Çukurcu",
+    "sport": "Football",
+    "country": "Türkiye",
+    "club": "Genclerbirligi",
+    "wikidataId": "Q136089788",
+    "espnId": "409144",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "hasan-ogul",
+    "name": "Hasan Oğul",
+    "sport": "Football",
+    "country": "Unknown",
+    "club": "Genclerbirligi",
+    "wikidataId": "Q54957536",
+    "espnId": "3145222",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "emir-arslan",
+    "name": "Emir Arslan",
+    "sport": "Football",
+    "country": "Unknown",
+    "club": "Genclerbirligi",
+    "wikidataId": "Q134302929",
+    "espnId": "5334033",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "kevin-rodrigues",
+    "name": "Kévin Rodrigues",
+    "sport": "Football",
+    "country": "Portugal",
+    "club": "Genclerbirligi",
+    "wikidataId": "Q6453723",
+    "espnId": "173614",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "dimitrios-goutas",
+    "name": "Dimitrios Goutas",
+    "sport": "Football",
+    "country": "Greece",
+    "club": "Genclerbirligi",
+    "wikidataId": "Q15642548",
+    "espnId": "187896",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "pedro-pereira",
+    "name": "Pedro Pereira",
+    "sport": "Football",
+    "country": "Portugal",
+    "club": "Genclerbirligi",
+    "wikidataId": "Q10347527",
+    "espnId": "224188",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "thalisson-kelven",
+    "name": "Thalisson Kelven",
+    "sport": "Football",
+    "country": "Brazil",
+    "club": "Genclerbirligi",
+    "wikidataId": "Q42153217",
+    "espnId": "250903",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "abdurrahim-dursun",
+    "name": "Abdurrahim Dursun",
+    "sport": "Football",
+    "country": "Türkiye",
+    "club": "Genclerbirligi",
+    "wikidataId": "Q57400965",
+    "espnId": "257300",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "firatacan-uzum",
+    "name": "Firatacan Uzum",
+    "sport": "Football",
+    "country": "Türkiye",
+    "club": "Genclerbirligi",
+    "wikidataId": "Q66817731",
+    "espnId": "287200",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "metehan-baltaci",
+    "name": "Metehan Baltaci",
+    "sport": "Football",
+    "country": "Türkiye",
+    "club": "Genclerbirligi",
+    "wikidataId": "Q117451926",
+    "espnId": "345237",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "arda-celik",
+    "name": "Arda Çelik",
+    "sport": "Football",
+    "country": "Türkiye",
+    "club": "Genclerbirligi",
+    "wikidataId": null,
+    "espnId": "387711",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "yigit-hamza-aydar",
+    "name": "Yigit Hamza Aydar",
+    "sport": "Football",
+    "country": "Türkiye",
+    "club": "Genclerbirligi",
+    "wikidataId": "Q136089794",
+    "espnId": "409145",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "bilal-sari",
+    "name": "Bilal Sari",
+    "sport": "Football",
+    "country": "Türkiye",
+    "club": "Genclerbirligi",
+    "wikidataId": null,
+    "espnId": "422219",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "muhammet-ensar-cavusoglu",
+    "name": "Muhammet Ensar Çavuşoğlu",
+    "sport": "Football",
+    "country": "Unknown",
+    "club": "Genclerbirligi",
+    "wikidataId": "Q136297659",
+    "espnId": "3126682",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "ebrima-jatta",
+    "name": "Ebrima Jatta",
+    "sport": "Football",
+    "country": "Unknown",
+    "club": "Genclerbirligi",
+    "wikidataId": "Q5332058",
+    "espnId": "5335104",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "salih-ucan",
+    "name": "Salih Ucan",
+    "sport": "Football",
+    "country": "Türkiye",
+    "club": "Genclerbirligi",
+    "wikidataId": "Q554001",
+    "espnId": "183152",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "peter-etebo",
+    "name": "Peter Etebo",
+    "sport": "Football",
+    "country": "Nigeria",
+    "club": "Genclerbirligi",
+    "wikidataId": "Q16733640",
+    "espnId": "235299",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "ousmane-diabate",
+    "name": "Ousmane Diabate",
+    "sport": "Football",
+    "country": "Guinea",
+    "club": "Genclerbirligi",
+    "wikidataId": "Q138003295",
+    "espnId": "275061",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "cheikh-niasse",
+    "name": "Cheikh Niasse",
+    "sport": "Football",
+    "country": "Senegal",
+    "club": "Genclerbirligi",
+    "wikidataId": "Q66584154",
+    "espnId": "284592",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "franco-tongya",
+    "name": "Franco Tongya",
+    "sport": "Football",
+    "country": "Italy",
+    "club": "Genclerbirligi",
+    "wikidataId": "Q73789862",
+    "espnId": "297219",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "ogulcan-ulgun",
+    "name": "Ogulcan Ülgün",
+    "sport": "Football",
+    "country": "Türkiye",
+    "club": "Genclerbirligi",
+    "wikidataId": "Q29614151",
+    "espnId": "322841",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "goktug-erdem",
+    "name": "Goktug Erdem",
+    "sport": "Football",
+    "country": "Türkiye",
+    "club": "Genclerbirligi",
+    "wikidataId": null,
+    "espnId": "324122",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "rafael-luis",
+    "name": "Rafael Luís",
+    "sport": "Football",
+    "country": "Portugal",
+    "club": "Genclerbirligi",
+    "wikidataId": "Q102389897",
+    "espnId": "405540",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "erk-aslan",
+    "name": "Erk Aslan",
+    "sport": "Football",
+    "country": "Türkiye",
+    "club": "Genclerbirligi",
+    "wikidataId": null,
+    "espnId": "418613",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "batın-efe-sarsmaz",
+    "name": "Batın Efe Sarsmaz",
+    "sport": "Football",
+    "country": "Unknown",
+    "club": "Genclerbirligi",
+    "wikidataId": null,
+    "espnId": "5334872",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "ramazan-onder",
+    "name": "Ramazan Önder",
+    "sport": "Football",
+    "country": "Unknown",
+    "club": "Genclerbirligi",
+    "wikidataId": null,
+    "espnId": "5334873",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "abdoulie-jatta",
+    "name": "Abdoulie Jatta",
+    "sport": "Football",
+    "country": "Unknown",
+    "club": "Genclerbirligi",
+    "wikidataId": null,
+    "espnId": "5335105",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "mahmut-ceyhun-alyurt",
+    "name": "Mahmut Ceyhun Alyurt",
+    "sport": "Football",
+    "country": "Unknown",
+    "club": "Genclerbirligi",
+    "wikidataId": "Q136089792",
+    "espnId": "5335106",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "sekou-koita",
+    "name": "Sekou Koita",
+    "sport": "Football",
+    "country": "Mali",
+    "club": "Genclerbirligi",
+    "wikidataId": "Q22278661",
+    "espnId": "228556",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "tiago-gouveia",
+    "name": "Tiago Gouveia",
+    "sport": "Football",
+    "country": "Portugal",
+    "club": "Genclerbirligi",
+    "wikidataId": "Q69995115",
+    "espnId": "290081",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "pedro-mendes",
+    "name": "Pedro Mendes",
+    "sport": "Football",
+    "country": "Portugal",
+    "club": "Genclerbirligi",
+    "wikidataId": "Q318520",
+    "espnId": "296162",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "victor-orakpo",
+    "name": "Victor Orakpo",
+    "sport": "Football",
+    "country": "Nigeria",
+    "club": "Genclerbirligi",
+    "wikidataId": "Q130217611",
+    "espnId": "388090",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "furkan-ayaz",
+    "name": "Furkan Ayaz",
+    "sport": "Football",
+    "country": "Türkiye",
+    "club": "Genclerbirligi",
+    "wikidataId": "Q136089791",
+    "espnId": "408770",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "seyfi-toprak-kiskanc",
+    "name": "Seyfi Toprak Kiskanç",
+    "sport": "Football",
+    "country": "Türkiye",
+    "club": "Genclerbirligi",
+    "wikidataId": "Q136664708",
+    "espnId": "409146",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "yusuf-hasan-temel",
+    "name": "Yusuf Hasan Temel",
+    "sport": "Football",
+    "country": "Türkiye",
+    "club": "Genclerbirligi",
+    "wikidataId": null,
+    "espnId": "409147",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "prince-martor",
+    "name": "Prince Martor",
+    "sport": "Football",
+    "country": "Liberia",
+    "club": "Genclerbirligi",
+    "wikidataId": "Q136039312",
+    "espnId": "415388",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "luka-gugeshashvili",
+    "name": "Luka Gugeshashvili",
+    "sport": "Football",
+    "country": "Georgia",
+    "club": "Goztepe",
+    "wikidataId": "Q68593365",
+    "espnId": "258926",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "mehmet-ozturk",
+    "name": "Mehmet Ozturk",
+    "sport": "Football",
+    "country": "Türkiye",
+    "club": "Goztepe",
+    "wikidataId": "Q79964203",
+    "espnId": "266196",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "arda-ozcimen",
+    "name": "Arda Ozcimen",
+    "sport": "Football",
+    "country": "Türkiye",
+    "club": "Goztepe",
+    "wikidataId": "Q60050613",
+    "espnId": "284251",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "nevzat-uzel",
+    "name": "Nevzat Üzel",
+    "sport": "Football",
+    "country": "Türkiye",
+    "club": "Goztepe",
+    "wikidataId": null,
+    "espnId": "414338",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "noah-sonko-sundberg",
+    "name": "Noah Sonko Sundberg",
+    "sport": "Football",
+    "country": "Gambia",
+    "club": "Goztepe",
+    "wikidataId": "Q17180964",
+    "espnId": "195086",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "santos",
+    "name": "Santos",
+    "sport": "Football",
+    "country": "Brazil",
+    "club": "Goztepe",
+    "wikidataId": "Q81882",
+    "espnId": "285141",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "malcom-bokele",
+    "name": "Malcom Bokele",
+    "sport": "Football",
+    "country": "Cameroon",
+    "club": "Goztepe",
+    "wikidataId": "Q109796867",
+    "espnId": "319440",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "novatus-miroshi",
+    "name": "Novatus Miroshi",
+    "sport": "Football",
+    "country": "Tanzania",
+    "club": "Goztepe",
+    "wikidataId": "Q108513776",
+    "espnId": "320217",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "furkan-bayir",
+    "name": "Furkan Bayir",
+    "sport": "Football",
+    "country": "Türkiye",
+    "club": "Goztepe",
+    "wikidataId": "Q110560639",
+    "espnId": "324812",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "taha-altikardes",
+    "name": "Taha Altikardes",
+    "sport": "Football",
+    "country": "Türkiye",
+    "club": "Goztepe",
+    "wikidataId": "Q123182313",
+    "espnId": "330711",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "richard-akonnor",
+    "name": "Richard Akonnor",
+    "sport": "Football",
+    "country": "United Arab Emirates",
+    "club": "Goztepe",
+    "wikidataId": "Q137163511",
+    "espnId": "355150",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "ogun-bayrak",
+    "name": "Ogün Bayrak",
+    "sport": "Football",
+    "country": "Türkiye",
+    "club": "Goztepe",
+    "wikidataId": "Q120635643",
+    "espnId": "387304",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "ege-yildirim",
+    "name": "Ege Yildirim",
+    "sport": "Football",
+    "country": "Türkiye",
+    "club": "Goztepe",
+    "wikidataId": "Q123182315",
+    "espnId": "387319",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "boran-eliguzel",
+    "name": "Boran Eligüzel",
+    "sport": "Football",
+    "country": "Unknown",
+    "club": "Goztepe",
+    "wikidataId": "Q136089770",
+    "espnId": "5335110",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "kaan-atalay",
+    "name": "Kaan Atalay",
+    "sport": "Football",
+    "country": "Unknown",
+    "club": "Goztepe",
+    "wikidataId": "Q136089795",
+    "espnId": "5335113",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "efkan-bekiroglu",
+    "name": "Efkan Bekiroglu",
+    "sport": "Football",
+    "country": "Türkiye",
+    "club": "Goztepe",
+    "wikidataId": "Q56043335",
+    "espnId": "271737",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "faustino-anjorin",
+    "name": "Faustino Anjorin",
+    "sport": "Football",
+    "country": "England",
+    "club": "Goztepe",
+    "wikidataId": "Q68603852",
+    "espnId": "282642",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "alexis-antunes",
+    "name": "Alexis Antunes",
+    "sport": "Football",
+    "country": "Switzerland",
+    "club": "Goztepe",
+    "wikidataId": "Q101002805",
+    "espnId": "290184",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "rhaldney",
+    "name": "Rhaldney",
+    "sport": "Football",
+    "country": "Brazil",
+    "club": "Goztepe",
+    "wikidataId": "Q113004777",
+    "espnId": "303072",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "alex-matos",
+    "name": "Alex Matos",
+    "sport": "Football",
+    "country": "England",
+    "club": "Goztepe",
+    "wikidataId": "Q30122589",
+    "espnId": "335913",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "berke-sarıgul",
+    "name": "Berke Sarıgül",
+    "sport": "Football",
+    "country": "Unknown",
+    "club": "Goztepe",
+    "wikidataId": "Q138003296",
+    "espnId": "3115665",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "gokdeniz-bayrakdar",
+    "name": "Gökdeniz Bayrakdar",
+    "sport": "Football",
+    "country": "Türkiye",
+    "club": "Goztepe",
+    "wikidataId": "Q98829644",
+    "espnId": "290465",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "juan",
+    "name": "Juan",
+    "sport": "Football",
+    "country": "Brazil",
+    "club": "Goztepe",
+    "wikidataId": "Q18139542",
+    "espnId": "297074",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "arda-okan-kurtulan",
+    "name": "Arda Okan Kurtulan",
+    "sport": "Football",
+    "country": "Albania",
+    "club": "Goztepe",
+    "wikidataId": "Q84769530",
+    "espnId": "325022",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "sinclair-armstrong",
+    "name": "Sinclair Armstrong",
+    "sport": "Football",
+    "country": "Republic of Ireland",
+    "club": "Goztepe",
+    "wikidataId": "Q113361592",
+    "espnId": "330006",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "janderson",
+    "name": "Janderson",
+    "sport": "Football",
+    "country": "Brazil",
+    "club": "Goztepe",
+    "wikidataId": "Q18412813",
+    "espnId": "358165",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "andre-henrique",
+    "name": "André Henrique",
+    "sport": "Football",
+    "country": "Brazil",
+    "club": "Goztepe",
+    "wikidataId": "Q117458019",
+    "espnId": "361901",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "ibrahim-sabra",
+    "name": "Ibrahim Sabra",
+    "sport": "Football",
+    "country": "Jordan",
+    "club": "Goztepe",
+    "wikidataId": "Q123203666",
+    "espnId": "369432",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "turac-boke",
+    "name": "Turaç Böke",
+    "sport": "Football",
+    "country": "Unknown",
+    "club": "Goztepe",
+    "wikidataId": null,
+    "espnId": "387299",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "volkan-babacan",
+    "name": "Volkan Babacan",
+    "sport": "Football",
+    "country": "Türkiye",
+    "club": "Istanbul Basaksehir",
+    "wikidataId": "Q2037568",
+    "espnId": "108303",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "muhammed-sengezer",
+    "name": "Muhammed Sengezer",
+    "sport": "Football",
+    "country": "Türkiye",
+    "club": "Istanbul Basaksehir",
+    "wikidataId": "Q43816715",
+    "espnId": "241800",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "deniz-dilmen",
+    "name": "Deniz Dilmen",
+    "sport": "Football",
+    "country": "Türkiye",
+    "club": "Istanbul Basaksehir",
+    "wikidataId": "Q123182241",
+    "espnId": "307274",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "ege-ozturk",
+    "name": "Ege Öztürk",
+    "sport": "Football",
+    "country": "Unknown",
+    "club": "Istanbul Basaksehir",
+    "wikidataId": null,
+    "espnId": "3127846",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "onur-bulut",
+    "name": "Onur Bulut",
+    "sport": "Football",
+    "country": "Türkiye",
+    "club": "Istanbul Basaksehir",
+    "wikidataId": "Q14623225",
+    "espnId": "173335",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "christopher-operi",
+    "name": "Christopher Operi",
+    "sport": "Football",
+    "country": "Ivory Coast",
+    "club": "Istanbul Basaksehir",
+    "wikidataId": "Q41791648",
+    "espnId": "249072",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "ousseynou-ba",
+    "name": "Ousseynou Ba",
+    "sport": "Football",
+    "country": "Senegal",
+    "club": "Istanbul Basaksehir",
+    "wikidataId": "Q41915755",
+    "espnId": "260231",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "jerome-opoku",
+    "name": "Jerome Opoku",
+    "sport": "Football",
+    "country": "Ghana",
+    "club": "Istanbul Basaksehir",
+    "wikidataId": "Q67905022",
+    "espnId": "261505",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "emin-bayram",
+    "name": "Emin Bayram",
+    "sport": "Football",
+    "country": "Türkiye",
+    "club": "Istanbul Basaksehir",
+    "wikidataId": "Q77204311",
+    "espnId": "299391",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "michal-karbownik",
+    "name": "Michal Karbownik",
+    "sport": "Football",
+    "country": "Poland",
+    "club": "Istanbul Basaksehir",
+    "wikidataId": "Q73247293",
+    "espnId": "305864",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "hamza-gureler",
+    "name": "Hamza Güreler",
+    "sport": "Football",
+    "country": "Türkiye",
+    "club": "Istanbul Basaksehir",
+    "wikidataId": "Q125791880",
+    "espnId": "379645",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "saba-kharebashvili",
+    "name": "Saba Kharebashvili",
+    "sport": "Football",
+    "country": "Georgia",
+    "club": "Istanbul Basaksehir",
+    "wikidataId": "Q127111577",
+    "espnId": "387157",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "omer-dogan",
+    "name": "Ömer Doğan",
+    "sport": "Football",
+    "country": "Unknown",
+    "club": "Istanbul Basaksehir",
+    "wikidataId": "Q137549155",
+    "espnId": "5334298",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "yigit-fidan",
+    "name": "Yiğit Fidan",
+    "sport": "Football",
+    "country": "Unknown",
+    "club": "Istanbul Basaksehir",
+    "wikidataId": "Q123202596",
+    "espnId": "5335023",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "edin-visca",
+    "name": "Edin Visca",
+    "sport": "Football",
+    "country": "Bosnia and Herzegovina",
+    "club": "Istanbul Basaksehir",
+    "wikidataId": "Q550742",
+    "espnId": "154647",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "omer-sahiner",
+    "name": "Omer Sahiner",
+    "sport": "Football",
+    "country": "Türkiye",
+    "club": "Istanbul Basaksehir",
+    "wikidataId": null,
+    "espnId": "193147",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "olivier-kemen",
+    "name": "Olivier Kemen",
+    "sport": "Football",
+    "country": "Cameroon",
+    "club": "Istanbul Basaksehir",
+    "wikidataId": "Q23770357",
+    "espnId": "212149",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "berkay-ozcan",
+    "name": "Berkay Özcan",
+    "sport": "Football",
+    "country": "Türkiye",
+    "club": "Istanbul Basaksehir",
+    "wikidataId": "Q26237147",
+    "espnId": "241168",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "andreas-skov-olsen",
+    "name": "Andreas Skov Olsen",
+    "sport": "Football",
+    "country": "Denmark",
+    "club": "Istanbul Basaksehir",
+    "wikidataId": "Q42130419",
+    "espnId": "259707",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "umut-gunes",
+    "name": "Umut Günes",
+    "sport": "Football",
+    "country": "Türkiye",
+    "club": "Istanbul Basaksehir",
+    "wikidataId": "Q66735977",
+    "espnId": "266576",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "onur-ergun",
+    "name": "Onur Ergün",
+    "sport": "Football",
+    "country": "Türkiye",
+    "club": "Istanbul Basaksehir",
+    "wikidataId": "Q69509721",
+    "espnId": "305571",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "abbosbek-fayzullaev",
+    "name": "Abbosbek Fayzullaev",
+    "sport": "Football",
+    "country": "Uzbekistan",
+    "club": "Istanbul Basaksehir",
+    "wikidataId": "Q117280421",
+    "espnId": "317793",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "jakub-kaluzinski",
+    "name": "Jakub Kaluzinski",
+    "sport": "Football",
+    "country": "Poland",
+    "club": "Istanbul Basaksehir",
+    "wikidataId": "Q96575708",
+    "espnId": "341702",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "davie-selke",
+    "name": "Davie Selke",
+    "sport": "Football",
+    "country": "Germany",
+    "club": "Istanbul Basaksehir",
+    "wikidataId": "Q15177921",
+    "espnId": "196032",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "eldor-shomurodov",
+    "name": "Eldor Shomurodov",
+    "sport": "Football",
+    "country": "Uzbekistan",
+    "club": "Istanbul Basaksehir",
+    "wikidataId": "Q20641483",
+    "espnId": "216937",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "umut-bozok",
+    "name": "Umut Bozok",
+    "sport": "Football",
+    "country": "Türkiye",
+    "club": "Istanbul Basaksehir",
+    "wikidataId": "Q36432583",
+    "espnId": "252159",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "yusuf-sari",
+    "name": "Yusuf Sari",
+    "sport": "Football",
+    "country": "Türkiye",
+    "club": "Istanbul Basaksehir",
+    "wikidataId": "Q40952365",
+    "espnId": "262947",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "ivan-brnic",
+    "name": "Ivan Brnic",
+    "sport": "Football",
+    "country": "Croatia",
+    "club": "Istanbul Basaksehir",
+    "wikidataId": "Q96116447",
+    "espnId": "306611",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "bertug-yildirim",
+    "name": "Bertug Yildirim",
+    "sport": "Football",
+    "country": "Türkiye",
+    "club": "Istanbul Basaksehir",
+    "wikidataId": "Q108304158",
+    "espnId": "324813",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "andreas-gianniotis",
+    "name": "Andreas Gianniotis",
+    "sport": "Football",
+    "country": "Greece",
+    "club": "Kasimpasa",
+    "wikidataId": "Q4755429",
+    "espnId": "178360",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "ali-yanar",
+    "name": "Ali Yanar",
+    "sport": "Football",
+    "country": "Türkiye",
+    "club": "Kasimpasa",
+    "wikidataId": null,
+    "espnId": "366757",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "sant-kazanci",
+    "name": "Sant Kazanci",
+    "sport": "Football",
+    "country": "Türkiye",
+    "club": "Kasimpasa",
+    "wikidataId": "Q130318159",
+    "espnId": "389319",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "aegean-albayrak",
+    "name": "Aegean Albayrak",
+    "sport": "Football",
+    "country": "Türkiye",
+    "club": "Kasimpasa",
+    "wikidataId": null,
+    "espnId": "389320",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "omer-bayram",
+    "name": "Omer Bayram",
+    "sport": "Football",
+    "country": "Türkiye",
+    "club": "Kasimpasa",
+    "wikidataId": "Q297461",
+    "espnId": "142975",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "kamil-ahmet-corekci",
+    "name": "Kamil Ahmet Corekci",
+    "sport": "Football",
+    "country": "Türkiye",
+    "club": "Kasimpasa",
+    "wikidataId": "Q550712",
+    "espnId": "154362",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "claudio-winck",
+    "name": "Cláudio Winck",
+    "sport": "Football",
+    "country": "Brazil",
+    "club": "Kasimpasa",
+    "wikidataId": "Q17490036",
+    "espnId": "159052",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "kevin-mouanga",
+    "name": "Kevin Mouanga",
+    "sport": "Football",
+    "country": "Congo",
+    "club": "Kasimpasa",
+    "wikidataId": "Q113389164",
+    "espnId": "282674",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "matei-ilie",
+    "name": "Matei Ilie",
+    "sport": "Football",
+    "country": "Romania",
+    "club": "Kasimpasa",
+    "wikidataId": "Q114363546",
+    "espnId": "307848",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "godfried-frimpong",
+    "name": "Godfried Frimpong",
+    "sport": "Football",
+    "country": "Netherlands",
+    "club": "Kasimpasa",
+    "wikidataId": "Q64743831",
+    "espnId": "323039",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "ayberk-karapo",
+    "name": "Ayberk Karapo",
+    "sport": "Football",
+    "country": "Türkiye",
+    "club": "Kasimpasa",
+    "wikidataId": "Q117348114",
+    "espnId": "369974",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "jakob-jessen",
+    "name": "Jakob Jessen",
+    "sport": "Football",
+    "country": "Denmark",
+    "club": "Kasimpasa",
+    "wikidataId": "Q138040916",
+    "espnId": "406539",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "adem-arous",
+    "name": "Adem Arous",
+    "sport": "Football",
+    "country": "Tunisia",
+    "club": "Kasimpasa",
+    "wikidataId": "Q136092007",
+    "espnId": "410358",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "ahmet-taha-dagbasi",
+    "name": "Ahmet Taha Dagbasi",
+    "sport": "Football",
+    "country": "Türkiye",
+    "club": "Kasimpasa",
+    "wikidataId": "Q134302424",
+    "espnId": "418731",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "ahmet-salih-arıcı",
+    "name": "Ahmet Salih Arıcı",
+    "sport": "Football",
+    "country": "Unknown",
+    "club": "Kasimpasa",
+    "wikidataId": null,
+    "espnId": "3127715",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "siaka-adama-diomande",
+    "name": "Siaka Adama Diomande",
+    "sport": "Football",
+    "country": "Unknown",
+    "club": "Kasimpasa",
+    "wikidataId": null,
+    "espnId": "5335115",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "husnu-burak-albayrak",
+    "name": "Hüsnü Burak Albayrak",
+    "sport": "Football",
+    "country": "Unknown",
+    "club": "Kasimpasa",
+    "wikidataId": null,
+    "espnId": "5335331",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "kerem-demirbay",
+    "name": "Kerem Demirbay",
+    "sport": "Football",
+    "country": "Germany",
+    "club": "Kasimpasa",
+    "wikidataId": "Q822762",
+    "espnId": "188053",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "haris-hajradinovic",
+    "name": "Haris Hajradinovic",
+    "sport": "Football",
+    "country": "Bosnia and Herzegovina",
+    "club": "Kasimpasa",
+    "wikidataId": "Q14757793",
+    "espnId": "191946",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "mortadha-ben-ouanes",
+    "name": "Mortadha Ben Ouanes",
+    "sport": "Football",
+    "country": "Tunisia",
+    "club": "Kasimpasa",
+    "wikidataId": "Q105082472",
+    "espnId": "273170",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "andri-fannar-baldursson",
+    "name": "Andri Fannar Baldursson",
+    "sport": "Football",
+    "country": "Iceland",
+    "club": "Kasimpasa",
+    "wikidataId": "Q86077125",
+    "espnId": "298404",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "atakan-mujde",
+    "name": "Atakan Mujde",
+    "sport": "Football",
+    "country": "Türkiye",
+    "club": "Kasimpasa",
+    "wikidataId": "Q111557477",
+    "espnId": "324810",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "marcus-rafferty",
+    "name": "Marcus Rafferty",
+    "sport": "Football",
+    "country": "Sweden",
+    "club": "Kasimpasa",
+    "wikidataId": "Q120286647",
+    "espnId": "364830",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "elson-mendes-da-silva",
+    "name": "Elson Mendes Da Silva",
+    "sport": "Football",
+    "country": "France",
+    "club": "Kasimpasa",
+    "wikidataId": null,
+    "espnId": "378253",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "yaman-suakar",
+    "name": "Yaman Suakar",
+    "sport": "Football",
+    "country": "Türkiye",
+    "club": "Kasimpasa",
+    "wikidataId": "Q130318161",
+    "espnId": "388677",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "bahtiyar-aras-ozden",
+    "name": "Bahtiyar Aras Ozden",
+    "sport": "Football",
+    "country": "Türkiye",
+    "club": "Kasimpasa",
+    "wikidataId": "Q136089804",
+    "espnId": "396866",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "ahmet-kaan-ozturk",
+    "name": "Ahmet Kaan Öztürk",
+    "sport": "Football",
+    "country": "Unknown",
+    "club": "Kasimpasa",
+    "wikidataId": null,
+    "espnId": "3105801",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "emirhan-boz",
+    "name": "Emi̇Rhan Boz",
+    "sport": "Football",
+    "country": "Unknown",
+    "club": "Kasimpasa",
+    "wikidataId": "Q134319722",
+    "espnId": "3114977",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "robert-atsup",
+    "name": "Robert Atsup",
+    "sport": "Football",
+    "country": "Unknown",
+    "club": "Kasimpasa",
+    "wikidataId": null,
+    "espnId": "5335116",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "ali-berr-durmus",
+    "name": "Ali Berr Durmuş",
+    "sport": "Football",
+    "country": "Unknown",
+    "club": "Kasimpasa",
+    "wikidataId": null,
+    "espnId": "5335117",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "mehmet-efe-turkoglu",
+    "name": "Mehmet Efe Türkoğlu",
+    "sport": "Football",
+    "country": "Unknown",
+    "club": "Kasimpasa",
+    "wikidataId": null,
+    "espnId": "5335118",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "fousseni-diabate",
+    "name": "Fousseni Diabate",
+    "sport": "Football",
+    "country": "Mali",
+    "club": "Kasimpasa",
+    "wikidataId": "Q40991902",
+    "espnId": "219463",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "guven-yalcin",
+    "name": "Guven Yalcin",
+    "sport": "Football",
+    "country": "Türkiye",
+    "club": "Kasimpasa",
+    "wikidataId": "Q56283552",
+    "espnId": "266003",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "ali-yavuz-kol",
+    "name": "Ali Yavuz Kol",
+    "sport": "Football",
+    "country": "Türkiye",
+    "club": "Kasimpasa",
+    "wikidataId": "Q102258850",
+    "espnId": "276799",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "adrian-benedyczak",
+    "name": "Adrian Benedyczak",
+    "sport": "Football",
+    "country": "Poland",
+    "club": "Kasimpasa",
+    "wikidataId": "Q58756956",
+    "espnId": "288482",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "jesurun-rak-sakyi",
+    "name": "Jesurun Rak-Sakyi",
+    "sport": "Football",
+    "country": "Ghana",
+    "club": "Kasimpasa",
+    "wikidataId": "Q108094357",
+    "espnId": "317718",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "emirhan-yi287it",
+    "name": "Emirhan Yi&#287;It",
+    "sport": "Football",
+    "country": "Türkiye",
+    "club": "Kasimpasa",
+    "wikidataId": null,
+    "espnId": "367548",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "sinan-alkas",
+    "name": "Sinan Alkas",
+    "sport": "Football",
+    "country": "Unknown",
+    "club": "Kasimpasa",
+    "wikidataId": "Q123182265",
+    "espnId": "372924",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "thiemoko-diarra",
+    "name": "Thiemoko Diarra",
+    "sport": "Football",
+    "country": "Mali",
+    "club": "Kasimpasa",
+    "wikidataId": "Q127789145",
+    "espnId": "378208",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "mecit-sercan-deniz",
+    "name": "Mecit Sercan Deniz",
+    "sport": "Football",
+    "country": "Unknown",
+    "club": "Kasimpasa",
+    "wikidataId": "Q136565679",
+    "espnId": "3114978",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "muhammed-emin-bektas",
+    "name": "Muhammed Emin Bektaş",
+    "sport": "Football",
+    "country": "Unknown",
+    "club": "Kasimpasa",
+    "wikidataId": "Q134302500",
+    "espnId": "3124930",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "mehmet-burak-recber",
+    "name": "Mehmet Burak Reçber",
+    "sport": "Football",
+    "country": "Unknown",
+    "club": "Kasimpasa",
+    "wikidataId": "Q138003297",
+    "espnId": "5335114",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "onurcan-piri",
+    "name": "Onurcan Piri",
+    "sport": "Football",
+    "country": "Türkiye",
+    "club": "Kocaelispor",
+    "wikidataId": "Q6081376",
+    "espnId": "187744",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "serhat-oztasdelen",
+    "name": "Serhat Öztasdelen",
+    "sport": "Football",
+    "country": "Türkiye",
+    "club": "Kocaelispor",
+    "wikidataId": "Q123202623",
+    "espnId": "408090",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "talha-polat",
+    "name": "Talha Polat",
+    "sport": "Football",
+    "country": "Unknown",
+    "club": "Kocaelispor",
+    "wikidataId": null,
+    "espnId": "3127489",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "massadio-haidara",
+    "name": "Massadio Haidara",
+    "sport": "Football",
+    "country": "Mali",
+    "club": "Kocaelispor",
+    "wikidataId": "Q970858",
+    "espnId": "154532",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "anfernee-dijksteel",
+    "name": "Anfernee Dijksteel",
+    "sport": "Football",
+    "country": "Suriname",
+    "club": "Kocaelispor",
+    "wikidataId": "Q40322584",
+    "espnId": "246924",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "tayfur-bingol",
+    "name": "Tayfur Bingöl",
+    "sport": "Football",
+    "country": "Türkiye",
+    "club": "Kocaelispor",
+    "wikidataId": "Q7689786",
+    "espnId": "261307",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "onur-oztonga",
+    "name": "Onur Öztonga",
+    "sport": "Football",
+    "country": "Türkiye",
+    "club": "Kocaelispor",
+    "wikidataId": "Q123202522",
+    "espnId": "290462",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "ugur-kaan-yildiz",
+    "name": "Ugur Kaan Yildiz",
+    "sport": "Football",
+    "country": "Türkiye",
+    "club": "Kocaelispor",
+    "wikidataId": "Q116586788",
+    "espnId": "295169",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "emir-ortakaya",
+    "name": "Emir Ortakaya",
+    "sport": "Football",
+    "country": "Türkiye",
+    "club": "Kocaelispor",
+    "wikidataId": "Q116587175",
+    "espnId": "310848",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "matej-maglica",
+    "name": "Matej Maglica",
+    "sport": "Football",
+    "country": "Croatia",
+    "club": "Kocaelispor",
+    "wikidataId": "Q109440329",
+    "espnId": "324323",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "tanguy-zoukrou",
+    "name": "Tanguy Zoukrou",
+    "sport": "Football",
+    "country": "France",
+    "club": "Kocaelispor",
+    "wikidataId": "Q107988704",
+    "espnId": "324657",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "muharrem-cinan",
+    "name": "Muharrem Cinan",
+    "sport": "Football",
+    "country": "Türkiye",
+    "club": "Kocaelispor",
+    "wikidataId": "Q109452496",
+    "espnId": "406835",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "deniz-ceylan",
+    "name": "Deniz Ceylan",
+    "sport": "Football",
+    "country": "Türkiye",
+    "club": "Kocaelispor",
+    "wikidataId": "Q60474429",
+    "espnId": "419590",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "makana-baku",
+    "name": "Makana Baku",
+    "sport": "Football",
+    "country": "Germany",
+    "club": "Kocaelispor",
+    "wikidataId": "Q36219400",
+    "espnId": "269467",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "show",
+    "name": "Show",
+    "sport": "Football",
+    "country": "Angola",
+    "club": "Kocaelispor",
+    "wikidataId": "Q29023906",
+    "espnId": "272027",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "berkan-kutlu",
+    "name": "Berkan Kutlu",
+    "sport": "Football",
+    "country": "Türkiye",
+    "club": "Kocaelispor",
+    "wikidataId": "Q97307856",
+    "espnId": "292252",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "tobias-gulliksen",
+    "name": "Tobias Gulliksen",
+    "sport": "Football",
+    "country": "Norway",
+    "club": "Kocaelispor",
+    "wikidataId": "Q96774907",
+    "espnId": "295863",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "mahamadou-susoho",
+    "name": "Mahamadou Susoho",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "Kocaelispor",
+    "wikidataId": "Q123785598",
+    "espnId": "365331",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "ege-bilim",
+    "name": "Ege Bilim",
+    "sport": "Football",
+    "country": "Türkiye",
+    "club": "Kocaelispor",
+    "wikidataId": null,
+    "espnId": "406849",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "haydar-karatas",
+    "name": "Haydar Karatas",
+    "sport": "Football",
+    "country": "Türkiye",
+    "club": "Kocaelispor",
+    "wikidataId": "Q137062501",
+    "espnId": "415162",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "hulisi-destici",
+    "name": "Hulisi Destici",
+    "sport": "Football",
+    "country": "Türkiye",
+    "club": "Kocaelispor",
+    "wikidataId": null,
+    "espnId": "415387",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "daniel-agyei",
+    "name": "Daniel Agyei",
+    "sport": "Football",
+    "country": "Ghana",
+    "club": "Kocaelispor",
+    "wikidataId": "Q508255",
+    "espnId": "142521",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "bruno-petkovic",
+    "name": "Bruno Petkovic",
+    "sport": "Football",
+    "country": "Croatia",
+    "club": "Kocaelispor",
+    "wikidataId": "Q14951576",
+    "espnId": "182097",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "florian-aye",
+    "name": "Florian Ayé",
+    "sport": "Football",
+    "country": "France",
+    "club": "Kocaelispor",
+    "wikidataId": "Q21004899",
+    "espnId": "223325",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "rigoberto-rivas",
+    "name": "Rigoberto Rivas",
+    "sport": "Football",
+    "country": "Honduras",
+    "club": "Kocaelispor",
+    "wikidataId": "Q26706999",
+    "espnId": "256895",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "metehan-altunbas",
+    "name": "Metehan Altunbas",
+    "sport": "Football",
+    "country": "Türkiye",
+    "club": "Kocaelispor",
+    "wikidataId": "Q60182084",
+    "espnId": "287207",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "goncalo-santos-sousa",
+    "name": "Gonçalo Santos Sousa",
+    "sport": "Football",
+    "country": "Portugal",
+    "club": "Kocaelispor",
+    "wikidataId": "Q118531309",
+    "espnId": "384295",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "bedirhan-yildiz",
+    "name": "Bedirhan Yildiz",
+    "sport": "Football",
+    "country": "Unknown",
+    "club": "Kocaelispor",
+    "wikidataId": "Q113652793",
+    "espnId": "406842",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "arda-ozyar",
+    "name": "Arda Özyar",
+    "sport": "Football",
+    "country": "Türkiye",
+    "club": "Kocaelispor",
+    "wikidataId": null,
+    "espnId": "419831",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "fatihhan-demir",
+    "name": "Fati̇Hhan Demi̇R",
+    "sport": "Football",
+    "country": "Unknown",
+    "club": "Kocaelispor",
+    "wikidataId": null,
+    "espnId": "5325903",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "bahadir-han-gungordu",
+    "name": "Bahadir Han Güngördü",
+    "sport": "Football",
+    "country": "Türkiye",
+    "club": "Konyaspor",
+    "wikidataId": "Q113501870",
+    "espnId": "275956",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "deniz-ertas",
+    "name": "Deniz Ertas",
+    "sport": "Football",
+    "country": "Türkiye",
+    "club": "Konyaspor",
+    "wikidataId": "Q123182273",
+    "espnId": "356185",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "egemen-aydin",
+    "name": "Egemen Aydin",
+    "sport": "Football",
+    "country": "Türkiye",
+    "club": "Konyaspor",
+    "wikidataId": "Q130318175",
+    "espnId": "392695",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "emir-gundogdu",
+    "name": "Emir Gündogdu",
+    "sport": "Football",
+    "country": "Unknown",
+    "club": "Konyaspor",
+    "wikidataId": null,
+    "espnId": "404753",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "arthur-masuaku",
+    "name": "Arthur Masuaku",
+    "sport": "Football",
+    "country": "Congo DR",
+    "club": "Konyaspor",
+    "wikidataId": "Q16010783",
+    "espnId": "165892",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "ahmet-oguz",
+    "name": "Ahmet Oguz",
+    "sport": "Football",
+    "country": "Türkiye",
+    "club": "Konyaspor",
+    "wikidataId": "Q19293039",
+    "espnId": "218616",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "yhoan-andzouana",
+    "name": "Yhoan Andzouana",
+    "sport": "Football",
+    "country": "Congo",
+    "club": "Konyaspor",
+    "wikidataId": "Q29578211",
+    "espnId": "229690",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "chidozie-awaziem",
+    "name": "Chidozie Awaziem",
+    "sport": "Football",
+    "country": "Nigeria",
+    "club": "Konyaspor",
+    "wikidataId": "Q22958457",
+    "espnId": "233720",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "adil-demirbag",
+    "name": "Adil Demirbag",
+    "sport": "Football",
+    "country": "Türkiye",
+    "club": "Konyaspor",
+    "wikidataId": "Q38085271",
+    "espnId": "274270",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "ugurcan-yazgili",
+    "name": "Ugurcan Yazgili",
+    "sport": "Football",
+    "country": "Türkiye",
+    "club": "Konyaspor",
+    "wikidataId": "Q59849409",
+    "espnId": "277382",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "rayyan-baniya",
+    "name": "Rayyan Baniya",
+    "sport": "Football",
+    "country": "Türkiye",
+    "club": "Konyaspor",
+    "wikidataId": "Q69680339",
+    "espnId": "324814",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "arif-bosluk",
+    "name": "Arif Bosluk",
+    "sport": "Football",
+    "country": "Türkiye",
+    "club": "Konyaspor",
+    "wikidataId": "Q123182289",
+    "espnId": "355367",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "da-mata",
+    "name": "Da Mata",
+    "sport": "Football",
+    "country": "Brazil",
+    "club": "Konyaspor",
+    "wikidataId": "Q117844182",
+    "espnId": "371495",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "ata-yanik",
+    "name": "Ata Yanik",
+    "sport": "Football",
+    "country": "Türkiye",
+    "club": "Konyaspor",
+    "wikidataId": "Q136089833",
+    "espnId": "418703",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "alpha-kabinet-fofana",
+    "name": "Alpha Kabinet Fofana",
+    "sport": "Football",
+    "country": "Unknown",
+    "club": "Konyaspor",
+    "wikidataId": null,
+    "espnId": "3143889",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "ramazan-ozkan",
+    "name": "Ramazan Özkan",
+    "sport": "Football",
+    "country": "Unknown",
+    "club": "Konyaspor",
+    "wikidataId": null,
+    "espnId": "3143891",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "enis-bardhi",
+    "name": "Enis Bardhi",
+    "sport": "Football",
+    "country": "North Macedonia",
+    "club": "Konyaspor",
+    "wikidataId": "Q18391941",
+    "espnId": "218104",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "marko-jevtovic",
+    "name": "Marko Jevtovic",
+    "sport": "Football",
+    "country": "Serbia",
+    "club": "Konyaspor",
+    "wikidataId": "Q16730286",
+    "espnId": "222395",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "diogo-goncalves",
+    "name": "Diogo Gonçalves",
+    "sport": "Football",
+    "country": "Portugal",
+    "club": "Konyaspor",
+    "wikidataId": "Q19282169",
+    "espnId": "238896",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "melih-ibrahimoglu",
+    "name": "Melih Ibrahimoglu",
+    "sport": "Football",
+    "country": "Türkiye",
+    "club": "Konyaspor",
+    "wikidataId": "Q69147159",
+    "espnId": "296563",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "efe-secil",
+    "name": "Efe Seçil",
+    "sport": "Football",
+    "country": "Türkiye",
+    "club": "Konyaspor",
+    "wikidataId": "Q136089834",
+    "espnId": "395436",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "rajmund-toth",
+    "name": "Rajmund Tóth",
+    "sport": "Football",
+    "country": "Hungary",
+    "club": "Konyaspor",
+    "wikidataId": "Q133541007",
+    "espnId": "396075",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "mucahit-ibrahimoglu",
+    "name": "Mücahit Ibrahimoglu",
+    "sport": "Football",
+    "country": "Austria",
+    "club": "Konyaspor",
+    "wikidataId": "Q109453677",
+    "espnId": "406834",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "omer-cobanoglu",
+    "name": "Omer Çobanoglu",
+    "sport": "Football",
+    "country": "Türkiye",
+    "club": "Konyaspor",
+    "wikidataId": "Q138018369",
+    "espnId": "419550",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "eren-dogan",
+    "name": "Eren Dogan",
+    "sport": "Football",
+    "country": "Türkiye",
+    "club": "Konyaspor",
+    "wikidataId": null,
+    "espnId": "419896",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "deniz-turuc",
+    "name": "Deniz Turuc",
+    "sport": "Football",
+    "country": "Türkiye",
+    "club": "Konyaspor",
+    "wikidataId": "Q13572006",
+    "espnId": "177065",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "jean-luc-dompe",
+    "name": "Jean-Luc Dompé",
+    "sport": "Football",
+    "country": "France",
+    "club": "Konyaspor",
+    "wikidataId": "Q17476763",
+    "espnId": "206999",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "mostafa-mohamed",
+    "name": "Mostafa Mohamed",
+    "sport": "Football",
+    "country": "Egypt",
+    "club": "Konyaspor",
+    "wikidataId": "Q28086083",
+    "espnId": "243816",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "jackson-muleka",
+    "name": "Jackson Muleka",
+    "sport": "Football",
+    "country": "Congo DR",
+    "club": "Konyaspor",
+    "wikidataId": "Q75132656",
+    "espnId": "273223",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "ebrima-colley",
+    "name": "Ebrima Colley",
+    "sport": "Football",
+    "country": "Gambia",
+    "club": "Konyaspor",
+    "wikidataId": "Q62274353",
+    "espnId": "287077",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "enis-destan",
+    "name": "Enis Destan",
+    "sport": "Football",
+    "country": "Türkiye",
+    "club": "Konyaspor",
+    "wikidataId": "Q105473101",
+    "espnId": "317076",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "emir-bars",
+    "name": "Emir Bars",
+    "sport": "Football",
+    "country": "Unknown",
+    "club": "Konyaspor",
+    "wikidataId": "Q126063526",
+    "espnId": "365038",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "muhammed-var",
+    "name": "Muhammed Var",
+    "sport": "Football",
+    "country": "Türkiye",
+    "club": "Konyaspor",
+    "wikidataId": null,
+    "espnId": "419894",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "tuncay-elgun",
+    "name": "Tuncay Elgün",
+    "sport": "Football",
+    "country": "Türkiye",
+    "club": "Konyaspor",
+    "wikidataId": null,
+    "espnId": "419897",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "ayberk-bayramoglu",
+    "name": "Ayberk Bayramoğlu",
+    "sport": "Football",
+    "country": "Unknown",
+    "club": "Konyaspor",
+    "wikidataId": null,
+    "espnId": "3143890",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "okan-kocuk",
+    "name": "Okan Kocuk",
+    "sport": "Football",
+    "country": "Türkiye",
+    "club": "Samsunspor",
+    "wikidataId": "Q17046219",
+    "espnId": "217643",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "bilal-biyazit",
+    "name": "Bilal Biyazit",
+    "sport": "Football",
+    "country": "Türkiye",
+    "club": "Samsunspor",
+    "wikidataId": null,
+    "espnId": "282774",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "efe-toruz",
+    "name": "Efe Töruz",
+    "sport": "Football",
+    "country": "Türkiye",
+    "club": "Samsunspor",
+    "wikidataId": null,
+    "espnId": "397294",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "efe-ustun",
+    "name": "Efe Üstün",
+    "sport": "Football",
+    "country": "Türkiye",
+    "club": "Samsunspor",
+    "wikidataId": "Q114361777",
+    "espnId": "408771",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "timur-bulbul",
+    "name": "Timur Bülbül",
+    "sport": "Football",
+    "country": "Unknown",
+    "club": "Samsunspor",
+    "wikidataId": null,
+    "espnId": "5335134",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "strahinja-erakovic",
+    "name": "Strahinja Erakovic",
+    "sport": "Football",
+    "country": "Serbia",
+    "club": "Samsunspor",
+    "wikidataId": "Q81187581",
+    "espnId": "277119",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "logi-tomasson",
+    "name": "Logi Tomasson",
+    "sport": "Football",
+    "country": "Iceland",
+    "club": "Samsunspor",
+    "wikidataId": "Q113487892",
+    "espnId": "305194",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "josafat-mendes",
+    "name": "Josafat Mendes",
+    "sport": "Football",
+    "country": "Sweden",
+    "club": "Samsunspor",
+    "wikidataId": "Q107618956",
+    "espnId": "323272",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "yunus-emre-cift",
+    "name": "Yunus Emre Çift",
+    "sport": "Football",
+    "country": "Türkiye",
+    "club": "Samsunspor",
+    "wikidataId": "Q116586786",
+    "espnId": "338308",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "gabriele-guarino",
+    "name": "Gabriele Guarino",
+    "sport": "Football",
+    "country": "Italy",
+    "club": "Samsunspor",
+    "wikidataId": "Q119263682",
+    "espnId": "345934",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "igor-drapinski",
+    "name": "Igor Drapinski",
+    "sport": "Football",
+    "country": "Poland",
+    "club": "Samsunspor",
+    "wikidataId": "Q112988134",
+    "espnId": "364674",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "bedirhan-cetin",
+    "name": "Bedirhan Çetin",
+    "sport": "Football",
+    "country": "Türkiye",
+    "club": "Samsunspor",
+    "wikidataId": "Q116588368",
+    "espnId": "365745",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "enes-albak",
+    "name": "Enes Albak",
+    "sport": "Football",
+    "country": "Türkiye",
+    "club": "Samsunspor",
+    "wikidataId": "Q123182284",
+    "espnId": "365761",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "haluk-tan",
+    "name": "Haluk Tan",
+    "sport": "Football",
+    "country": "Unknown",
+    "club": "Samsunspor",
+    "wikidataId": "Q6103322",
+    "espnId": "377770",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "yusufefe-yurtsever",
+    "name": "Yusufefe Yurtsever",
+    "sport": "Football",
+    "country": "Unknown",
+    "club": "Samsunspor",
+    "wikidataId": null,
+    "espnId": "5327548",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "ahmet-enes-ozer",
+    "name": "Ahmet Enes Özer",
+    "sport": "Football",
+    "country": "Unknown",
+    "club": "Samsunspor",
+    "wikidataId": null,
+    "espnId": "5335133",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "emir-isık",
+    "name": "Emir Işık",
+    "sport": "Football",
+    "country": "Unknown",
+    "club": "Samsunspor",
+    "wikidataId": "Q136565475",
+    "espnId": "5335135",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "berk-metin-erdogan",
+    "name": "Berk Metin Erdoğan",
+    "sport": "Football",
+    "country": "Unknown",
+    "club": "Samsunspor",
+    "wikidataId": null,
+    "espnId": "5335136",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "elliot-watt",
+    "name": "Elliot Watt",
+    "sport": "Football",
+    "country": "Scotland",
+    "club": "Samsunspor",
+    "wikidataId": "Q56289669",
+    "espnId": "252392",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "emre-kilinc",
+    "name": "Emre Kilinc",
+    "sport": "Football",
+    "country": "Türkiye",
+    "club": "Samsunspor",
+    "wikidataId": "Q1339574",
+    "espnId": "261298",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "celil-yuksel",
+    "name": "Celil Yuksel",
+    "sport": "Football",
+    "country": "Türkiye",
+    "club": "Samsunspor",
+    "wikidataId": "Q56175146",
+    "espnId": "272734",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "yalcin-kayan",
+    "name": "Yalcin Kayan",
+    "sport": "Football",
+    "country": "Türkiye",
+    "club": "Samsunspor",
+    "wikidataId": "Q56635681",
+    "espnId": "277435",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "afonso-sousa",
+    "name": "Afonso Sousa",
+    "sport": "Football",
+    "country": "Portugal",
+    "club": "Samsunspor",
+    "wikidataId": "Q66818458",
+    "espnId": "307519",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "samed-onur",
+    "name": "Samed Onur",
+    "sport": "Football",
+    "country": "Türkiye",
+    "club": "Samsunspor",
+    "wikidataId": "Q104095847",
+    "espnId": "311429",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "antoine-sekongo",
+    "name": "Antoine Sekongo",
+    "sport": "Football",
+    "country": "Mali",
+    "club": "Samsunspor",
+    "wikidataId": "Q135227419",
+    "espnId": "387789",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "muhammet-akyuz",
+    "name": "Muhammet Akyüz",
+    "sport": "Football",
+    "country": "Türkiye",
+    "club": "Samsunspor",
+    "wikidataId": "Q100990611",
+    "espnId": "416478",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "daniel-mbaitoloum",
+    "name": "Daniel Mbaïtoloum",
+    "sport": "Football",
+    "country": "Unknown",
+    "club": "Samsunspor",
+    "wikidataId": "Q141119959",
+    "espnId": "5335132",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "ayaz-kurtulus",
+    "name": "Ayaz Kurtuluş",
+    "sport": "Football",
+    "country": "Unknown",
+    "club": "Samsunspor",
+    "wikidataId": null,
+    "espnId": "5335275",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "mohamed-bayo",
+    "name": "Mohamed Bayo",
+    "sport": "Football",
+    "country": "Guinea",
+    "club": "Samsunspor",
+    "wikidataId": "Q55819463",
+    "espnId": "267519",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "fatih-kaya",
+    "name": "Fatih Kaya",
+    "sport": "Football",
+    "country": "Germany",
+    "club": "Samsunspor",
+    "wikidataId": "Q60183725",
+    "espnId": "273301",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "elayis-tavsan",
+    "name": "Elayis Tavsan",
+    "sport": "Football",
+    "country": "Netherlands",
+    "club": "Samsunspor",
+    "wikidataId": "Q60676250",
+    "espnId": "283431",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "tanguy-coulibaly",
+    "name": "Tanguy Coulibaly",
+    "sport": "Football",
+    "country": "France",
+    "club": "Samsunspor",
+    "wikidataId": "Q65955825",
+    "espnId": "290726",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "kouadou-assoumou",
+    "name": "Kouadou Assoumou",
+    "sport": "Football",
+    "country": "Mali",
+    "club": "Samsunspor",
+    "wikidataId": null,
+    "espnId": "345372",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "oskar-øhlenschlaeger",
+    "name": "Oskar Øhlenschlaeger",
+    "sport": "Football",
+    "country": "Denmark",
+    "club": "Samsunspor",
+    "wikidataId": "Q134437355",
+    "espnId": "399469",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "saikuba-jarju",
+    "name": "Saikuba Jarju",
+    "sport": "Football",
+    "country": "Gambia",
+    "club": "Samsunspor",
+    "wikidataId": "Q137705440",
+    "espnId": "417378",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "yener-ege-oztop",
+    "name": "Yener Ege Öztop",
+    "sport": "Football",
+    "country": "Unknown",
+    "club": "Samsunspor",
+    "wikidataId": null,
+    "espnId": "5335274",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "ahmet-yildirim",
+    "name": "Ahmet Yildirim",
+    "sport": "Football",
+    "country": "Türkiye",
+    "club": "Trabzonspor",
+    "wikidataId": "Q676847",
+    "espnId": "31006",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "andre-onana",
+    "name": "André Onana",
+    "sport": "Football",
+    "country": "Cameroon",
+    "club": "Trabzonspor",
+    "wikidataId": "Q19116103",
+    "espnId": "215340",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "onuralp-cevikkan",
+    "name": "Onuralp Çevikkan",
+    "sport": "Football",
+    "country": "Türkiye",
+    "club": "Trabzonspor",
+    "wikidataId": "Q123182288",
+    "espnId": "365027",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "erol-colak",
+    "name": "Erol Çolak",
+    "sport": "Football",
+    "country": "Türkiye",
+    "club": "Trabzonspor",
+    "wikidataId": "Q6064558",
+    "espnId": "403336",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "stefan-savic",
+    "name": "Stefan Savic",
+    "sport": "Football",
+    "country": "Montenegro",
+    "club": "Trabzonspor",
+    "wikidataId": "Q219884",
+    "espnId": "150541",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "mustafa-eskihellac",
+    "name": "Mustafa Eskihellac",
+    "sport": "Football",
+    "country": "Türkiye",
+    "club": "Trabzonspor",
+    "wikidataId": "Q48569991",
+    "espnId": "270325",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "cenk-ozkacar",
+    "name": "Cenk Özkacar",
+    "sport": "Football",
+    "country": "Türkiye",
+    "club": "Trabzonspor",
+    "wikidataId": "Q98091477",
+    "espnId": "301348",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "samet-akaydin",
+    "name": "Samet Akaydin",
+    "sport": "Football",
+    "country": "Türkiye",
+    "club": "Trabzonspor",
+    "wikidataId": "Q69512938",
+    "espnId": "322807",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "arsenii-batahov",
+    "name": "Arsenii Batahov",
+    "sport": "Football",
+    "country": "Ukraine",
+    "club": "Trabzonspor",
+    "wikidataId": null,
+    "espnId": "326671",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "sidny-lopes-cabral",
+    "name": "Sidny Lopes Cabral",
+    "sport": "Football",
+    "country": "Cape Verde Islands",
+    "club": "Trabzonspor",
+    "wikidataId": "Q124382289",
+    "espnId": "332394",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "wagner-pina",
+    "name": "Wagner Pina",
+    "sport": "Football",
+    "country": "Cape Verde Islands",
+    "club": "Trabzonspor",
+    "wikidataId": "Q123650680",
+    "espnId": "365810",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "chibuike-nwaiwu",
+    "name": "Chibuike Nwaiwu",
+    "sport": "Football",
+    "country": "Nigeria",
+    "club": "Trabzonspor",
+    "wikidataId": "Q130235116",
+    "espnId": "391744",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "mustafa-kuzey-akcay",
+    "name": "Mustafa Kuzey Akçay",
+    "sport": "Football",
+    "country": "Unknown",
+    "club": "Trabzonspor",
+    "wikidataId": null,
+    "espnId": "3112088",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "murat-mert-lakot",
+    "name": "Murat Mert Lakot",
+    "sport": "Football",
+    "country": "Unknown",
+    "club": "Trabzonspor",
+    "wikidataId": null,
+    "espnId": "3143989",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "alperen-cakıroglu",
+    "name": "Alperen Çakıroğlu",
+    "sport": "Football",
+    "country": "Unknown",
+    "club": "Trabzonspor",
+    "wikidataId": null,
+    "espnId": "3143990",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "esad-turan-uzun",
+    "name": "Esad Turan Uzun",
+    "sport": "Football",
+    "country": "Unknown",
+    "club": "Trabzonspor",
+    "wikidataId": null,
+    "espnId": "3143991",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "ferhat-yagız-usta",
+    "name": "Ferhat Yağız Usta",
+    "sport": "Football",
+    "country": "Unknown",
+    "club": "Trabzonspor",
+    "wikidataId": "Q136089829",
+    "espnId": "3143992",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "okay-yokuslu",
+    "name": "Okay Yokuslu",
+    "sport": "Football",
+    "country": "Türkiye",
+    "club": "Trabzonspor",
+    "wikidataId": "Q1373065",
+    "espnId": "169512",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "fabinho",
+    "name": "Fabinho",
+    "sport": "Football",
+    "country": "Brazil",
+    "club": "Trabzonspor",
+    "wikidataId": "Q641425",
+    "espnId": "176287",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "ozan-tufan",
+    "name": "Ozan Tufan",
+    "sport": "Football",
+    "country": "Türkiye",
+    "club": "Trabzonspor",
+    "wikidataId": "Q2043015",
+    "espnId": "177084",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "ruslan-malinovskyi",
+    "name": "Ruslan Malinovskyi",
+    "sport": "Football",
+    "country": "Ukraine",
+    "club": "Trabzonspor",
+    "wikidataId": "Q7381020",
+    "espnId": "208789",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "batista-mendy",
+    "name": "Batista Mendy",
+    "sport": "Football",
+    "country": "France",
+    "club": "Trabzonspor",
+    "wikidataId": "Q60050118",
+    "espnId": "265917",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "aral-simsir",
+    "name": "Aral Simsir",
+    "sport": "Football",
+    "country": "Türkiye",
+    "club": "Trabzonspor",
+    "wikidataId": "Q95984209",
+    "espnId": "303000",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "benjamin-bouchouari",
+    "name": "Benjamin Bouchouari",
+    "sport": "Football",
+    "country": "Morocco",
+    "club": "Trabzonspor",
+    "wikidataId": "Q101628281",
+    "espnId": "304683",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "ernest-muci",
+    "name": "Ernest Muçi",
+    "sport": "Football",
+    "country": "Albania",
+    "club": "Trabzonspor",
+    "wikidataId": "Q47510762",
+    "espnId": "305542",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "melih-kabasakal",
+    "name": "Melih Kabasakal",
+    "sport": "Football",
+    "country": "Türkiye",
+    "club": "Trabzonspor",
+    "wikidataId": "Q113456685",
+    "espnId": "305565",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "tim-jabol-folcarelli",
+    "name": "Tim Jabol-Folcarelli",
+    "sport": "Football",
+    "country": "France",
+    "club": "Trabzonspor",
+    "wikidataId": "Q121494430",
+    "espnId": "315227",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "yigithan-cubukcu",
+    "name": "Yigithan Çubukcu",
+    "sport": "Football",
+    "country": "Türkiye",
+    "club": "Trabzonspor",
+    "wikidataId": null,
+    "espnId": "403175",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "oguzhan-ertem",
+    "name": "Oguzhan Ertem",
+    "sport": "Football",
+    "country": "Türkiye",
+    "club": "Trabzonspor",
+    "wikidataId": null,
+    "espnId": "417813",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "paul-onuachu",
+    "name": "Paul Onuachu",
+    "sport": "Football",
+    "country": "Nigeria",
+    "club": "Trabzonspor",
+    "wikidataId": "Q15729123",
+    "espnId": "221738",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "mehmet-umut-nayir",
+    "name": "Mehmet Umut Nayir",
+    "sport": "Football",
+    "country": "Türkiye",
+    "club": "Trabzonspor",
+    "wikidataId": "Q198254",
+    "espnId": "224357",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "cihan-canak",
+    "name": "Cihan Canak",
+    "sport": "Football",
+    "country": "Türkiye",
+    "club": "Trabzonspor",
+    "wikidataId": "Q110278175",
+    "espnId": "321113",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "metehan-mimaroglu",
+    "name": "Metehan Mimaroglu",
+    "sport": "Football",
+    "country": "Türkiye",
+    "club": "Trabzonspor",
+    "wikidataId": "Q108670628",
+    "espnId": "323056",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "franculino-dju",
+    "name": "Franculino Djú",
+    "sport": "Football",
+    "country": "Guinea-Bissau",
+    "club": "Trabzonspor",
+    "wikidataId": "Q121549217",
+    "espnId": "364585",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "ali-habesoglu",
+    "name": "Ali Habesoglu",
+    "sport": "Football",
+    "country": "Türkiye",
+    "club": "Trabzonspor",
+    "wikidataId": "Q134302906",
+    "espnId": "410523",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "noah-saviolo",
+    "name": "Noah Saviolo",
+    "sport": "Football",
+    "country": "Portugal",
+    "club": "Trabzonspor",
+    "wikidataId": "Q136305702",
+    "espnId": "410817",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "ahmet-cemil-guren",
+    "name": "Ahmet Cemi̇L Güren",
+    "sport": "Football",
+    "country": "Unknown",
+    "club": "Trabzonspor",
+    "wikidataId": null,
+    "espnId": "3143993",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "hakan-yılmaz",
+    "name": "Hakan Yılmaz",
+    "sport": "Football",
+    "country": "Unknown",
+    "club": "Trabzonspor",
+    "wikidataId": "Q19284688",
+    "espnId": "5325770",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "mehmet-ali-sasmaz",
+    "name": "Mehmet Ali Şaşmaz",
+    "sport": "Football",
+    "country": "Unknown",
+    "club": "Trabzonspor",
+    "wikidataId": null,
+    "espnId": "5333370",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "mumin-barıs-nazlı",
+    "name": "Mümin Barış Nazlı",
+    "sport": "Football",
+    "country": "Unknown",
+    "club": "Trabzonspor",
+    "wikidataId": "Q136089831",
+    "espnId": "5333371",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "emir-aslan",
+    "name": "Emir Aslan",
+    "sport": "Football",
+    "country": "Unknown",
+    "club": "Trabzonspor",
+    "wikidataId": "Q12850214",
+    "espnId": "5333372",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "umut-besli",
+    "name": "Umut Beşli",
+    "sport": "Football",
+    "country": "Unknown",
+    "club": "Trabzonspor",
+    "wikidataId": null,
+    "espnId": "5335957",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "marcos-felipe",
+    "name": "Marcos Felipe",
+    "sport": "Football",
+    "country": "Brazil",
+    "club": "Çorum FK",
+    "wikidataId": "Q20142392",
+    "espnId": "191997",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "erhan-erenturk",
+    "name": "Erhan Erentürk",
+    "sport": "Football",
+    "country": "Türkiye",
+    "club": "Çorum FK",
+    "wikidataId": "Q22342445",
+    "espnId": "330710",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "arif-simsir",
+    "name": "Arif Simsir",
+    "sport": "Football",
+    "country": "Unknown",
+    "club": "Çorum FK",
+    "wikidataId": "Q123202625",
+    "espnId": "387502",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "caglar-soyuncu",
+    "name": "Çaglar Söyüncü",
+    "sport": "Football",
+    "country": "Türkiye",
+    "club": "Çorum FK",
+    "wikidataId": "Q19612578",
+    "espnId": "230757",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "huseyin-bulut",
+    "name": "Huseyin Bulut",
+    "sport": "Football",
+    "country": "Türkiye",
+    "club": "Çorum FK",
+    "wikidataId": "Q66817249",
+    "espnId": "266015",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "cemali-sertel",
+    "name": "Cemali Sertel",
+    "sport": "Football",
+    "country": "Türkiye",
+    "club": "Çorum FK",
+    "wikidataId": "Q69512130",
+    "espnId": "287209",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "hrvoje-smolcic",
+    "name": "Hrvoje Smolcic",
+    "sport": "Football",
+    "country": "Croatia",
+    "club": "Çorum FK",
+    "wikidataId": "Q64743961",
+    "espnId": "292170",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "alexandre-penetra",
+    "name": "Alexandre Penetra",
+    "sport": "Football",
+    "country": "Portugal",
+    "club": "Çorum FK",
+    "wikidataId": "Q108647399",
+    "espnId": "306510",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "serdar-saatci",
+    "name": "Serdar Saatci",
+    "sport": "Football",
+    "country": "Türkiye",
+    "club": "Çorum FK",
+    "wikidataId": "Q105646165",
+    "espnId": "308739",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "andrei-borza",
+    "name": "Andrei Borza",
+    "sport": "Football",
+    "country": "Romania",
+    "club": "Çorum FK",
+    "wikidataId": "Q111805571",
+    "espnId": "335861",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "arda-hilmi-sengul",
+    "name": "Arda Hilmi Şengül",
+    "sport": "Football",
+    "country": "Unknown",
+    "club": "Çorum FK",
+    "wikidataId": "Q123182358",
+    "espnId": "3106689",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "lamıne-bodıan",
+    "name": "Lamıne Bodıan",
+    "sport": "Football",
+    "country": "Unknown",
+    "club": "Çorum FK",
+    "wikidataId": null,
+    "espnId": "5335143",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "fredy",
+    "name": "Fredy",
+    "sport": "Football",
+    "country": "Angola",
+    "club": "Çorum FK",
+    "wikidataId": "Q18229292",
+    "espnId": "205323",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "atakan-akkaynak",
+    "name": "Atakan Akkaynak",
+    "sport": "Football",
+    "country": "Germany",
+    "club": "Çorum FK",
+    "wikidataId": "Q56188114",
+    "espnId": "231175",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "ylber-ramadani",
+    "name": "Ylber Ramadani",
+    "sport": "Football",
+    "country": "Albania",
+    "club": "Çorum FK",
+    "wikidataId": "Q23799554",
+    "espnId": "237455",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "ahmed-ildiz",
+    "name": "Ahmed Ildiz",
+    "sport": "Football",
+    "country": "Türkiye",
+    "club": "Çorum FK",
+    "wikidataId": "Q28056330",
+    "espnId": "249073",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "markus-karlsbakk",
+    "name": "Markus Karlsbakk",
+    "sport": "Football",
+    "country": "Norway",
+    "club": "Çorum FK",
+    "wikidataId": "Q33107087",
+    "espnId": "259179",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "berat-ozdemir",
+    "name": "Berat Özdemir",
+    "sport": "Football",
+    "country": "Türkiye",
+    "club": "Çorum FK",
+    "wikidataId": "Q61076906",
+    "espnId": "292081",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "gokhan-sazdagi",
+    "name": "Gokhan Sazdagi",
+    "sport": "Football",
+    "country": "Türkiye",
+    "club": "Çorum FK",
+    "wikidataId": "Q14943418",
+    "espnId": "292231",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "furkan-cetinkaya",
+    "name": "Furkan Çetinkaya",
+    "sport": "Football",
+    "country": "Unknown",
+    "club": "Çorum FK",
+    "wikidataId": "Q66817358",
+    "espnId": "296471",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "mohammed-diomande",
+    "name": "Mohammed Diomande",
+    "sport": "Football",
+    "country": "Ghana",
+    "club": "Çorum FK",
+    "wikidataId": "Q88069926",
+    "espnId": "303049",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "goktan-gurpuz",
+    "name": "Goktan Gurpuz",
+    "sport": "Football",
+    "country": "Türkiye",
+    "club": "Çorum FK",
+    "wikidataId": "Q113636910",
+    "espnId": "306932",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "ermin-mahmic",
+    "name": "Ermin Mahmic",
+    "sport": "Football",
+    "country": "Bosnia and Herzegovina",
+    "club": "Çorum FK",
+    "wikidataId": "Q123139564",
+    "espnId": "414676",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "uthman-shına-olayanju",
+    "name": "Uthman Shına Olayanju",
+    "sport": "Football",
+    "country": "Unknown",
+    "club": "Çorum FK",
+    "wikidataId": null,
+    "espnId": "5335141",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "nazim-huseynov",
+    "name": "Nazim Hüseynov",
+    "sport": "Football",
+    "country": "Unknown",
+    "club": "Çorum FK",
+    "wikidataId": "Q112961318",
+    "espnId": "5335142",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "jesus-ramirez",
+    "name": "Jesús Ramírez",
+    "sport": "Football",
+    "country": "Venezuela",
+    "club": "Çorum FK",
+    "wikidataId": "Q553050",
+    "espnId": "82009",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "mame-thiam",
+    "name": "Mame Thiam",
+    "sport": "Football",
+    "country": "Senegal",
+    "club": "Çorum FK",
+    "wikidataId": "Q6745577",
+    "espnId": "174979",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "cengiz-under",
+    "name": "Cengiz Ünder",
+    "sport": "Football",
+    "country": "Türkiye",
+    "club": "Çorum FK",
+    "wikidataId": "Q19613570",
+    "espnId": "239706",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "alexandros-kyziridis",
+    "name": "Alexandros Kyziridis",
+    "sport": "Football",
+    "country": "Greece",
+    "club": "Çorum FK",
+    "wikidataId": "Q88223124",
+    "espnId": "298350",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "youssoufa-moukoko",
+    "name": "Youssoufa Moukoko",
+    "sport": "Football",
+    "country": "Germany",
+    "club": "Çorum FK",
+    "wikidataId": "Q41896054",
+    "espnId": "305554",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "emircan-gurluk",
+    "name": "Emircan Gürlük",
+    "sport": "Football",
+    "country": "Türkiye",
+    "club": "Çorum FK",
+    "wikidataId": "Q118340921",
+    "espnId": "364422",
+    "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "hasanege-akdogan",
+    "name": "Hasanege Akdogan",
+    "sport": "Football",
+    "country": "Unknown",
+    "club": "Çorum FK",
+    "wikidataId": "Q136565504",
+    "espnId": "376207",
+    "source": "espn-super-lig-roster"
   }
 ]
