@@ -12,6 +12,7 @@
     "expand-roster": "node scripts/expand-roster.mjs",
     "import-bundesliga": "node scripts/import-espn-league.mjs ger.1 bundesliga",
     "import-premier-league": "node scripts/import-espn-league.mjs eng.1 premier-league",
+    "import-la-liga": "node scripts/import-espn-league.mjs esp.1 la-liga",
     "import-espn-league": "node scripts/import-espn-league.mjs",
     "fetch-images": "node scripts/fetch-athlete-images.mjs",
     "shard-athletes": "node scripts/shard-athletes.mjs",

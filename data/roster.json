@@ -68,7 +68,7 @@
     "name": "Lamine Yamal",
     "sport": "Football",
     "country": "Spain",
-    "club": "FC Barcelona",
+    "club": "Barcelona",
     "wikidataId": "Q113704154"
   },
   {
@@ -924,7 +924,7 @@
     "name": "Rodri",
     "sport": "Football",
     "country": "Spain",
-    "club": "Manchester City",
+    "club": "Barcelona",
     "wikidataId": "Q20994118"
   },
   {
@@ -988,7 +988,7 @@
     "name": "Pedri",
     "sport": "Football",
     "country": "Spain",
-    "club": "FC Barcelona",
+    "club": "Barcelona",
     "wikidataId": "Q66606355"
   },
   {
@@ -2620,7 +2620,7 @@
     "name": "Anthony Gordon",
     "sport": "Football",
     "country": "England",
-    "club": "Newcastle United",
+    "club": "Barcelona",
     "wikidataId": "Q45179405"
   },
   {
@@ -2732,7 +2732,7 @@
     "name": "Dani Carvajal",
     "sport": "Football",
     "country": "Spain",
-    "club": "Real Madrid",
+    "club": "Getafe",
     "wikidataId": "Q127452"
   },
   {
@@ -2740,7 +2740,7 @@
     "name": "Raphinha",
     "sport": "Football",
     "country": "Brazil",
-    "club": "FC Barcelona",
+    "club": "Barcelona",
     "wikidataId": "Q28861547"
   },
   {
@@ -2748,7 +2748,7 @@
     "name": "Frenkie de Jong",
     "sport": "Football",
     "country": "Netherlands",
-    "club": "FC Barcelona",
+    "club": "Barcelona",
     "wikidataId": "Q19898898"
   },
   {
@@ -2756,7 +2756,7 @@
     "name": "Pau Cubarsí",
     "sport": "Football",
     "country": "Spain",
-    "club": "FC Barcelona",
+    "club": "Barcelona",
     "wikidataId": "Q118473161"
   },
   {
@@ -3188,7 +3188,7 @@
     "name": "Lee Kang-in",
     "sport": "Football",
     "country": "South Korea",
-    "club": "Paris Saint-Germain",
+    "club": "Atlético Madrid",
     "wikidataId": "Q16174734"
   },
   {
@@ -6692,7 +6692,7 @@
     "name": "Pierre-Emerick Aubameyang",
     "sport": "Football",
     "country": "Spain",
-    "club": null,
+    "club": "Deportivo",
     "wikidataId": "Q44977"
   },
   {
@@ -23828,5 +23828,6385 @@
     "wikidataId": "Q113464781",
     "espnId": "345687",
     "source": "espn-premier-league-roster"
+  },
+  {
+    "id": "adrian-rodriguez",
+    "name": "Adrián Rodríguez",
+    "sport": "Football",
+    "country": "Argentina",
+    "club": "Alavés",
+    "wikidataId": "Q116007954",
+    "espnId": "150374",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "antonio-sivera",
+    "name": "Antonio Sivera",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "Alavés",
+    "wikidataId": "Q20683269",
+    "espnId": "200910",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "gregoire-swiderski",
+    "name": "Grégoire Swiderski",
+    "sport": "Football",
+    "country": "Canada",
+    "club": "Alavés",
+    "wikidataId": "Q127868977",
+    "espnId": "346534",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "ruben-montero",
+    "name": "Rúben Montero",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "Alavés",
+    "wikidataId": null,
+    "espnId": "373796",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "ville-koski",
+    "name": "Ville Koski",
+    "sport": "Football",
+    "country": "Finland",
+    "club": "Alavés",
+    "wikidataId": "Q116193470",
+    "espnId": "149306",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "jonny",
+    "name": "Jonny",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "Alavés",
+    "wikidataId": "Q29495",
+    "espnId": "176312",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "facundo-garces",
+    "name": "Facundo Garcés",
+    "sport": "Football",
+    "country": "Malaysia",
+    "club": "Alavés",
+    "wikidataId": "Q103838851",
+    "espnId": "255931",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "nahuel-tenaglia",
+    "name": "Nahuel Tenaglia",
+    "sport": "Football",
+    "country": "Argentina",
+    "club": "Alavés",
+    "wikidataId": "Q37777275",
+    "espnId": "262491",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "nicolas-valentini",
+    "name": "Nicolás Valentini",
+    "sport": "Football",
+    "country": "Argentina",
+    "club": "Alavés",
+    "wikidataId": "Q106768944",
+    "espnId": "318084",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "angel-perez",
+    "name": "Ángel Pérez",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "Alavés",
+    "wikidataId": "Q6173436",
+    "espnId": "374621",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "carlos-ballestero",
+    "name": "Carlos Ballestero",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "Alavés",
+    "wikidataId": "Q138808984",
+    "espnId": "376070",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "youssef-lekhedim",
+    "name": "Youssef Lekhedim",
+    "sport": "Football",
+    "country": "Morocco",
+    "club": "Alavés",
+    "wikidataId": "Q122188589",
+    "espnId": "382532",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "xanet-olaiz",
+    "name": "Xanet Oláiz",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "Alavés",
+    "wikidataId": "Q124288297",
+    "espnId": "415276",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "ibon-martinez-de-aramaiona-bercedo",
+    "name": "Ibón Martinez De Aramaiona Bercedo",
+    "sport": "Football",
+    "country": "Unknown",
+    "club": "Alavés",
+    "wikidataId": null,
+    "espnId": "3127521",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "pablo-ibanez",
+    "name": "Pablo Ibáñez",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "Alavés",
+    "wikidataId": "Q314138",
+    "espnId": "106326",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "denis-suarez",
+    "name": "Denis Suárez",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "Alavés",
+    "wikidataId": "Q2092171",
+    "espnId": "163068",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "carles-alena",
+    "name": "Carles Aleñá",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "Alavés",
+    "wikidataId": "Q21546191",
+    "espnId": "233802",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "carlos-protesoni",
+    "name": "Carlos Protesoni",
+    "sport": "Football",
+    "country": "Uruguay",
+    "club": "Alavés",
+    "wikidataId": "Q24258613",
+    "espnId": "253754",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "ander-guevara",
+    "name": "Ander Guevara",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "Alavés",
+    "wikidataId": "Q42383726",
+    "espnId": "260256",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "antonio-blanco",
+    "name": "Antonio Blanco",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "Alavés",
+    "wikidataId": "Q3619273",
+    "espnId": "265997",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "selu-diallo",
+    "name": "Selu Diallo",
+    "sport": "Football",
+    "country": "Guinea",
+    "club": "Alavés",
+    "wikidataId": "Q124302982",
+    "espnId": "367996",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "mikel-rodriguez",
+    "name": "Mikel Rodriguez",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "Alavés",
+    "wikidataId": "Q131295855",
+    "espnId": "396612",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "miguel-rodriguez",
+    "name": "Miguel Rodríguez",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "Alavés",
+    "wikidataId": "Q124333692",
+    "espnId": "83494",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "toni-martinez",
+    "name": "Toni Martínez",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "Alavés",
+    "wikidataId": "Q7822898",
+    "espnId": "181757",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "mariano-diaz",
+    "name": "Mariano Díaz",
+    "sport": "Football",
+    "country": "Dominican Republic",
+    "club": "Alavés",
+    "wikidataId": "Q10556350",
+    "espnId": "198832",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "lucas-boye",
+    "name": "Lucas Boyé",
+    "sport": "Football",
+    "country": "Argentina",
+    "club": "Alavés",
+    "wikidataId": "Q16297897",
+    "espnId": "207236",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "hugo-novoa",
+    "name": "Hugo Novoa",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "Alavés",
+    "wikidataId": "Q99430844",
+    "espnId": "305608",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "abde-rebbach",
+    "name": "Abde Rebbach",
+    "sport": "Football",
+    "country": "Algeria",
+    "club": "Alavés",
+    "wikidataId": "Q112805598",
+    "espnId": "345991",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "aitor-manas",
+    "name": "Aitor Mañas",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "Alavés",
+    "wikidataId": "Q131395989",
+    "espnId": "379231",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "izei-hernandez",
+    "name": "Izei Hernandez",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "Alavés",
+    "wikidataId": "Q137189984",
+    "espnId": "415206",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "unai-simon",
+    "name": "Unai Simón",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "Athletic Club",
+    "wikidataId": "Q23908113",
+    "espnId": "222375",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "alex-padilla",
+    "name": "Álex Padilla",
+    "sport": "Football",
+    "country": "Mexico",
+    "club": "Athletic Club",
+    "wikidataId": "Q114271394",
+    "espnId": "347411",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "yuri-berchiche",
+    "name": "Yuri Berchiche",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "Athletic Club",
+    "wikidataId": "Q4118260",
+    "espnId": "133768",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "aymeric-laporte",
+    "name": "Aymeric Laporte",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "Athletic Club",
+    "wikidataId": "Q3855340",
+    "espnId": "159317",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "yeray",
+    "name": "Yeray",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "Athletic Club",
+    "wikidataId": "Q116250274",
+    "espnId": "217225",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "dani-vivian",
+    "name": "Dani Vivian",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "Athletic Club",
+    "wikidataId": "Q63368196",
+    "espnId": "274016",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "jesus-areso",
+    "name": "Jesús Areso",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "Athletic Club",
+    "wikidataId": "Q64006699",
+    "espnId": "300876",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "aitor-paredes",
+    "name": "Aitor Paredes",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "Athletic Club",
+    "wikidataId": "Q100386793",
+    "espnId": "308254",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "johaneko-louis-jean",
+    "name": "Johaneko Louis Jean",
+    "sport": "Football",
+    "country": "France",
+    "club": "Athletic Club",
+    "wikidataId": "Q110395360",
+    "espnId": "333214",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "hugo-rincon",
+    "name": "Hugo Rincón",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "Athletic Club",
+    "wikidataId": "Q107297831",
+    "espnId": "362572",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "unai-egiluz",
+    "name": "Unai Egiluz",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "Athletic Club",
+    "wikidataId": "Q114627806",
+    "espnId": "368331",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "iker-monreal",
+    "name": "Iker Monreal",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "Athletic Club",
+    "wikidataId": "Q133701998",
+    "espnId": "411235",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "benat-larrea-martin",
+    "name": "Beñat Larrea Martín",
+    "sport": "Football",
+    "country": "Unknown",
+    "club": "Athletic Club",
+    "wikidataId": null,
+    "espnId": "3122618",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "inigo-ruiz-de-galarreta",
+    "name": "Iñigo Ruiz de Galarreta",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "Athletic Club",
+    "wikidataId": "Q3751255",
+    "espnId": "157708",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "robert-navarro",
+    "name": "Robert Navarro",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "Athletic Club",
+    "wikidataId": "Q60050053",
+    "espnId": "276996",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "oihan-sancet",
+    "name": "Oihan Sancet",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "Athletic Club",
+    "wikidataId": "Q66466886",
+    "espnId": "291616",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "benat-prados",
+    "name": "Beñat Prados",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "Athletic Club",
+    "wikidataId": "Q106694910",
+    "espnId": "318785",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "mikel-jauregizar",
+    "name": "Mikel Jauregizar",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "Athletic Club",
+    "wikidataId": "Q123698330",
+    "espnId": "377792",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "benat-gerenabarrena",
+    "name": "Beñat Gerenabarrena",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "Athletic Club",
+    "wikidataId": "Q112159292",
+    "espnId": "388803",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "peio-canales",
+    "name": "Peio Canales",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "Athletic Club",
+    "wikidataId": "Q123825008",
+    "espnId": "388805",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "alejandro-rego",
+    "name": "Alejandro Rego",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "Athletic Club",
+    "wikidataId": "Q114628070",
+    "espnId": "403371",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "selton-sanchez",
+    "name": "Selton Sánchez",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "Athletic Club",
+    "wikidataId": "Q136718467",
+    "espnId": "414350",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "alex-berenguer",
+    "name": "Álex Berenguer",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "Athletic Club",
+    "wikidataId": "Q18022026",
+    "espnId": "209579",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "inaki-williams",
+    "name": "Iñaki Williams",
+    "sport": "Football",
+    "country": "Ghana",
+    "club": "Athletic Club",
+    "wikidataId": "Q18608497",
+    "espnId": "214412",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "gorka-guruzeta",
+    "name": "Gorka Guruzeta",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "Athletic Club",
+    "wikidataId": "Q22004701",
+    "espnId": "231905",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "nico-williams",
+    "name": "Nico Williams",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "Athletic Club",
+    "wikidataId": "Q104414736",
+    "espnId": "312146",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "nico-serrano",
+    "name": "Nico Serrano",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "Athletic Club",
+    "wikidataId": "Q106644525",
+    "espnId": "323971",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "alvaro-djalo",
+    "name": "Álvaro Djaló",
+    "sport": "Football",
+    "country": "Guinea-Bissau",
+    "club": "Athletic Club",
+    "wikidataId": "Q113688253",
+    "espnId": "347033",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "maroan-sannadi",
+    "name": "Maroan Sannadi",
+    "sport": "Football",
+    "country": "Morocco",
+    "club": "Athletic Club",
+    "wikidataId": "Q123439972",
+    "espnId": "393762",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "christian-imga",
+    "name": "Christian Imga",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "Athletic Club",
+    "wikidataId": "Q136481124",
+    "espnId": "422929",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "jesus-vizcay-hurtado",
+    "name": "Jesús Vizcay Hurtado",
+    "sport": "Football",
+    "country": "Unknown",
+    "club": "Athletic Club",
+    "wikidataId": null,
+    "espnId": "3106512",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "aritz-conde-albiol",
+    "name": "Aritz Conde Albiol",
+    "sport": "Football",
+    "country": "Unknown",
+    "club": "Athletic Club",
+    "wikidataId": null,
+    "espnId": "3122617",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "jan-oblak",
+    "name": "Jan Oblak",
+    "sport": "Football",
+    "country": "Slovenia",
+    "club": "Atlético Madrid",
+    "wikidataId": "Q2058682",
+    "espnId": "149622",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "juan-musso",
+    "name": "Juan Musso",
+    "sport": "Football",
+    "country": "Argentina",
+    "club": "Atlético Madrid",
+    "wikidataId": "Q5951550",
+    "espnId": "177927",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "salvi-esquivel",
+    "name": "Salvi Esquivel",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "Atlético Madrid",
+    "wikidataId": "Q134954030",
+    "espnId": "405502",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "cristian-romero",
+    "name": "Cristian Romero",
+    "sport": "Football",
+    "country": "Argentina",
+    "club": "Atlético Madrid",
+    "wikidataId": "Q28058687",
+    "espnId": "96970",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "alejandro-grimaldo",
+    "name": "Alejandro Grimaldo",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "Atlético Madrid",
+    "wikidataId": "Q921324",
+    "espnId": "166396",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "robin-le-normand",
+    "name": "Robin Le Normand",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "Atlético Madrid",
+    "wikidataId": "Q27469970",
+    "espnId": "214888",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "david-hancko",
+    "name": "Dávid Hancko",
+    "sport": "Football",
+    "country": "Slovakia",
+    "club": "Atlético Madrid",
+    "wikidataId": "Q23771427",
+    "espnId": "257786",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "marc-pubill",
+    "name": "Marc Pubill",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "Atlético Madrid",
+    "wikidataId": "Q110220404",
+    "espnId": "332613",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "arnau-sola",
+    "name": "Arnau Solà",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "Atlético Madrid",
+    "wikidataId": "Q113125894",
+    "espnId": "345110",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "jorge-dominguez",
+    "name": "Jorge Domínguez",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "Atlético Madrid",
+    "wikidataId": "Q1703802",
+    "espnId": "354378",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "daniel-martinez",
+    "name": "Daniel Martinez",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "Atlético Madrid",
+    "wikidataId": "Q27913570",
+    "espnId": "368593",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "javier-gil",
+    "name": "Javier Gil",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "Atlético Madrid",
+    "wikidataId": "Q104071376",
+    "espnId": "395579",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "romeo-hueso-moya",
+    "name": "Romeo Hueso Moya",
+    "sport": "Football",
+    "country": "Unknown",
+    "club": "Atlético Madrid",
+    "wikidataId": null,
+    "espnId": "3117200",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "rodrigo-mendoza",
+    "name": "Rodrigo Mendoza",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "Atlético Madrid",
+    "wikidataId": "Q122910207",
+    "espnId": "74630",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "koke",
+    "name": "Koke",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "Atlético Madrid",
+    "wikidataId": "Q276091",
+    "espnId": "140791",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "jorge-castillo",
+    "name": "Jorge Castillo",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "Atlético Madrid",
+    "wikidataId": "Q142063289",
+    "espnId": "184757",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "marcos-llorente",
+    "name": "Marcos Llorente",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "Atlético Madrid",
+    "wikidataId": "Q21130285",
+    "espnId": "206474",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "morten-hjulmand",
+    "name": "Morten Hjulmand",
+    "sport": "Football",
+    "country": "Denmark",
+    "club": "Atlético Madrid",
+    "wikidataId": "Q55761514",
+    "espnId": "274911",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "johnny-cardoso",
+    "name": "Johnny Cardoso",
+    "sport": "Football",
+    "country": "USA",
+    "club": "Atlético Madrid",
+    "wikidataId": "Q72219351",
+    "espnId": "290802",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "alex-baena",
+    "name": "Álex Baena",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "Atlético Madrid",
+    "wikidataId": "Q97404267",
+    "espnId": "297373",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "obed-vargas",
+    "name": "Obed Vargas",
+    "sport": "Football",
+    "country": "Mexico",
+    "club": "Atlético Madrid",
+    "wikidataId": "Q106778770",
+    "espnId": "318554",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "pablo-barrios",
+    "name": "Pablo Barrios",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "Atlético Madrid",
+    "wikidataId": "Q114924158",
+    "espnId": "336634",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "alexander-sørloth",
+    "name": "Alexander Sørloth",
+    "sport": "Football",
+    "country": "Norway",
+    "club": "Atlético Madrid",
+    "wikidataId": "Q13784739",
+    "espnId": "188230",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "ademola-lookman",
+    "name": "Ademola Lookman",
+    "sport": "Football",
+    "country": "Nigeria",
+    "club": "Atlético Madrid",
+    "wikidataId": "Q21484766",
+    "espnId": "229645",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "jonathan-david",
+    "name": "Jonathan David",
+    "sport": "Football",
+    "country": "Canada",
+    "club": "Atlético Madrid",
+    "wikidataId": "Q56085180",
+    "espnId": "273499",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "giuliano-simeone",
+    "name": "Giuliano Simeone",
+    "sport": "Football",
+    "country": "Argentina",
+    "club": "Atlético Madrid",
+    "wikidataId": "Q111672750",
+    "espnId": "323838",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "arnau-ortiz",
+    "name": "Arnau Ortiz",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "Atlético Madrid",
+    "wikidataId": "Q116849701",
+    "espnId": "328289",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "marc-domenech",
+    "name": "Marc Domenech",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "Atlético Madrid",
+    "wikidataId": "Q130214634",
+    "espnId": "389455",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "miguel-cubo",
+    "name": "Miguel Cubo",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "Atlético Madrid",
+    "wikidataId": "Q139666569",
+    "espnId": "421996",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "wojciech-szczesny",
+    "name": "Wojciech Szczesny",
+    "sport": "Football",
+    "country": "Poland",
+    "club": "Barcelona",
+    "wikidataId": "Q188997",
+    "espnId": "131634",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "dominik-livakovic",
+    "name": "Dominik Livakovic",
+    "sport": "Football",
+    "country": "Croatia",
+    "club": "Barcelona",
+    "wikidataId": "Q18207229",
+    "espnId": "187946",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "joan-garcia",
+    "name": "Joan García",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "Barcelona",
+    "wikidataId": "Q110258306",
+    "espnId": "297362",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "iker-rodriguez",
+    "name": "Iker Rodríguez",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "Barcelona",
+    "wikidataId": null,
+    "espnId": "403576",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "eder-aller",
+    "name": "Eder Aller",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "Barcelona",
+    "wikidataId": "Q136379950",
+    "espnId": "403587",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "alex-campos",
+    "name": "Álex Campos",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "Barcelona",
+    "wikidataId": "Q141496740",
+    "espnId": "94947",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "eric-garcia",
+    "name": "Eric García",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "Barcelona",
+    "wikidataId": "Q59938996",
+    "espnId": "128714",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "joao-cancelo",
+    "name": "João Cancelo",
+    "sport": "Football",
+    "country": "Portugal",
+    "club": "Barcelona",
+    "wikidataId": "Q6298063",
+    "espnId": "176399",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "andreas-christensen",
+    "name": "Andreas Christensen",
+    "sport": "Football",
+    "country": "Denmark",
+    "club": "Barcelona",
+    "wikidataId": "Q16063229",
+    "espnId": "186430",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "jules-kounde",
+    "name": "Jules Koundé",
+    "sport": "Football",
+    "country": "France",
+    "club": "Barcelona",
+    "wikidataId": "Q47170176",
+    "espnId": "231692",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "gerard-martin",
+    "name": "Gerard Martín",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "Barcelona",
+    "wikidataId": "Q3124163",
+    "espnId": "312015",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "alejandro-balde",
+    "name": "Alejandro Balde",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "Barcelona",
+    "wikidataId": "Q105681392",
+    "espnId": "323703",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "xavi-espart",
+    "name": "Xavi Espart",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "Barcelona",
+    "wikidataId": "Q136221128",
+    "espnId": "403582",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "guillem-victor",
+    "name": "Guillem Víctor",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "Barcelona",
+    "wikidataId": "Q141496719",
+    "espnId": "403583",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "jordi-pesquer",
+    "name": "Jordi Pesquer",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "Barcelona",
+    "wikidataId": "Q140960933",
+    "espnId": "416511",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "dani-olmo",
+    "name": "Dani Olmo",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "Barcelona",
+    "wikidataId": "Q19560313",
+    "espnId": "227765",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "gavi",
+    "name": "Gavi",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "Barcelona",
+    "wikidataId": "Q17368",
+    "espnId": "323702",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "fermin-lopez",
+    "name": "Fermín López",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "Barcelona",
+    "wikidataId": "Q117312887",
+    "espnId": "354334",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "marc-bernal",
+    "name": "Marc Bernal",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "Barcelona",
+    "wikidataId": "Q121982284",
+    "espnId": "376423",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "brian-farinas",
+    "name": "Brian Fariñas",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "Barcelona",
+    "wikidataId": "Q122175057",
+    "espnId": "403575",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "orian-goren",
+    "name": "Orian Goren",
+    "sport": "Football",
+    "country": "Israel",
+    "club": "Barcelona",
+    "wikidataId": "Q136389010",
+    "espnId": "416496",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "ebrima-tunkara",
+    "name": "Ebrima Tunkara",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "Barcelona",
+    "wikidataId": "Q134463474",
+    "espnId": "416502",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "gabriel-jesus",
+    "name": "Gabriel Jesus",
+    "sport": "Football",
+    "country": "Brazil",
+    "club": "Barcelona",
+    "wikidataId": "Q19708656",
+    "espnId": "217289",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "karim-adeyemi",
+    "name": "Karim Adeyemi",
+    "sport": "Football",
+    "country": "Germany",
+    "club": "Barcelona",
+    "wikidataId": "Q56424307",
+    "espnId": "274913",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "roony-bardghji",
+    "name": "Roony Bardghji",
+    "sport": "Football",
+    "country": "Sweden",
+    "club": "Barcelona",
+    "wikidataId": "Q109659531",
+    "espnId": "331152",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "jesse-bisiwu",
+    "name": "Jesse Bisiwu",
+    "sport": "Football",
+    "country": "Belgium",
+    "club": "Barcelona",
+    "wikidataId": "Q125822693",
+    "espnId": "365318",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "hamza-abdelkarim",
+    "name": "Hamza Abdelkarim",
+    "sport": "Football",
+    "country": "Egypt",
+    "club": "Barcelona",
+    "wikidataId": "Q134513932",
+    "espnId": "399200",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "oscar-gistau",
+    "name": "Òscar Gistau",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "Barcelona",
+    "wikidataId": "Q124001408",
+    "espnId": "403585",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "andrei-radu",
+    "name": "Andrei Radu",
+    "sport": "Football",
+    "country": "Romania",
+    "club": "Celta Vigo",
+    "wikidataId": "Q26857965",
+    "espnId": "144720",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "ivan-villar",
+    "name": "Iván Villar",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "Celta Vigo",
+    "wikidataId": "Q29943739",
+    "espnId": "242580",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "altay-bayindir",
+    "name": "Altay Bayindir",
+    "sport": "Football",
+    "country": "Türkiye",
+    "club": "Celta Vigo",
+    "wikidataId": "Q57415806",
+    "espnId": "274272",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "marcos-gonzalez",
+    "name": "Marcos González",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "Celta Vigo",
+    "wikidataId": "Q18222047",
+    "espnId": "376424",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "abdoulaye-faye",
+    "name": "Abdoulaye Faye",
+    "sport": "Football",
+    "country": "Senegal",
+    "club": "Celta Vigo",
+    "wikidataId": "Q308394",
+    "espnId": "21990",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "marcos-alonso",
+    "name": "Marcos Alonso",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "Celta Vigo",
+    "wikidataId": "Q442838",
+    "espnId": "146127",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "carl-starfelt",
+    "name": "Carl Starfelt",
+    "sport": "Football",
+    "country": "Sweden",
+    "club": "Celta Vigo",
+    "wikidataId": "Q16633442",
+    "espnId": "195790",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "javi-galan",
+    "name": "Javi Galán",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "Celta Vigo",
+    "wikidataId": "Q27662868",
+    "espnId": "231838",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "sebastian-caceres",
+    "name": "Sebastián Cáceres",
+    "sport": "Football",
+    "country": "Uruguay",
+    "club": "Celta Vigo",
+    "wikidataId": "Q58011140",
+    "espnId": "285756",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "sergio-carreira",
+    "name": "Sergio Carreira",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "Celta Vigo",
+    "wikidataId": "Q100529585",
+    "espnId": "298343",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "javi-rueda",
+    "name": "Javi Rueda",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "Celta Vigo",
+    "wikidataId": "Q116872162",
+    "espnId": "331586",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "alvaro-nunez",
+    "name": "Álvaro Núñez",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "Celta Vigo",
+    "wikidataId": "Q106878319",
+    "espnId": "367430",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "javi-rodriguez",
+    "name": "Javi Rodríguez",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "Celta Vigo",
+    "wikidataId": "Q123352800",
+    "espnId": "376147",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "yoel-lago",
+    "name": "Yoel Lago",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "Celta Vigo",
+    "wikidataId": "Q126143747",
+    "espnId": "384643",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "frank-germain-jonathan-miller",
+    "name": "Frank Germain Jonathan Miller",
+    "sport": "Football",
+    "country": "Unknown",
+    "club": "Celta Vigo",
+    "wikidataId": "Q135957626",
+    "espnId": "3100792",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "enrique-ribes",
+    "name": "Enrique Ribes",
+    "sport": "Football",
+    "country": "Unknown",
+    "club": "Celta Vigo",
+    "wikidataId": "Q141070297",
+    "espnId": "3100794",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "hugo-alvarez",
+    "name": "Hugo Álvarez",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "Celta Vigo",
+    "wikidataId": "Q16148509",
+    "espnId": "188391",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "aleix-febas",
+    "name": "Aleix Febas",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "Celta Vigo",
+    "wikidataId": "Q20100549",
+    "espnId": "240235",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "ilaix-moriba",
+    "name": "Ilaix Moriba",
+    "sport": "Football",
+    "country": "Guinea",
+    "club": "Celta Vigo",
+    "wikidataId": "Q65205090",
+    "espnId": "297829",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "miguel-roman",
+    "name": "Miguel Román",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "Celta Vigo",
+    "wikidataId": "Q124377511",
+    "espnId": "353736",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "andres-antanon",
+    "name": "Andrés Antañón",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "Celta Vigo",
+    "wikidataId": "Q135900851",
+    "espnId": "414292",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "hugo-burcio",
+    "name": "Hugo Burcio",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "Celta Vigo",
+    "wikidataId": "Q135889574",
+    "espnId": "414293",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "iago-aspas",
+    "name": "Iago Aspas",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "Celta Vigo",
+    "wikidataId": "Q26380",
+    "espnId": "92800",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "pablo-duran",
+    "name": "Pablo Durán",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "Celta Vigo",
+    "wikidataId": "Q114906705",
+    "espnId": "138448",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "borja-iglesias",
+    "name": "Borja Iglesias",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "Celta Vigo",
+    "wikidataId": "Q18719485",
+    "espnId": "214995",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "ferran-jutgla",
+    "name": "Ferran Jutglà",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "Celta Vigo",
+    "wikidataId": "Q110070377",
+    "espnId": "279904",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "couhaib-driouech",
+    "name": "Couhaib Driouech",
+    "sport": "Football",
+    "country": "Morocco",
+    "club": "Celta Vigo",
+    "wikidataId": "Q99485151",
+    "espnId": "304592",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "williot-swedberg",
+    "name": "Williot Swedberg",
+    "sport": "Football",
+    "country": "Sweden",
+    "club": "Celta Vigo",
+    "wikidataId": "Q107485012",
+    "espnId": "322652",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "hugo-gonzalez",
+    "name": "Hugo González",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "Celta Vigo",
+    "wikidataId": "Q107366122",
+    "espnId": "324811",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "jones-el-abdellaoui",
+    "name": "Jones El-Abdellaoui",
+    "sport": "Football",
+    "country": "Morocco",
+    "club": "Celta Vigo",
+    "wikidataId": "Q113574233",
+    "espnId": "334111",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "vladimir-silva",
+    "name": "Vladimir Silva",
+    "sport": "Football",
+    "country": "Portugal",
+    "club": "Celta Vigo",
+    "wikidataId": "Q112471946",
+    "espnId": "411412",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "angel-arcos",
+    "name": "Ángel Arcos",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "Celta Vigo",
+    "wikidataId": "Q135899779",
+    "espnId": "415036",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "alvaro-fernandez",
+    "name": "Álvaro Fernández",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "Deportivo",
+    "wikidataId": "Q250973",
+    "espnId": "96060",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "german-parreno",
+    "name": "Germán Parreño",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "Deportivo",
+    "wikidataId": "Q15522866",
+    "espnId": "181288",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "leo-roman",
+    "name": "Leo Román",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "Deportivo",
+    "wikidataId": "Q110234646",
+    "espnId": "300926",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "ximo-navarro",
+    "name": "Ximo Navarro",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "Deportivo",
+    "wikidataId": "Q8044465",
+    "espnId": "157568",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "jose-maria-gimenez",
+    "name": "José María Giménez",
+    "sport": "Football",
+    "country": "Uruguay",
+    "club": "Deportivo",
+    "wikidataId": "Q13634114",
+    "espnId": "188398",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "angelino",
+    "name": "Angeliño",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "Deportivo",
+    "wikidataId": "Q20688718",
+    "espnId": "214319",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "miguel-loureiro",
+    "name": "Miguel Loureiro",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "Deportivo",
+    "wikidataId": "Q38681528",
+    "espnId": "259915",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "giacomo-quagliata",
+    "name": "Giacomo Quagliata",
+    "sport": "Football",
+    "country": "Italy",
+    "club": "Deportivo",
+    "wikidataId": "Q102155408",
+    "espnId": "275924",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "arnau-comas",
+    "name": "Arnau Comas",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "Deportivo",
+    "wikidataId": "Q107693749",
+    "espnId": "300333",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "adria-altimira",
+    "name": "Adrià Altimira",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "Deportivo",
+    "wikidataId": "Q112265111",
+    "espnId": "308006",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "lucas-noubi",
+    "name": "Lucas Noubi",
+    "sport": "Football",
+    "country": "Belgium",
+    "club": "Deportivo",
+    "wikidataId": "Q111253813",
+    "espnId": "321112",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "dani-barcia",
+    "name": "Dani Barcia",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "Deportivo",
+    "wikidataId": "Q116760254",
+    "espnId": "354646",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "bright-ede",
+    "name": "Bright Ede",
+    "sport": "Football",
+    "country": "Unknown",
+    "club": "Deportivo",
+    "wikidataId": "Q135222025",
+    "espnId": "3102992",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "riki-rodriguez",
+    "name": "Riki Rodríguez",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "Deportivo",
+    "wikidataId": "Q66606360",
+    "espnId": "279609",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "mario-soriano-carreno",
+    "name": "Mario Soriano Carreno",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "Deportivo",
+    "wikidataId": "Q108369184",
+    "espnId": "297353",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "yayo",
+    "name": "Yayo",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "Deportivo",
+    "wikidataId": "Q12400031",
+    "espnId": "324945",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "diego-villares",
+    "name": "Diego Villares",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "Deportivo",
+    "wikidataId": "Q105227202",
+    "espnId": "331742",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "marc-casado",
+    "name": "Marc Casadó",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "Deportivo",
+    "wikidataId": "Q114085673",
+    "espnId": "345489",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "lorenzo-amatucci",
+    "name": "Lorenzo Amatucci",
+    "sport": "Football",
+    "country": "Italy",
+    "club": "Deportivo",
+    "wikidataId": "Q120647639",
+    "espnId": "356639",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "ruben",
+    "name": "Rubén",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "Deportivo",
+    "wikidataId": "Q18534268",
+    "espnId": "375566",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "jonathan-asp-jensen",
+    "name": "Jonathan Asp Jensen",
+    "sport": "Football",
+    "country": "Denmark",
+    "club": "Deportivo",
+    "wikidataId": "Q124788846",
+    "espnId": "384414",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "noe-carrillo",
+    "name": "Noé Carrillo",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "Deportivo",
+    "wikidataId": "Q137425109",
+    "espnId": "415735",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "adama-traore",
+    "name": "Adama Traoré",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "Deportivo",
+    "wikidataId": "Q110918343",
+    "espnId": "220626",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "zakaria-eddahchouri",
+    "name": "Zakaria Eddahchouri",
+    "sport": "Football",
+    "country": "Netherlands",
+    "club": "Deportivo",
+    "wikidataId": "Q64032799",
+    "espnId": "286769",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "yeremay-hernandez",
+    "name": "Yeremay Hernández",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "Deportivo",
+    "wikidataId": "Q109886169",
+    "espnId": "312392",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "luismi-cruz",
+    "name": "Luismi Cruz",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "Deportivo",
+    "wikidataId": "Q110292960",
+    "espnId": "324166",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "kevin-sanchez",
+    "name": "Kevin Sanchez",
+    "sport": "Football",
+    "country": "USA",
+    "club": "Deportivo",
+    "wikidataId": "Q117822385",
+    "espnId": "331530",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "david-mella",
+    "name": "David Mella",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "Deportivo",
+    "wikidataId": "Q118645205",
+    "espnId": "375390",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "martin-ochoa",
+    "name": "Martín Ochoa",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "Deportivo",
+    "wikidataId": "Q122612555",
+    "espnId": "375392",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "bil-nsongo",
+    "name": "Bil Nsongo",
+    "sport": "Football",
+    "country": "Cameroon",
+    "club": "Deportivo",
+    "wikidataId": "Q137432242",
+    "espnId": "414299",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "matias-dituro",
+    "name": "Matías Dituro",
+    "sport": "Football",
+    "country": "Argentina",
+    "club": "Elche",
+    "wikidataId": "Q6006605",
+    "espnId": "173749",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "alejandro-iturbe",
+    "name": "Alejandro Iturbe",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "Elche",
+    "wikidataId": "Q117052841",
+    "espnId": "330433",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "pedro-bigas",
+    "name": "Pedro Bigas",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "Elche",
+    "wikidataId": "Q3077818",
+    "espnId": "167297",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "victor-chust",
+    "name": "Víctor Chust",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "Elche",
+    "wikidataId": "Q30345046",
+    "espnId": "265995",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "bambo-diaby",
+    "name": "Bambo Diaby",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "Elche",
+    "wikidataId": "Q44079594",
+    "espnId": "267530",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "kevin-lomonaco",
+    "name": "Kevin Lomónaco",
+    "sport": "Football",
+    "country": "Argentina",
+    "club": "Elche",
+    "wikidataId": "Q71734964",
+    "espnId": "297052",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "ruben-sanchez",
+    "name": "Rubén Sánchez",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "Elche",
+    "wikidataId": "Q17026408",
+    "espnId": "319781",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "roy-revivo",
+    "name": "Roy Revivo",
+    "sport": "Football",
+    "country": "Israel",
+    "club": "Elche",
+    "wikidataId": "Q116213056",
+    "espnId": "323286",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "buba-sangare",
+    "name": "Buba Sangaré",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "Elche",
+    "wikidataId": "Q123701208",
+    "espnId": "371608",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "matia-barzic",
+    "name": "Matia Barzic",
+    "sport": "Football",
+    "country": "Croatia",
+    "club": "Elche",
+    "wikidataId": "Q129333957",
+    "espnId": "389448",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "thomas-lemar",
+    "name": "Thomas Lemar",
+    "sport": "Football",
+    "country": "France",
+    "club": "Elche",
+    "wikidataId": "Q15081905",
+    "espnId": "190291",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "josan",
+    "name": "Josan",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "Elche",
+    "wikidataId": "Q37565530",
+    "espnId": "214330",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "gonzalo-villar",
+    "name": "Gonzalo Villar",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "Elche",
+    "wikidataId": "Q55640545",
+    "espnId": "273424",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "marc-aguado",
+    "name": "Marc Aguado",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "Elche",
+    "wikidataId": "Q112264609",
+    "espnId": "301406",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "federico-redondo",
+    "name": "Federico Redondo",
+    "sport": "Football",
+    "country": "Argentina",
+    "club": "Elche",
+    "wikidataId": "Q113027711",
+    "espnId": "318181",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "facundo-buonanotte",
+    "name": "Facundo Buonanotte",
+    "sport": "Football",
+    "country": "Argentina",
+    "club": "Elche",
+    "wikidataId": "Q113028093",
+    "espnId": "318284",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "martim-neto",
+    "name": "Martim Neto",
+    "sport": "Football",
+    "country": "Portugal",
+    "club": "Elche",
+    "wikidataId": "Q106475413",
+    "espnId": "340677",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "javier-morcillo",
+    "name": "Javier Morcillo",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "Elche",
+    "wikidataId": "Q5715135",
+    "espnId": "421310",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "ezequiel-ponce",
+    "name": "Ezequiel Ponce",
+    "sport": "Football",
+    "country": "Argentina",
+    "club": "Elche",
+    "wikidataId": "Q16554916",
+    "espnId": "194553",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "grady-diangana",
+    "name": "Grady Diangana",
+    "sport": "Football",
+    "country": "Congo DR",
+    "club": "Elche",
+    "wikidataId": "Q56761319",
+    "espnId": "242739",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "jose-antonio-morente",
+    "name": "José Antonio Morente",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "Elche",
+    "wikidataId": "Q37518060",
+    "espnId": "259916",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "german-valera",
+    "name": "Germán Valera",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "Elche",
+    "wikidataId": "Q80968148",
+    "espnId": "297358",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "fer-nino",
+    "name": "Fer Niño",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "Elche",
+    "wikidataId": "Q85760768",
+    "espnId": "301684",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "lucas-cepeda",
+    "name": "Lucas Cepeda",
+    "sport": "Football",
+    "country": "Chile",
+    "club": "Elche",
+    "wikidataId": "Q115476753",
+    "espnId": "320648",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "yago-alonso",
+    "name": "Yago Alonso",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "Elche",
+    "wikidataId": "Q2463868",
+    "espnId": "326234",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "abiel-osorio",
+    "name": "Abiel Osorio",
+    "sport": "Football",
+    "country": "Argentina",
+    "club": "Elche",
+    "wikidataId": "Q114003471",
+    "espnId": "336840",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "adam-boayar",
+    "name": "Adam Boayar",
+    "sport": "Football",
+    "country": "Morocco",
+    "club": "Elche",
+    "wikidataId": "Q123349896",
+    "espnId": "367682",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "ali-houary",
+    "name": "Ali Houary",
+    "sport": "Football",
+    "country": "Morocco",
+    "club": "Elche",
+    "wikidataId": "Q133780065",
+    "espnId": "376156",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "juan-piera",
+    "name": "Juan Piera",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "Elche",
+    "wikidataId": "Q130233555",
+    "espnId": "412171",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "alvaro-padilla-escriba",
+    "name": "Álvaro Padilla Escribá",
+    "sport": "Football",
+    "country": "Unknown",
+    "club": "Elche",
+    "wikidataId": null,
+    "espnId": "3129647",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "alejandro-minguez-navarro",
+    "name": "Alejandro Mínguez Navarro",
+    "sport": "Football",
+    "country": "Unknown",
+    "club": "Elche",
+    "wikidataId": null,
+    "espnId": "3144401",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "marko-dmitrovic",
+    "name": "Marko Dmitrovic",
+    "sport": "Football",
+    "country": "Serbia",
+    "club": "Espanyol",
+    "wikidataId": "Q4162928",
+    "espnId": "179211",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "angel-fortuno",
+    "name": "Ángel Fortuño",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "Espanyol",
+    "wikidataId": "Q131319730",
+    "espnId": "307419",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "llorenc-serred",
+    "name": "Llorenç Serred",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "Espanyol",
+    "wikidataId": null,
+    "espnId": "381681",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "leandro-cabrera",
+    "name": "Leandro Cabrera",
+    "sport": "Football",
+    "country": "Uruguay",
+    "club": "Espanyol",
+    "wikidataId": "Q2299030",
+    "espnId": "133259",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "andoni-gorosabel",
+    "name": "Andoni Gorosabel",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "Espanyol",
+    "wikidataId": "Q40958022",
+    "espnId": "245839",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "unai-nunez",
+    "name": "Unai Núñez",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "Espanyol",
+    "wikidataId": "Q37506695",
+    "espnId": "260902",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "vanja-drkusic",
+    "name": "Vanja Drkusic",
+    "sport": "Football",
+    "country": "Slovenia",
+    "club": "Espanyol",
+    "wikidataId": "Q94685046",
+    "espnId": "277314",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "omar-el-hilali",
+    "name": "Omar El Hilali",
+    "sport": "Football",
+    "country": "Morocco",
+    "club": "Espanyol",
+    "wikidataId": "Q106368588",
+    "espnId": "310682",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "clemens-riedel",
+    "name": "Clemens Riedel",
+    "sport": "Football",
+    "country": "Germany",
+    "club": "Espanyol",
+    "wikidataId": "Q107633850",
+    "espnId": "323737",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "quilindschy-hartman",
+    "name": "Quilindschy Hartman",
+    "sport": "Football",
+    "country": "Netherlands",
+    "club": "Espanyol",
+    "wikidataId": "Q113572844",
+    "espnId": "346210",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "jose-angel-lopez",
+    "name": "José Ángel López",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "Espanyol",
+    "wikidataId": "Q106958037",
+    "espnId": "397289",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "roger-hinojo",
+    "name": "Roger Hinojo",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "Espanyol",
+    "wikidataId": "Q134285398",
+    "espnId": "401377",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "adama-timera",
+    "name": "Adama Timera",
+    "sport": "Football",
+    "country": "France",
+    "club": "Espanyol",
+    "wikidataId": null,
+    "espnId": "420443",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "pere-milla",
+    "name": "Pere Milla",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "Espanyol",
+    "wikidataId": "Q19664487",
+    "espnId": "196914",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "edu-exposito",
+    "name": "Edu Expósito",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "Espanyol",
+    "wikidataId": "Q29855603",
+    "espnId": "255272",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "pol-lozano",
+    "name": "Pol Lozano",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "Espanyol",
+    "wikidataId": "Q52192222",
+    "espnId": "260242",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "urko-gonzalez",
+    "name": "Urko Gonzalez",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "Espanyol",
+    "wikidataId": "Q99514820",
+    "espnId": "307915",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "cala",
+    "name": "Cala",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "Espanyol",
+    "wikidataId": "Q37529718",
+    "espnId": "355902",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "gabriel-moscardo",
+    "name": "Gabriel Moscardo",
+    "sport": "Football",
+    "country": "Brazil",
+    "club": "Espanyol",
+    "wikidataId": "Q120681423",
+    "espnId": "361468",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "javi-hernandez",
+    "name": "Javi Hernandez",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "Espanyol",
+    "wikidataId": "Q961760",
+    "espnId": "367946",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "rafael-bauza",
+    "name": "Rafael Bauza",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "Espanyol",
+    "wikidataId": "Q63834970",
+    "espnId": "383900",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "enrique-garcia",
+    "name": "Enrique García",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "Espanyol",
+    "wikidataId": "Q106282768",
+    "espnId": "135422",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "javier-puado",
+    "name": "Javier Puado",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "Espanyol",
+    "wikidataId": "Q56198582",
+    "espnId": "260243",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "tyrhys-dolan",
+    "name": "Tyrhys Dolan",
+    "sport": "Football",
+    "country": "England",
+    "club": "Espanyol",
+    "wikidataId": "Q98754851",
+    "espnId": "306520",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "jofre-carreras",
+    "name": "Jofre Carreras",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "Espanyol",
+    "wikidataId": "Q99675666",
+    "espnId": "307270",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "bryan-zaragoza",
+    "name": "Bryan Zaragoza",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "Espanyol",
+    "wikidataId": "Q109853508",
+    "espnId": "311571",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "roberto-fernandez",
+    "name": "Roberto Fernández",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "Espanyol",
+    "wikidataId": "Q340054",
+    "espnId": "318773",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "marcos-fernandez",
+    "name": "Marcos Fernández",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "Espanyol",
+    "wikidataId": "Q124338491",
+    "espnId": "354621",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "jan-peries-duran",
+    "name": "Jan Peries Duran",
+    "sport": "Football",
+    "country": "Unknown",
+    "club": "Espanyol",
+    "wikidataId": null,
+    "espnId": "3111247",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "alejandro-santiago",
+    "name": "Alejandro Santiago",
+    "sport": "Football",
+    "country": "Unknown",
+    "club": "Espanyol",
+    "wikidataId": "Q141990492",
+    "espnId": "3111255",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "victor-mullerat-tomas",
+    "name": "Víctor Mullerat Tomas",
+    "sport": "Football",
+    "country": "Unknown",
+    "club": "Espanyol",
+    "wikidataId": null,
+    "espnId": "3139134",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "makar-kotovshchikov",
+    "name": "Makar Kotovshchikov",
+    "sport": "Football",
+    "country": "Unknown",
+    "club": "Espanyol",
+    "wikidataId": null,
+    "espnId": "5334016",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "david-soria",
+    "name": "David Soria",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "Getafe",
+    "wikidataId": "Q22166596",
+    "espnId": "196339",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "jiri-letacek",
+    "name": "Jirí Letácek",
+    "sport": "Football",
+    "country": "Czechia",
+    "club": "Getafe",
+    "wikidataId": "Q123335821",
+    "espnId": "344245",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "diego-ferrer",
+    "name": "Diego Ferrer",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "Getafe",
+    "wikidataId": "Q106617605",
+    "espnId": "388898",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "kiko-femenia",
+    "name": "Kiko Femenía",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "Getafe",
+    "wikidataId": "Q2269948",
+    "espnId": "125749",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "johan-mojica",
+    "name": "Johan Mojica",
+    "sport": "Football",
+    "country": "Colombia",
+    "club": "Getafe",
+    "wikidataId": "Q5932872",
+    "espnId": "173247",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "djene",
+    "name": "Djené",
+    "sport": "Football",
+    "country": "Togo",
+    "club": "Getafe",
+    "wikidataId": "Q3467456",
+    "espnId": "181355",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "abdel-abqar",
+    "name": "Abdel Abqar",
+    "sport": "Football",
+    "country": "Morocco",
+    "club": "Getafe",
+    "wikidataId": "Q56600183",
+    "espnId": "277876",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "zaid-romero",
+    "name": "Zaid Romero",
+    "sport": "Football",
+    "country": "Argentina",
+    "club": "Getafe",
+    "wikidataId": "Q92550871",
+    "espnId": "300111",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "saba-sazonov",
+    "name": "Saba Sazonov",
+    "sport": "Football",
+    "country": "Georgia",
+    "club": "Getafe",
+    "wikidataId": "Q106860450",
+    "espnId": "314403",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "andres-garcia",
+    "name": "Andrés García",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "Getafe",
+    "wikidataId": "Q524187",
+    "espnId": "356080",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "sebastian-boselli",
+    "name": "Sebastián Boselli",
+    "sport": "Football",
+    "country": "Uruguay",
+    "club": "Getafe",
+    "wikidataId": "Q116790173",
+    "espnId": "359826",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "mohamed-hamdoune",
+    "name": "Mohamed Hamdoune",
+    "sport": "Football",
+    "country": "Morocco",
+    "club": "Getafe",
+    "wikidataId": null,
+    "espnId": "375400",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "curro-burgos",
+    "name": "Curro Burgos",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "Getafe",
+    "wikidataId": null,
+    "espnId": "394958",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "jean-ives-valou",
+    "name": "Jean Ives Valou",
+    "sport": "Football",
+    "country": "Ivory Coast",
+    "club": "Getafe",
+    "wikidataId": "Q140460486",
+    "espnId": "395479",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "davinchi",
+    "name": "Davinchi",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "Getafe",
+    "wikidataId": "Q135206724",
+    "espnId": "406832",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "vladyslav-kysil",
+    "name": "Vladyslav Kysil",
+    "sport": "Football",
+    "country": "Ukraine",
+    "club": "Getafe",
+    "wikidataId": "Q136850081",
+    "espnId": "411023",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "bafode-gassama-gassama",
+    "name": "Bafode Gassama Gassama",
+    "sport": "Football",
+    "country": "Unknown",
+    "club": "Getafe",
+    "wikidataId": null,
+    "espnId": "5334164",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "nemanja-gudelj",
+    "name": "Nemanja Gudelj",
+    "sport": "Football",
+    "country": "Serbia",
+    "club": "Getafe",
+    "wikidataId": "Q644989",
+    "espnId": "136673",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "orel-mangala",
+    "name": "Orel Mangala",
+    "sport": "Football",
+    "country": "Belgium",
+    "club": "Getafe",
+    "wikidataId": "Q26838752",
+    "espnId": "228424",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "francho-serrano",
+    "name": "Francho Serrano",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "Getafe",
+    "wikidataId": "Q101073910",
+    "espnId": "307186",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "ramon-terrats",
+    "name": "Ramón Terrats",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "Getafe",
+    "wikidataId": "Q101156112",
+    "espnId": "309838",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "mario-martin",
+    "name": "Mario Martín",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "Getafe",
+    "wikidataId": "Q115152735",
+    "espnId": "357147",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "alberto-risco",
+    "name": "Alberto Risco",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "Getafe",
+    "wikidataId": "Q125661552",
+    "espnId": "383912",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "jesus-martinez",
+    "name": "Jesús Martínez",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "Getafe",
+    "wikidataId": "Q1091633",
+    "espnId": "384168",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "christantus-uche",
+    "name": "Christantus Uche",
+    "sport": "Football",
+    "country": "Nigeria",
+    "club": "Getafe",
+    "wikidataId": "Q125131571",
+    "espnId": "386256",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "oscar-lopez",
+    "name": "Óscar López",
+    "sport": "Football",
+    "country": "Bolivia",
+    "club": "Getafe",
+    "wikidataId": "Q4025481",
+    "espnId": "396387",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "mady-macalou-soumano",
+    "name": "Mady Macalou Soumano",
+    "sport": "Football",
+    "country": "Unknown",
+    "club": "Getafe",
+    "wikidataId": null,
+    "espnId": "3139280",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "juanmi",
+    "name": "Juanmi",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "Getafe",
+    "wikidataId": "Q3392804",
+    "espnId": "143643",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "enes-unal",
+    "name": "Enes Ünal",
+    "sport": "Football",
+    "country": "Türkiye",
+    "club": "Getafe",
+    "wikidataId": "Q14637461",
+    "espnId": "218122",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "borja-mayoral",
+    "name": "Borja Mayoral",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "Getafe",
+    "wikidataId": "Q18649709",
+    "espnId": "218793",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "martin-satriano",
+    "name": "Martín Satriano",
+    "sport": "Football",
+    "country": "Uruguay",
+    "club": "Getafe",
+    "wikidataId": "Q108198513",
+    "espnId": "284854",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "ivan-azon",
+    "name": "Ivan Azón",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "Getafe",
+    "wikidataId": "Q101420267",
+    "espnId": "310259",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "joselu-perez",
+    "name": "Joselu Pérez",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "Getafe",
+    "wikidataId": null,
+    "espnId": "376208",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "sebastian-salazar-trujillo",
+    "name": "Sebastián Salazar Trujillo",
+    "sport": "Football",
+    "country": "Unknown",
+    "club": "Getafe",
+    "wikidataId": null,
+    "espnId": "3101327",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "marcos-pachon-sanchez",
+    "name": "Marcos Pachón Sánchez",
+    "sport": "Football",
+    "country": "Unknown",
+    "club": "Getafe",
+    "wikidataId": null,
+    "espnId": "3121757",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "ibrahima-danfakha-keita",
+    "name": "Ibrahima Danfakha Keita",
+    "sport": "Football",
+    "country": "Unknown",
+    "club": "Getafe",
+    "wikidataId": null,
+    "espnId": "3121766",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "ibra-drammeh",
+    "name": "Ibra Drammeh",
+    "sport": "Football",
+    "country": "Unknown",
+    "club": "Getafe",
+    "wikidataId": null,
+    "espnId": "3124560",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "moha-achraf",
+    "name": "Moha Achraf",
+    "sport": "Football",
+    "country": "Unknown",
+    "club": "Getafe",
+    "wikidataId": null,
+    "espnId": "3139281",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "mathew-ryan",
+    "name": "Mathew Ryan",
+    "sport": "Football",
+    "country": "Australia",
+    "club": "Levante",
+    "wikidataId": "Q1587689",
+    "espnId": "141438",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "pablo-cunat",
+    "name": "Pablo Cuñat",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "Levante",
+    "wikidataId": "Q121301385",
+    "espnId": "316040",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "alejandro-primo",
+    "name": "Alejandro Primo",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "Levante",
+    "wikidataId": "Q112074138",
+    "espnId": "340744",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "ihor-galdin",
+    "name": "Ihor Galdin",
+    "sport": "Football",
+    "country": "Unknown",
+    "club": "Levante",
+    "wikidataId": null,
+    "espnId": "3129044",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "aissa-mandi",
+    "name": "Aïssa Mandi",
+    "sport": "Football",
+    "country": "Algeria",
+    "club": "Levante",
+    "wikidataId": "Q2876432",
+    "espnId": "150451",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "jeremy-toljan",
+    "name": "Jeremy Toljan",
+    "sport": "Football",
+    "country": "Germany",
+    "club": "Levante",
+    "wikidataId": "Q3177357",
+    "espnId": "186024",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "victor-garcia",
+    "name": "Víctor García",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "Levante",
+    "wikidataId": "Q16300558",
+    "espnId": "203680",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "adrian-de-la-fuente",
+    "name": "Adrián de la Fuente",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "Levante",
+    "wikidataId": "Q59915026",
+    "espnId": "276841",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "manu-sanchez",
+    "name": "Manu Sánchez",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "Levante",
+    "wikidataId": "Q132051080",
+    "espnId": "300985",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "jorge-cabello",
+    "name": "Jorge Cabello",
+    "sport": "Football",
+    "country": "Argentina",
+    "club": "Levante",
+    "wikidataId": "Q125564706",
+    "espnId": "381071",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "axel-tape",
+    "name": "Axel Tape",
+    "sport": "Football",
+    "country": "France",
+    "club": "Levante",
+    "wikidataId": "Q131308358",
+    "espnId": "396655",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "ifeanyi-ndukwe",
+    "name": "Ifeanyi Ndukwe",
+    "sport": "Football",
+    "country": "Austria",
+    "club": "Levante",
+    "wikidataId": "Q135583601",
+    "espnId": "407397",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "nacho-perez",
+    "name": "Nacho Pérez",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "Levante",
+    "wikidataId": "Q137655056",
+    "espnId": "409383",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "huseini-nakoha",
+    "name": "Huseini Nakoha",
+    "sport": "Football",
+    "country": "Ghana",
+    "club": "Levante",
+    "wikidataId": null,
+    "espnId": "414295",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "alejandro-moya-grediaga",
+    "name": "Alejandro Moya Grediaga",
+    "sport": "Football",
+    "country": "Unknown",
+    "club": "Levante",
+    "wikidataId": null,
+    "espnId": "3117406",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "marc-santos-gavilan",
+    "name": "Marc Santos Gavilán",
+    "sport": "Football",
+    "country": "Unknown",
+    "club": "Levante",
+    "wikidataId": null,
+    "espnId": "3129043",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "roger-brugue",
+    "name": "Roger Brugué",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "Levante",
+    "wikidataId": "Q42379487",
+    "espnId": "267591",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "orio-rey",
+    "name": "Orio Rey",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "Levante",
+    "wikidataId": null,
+    "espnId": "269339",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "jon-ander-olasagasti",
+    "name": "Jon Ander Olasagasti",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "Levante",
+    "wikidataId": "Q107035459",
+    "espnId": "317784",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "hugo-sotelo",
+    "name": "Hugo Sotelo",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "Levante",
+    "wikidataId": "Q106867353",
+    "espnId": "319114",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "enzo-bardeli",
+    "name": "Enzo Bardeli",
+    "sport": "Football",
+    "country": "France",
+    "club": "Levante",
+    "wikidataId": "Q111154845",
+    "espnId": "334794",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "dani-requena",
+    "name": "Dani Requena",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "Levante",
+    "wikidataId": "Q118903035",
+    "espnId": "362752",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "manel-usedo-domingo",
+    "name": "Manel Usedo Domingo",
+    "sport": "Football",
+    "country": "Unknown",
+    "club": "Levante",
+    "wikidataId": null,
+    "espnId": "3129042",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "alberto-calatrava-ragull",
+    "name": "Alberto Calatrava Ragull",
+    "sport": "Football",
+    "country": "Unknown",
+    "club": "Levante",
+    "wikidataId": null,
+    "espnId": "3129045",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "ivan-romero",
+    "name": "Iván Romero",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "Levante",
+    "wikidataId": "Q6100172",
+    "espnId": "311054",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "thiago-fernandez",
+    "name": "Thiago Fernández",
+    "sport": "Football",
+    "country": "Argentina",
+    "club": "Levante",
+    "wikidataId": "Q125271014",
+    "espnId": "339195",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "petar-ratkov",
+    "name": "Petar Ratkov",
+    "sport": "Football",
+    "country": "Serbia",
+    "club": "Levante",
+    "wikidataId": "Q110157458",
+    "espnId": "342136",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "etta-eyong",
+    "name": "Etta Eyong",
+    "sport": "Football",
+    "country": "Cameroon",
+    "club": "Levante",
+    "wikidataId": "Q124432224",
+    "espnId": "346676",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "paco-cortes",
+    "name": "Paco Cortés",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "Levante",
+    "wikidataId": "Q126595833",
+    "espnId": "384985",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "yanis-kasonga-musuayi",
+    "name": "Yanis Kasonga Musuayi",
+    "sport": "Football",
+    "country": "Unknown",
+    "club": "Levante",
+    "wikidataId": null,
+    "espnId": "3102194",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "aldiyar-nurgali",
+    "name": "Aldiyar Nurgali",
+    "sport": "Football",
+    "country": "Unknown",
+    "club": "Levante",
+    "wikidataId": null,
+    "espnId": "3129326",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "luis-miguel-perez-garcia",
+    "name": "Luis Miguel Pérez García",
+    "sport": "Football",
+    "country": "Unknown",
+    "club": "Levante",
+    "wikidataId": null,
+    "espnId": "3129331",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "alfonso-herrero",
+    "name": "Alfonso Herrero",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "Málaga",
+    "wikidataId": "Q38827144",
+    "espnId": "240624",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "carlos-lopez",
+    "name": "Carlos López",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "Málaga",
+    "wikidataId": "Q110729995",
+    "espnId": "355503",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "andres-cespedes",
+    "name": "Andres Cespedes",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "Málaga",
+    "wikidataId": "Q2849085",
+    "espnId": "388600",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "jose-salinas",
+    "name": "José Salinas",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "Málaga",
+    "wikidataId": "Q104889354",
+    "espnId": "184488",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "einar-galilea",
+    "name": "Einar Galilea",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "Málaga",
+    "wikidataId": "Q16934993",
+    "espnId": "192430",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "fernando-calero",
+    "name": "Fernando Calero",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "Málaga",
+    "wikidataId": "Q38681499",
+    "espnId": "261199",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "juan-berrocal",
+    "name": "Juan Berrocal",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "Málaga",
+    "wikidataId": "Q39189395",
+    "espnId": "262061",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "alex-pastor",
+    "name": "Álex Pastor",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "Málaga",
+    "wikidataId": "Q60734350",
+    "espnId": "310869",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "angel-recio",
+    "name": "Ángel Recio",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "Málaga",
+    "wikidataId": "Q136290249",
+    "espnId": "319783",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "carlos-puga",
+    "name": "Carlos Puga",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "Málaga",
+    "wikidataId": "Q117006178",
+    "espnId": "331785",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "diego-murillo",
+    "name": "Diego Murillo",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "Málaga",
+    "wikidataId": "Q114297826",
+    "espnId": "350947",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "oscar-gonzalez",
+    "name": "Óscar González",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "Málaga",
+    "wikidataId": "Q6174806",
+    "espnId": "375796",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "rafa-garrido",
+    "name": "Rafa Garrido",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "Málaga",
+    "wikidataId": null,
+    "espnId": "376166",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "adam-aznou",
+    "name": "Adam Aznou",
+    "sport": "Football",
+    "country": "Morocco",
+    "club": "Málaga",
+    "wikidataId": "Q117288501",
+    "espnId": "379032",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "juan-cruz",
+    "name": "Juan Cruz",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "Málaga",
+    "wikidataId": "Q79606099",
+    "espnId": "145565",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "pablo-martinez",
+    "name": "Pablo Martínez",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "Málaga",
+    "wikidataId": "Q124636594",
+    "espnId": "271151",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "jens-cajuste",
+    "name": "Jens Cajuste",
+    "sport": "Football",
+    "country": "Sweden",
+    "club": "Málaga",
+    "wikidataId": "Q42393774",
+    "espnId": "274971",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "ramon-enriquez",
+    "name": "Ramón Enríquez",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "Málaga",
+    "wikidataId": "Q66528969",
+    "espnId": "292225",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "carlos-dotor",
+    "name": "Carlos Dotor",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "Málaga",
+    "wikidataId": "Q114060576",
+    "espnId": "324098",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "daniel-lorenzo",
+    "name": "Daniel Lorenzo",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "Málaga",
+    "wikidataId": "Q59221155",
+    "espnId": "331533",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "rafa-rodriguez",
+    "name": "Rafa Rodríguez",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "Málaga",
+    "wikidataId": "Q135646726",
+    "espnId": "357858",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "izan-merino",
+    "name": "Izan Merino",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "Málaga",
+    "wikidataId": "Q123528006",
+    "espnId": "371564",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "aaron-moloney",
+    "name": "Aarón Moloney",
+    "sport": "Football",
+    "country": "Unknown",
+    "club": "Málaga",
+    "wikidataId": null,
+    "espnId": "377777",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "otu-junior",
+    "name": "Otu Junior",
+    "sport": "Football",
+    "country": "Unknown",
+    "club": "Málaga",
+    "wikidataId": null,
+    "espnId": "3110515",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "joaquin-munoz",
+    "name": "Joaquín Muñoz",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "Málaga",
+    "wikidataId": "Q21931869",
+    "espnId": "180444",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "eneko-jauregui",
+    "name": "Eneko Jauregui",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "Málaga",
+    "wikidataId": null,
+    "espnId": "270610",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "david-larrubia",
+    "name": "David Larrubia",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "Málaga",
+    "wikidataId": "Q99304097",
+    "espnId": "297828",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "julen-lobete",
+    "name": "Julen Lobete",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "Málaga",
+    "wikidataId": "Q106930365",
+    "espnId": "301869",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "haitam-abaida",
+    "name": "Haitam Abaida",
+    "sport": "Football",
+    "country": "Morocco",
+    "club": "Málaga",
+    "wikidataId": "Q104708933",
+    "espnId": "312338",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "adrian-nino",
+    "name": "Adrián Niño",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "Málaga",
+    "wikidataId": "Q117847874",
+    "espnId": "373542",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "chupete",
+    "name": "Chupete",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "Málaga",
+    "wikidataId": "Q131227469",
+    "espnId": "388602",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "juani",
+    "name": "Juani",
+    "sport": "Football",
+    "country": "Unknown",
+    "club": "Málaga",
+    "wikidataId": "Q20681287",
+    "espnId": "3110513",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "aitor-fernandez",
+    "name": "Aitor Fernández",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "Osasuna",
+    "wikidataId": "Q3754541",
+    "espnId": "144759",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "sergio-herrera",
+    "name": "Sergio Herrera",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "Osasuna",
+    "wikidataId": "Q2057751",
+    "espnId": "191360",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "rafa-fernandez",
+    "name": "Rafa Fernández",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "Osasuna",
+    "wikidataId": "Q3928944",
+    "espnId": "403704",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "mikel-bermejo-sola",
+    "name": "Mikel Bermejo Sola",
+    "sport": "Football",
+    "country": "Unknown",
+    "club": "Osasuna",
+    "wikidataId": null,
+    "espnId": "3128992",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "diego-rico",
+    "name": "Diego Rico",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "Osasuna",
+    "wikidataId": "Q15696580",
+    "espnId": "193943",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "valentin-rosier",
+    "name": "Valentin Rosier",
+    "sport": "Football",
+    "country": "France",
+    "club": "Osasuna",
+    "wikidataId": "Q30317774",
+    "espnId": "238252",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "alejandro-catena",
+    "name": "Alejandro Catena",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "Osasuna",
+    "wikidataId": "Q55640535",
+    "espnId": "264175",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "abel-bretones",
+    "name": "Abel Bretones",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "Osasuna",
+    "wikidataId": "Q113576903",
+    "espnId": "300284",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "jorge-herrando",
+    "name": "Jorge Herrando",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "Osasuna",
+    "wikidataId": "Q114136986",
+    "espnId": "307019",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "enzo-boyomo",
+    "name": "Enzo Boyomo",
+    "sport": "Football",
+    "country": "Cameroon",
+    "club": "Osasuna",
+    "wikidataId": null,
+    "espnId": "307905",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "rockson-yeboah",
+    "name": "Rockson Yeboah",
+    "sport": "Football",
+    "country": "Ghana",
+    "club": "Osasuna",
+    "wikidataId": "Q130617648",
+    "espnId": "366598",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "inigo-arguibide",
+    "name": "Iñigo Arguibide",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "Osasuna",
+    "wikidataId": "Q124659098",
+    "espnId": "380918",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "unai-santos",
+    "name": "Unai Santos",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "Osasuna",
+    "wikidataId": "Q134883919",
+    "espnId": "415867",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "lucas-torro",
+    "name": "Lucas Torró",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "Osasuna",
+    "wikidataId": "Q15494540",
+    "espnId": "170154",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "ruben-garcia",
+    "name": "Rubén García",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "Osasuna",
+    "wikidataId": "Q6113245",
+    "espnId": "178328",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "jon-moncayola",
+    "name": "Jon Moncayola",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "Osasuna",
+    "wikidataId": "Q66528894",
+    "espnId": "286176",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "aimar-oroz",
+    "name": "Aimar Oroz",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "Osasuna",
+    "wikidataId": "Q64735295",
+    "espnId": "288760",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "iker-munoz",
+    "name": "Iker Muñoz",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "Osasuna",
+    "wikidataId": "Q116603156",
+    "espnId": "359154",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "asier-osambela",
+    "name": "Asier Osambela",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "Osasuna",
+    "wikidataId": "Q122417337",
+    "espnId": "381628",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "mauro-echegoyen",
+    "name": "Mauro Echegoyen",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "Osasuna",
+    "wikidataId": "Q123680744",
+    "espnId": "409475",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "moi-gomez",
+    "name": "Moi Gómez",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "Osasuna",
+    "wikidataId": "Q3884280",
+    "espnId": "169089",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "ante-budimir",
+    "name": "Ante Budimir",
+    "sport": "Football",
+    "country": "Croatia",
+    "club": "Osasuna",
+    "wikidataId": "Q17505049",
+    "espnId": "207288",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "enrique-barja",
+    "name": "Enrique Barja",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "Osasuna",
+    "wikidataId": "Q32236556",
+    "espnId": "209580",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "romain-del-castillo",
+    "name": "Romain Del Castillo",
+    "sport": "Football",
+    "country": "France",
+    "club": "Osasuna",
+    "wikidataId": "Q21584345",
+    "espnId": "230896",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "raul-garcia",
+    "name": "Raúl García",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "Osasuna",
+    "wikidataId": "Q316772",
+    "espnId": "296163",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "raul-moro",
+    "name": "Raúl Moro",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "Osasuna",
+    "wikidataId": "Q97573236",
+    "espnId": "303906",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "jonathan-dubasin",
+    "name": "Jonathan Dubasin",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "Osasuna",
+    "wikidataId": "Q113154245",
+    "espnId": "311969",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "asier-bonel-aicua",
+    "name": "Asier Bonel Aicua",
+    "sport": "Football",
+    "country": "Unknown",
+    "club": "Osasuna",
+    "wikidataId": null,
+    "espnId": "3129002",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "julen-agirrezabala",
+    "name": "Julen Agirrezabala",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "Racing Santander",
+    "wikidataId": "Q106637226",
+    "espnId": "323970",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "laro-gomez",
+    "name": "Laro Gómez",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "Racing Santander",
+    "wikidataId": "Q137701368",
+    "espnId": "394309",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "simon-eriksson",
+    "name": "Simon Eriksson",
+    "sport": "Football",
+    "country": "Sweden",
+    "club": "Racing Santander",
+    "wikidataId": "Q134385752",
+    "espnId": "400222",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "hector-mejia",
+    "name": "Héctor Mejía",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "Racing Santander",
+    "wikidataId": "Q104153356",
+    "espnId": "112492",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "jorge-salinas",
+    "name": "Jorge Salinas",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "Racing Santander",
+    "wikidataId": "Q3544338",
+    "espnId": "178237",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "aaron-martin",
+    "name": "Aarón Martín",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "Racing Santander",
+    "wikidataId": "Q27107030",
+    "espnId": "242007",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "manu",
+    "name": "Manu",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "Racing Santander",
+    "wikidataId": "Q18760858",
+    "espnId": "259839",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "pablo-ramon",
+    "name": "Pablo Ramon",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "Racing Santander",
+    "wikidataId": "Q58100368",
+    "espnId": "282672",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "alvaro-mantilla",
+    "name": "Alvaro Mantilla",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "Racing Santander",
+    "wikidataId": "Q111819079",
+    "espnId": "300471",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "jeanuel-belocian",
+    "name": "Jeanuël Belocian",
+    "sport": "Football",
+    "country": "France",
+    "club": "Racing Santander",
+    "wikidataId": "Q111308976",
+    "espnId": "333927",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "pedro-felipe",
+    "name": "Pedro Felipe ",
+    "sport": "Football",
+    "country": "Brazil",
+    "club": "Racing Santander",
+    "wikidataId": "Q1403178",
+    "espnId": "361455",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "facundo-gonzalez",
+    "name": "Facundo González",
+    "sport": "Football",
+    "country": "Uruguay",
+    "club": "Racing Santander",
+    "wikidataId": "Q114060630",
+    "espnId": "367499",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "alvaro-fernandez-fernandez",
+    "name": "Álvaro Fernández Fernández",
+    "sport": "Football",
+    "country": "Unknown",
+    "club": "Racing Santander",
+    "wikidataId": "Q6172790",
+    "espnId": "3130644",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "matteo-prati",
+    "name": "Matteo Prati",
+    "sport": "Football",
+    "country": "Italy",
+    "club": "Racing Santander",
+    "wikidataId": "Q113997693",
+    "espnId": "107960",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "sergio-canales",
+    "name": "Sergio Canales",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "Racing Santander",
+    "wikidataId": "Q19422",
+    "espnId": "125383",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "inigo-sainz",
+    "name": "Íñigo Sainz",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "Racing Santander",
+    "wikidataId": "Q111765559",
+    "espnId": "279699",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "andre-almeida",
+    "name": "André Almeida",
+    "sport": "Football",
+    "country": "Portugal",
+    "club": "Racing Santander",
+    "wikidataId": "Q1496559",
+    "espnId": "286604",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "ivan-martin",
+    "name": "Iván Martín",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "Racing Santander",
+    "wikidataId": "Q60734335",
+    "espnId": "330545",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "maguette-gueye",
+    "name": "Maguette Gueye",
+    "sport": "Football",
+    "country": "Senegal",
+    "club": "Racing Santander",
+    "wikidataId": "Q123312727",
+    "espnId": "342654",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "junior-bita",
+    "name": "Junior Bita",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "Racing Santander",
+    "wikidataId": "Q115386150",
+    "espnId": "362829",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "mario-solorzano",
+    "name": "Mario Solórzano",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "Racing Santander",
+    "wikidataId": "Q117829045",
+    "espnId": "397596",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "andres-vallecillo",
+    "name": "Andrés Vallecillo",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "Racing Santander",
+    "wikidataId": "Q142345912",
+    "espnId": "414075",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "jorge-castellanos-del-olmo",
+    "name": "Jorge Castellanos Del Olmo",
+    "sport": "Football",
+    "country": "Unknown",
+    "club": "Racing Santander",
+    "wikidataId": null,
+    "espnId": "3128976",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "andres-martin",
+    "name": "Andrés Martín",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "Racing Santander",
+    "wikidataId": "Q107935966",
+    "espnId": "3141",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "asier-villalibre",
+    "name": "Asier Villalibre",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "Racing Santander",
+    "wikidataId": "Q20492762",
+    "espnId": "222365",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "inigo-vicente",
+    "name": "Iñigo Vicente",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "Racing Santander",
+    "wikidataId": "Q54656757",
+    "espnId": "284699",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "giorgi-guliashvili",
+    "name": "Giorgi Guliashvili",
+    "sport": "Football",
+    "country": "Georgia",
+    "club": "Racing Santander",
+    "wikidataId": "Q110192429",
+    "espnId": "289439",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "juan-carlos-arana",
+    "name": "Juan Carlos Arana",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "Racing Santander",
+    "wikidataId": "Q111756912",
+    "espnId": "334268",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "yassir-zabiri",
+    "name": "Yassir Zabiri",
+    "sport": "Football",
+    "country": "Morocco",
+    "club": "Racing Santander",
+    "wikidataId": "Q130301496",
+    "espnId": "390389",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "pablo-garcia",
+    "name": "Pablo García",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "Racing Santander",
+    "wikidataId": "Q108813539",
+    "espnId": "399278",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "iker-luque",
+    "name": "Iker Luque",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "Racing Santander",
+    "wikidataId": "Q139666472",
+    "espnId": "417258",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "hugo-perez-sanudo",
+    "name": "Hugo Pérez Sañudo",
+    "sport": "Football",
+    "country": "Unknown",
+    "club": "Racing Santander",
+    "wikidataId": "Q142351504",
+    "espnId": "3100788",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "gabriel-jimenez-carpintero",
+    "name": "Gabriel Jiménez Carpintero",
+    "sport": "Football",
+    "country": "Unknown",
+    "club": "Racing Santander",
+    "wikidataId": null,
+    "espnId": "3125566",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "alejandro-laso-molino",
+    "name": "Alejandro Laso Molino",
+    "sport": "Football",
+    "country": "Unknown",
+    "club": "Racing Santander",
+    "wikidataId": null,
+    "espnId": "3125573",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "daniel-cardenas",
+    "name": "Daniel Cárdenas",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "Rayo Vallecano",
+    "wikidataId": "Q98815421",
+    "espnId": "192893",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "augusto-batalla",
+    "name": "Augusto Batalla",
+    "sport": "Football",
+    "country": "Argentina",
+    "club": "Rayo Vallecano",
+    "wikidataId": "Q17622000",
+    "espnId": "195032",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "emil-audero",
+    "name": "Emil Audero",
+    "sport": "Football",
+    "country": "Indonesia",
+    "club": "Rayo Vallecano",
+    "wikidataId": "Q17410409",
+    "espnId": "207834",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "adrian-molina",
+    "name": "Adrián Molina",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "Rayo Vallecano",
+    "wikidataId": "Q140602711",
+    "espnId": "300878",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "florian-lejeune",
+    "name": "Florian Lejeune",
+    "sport": "Football",
+    "country": "France",
+    "club": "Rayo Vallecano",
+    "wikidataId": "Q2070240",
+    "espnId": "140754",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "ivan-balliu",
+    "name": "Iván Balliu",
+    "sport": "Football",
+    "country": "Albania",
+    "club": "Rayo Vallecano",
+    "wikidataId": "Q972933",
+    "espnId": "158151",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "luiz-felipe",
+    "name": "Luiz Felipe",
+    "sport": "Football",
+    "country": "Italy",
+    "club": "Rayo Vallecano",
+    "wikidataId": "Q118471001",
+    "espnId": "225637",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "marash-kumbulla",
+    "name": "Marash Kumbulla",
+    "sport": "Football",
+    "country": "Albania",
+    "club": "Rayo Vallecano",
+    "wikidataId": "Q37282560",
+    "espnId": "261403",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "mujaid-sadick",
+    "name": "Mujaid Sadick",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "Rayo Vallecano",
+    "wikidataId": "Q53855488",
+    "espnId": "265996",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "sergio-lozano",
+    "name": "Sergio Lozano",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "Rayo Vallecano",
+    "wikidataId": "Q57274941",
+    "espnId": "268751",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "adria-pedrosa",
+    "name": "Adrià Pedrosa",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "Rayo Vallecano",
+    "wikidataId": "Q58174944",
+    "espnId": "277292",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "andrei-ratiu",
+    "name": "Andrei Ratiu",
+    "sport": "Football",
+    "country": "Romania",
+    "club": "Rayo Vallecano",
+    "wikidataId": "Q63226171",
+    "espnId": "287224",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "jozhua-vertrouwd",
+    "name": "Jozhua Vertrouwd",
+    "sport": "Football",
+    "country": "Netherlands",
+    "club": "Rayo Vallecano",
+    "wikidataId": "Q111609883",
+    "espnId": "319231",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "pelayo-fernandez",
+    "name": "Pelayo Fernández",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "Rayo Vallecano",
+    "wikidataId": "Q116481497",
+    "espnId": "386579",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "marco-de-las-sias",
+    "name": "Marco de las Sias",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "Rayo Vallecano",
+    "wikidataId": "Q141387100",
+    "espnId": "389447",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "alvaro-garcia",
+    "name": "Álvaro García",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "Rayo Vallecano",
+    "wikidataId": "Q132473739",
+    "espnId": "125200",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "unai-lopez",
+    "name": "Unai López",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "Rayo Vallecano",
+    "wikidataId": "Q17627796",
+    "espnId": "203711",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "pedro-diaz",
+    "name": "Pedro Díaz",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "Rayo Vallecano",
+    "wikidataId": "Q16617385",
+    "espnId": "264078",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "isi-palazon",
+    "name": "Isi Palazón",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "Rayo Vallecano",
+    "wikidataId": "Q20016464",
+    "espnId": "264197",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "oscar-valentin",
+    "name": "Óscar Valentín",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "Rayo Vallecano",
+    "wikidataId": "Q56224005",
+    "espnId": "264217",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "randy-nteka",
+    "name": "Randy Nteka",
+    "sport": "Football",
+    "country": "Angola",
+    "club": "Rayo Vallecano",
+    "wikidataId": "Q65160117",
+    "espnId": "276847",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "pathe-ciss",
+    "name": "Pathé Ciss",
+    "sport": "Football",
+    "country": "Senegal",
+    "club": "Rayo Vallecano",
+    "wikidataId": "Q67089591",
+    "espnId": "294228",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "samu-becerra",
+    "name": "Samu Becerra",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "Rayo Vallecano",
+    "wikidataId": "Q136296058",
+    "espnId": "409289",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "marco-roman",
+    "name": "Marco Román",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "Rayo Vallecano",
+    "wikidataId": "Q57082818",
+    "espnId": "415410",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "gnangoro-bouare-samake",
+    "name": "Gnangoro Bouare Samake",
+    "sport": "Football",
+    "country": "Unknown",
+    "club": "Rayo Vallecano",
+    "wikidataId": "Q141175719",
+    "espnId": "3115984",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "ivan-alonso-martin",
+    "name": "Iván Alonso Martín",
+    "sport": "Football",
+    "country": "Unknown",
+    "club": "Rayo Vallecano",
+    "wikidataId": "Q142094083",
+    "espnId": "3128651",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "raul-de-tomas",
+    "name": "Raúl de Tomás",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "Rayo Vallecano",
+    "wikidataId": "Q641387",
+    "espnId": "174971",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "jorge-de-frutos",
+    "name": "Jorge de Frutos",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "Rayo Vallecano",
+    "wikidataId": "Q65159565",
+    "espnId": "260740",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "giorgi-tsitaishvili",
+    "name": "Giorgi Tsitaishvili",
+    "sport": "Football",
+    "country": "Georgia",
+    "club": "Rayo Vallecano",
+    "wikidataId": "Q55108591",
+    "espnId": "276067",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "sergio-camello",
+    "name": "Sergio Camello",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "Rayo Vallecano",
+    "wikidataId": "Q63928290",
+    "espnId": "276652",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "alexandre-alemao",
+    "name": "Alexandre Alemão",
+    "sport": "Football",
+    "country": "Brazil",
+    "club": "Rayo Vallecano",
+    "wikidataId": "Q47464997",
+    "espnId": "313024",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "fran-perez",
+    "name": "Fran Pérez",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "Rayo Vallecano",
+    "wikidataId": "Q113690540",
+    "espnId": "324505",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "rayane-belaid",
+    "name": "Rayane Belaid",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "Rayo Vallecano",
+    "wikidataId": "Q124911780",
+    "espnId": "377843",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "diego-conde",
+    "name": "Diego Conde",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "Real Betis",
+    "wikidataId": "Q99508995",
+    "espnId": "279660",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "alvaro-valles",
+    "name": "Álvaro Valles",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "Real Betis",
+    "wikidataId": "Q71333269",
+    "espnId": "283892",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "manu-gonzalez",
+    "name": "Manu González",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "Real Betis",
+    "wikidataId": "Q140602712",
+    "espnId": "390091",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "alvaro-de-pablo",
+    "name": "Álvaro De Pablo",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "Real Betis",
+    "wikidataId": null,
+    "espnId": "394885",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "alejandro-postigo",
+    "name": "Alejandro Postigo",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "Real Betis",
+    "wikidataId": null,
+    "espnId": "401421",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "yan-zhuravskyi",
+    "name": "Yan Zhuravskyi",
+    "sport": "Football",
+    "country": "Unknown",
+    "club": "Real Betis",
+    "wikidataId": null,
+    "espnId": "3122028",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "marc-bartra",
+    "name": "Marc Bartra",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "Real Betis",
+    "wikidataId": "Q310625",
+    "espnId": "145078",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "hector-bellerin",
+    "name": "Héctor Bellerín",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "Real Betis",
+    "wikidataId": "Q14947422",
+    "espnId": "178978",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "diego-llorente",
+    "name": "Diego Llorente",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "Real Betis",
+    "wikidataId": "Q13382434",
+    "espnId": "181530",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "fran-garcia",
+    "name": "Fran García",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "Real Betis",
+    "wikidataId": "Q116493977",
+    "espnId": "213050",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "junior-firpo",
+    "name": "Junior Firpo",
+    "sport": "Football",
+    "country": "Dominican Republic",
+    "club": "Real Betis",
+    "wikidataId": "Q48568974",
+    "espnId": "269655",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "natan",
+    "name": "Natan",
+    "sport": "Football",
+    "country": "Brazil",
+    "club": "Real Betis",
+    "wikidataId": "Q43531093",
+    "espnId": "301526",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "valentin-gomez",
+    "name": "Valentín Gómez",
+    "sport": "Football",
+    "country": "Argentina",
+    "club": "Real Betis",
+    "wikidataId": "Q111914282",
+    "espnId": "336480",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "angel-ortiz",
+    "name": "Ángel Ortiz",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "Real Betis",
+    "wikidataId": "Q25897154",
+    "espnId": "395941",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "rodrigo-riquelme",
+    "name": "Rodrigo Riquelme",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "Real Betis",
+    "wikidataId": "Q67085348",
+    "espnId": "70224",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "isco",
+    "name": "Isco",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "Real Betis",
+    "wikidataId": "Q80892",
+    "espnId": "143564",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "dani-ceballos",
+    "name": "Dani Ceballos",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "Real Betis",
+    "wikidataId": "Q16972254",
+    "espnId": "202717",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "giovani-lo-celso",
+    "name": "Giovani Lo Celso",
+    "sport": "Football",
+    "country": "Argentina",
+    "club": "Real Betis",
+    "wikidataId": "Q20743436",
+    "espnId": "207343",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "pablo-fornals",
+    "name": "Pablo Fornals",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "Real Betis",
+    "wikidataId": "Q21027331",
+    "espnId": "227714",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "marc-roca",
+    "name": "Marc Roca",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "Real Betis",
+    "wikidataId": "Q26708753",
+    "espnId": "242008",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "alvaro-fidalgo",
+    "name": "Álvaro Fidalgo",
+    "sport": "Football",
+    "country": "Mexico",
+    "club": "Real Betis",
+    "wikidataId": "Q98092491",
+    "espnId": "283827",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "nelson-deossa",
+    "name": "Nelson Deossa",
+    "sport": "Football",
+    "country": "Colombia",
+    "club": "Real Betis",
+    "wikidataId": "Q113330923",
+    "espnId": "322908",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "facundo-bernal",
+    "name": "Facundo Bernal",
+    "sport": "Football",
+    "country": "Uruguay",
+    "club": "Real Betis",
+    "wikidataId": "Q111070073",
+    "espnId": "359912",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "ivan-corralejo",
+    "name": "Iván Corralejo",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "Real Betis",
+    "wikidataId": "Q138451732",
+    "espnId": "371605",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "ricardo-funez-gomez",
+    "name": "Ricardo Fúnez Gómez",
+    "sport": "Football",
+    "country": "Unknown",
+    "club": "Real Betis",
+    "wikidataId": null,
+    "espnId": "3115980",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "aitor-ruibal",
+    "name": "Aitor Ruibal",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "Real Betis",
+    "wikidataId": "Q46748781",
+    "espnId": "268601",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "troy-parrott",
+    "name": "Troy Parrott",
+    "sport": "Football",
+    "country": "Republic of Ireland",
+    "club": "Real Betis",
+    "wikidataId": "Q67243168",
+    "espnId": "279790",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "antony",
+    "name": "Antony",
+    "sport": "Football",
+    "country": "Brazil",
+    "club": "Real Betis",
+    "wikidataId": "Q205592",
+    "espnId": "281558",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "iker-losada",
+    "name": "Iker Losada",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "Real Betis",
+    "wikidataId": "Q66499365",
+    "espnId": "292222",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "abde-ezzalzouli",
+    "name": "Abde Ezzalzouli",
+    "sport": "Football",
+    "country": "Morocco",
+    "club": "Real Betis",
+    "wikidataId": "Q109327842",
+    "espnId": "300912",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "cucho-hernandez",
+    "name": "Cucho Hernández",
+    "sport": "Football",
+    "country": "Colombia",
+    "club": "Real Betis",
+    "wikidataId": "Q27037962",
+    "espnId": "336809",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "jose-morante",
+    "name": "José Morante",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "Real Betis",
+    "wikidataId": "Q5944159",
+    "espnId": "411284",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "rodrigo-marina",
+    "name": "Rodrigo Marina",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "Real Betis",
+    "wikidataId": "Q141493536",
+    "espnId": "418014",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "borja-alonso-cabrera",
+    "name": "Borja Alonso Cabrera",
+    "sport": "Football",
+    "country": "Unknown",
+    "club": "Real Betis",
+    "wikidataId": null,
+    "espnId": "3115993",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "javier-navarro",
+    "name": "Javier Navarro",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "Real Madrid",
+    "wikidataId": "Q66730957",
+    "espnId": "84349",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "andriy-lunin",
+    "name": "Andriy Lunin",
+    "sport": "Football",
+    "country": "Ukraine",
+    "club": "Real Madrid",
+    "wikidataId": "Q27342447",
+    "espnId": "257237",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "sergio-mestre",
+    "name": "Sergio Mestre",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "Real Madrid",
+    "wikidataId": "Q131005151",
+    "espnId": "350351",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "illia-voloshyn",
+    "name": "Illia Voloshyn",
+    "sport": "Football",
+    "country": "Ukraine",
+    "club": "Real Madrid",
+    "wikidataId": "Q129265429",
+    "espnId": "405490",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "antonio-rudiger",
+    "name": "Antonio Rüdiger",
+    "sport": "Football",
+    "country": "Germany",
+    "club": "Real Madrid",
+    "wikidataId": "Q96755",
+    "espnId": "169438",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "denzel-dumfries",
+    "name": "Denzel Dumfries",
+    "sport": "Football",
+    "country": "Netherlands",
+    "club": "Real Madrid",
+    "wikidataId": "Q19882816",
+    "espnId": "213248",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "ferland-mendy",
+    "name": "Ferland Mendy",
+    "sport": "Football",
+    "country": "France",
+    "club": "Real Madrid",
+    "wikidataId": "Q23884186",
+    "espnId": "217475",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "trent-alexander-arnold",
+    "name": "Trent Alexander-Arnold",
+    "sport": "Football",
+    "country": "England",
+    "club": "Real Madrid",
+    "wikidataId": "Q27569376",
+    "espnId": "223532",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "eder-militao",
+    "name": "Éder Militão",
+    "sport": "Football",
+    "country": "Brazil",
+    "club": "Real Madrid",
+    "wikidataId": "Q29950055",
+    "espnId": "228402",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "ibrahima-konate",
+    "name": "Ibrahima Konaté",
+    "sport": "Football",
+    "country": "France",
+    "club": "Real Madrid",
+    "wikidataId": "Q30301454",
+    "espnId": "251634",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "marc-cucurella",
+    "name": "Marc Cucurella",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "Real Madrid",
+    "wikidataId": "Q22082505",
+    "espnId": "259910",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "alvaro-carreras",
+    "name": "Álvaro Carreras",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "Real Madrid",
+    "wikidataId": "Q110001765",
+    "espnId": "310637",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "mario-rivas",
+    "name": "Mario Rivas",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "Real Madrid",
+    "wikidataId": "Q132307825",
+    "espnId": "330352",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "dean-huijsen",
+    "name": "Dean Huijsen",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "Real Madrid",
+    "wikidataId": "Q112184628",
+    "espnId": "356000",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "raul-asencio",
+    "name": "Raúl Asencio",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "Real Madrid",
+    "wikidataId": "Q42045137",
+    "espnId": "388338",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "joan-martinez",
+    "name": "Joan Martínez",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "Real Madrid",
+    "wikidataId": "Q4704311",
+    "espnId": "388339",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "jesus-fortea",
+    "name": "Jesús Fortea",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "Real Madrid",
+    "wikidataId": "Q124684551",
+    "espnId": "405544",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "bernardo-silva",
+    "name": "Bernardo Silva",
+    "sport": "Football",
+    "country": "Portugal",
+    "club": "Real Madrid",
+    "wikidataId": "Q15521306",
+    "espnId": "199833",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "brahim-diaz",
+    "name": "Brahim Díaz",
+    "sport": "Football",
+    "country": "Morocco",
+    "club": "Real Madrid",
+    "wikidataId": "Q26973015",
+    "espnId": "246532",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "thiago-pitarch",
+    "name": "Thiago Pitarch",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "Real Madrid",
+    "wikidataId": "Q135682148",
+    "espnId": "409019",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "sergio-martinez",
+    "name": "Sergio Martínez",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "Real Madrid",
+    "wikidataId": "Q16267693",
+    "espnId": "409318",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "jorge-cestero",
+    "name": "Jorge Cestero",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "Real Madrid",
+    "wikidataId": "Q136396748",
+    "espnId": "415478",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "alexis-ciria",
+    "name": "Alexis Ciria",
+    "sport": "Football",
+    "country": "Unknown",
+    "club": "Real Madrid",
+    "wikidataId": "Q140697773",
+    "espnId": "3117407",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "rodrygo",
+    "name": "Rodrygo",
+    "sport": "Football",
+    "country": "Brazil",
+    "club": "Real Madrid",
+    "wikidataId": "Q42728914",
+    "espnId": "267804",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "endrick",
+    "name": "Endrick",
+    "sport": "Football",
+    "country": "Brazil",
+    "club": "Real Madrid",
+    "wikidataId": "Q110644260",
+    "espnId": "346612",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "daniel-yanez",
+    "name": "Daniel Yañez",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "Real Madrid",
+    "wikidataId": "Q123527672",
+    "espnId": "376422",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "carlos-espi",
+    "name": "Carlos Espí",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "Real Madrid",
+    "wikidataId": "Q124636010",
+    "espnId": "380286",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "yan-diomande",
+    "name": "Yan Diomande",
+    "sport": "Football",
+    "country": "Ivory Coast",
+    "club": "Real Madrid",
+    "wikidataId": "Q133698867",
+    "espnId": "402479",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "alex-remiro",
+    "name": "Álex Remiro",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "Real Sociedad",
+    "wikidataId": "Q20492591",
+    "espnId": "217319",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "unai-marrero",
+    "name": "Unai Marrero",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "Real Sociedad",
+    "wikidataId": "Q108861032",
+    "espnId": "312011",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "aitor-fraga",
+    "name": "Aitor Fraga",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "Real Sociedad",
+    "wikidataId": "Q123754569",
+    "espnId": "368327",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "theo-folgado",
+    "name": "Theo Folgado",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "Real Sociedad",
+    "wikidataId": "Q137396177",
+    "espnId": "409481",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "igor-zubeldia",
+    "name": "Igor Zubeldia",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "Real Sociedad",
+    "wikidataId": "Q23907908",
+    "espnId": "235693",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "alvaro-odriozola",
+    "name": "Álvaro Odriozola",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "Real Sociedad",
+    "wikidataId": "Q19948076",
+    "espnId": "236156",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "aihen-munoz",
+    "name": "Aihen Muñoz",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "Real Sociedad",
+    "wikidataId": "Q60466652",
+    "espnId": "283891",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "jon-pacheco",
+    "name": "Jon Pacheco",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "Real Sociedad",
+    "wikidataId": "Q96757612",
+    "espnId": "297359",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "jon-aramburu",
+    "name": "Jon Aramburu",
+    "sport": "Football",
+    "country": "Venezuela",
+    "club": "Real Sociedad",
+    "wikidataId": "Q113400106",
+    "espnId": "318063",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "mamadou-sarr",
+    "name": "Mamadou Sarr",
+    "sport": "Football",
+    "country": "Senegal",
+    "club": "Real Sociedad",
+    "wikidataId": "Q108187024",
+    "espnId": "355433",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "kazunari-kita",
+    "name": "Kazunari Kita",
+    "sport": "Football",
+    "country": "Japan",
+    "club": "Real Sociedad",
+    "wikidataId": "Q123675383",
+    "espnId": "360178",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "hector-fort",
+    "name": "Héctor Fort",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "Real Sociedad",
+    "wikidataId": "Q118876190",
+    "espnId": "363039",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "jon-martin",
+    "name": "Jon Martín",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "Real Sociedad",
+    "wikidataId": "Q118876123",
+    "espnId": "366885",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "inaki-ruperez",
+    "name": "Iñaki Rupérez",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "Real Sociedad",
+    "wikidataId": "Q124623840",
+    "espnId": "379457",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "luken-beitia",
+    "name": "Luken Beitia",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "Real Sociedad",
+    "wikidataId": "Q124218201",
+    "espnId": "396607",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "carlos-soler",
+    "name": "Carlos Soler",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "Real Sociedad",
+    "wikidataId": "Q26707913",
+    "espnId": "235072",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "yangel-herrera",
+    "name": "Yangel Herrera",
+    "sport": "Football",
+    "country": "Venezuela",
+    "club": "Real Sociedad",
+    "wikidataId": "Q20994432",
+    "espnId": "236185",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "benat-turrientes",
+    "name": "Beñat Turrientes",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "Real Sociedad",
+    "wikidataId": "Q106930407",
+    "espnId": "297371",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "luka-sucic",
+    "name": "Luka Sucic",
+    "sport": "Football",
+    "country": "Croatia",
+    "club": "Real Sociedad",
+    "wikidataId": "Q67999144",
+    "espnId": "306263",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "arsen-zakharyan",
+    "name": "Arsen Zakharyan",
+    "sport": "Football",
+    "country": "Russia",
+    "club": "Real Sociedad",
+    "wikidataId": "Q101073917",
+    "espnId": "307487",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "pablo-marin",
+    "name": "Pablo Marín",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "Real Sociedad",
+    "wikidataId": "Q110652731",
+    "espnId": "326900",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "alex-lebarbier",
+    "name": "Alex Lebarbier",
+    "sport": "Football",
+    "country": "France",
+    "club": "Real Sociedad",
+    "wikidataId": "Q135901181",
+    "espnId": "366886",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "jon-gorrotxategi",
+    "name": "Jon Gorrotxategi",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "Real Sociedad",
+    "wikidataId": "Q119591333",
+    "espnId": "388601",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "ibai-aguirre",
+    "name": "Ibai Aguirre",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "Real Sociedad",
+    "wikidataId": "Q136763194",
+    "espnId": "410486",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "goncalo-guedes",
+    "name": "Gonçalo Guedes",
+    "sport": "Football",
+    "country": "Portugal",
+    "club": "Real Sociedad",
+    "wikidataId": "Q16729477",
+    "espnId": "213141",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "mikel-oyarzabal",
+    "name": "Mikel Oyarzabal",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "Real Sociedad",
+    "wikidataId": "Q21195147",
+    "espnId": "229018",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "sergio-gomez",
+    "name": "Sergio Gómez",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "Real Sociedad",
+    "wikidataId": "Q111949572",
+    "espnId": "265993",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "ander-barrenetxea",
+    "name": "Ander Barrenetxea",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "Real Sociedad",
+    "wikidataId": "Q59823403",
+    "espnId": "283941",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "orri-oskarsson",
+    "name": "Orri Óskarsson",
+    "sport": "Football",
+    "country": "Iceland",
+    "club": "Real Sociedad",
+    "wikidataId": "Q111488644",
+    "espnId": "341367",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "daniel-diaz",
+    "name": "Daniel Díaz",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "Real Sociedad",
+    "wikidataId": "Q112726416",
+    "espnId": "387496",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "alex-marchal",
+    "name": "Alex Marchal",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "Real Sociedad",
+    "wikidataId": "Q131295708",
+    "espnId": "396613",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "job-ochieng",
+    "name": "Job Ochieng",
+    "sport": "Football",
+    "country": "Kenya",
+    "club": "Real Sociedad",
+    "wikidataId": "Q131309598",
+    "espnId": "406379",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "gorka-carrera",
+    "name": "Gorka Carrera",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "Real Sociedad",
+    "wikidataId": "Q135521917",
+    "espnId": "406383",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "rafael-romero",
+    "name": "Rafael Romero",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "Sevilla",
+    "wikidataId": "Q2132272",
+    "espnId": "119332",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "odisseas-vlachodimos",
+    "name": "Odisseas Vlachodimos",
+    "sport": "Football",
+    "country": "Greece",
+    "club": "Sevilla",
+    "wikidataId": "Q91531",
+    "espnId": "159135",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "fran-gonzalez",
+    "name": "Fran González",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "Sevilla",
+    "wikidataId": "Q510891",
+    "espnId": "362874",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "marcao",
+    "name": "Marcão",
+    "sport": "Football",
+    "country": "Brazil",
+    "club": "Sevilla",
+    "wikidataId": "Q125447729",
+    "espnId": "203112",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "fabio-cardoso",
+    "name": "Fábio Cardoso",
+    "sport": "Football",
+    "country": "Portugal",
+    "club": "Sevilla",
+    "wikidataId": "Q5511325",
+    "espnId": "215386",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "gabriel-suazo",
+    "name": "Gabriel Suazo",
+    "sport": "Football",
+    "country": "Chile",
+    "club": "Sevilla",
+    "wikidataId": "Q21044405",
+    "espnId": "222037",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "jose-angel-carmona",
+    "name": "José Ángel Carmona",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "Sevilla",
+    "wikidataId": "Q111220958",
+    "espnId": "250508",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "juan-iglesias",
+    "name": "Juan Iglesias",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "Sevilla",
+    "wikidataId": "Q104602884",
+    "espnId": "279738",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "arouna-sangante",
+    "name": "Arouna Sangante",
+    "sport": "Football",
+    "country": "Senegal",
+    "club": "Sevilla",
+    "wikidataId": "Q106860345",
+    "espnId": "304213",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "andres-castrin",
+    "name": "Andrés Castrín",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "Sevilla",
+    "wikidataId": "Q110156344",
+    "espnId": "332246",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "enrique-salas",
+    "name": "Enrique Salas",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "Sevilla",
+    "wikidataId": "Q115866155",
+    "espnId": "334163",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "julio-diaz",
+    "name": "Julio Díaz",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "Sevilla",
+    "wikidataId": "Q114947705",
+    "espnId": "387493",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "iker-ortin",
+    "name": "Iker Ortín",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "Sevilla",
+    "wikidataId": null,
+    "espnId": "415742",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "tamiou-miguel-kpebane",
+    "name": "Tamiou Miguel Kpebane",
+    "sport": "Football",
+    "country": "Unknown",
+    "club": "Sevilla",
+    "wikidataId": null,
+    "espnId": "5334100",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "jon-guridi",
+    "name": "Jon Guridi",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "Sevilla",
+    "wikidataId": "Q28966437",
+    "espnId": "254320",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "giorgi-kochorashvili",
+    "name": "Giorgi Kochorashvili",
+    "sport": "Football",
+    "country": "Georgia",
+    "club": "Sevilla",
+    "wikidataId": "Q97303836",
+    "espnId": "258923",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "ruben-vargas",
+    "name": "Rubén Vargas",
+    "sport": "Football",
+    "country": "Switzerland",
+    "club": "Sevilla",
+    "wikidataId": "Q38053896",
+    "espnId": "259513",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "youssouf-fofana",
+    "name": "Youssouf Fofana",
+    "sport": "Football",
+    "country": "France",
+    "club": "Sevilla",
+    "wikidataId": "Q56282611",
+    "espnId": "277307",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "lucien-agoume",
+    "name": "Lucien Agoumé",
+    "sport": "Football",
+    "country": "France",
+    "club": "Sevilla",
+    "wikidataId": "Q58494963",
+    "espnId": "282289",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "manu-bueno",
+    "name": "Manu Bueno",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "Sevilla",
+    "wikidataId": "Q118744483",
+    "espnId": "356228",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "edu-altozano",
+    "name": "Edu Altozano",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "Sevilla",
+    "wikidataId": null,
+    "espnId": "409486",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "nico-guillen",
+    "name": "Nico Guillén",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "Sevilla",
+    "wikidataId": "Q136513524",
+    "espnId": "422137",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "jesus-acuna-miguez",
+    "name": "Jesús Acuña Míguez",
+    "sport": "Football",
+    "country": "Unknown",
+    "club": "Sevilla",
+    "wikidataId": null,
+    "espnId": "3133661",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "jesus-cruz-morales",
+    "name": "Jesús Cruz Morales",
+    "sport": "Football",
+    "country": "Unknown",
+    "club": "Sevilla",
+    "wikidataId": null,
+    "espnId": "5324162",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "chidera-ejuke",
+    "name": "Chidera Ejuke",
+    "sport": "Football",
+    "country": "Nigeria",
+    "club": "Sevilla",
+    "wikidataId": "Q37850911",
+    "espnId": "254270",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "alfonso-gonzalez",
+    "name": "Alfonso González",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "Sevilla",
+    "wikidataId": "Q2865952",
+    "espnId": "271635",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "felix-correia",
+    "name": "Felix Correia",
+    "sport": "Football",
+    "country": "Portugal",
+    "club": "Sevilla",
+    "wikidataId": "Q66058411",
+    "espnId": "288900",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "robbie-ure",
+    "name": "Robbie Ure",
+    "sport": "Football",
+    "country": "Scotland",
+    "club": "Sevilla",
+    "wikidataId": "Q115181709",
+    "espnId": "322993",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "lucas-stassin",
+    "name": "Lucas Stassin",
+    "sport": "Football",
+    "country": "Belgium",
+    "club": "Sevilla",
+    "wikidataId": "Q105955387",
+    "espnId": "323033",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "peque",
+    "name": "Peque",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "Sevilla",
+    "wikidataId": "Q6782102",
+    "espnId": "347359",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "isaac-romero",
+    "name": "Isaac Romero",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "Sevilla",
+    "wikidataId": "Q124256126",
+    "espnId": "365821",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "ibrahima-sow",
+    "name": "Ibrahima Sow",
+    "sport": "Football",
+    "country": "Senegal",
+    "club": "Sevilla",
+    "wikidataId": "Q124052882",
+    "espnId": "371543",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "miguel-sierra",
+    "name": "Miguel Sierra",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "Sevilla",
+    "wikidataId": "Q137393350",
+    "espnId": "375514",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "manuel-angel-castillo-rodriguez",
+    "name": "Manuel Ángel Castillo Rodríguez",
+    "sport": "Football",
+    "country": "Unknown",
+    "club": "Sevilla",
+    "wikidataId": null,
+    "espnId": "3131879",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "marc-scuri-marti",
+    "name": "Marc Scuri Martí",
+    "sport": "Football",
+    "country": "Unknown",
+    "club": "Sevilla",
+    "wikidataId": null,
+    "espnId": "5334099",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "adrian-francisco-perez-monreal",
+    "name": "Adrián Francisco Pérez Monreal",
+    "sport": "Football",
+    "country": "Unknown",
+    "club": "Sevilla",
+    "wikidataId": null,
+    "espnId": "5335050",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "cristian-rivero",
+    "name": "Cristian Rivero",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "Valencia",
+    "wikidataId": "Q99539115",
+    "espnId": "76884",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "stole-dimitrievski",
+    "name": "Stole Dimitrievski",
+    "sport": "Football",
+    "country": "North Macedonia",
+    "club": "Valencia",
+    "wikidataId": "Q3973800",
+    "espnId": "165334",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "kayne-van-oevelen",
+    "name": "Kayne Van Oevelen",
+    "sport": "Football",
+    "country": "Netherlands",
+    "club": "Valencia",
+    "wikidataId": "Q122839844",
+    "espnId": "324582",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "dimitri-foulquier",
+    "name": "Dimitri Foulquier",
+    "sport": "Football",
+    "country": "Guadeloupe",
+    "club": "Valencia",
+    "wikidataId": "Q376902",
+    "espnId": "157739",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "jose-gaya",
+    "name": "José Gayà",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "Valencia",
+    "wikidataId": "Q15396247",
+    "espnId": "178747",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "jesus-vazquez",
+    "name": "Jesús Vázquez",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "Valencia",
+    "wikidataId": "Q942570",
+    "espnId": "189804",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "pablo-maffeo",
+    "name": "Pablo Maffeo",
+    "sport": "Football",
+    "country": "Argentina",
+    "club": "Valencia",
+    "wikidataId": "Q22694710",
+    "espnId": "222661",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "mouctar-diakhaby",
+    "name": "Mouctar Diakhaby",
+    "sport": "Football",
+    "country": "Guinea",
+    "club": "Valencia",
+    "wikidataId": "Q26897360",
+    "espnId": "241117",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "justin-de-haas",
+    "name": "Justin de Haas",
+    "sport": "Football",
+    "country": "Netherlands",
+    "club": "Valencia",
+    "wikidataId": "Q57457070",
+    "espnId": "282086",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "copete",
+    "name": "Copete",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "Valencia",
+    "wikidataId": "Q36588246",
+    "espnId": "300927",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "arnau-martinez",
+    "name": "Arnau Martínez",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "Valencia",
+    "wikidataId": "Q104439000",
+    "espnId": "308728",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "cesar-tarrega",
+    "name": "César Tárrega",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "Valencia",
+    "wikidataId": "Q110268348",
+    "espnId": "330552",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "marcos-navarro",
+    "name": "Marcos Navarro",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "Valencia",
+    "wikidataId": "Q121864792",
+    "espnId": "362393",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "iker-cordoba",
+    "name": "Iker Córdoba",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "Valencia",
+    "wikidataId": "Q131436813",
+    "espnId": "388076",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "alex-panach",
+    "name": "Alex Panach",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "Valencia",
+    "wikidataId": null,
+    "espnId": "413671",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "rodrigo-gamon-martin",
+    "name": "Rodrigo Gamón Martín",
+    "sport": "Football",
+    "country": "Unknown",
+    "club": "Valencia",
+    "wikidataId": null,
+    "espnId": "3124770",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "javier-guerra",
+    "name": "Javier Guerra",
+    "sport": "Football",
+    "country": "Bolivia",
+    "club": "Valencia",
+    "wikidataId": "Q106693738",
+    "espnId": "16340",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "guido-rodriguez",
+    "name": "Guido Rodríguez",
+    "sport": "Football",
+    "country": "Argentina",
+    "club": "Valencia",
+    "wikidataId": "Q18224850",
+    "espnId": "212185",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "pepelu",
+    "name": "Pepelu",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "Valencia",
+    "wikidataId": "Q16237065",
+    "espnId": "231603",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "aliou-dieng",
+    "name": "Aliou Dieng",
+    "sport": "Football",
+    "country": "Mali",
+    "club": "Valencia",
+    "wikidataId": "Q22958979",
+    "espnId": "232803",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "filip-ugrinic",
+    "name": "Filip Ugrinic",
+    "sport": "Football",
+    "country": "Switzerland",
+    "club": "Valencia",
+    "wikidataId": "Q27922041",
+    "espnId": "248681",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "harvey-elliott",
+    "name": "Harvey Elliott",
+    "sport": "Football",
+    "country": "England",
+    "club": "Valencia",
+    "wikidataId": "Q56752774",
+    "espnId": "280806",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "ryunosuke-sato",
+    "name": "Ryunosuke Sato",
+    "sport": "Football",
+    "country": "Japan",
+    "club": "Valencia",
+    "wikidataId": "Q111188721",
+    "espnId": "360096",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "aaron-mayol",
+    "name": "Aaron Mayol",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "Valencia",
+    "wikidataId": "Q141506498",
+    "espnId": "419048",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "jaume-dura-i-soler",
+    "name": "Jaume Durá I Soler",
+    "sport": "Football",
+    "country": "Unknown",
+    "club": "Valencia",
+    "wikidataId": null,
+    "espnId": "3124771",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "umar-sadiq",
+    "name": "Umar Sadiq",
+    "sport": "Football",
+    "country": "Nigeria",
+    "club": "Valencia",
+    "wikidataId": "Q21584736",
+    "espnId": "211770",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "sergi-canos",
+    "name": "Sergi Canós",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "Valencia",
+    "wikidataId": "Q20977918",
+    "espnId": "226140",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "arnaut-danjuma",
+    "name": "Arnaut Danjuma",
+    "sport": "Football",
+    "country": "Netherlands",
+    "club": "Valencia",
+    "wikidataId": "Q22001795",
+    "espnId": "231618",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "dani-raba",
+    "name": "Dani Raba",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "Valencia",
+    "wikidataId": "Q42332999",
+    "espnId": "253763",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "luis-rioja",
+    "name": "Luis Rioja",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "Valencia",
+    "wikidataId": "Q56223387",
+    "espnId": "264177",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "hugo-duro",
+    "name": "Hugo Duro",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "Valencia",
+    "wikidataId": "Q42332208",
+    "espnId": "267477",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "diego-lopez",
+    "name": "Diego López",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "Valencia",
+    "wikidataId": "Q113648535",
+    "espnId": "324504",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "david-otorbi",
+    "name": "David Otorbi",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "Valencia",
+    "wikidataId": "Q124209496",
+    "espnId": "377768",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "aimar-blazquez",
+    "name": "Aimar Blázquez",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "Valencia",
+    "wikidataId": "Q141541777",
+    "espnId": "409380",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "peter-gulacsi",
+    "name": "Péter Gulácsi",
+    "sport": "Football",
+    "country": "Hungary",
+    "club": "Villarreal",
+    "wikidataId": "Q357507",
+    "espnId": "119620",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "luiz-junior",
+    "name": "Luiz Júnior",
+    "sport": "Football",
+    "country": "Brazil",
+    "club": "Villarreal",
+    "wikidataId": "Q102410529",
+    "espnId": "307648",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "ruben-gomez",
+    "name": "Rubén Gómez",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "Villarreal",
+    "wikidataId": "Q6113266",
+    "espnId": "343640",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "yakiv-kinareykin",
+    "name": "Yakiv Kinareykin",
+    "sport": "Football",
+    "country": "Ukraine",
+    "club": "Villarreal",
+    "wikidataId": "Q120919896",
+    "espnId": "347568",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "juan-foyth",
+    "name": "Juan Foyth",
+    "sport": "Football",
+    "country": "Argentina",
+    "club": "Villarreal",
+    "wikidataId": "Q29841260",
+    "espnId": "242710",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "alex-freeman",
+    "name": "Alex Freeman",
+    "sport": "Football",
+    "country": "USA",
+    "club": "Villarreal",
+    "wikidataId": "Q111604014",
+    "espnId": "248276",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "logan-costa",
+    "name": "Logan Costa",
+    "sport": "Football",
+    "country": "Cape Verde Islands",
+    "club": "Villarreal",
+    "wikidataId": "Q110184199",
+    "espnId": "271129",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "carlos-romero",
+    "name": "Carlos Romero",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "Villarreal",
+    "wikidataId": "Q104180238",
+    "espnId": "271904",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "sergi-cardona",
+    "name": "Sergi Cardona",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "Villarreal",
+    "wikidataId": "Q64747242",
+    "espnId": "289072",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "santiago-mourino",
+    "name": "Santiago Mouriño",
+    "sport": "Football",
+    "country": "Uruguay",
+    "club": "Villarreal",
+    "wikidataId": "Q116863669",
+    "espnId": "318098",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "renato-veiga",
+    "name": "Renato Veiga",
+    "sport": "Football",
+    "country": "Portugal",
+    "club": "Villarreal",
+    "wikidataId": "Q116700351",
+    "espnId": "337011",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "pau-navarro",
+    "name": "Pau Navarro",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "Villarreal",
+    "wikidataId": "Q123644021",
+    "espnId": "368878",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "cesar-bonafe-ceita",
+    "name": "César Bonafé Ceita",
+    "sport": "Football",
+    "country": "Unknown",
+    "club": "Villarreal",
+    "wikidataId": "Q124322352",
+    "espnId": "3101339",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "santi-comesana",
+    "name": "Santi Comesaña",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "Villarreal",
+    "wikidataId": "Q26743343",
+    "espnId": "240623",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "pape-gueye",
+    "name": "Pape Gueye",
+    "sport": "Football",
+    "country": "Senegal",
+    "club": "Villarreal",
+    "wikidataId": "Q45935395",
+    "espnId": "255889",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "alberto-moleiro",
+    "name": "Alberto Moleiro",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "Villarreal",
+    "wikidataId": "Q108108918",
+    "espnId": "307390",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "nathan-saliba",
+    "name": "Nathan Saliba",
+    "sport": "Football",
+    "country": "Canada",
+    "club": "Villarreal",
+    "wikidataId": "Q116908746",
+    "espnId": "311163",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "alassane-diatta",
+    "name": "Alassane Diatta",
+    "sport": "Football",
+    "country": "Senegal",
+    "club": "Villarreal",
+    "wikidataId": "Q137925729",
+    "espnId": "396751",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "carlos-macia",
+    "name": "Carlos Macià",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "Villarreal",
+    "wikidataId": "Q137690915",
+    "espnId": "415438",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "cheikh-ahmad-tidiane-thiam",
+    "name": "Cheikh Ahmad Tidiane Thiam",
+    "sport": "Football",
+    "country": "Unknown",
+    "club": "Villarreal",
+    "wikidataId": null,
+    "espnId": "3101325",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "mauro-roca-martinez",
+    "name": "Mauro Roca Martínez",
+    "sport": "Football",
+    "country": "Unknown",
+    "club": "Villarreal",
+    "wikidataId": null,
+    "espnId": "5326689",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "sergio-barrera-martin",
+    "name": "Sergio Barrera Martín",
+    "sport": "Football",
+    "country": "Unknown",
+    "club": "Villarreal",
+    "wikidataId": null,
+    "espnId": "5326690",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "gerard-moreno",
+    "name": "Gerard Moreno",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "Villarreal",
+    "wikidataId": "Q5550103",
+    "espnId": "156172",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "ayoze-perez",
+    "name": "Ayoze Pérez",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "Villarreal",
+    "wikidataId": "Q15427728",
+    "espnId": "192133",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "nicolas-pepe",
+    "name": "Nicolas Pépé",
+    "sport": "Football",
+    "country": "Ivory Coast",
+    "club": "Villarreal",
+    "wikidataId": "Q20641306",
+    "espnId": "210397",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "tajon-buchanan",
+    "name": "Tajon Buchanan",
+    "sport": "Football",
+    "country": "Canada",
+    "club": "Villarreal",
+    "wikidataId": "Q62016194",
+    "espnId": "284769",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "tani-oluwaseyi",
+    "name": "Tani Oluwaseyi",
+    "sport": "Football",
+    "country": "Canada",
+    "club": "Villarreal",
+    "wikidataId": "Q113564288",
+    "espnId": "294039",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "georges-mikautadze",
+    "name": "Georges Mikautadze",
+    "sport": "Football",
+    "country": "Georgia",
+    "club": "Villarreal",
+    "wikidataId": "Q78541955",
+    "espnId": "300002",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "ilias-akhomach",
+    "name": "Ilias Akhomach",
+    "sport": "Football",
+    "country": "Morocco",
+    "club": "Villarreal",
+    "wikidataId": "Q100300095",
+    "espnId": "331047",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "joselillo",
+    "name": "Joselillo",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "Villarreal",
+    "wikidataId": "Q26255316",
+    "espnId": "371619",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "albert-garcia",
+    "name": "Albert García",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "Villarreal",
+    "wikidataId": "Q135527542",
+    "espnId": "395577",
+    "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "nizar-el-jmili-ben-hamou",
+    "name": "Nizar El Jmili Ben Hamou",
+    "sport": "Football",
+    "country": "Unknown",
+    "club": "Villarreal",
+    "wikidataId": null,
+    "espnId": "3101324",
+    "source": "espn-la-liga-roster"
   }
 ]

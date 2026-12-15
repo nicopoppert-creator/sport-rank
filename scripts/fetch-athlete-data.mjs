@@ -1119,7 +1119,7 @@ async function main() {
         usedFor: [
           "NBA & WNBA points-per-game leaders (current basketball standing)",
           "Premier League, La Liga, Bundesliga, Serie A, Ligue 1, MLS, and UCL goal leaders (current football standing)",
-          "Bundesliga (ger.1) and Premier League (eng.1) club rosters for squad import",
+          "Bundesliga (ger.1), Premier League (eng.1), and La Liga (esp.1) club rosters for squad import",
         ],
       },
     ],
