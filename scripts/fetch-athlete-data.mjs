@@ -1140,16 +1140,19 @@ async function main() {
   fs.writeFileSync(
     rosterPath,
     JSON.stringify(
-      roster.map(({ id, name, sport, country, club, wikidataId, espnId, source }) => ({
-        id,
-        name,
-        sport,
-        country,
-        club,
-        wikidataId,
-        ...(espnId ? { espnId } : {}),
-        ...(source ? { source } : {}),
-      })),
+      roster.map(
+        ({ id, name, sport, country, club, wikidataId, espnId, source, wikipediaTitle }) => ({
+          id,
+          name,
+          sport,
+          country,
+          club,
+          wikidataId,
+          ...(espnId ? { espnId } : {}),
+          ...(source ? { source } : {}),
+          ...(wikipediaTitle ? { wikipediaTitle } : {}),
+        })
+      ),
       null,
       2
     )

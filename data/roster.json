@@ -117207,5 +117207,1925 @@
     "club": null,
     "wikidataId": "Q350107",
     "source": "wikidata-ivorian-former-internationals"
+  },
+  {
+    "id": "adrian-quist",
+    "name": "Adrian Quist",
+    "sport": "Tennis",
+    "country": "Unknown",
+    "club": null,
+    "wikidataId": "Q374047",
+    "source": "wikipedia-grand-slam-singles-champions",
+    "wikipediaTitle": "Adrian Quist"
+  },
+  {
+    "id": "adriano-panatta",
+    "name": "Adriano Panatta",
+    "sport": "Tennis",
+    "country": "Unknown",
+    "club": null,
+    "wikidataId": "Q375938",
+    "source": "wikipedia-grand-slam-singles-champions",
+    "wikipediaTitle": "Adriano Panatta"
+  },
+  {
+    "id": "albert-costa",
+    "name": "Albert Costa",
+    "sport": "Tennis",
+    "country": "Unknown",
+    "club": null,
+    "wikidataId": "Q317828",
+    "source": "wikipedia-grand-slam-singles-champions",
+    "wikipediaTitle": "Albert Costa"
+  },
+  {
+    "id": "alex-olmedo",
+    "name": "Alex Olmedo",
+    "sport": "Tennis",
+    "country": "Unknown",
+    "club": null,
+    "wikidataId": "Q734544",
+    "source": "wikipedia-grand-slam-singles-champions",
+    "wikipediaTitle": "Alex Olmedo"
+  },
+  {
+    "id": "algernon-kingscote",
+    "name": "Algernon Kingscote",
+    "sport": "Tennis",
+    "country": "Unknown",
+    "club": null,
+    "wikidataId": "Q719277",
+    "source": "wikipedia-grand-slam-singles-champions",
+    "wikipediaTitle": "Algernon Kingscote"
+  },
+  {
+    "id": "alice-marble",
+    "name": "Alice Marble",
+    "sport": "Tennis",
+    "country": "Unknown",
+    "club": null,
+    "wikidataId": "Q54535",
+    "source": "wikipedia-grand-slam-singles-champions",
+    "wikipediaTitle": "Alice Marble"
+  },
+  {
+    "id": "aline-terry",
+    "name": "Aline Terry",
+    "sport": "Tennis",
+    "country": "Unknown",
+    "club": null,
+    "wikidataId": "Q333104",
+    "source": "wikipedia-grand-slam-singles-champions",
+    "wikipediaTitle": "Aline Terry"
+  },
+  {
+    "id": "amelie-mauresmo",
+    "name": "Amélie Mauresmo",
+    "sport": "Tennis",
+    "country": "Unknown",
+    "club": null,
+    "wikidataId": "Q180872",
+    "source": "wikipedia-grand-slam-singles-champions",
+    "wikipediaTitle": "Amélie Mauresmo"
+  },
+  {
+    "id": "ana-ivanovic",
+    "name": "Ana Ivanovic",
+    "sport": "Tennis",
+    "country": "Unknown",
+    "club": null,
+    "wikidataId": "Q30758",
+    "source": "wikipedia-grand-slam-singles-champions",
+    "wikipediaTitle": "Ana Ivanovic"
+  },
+  {
+    "id": "anastasia-myskina",
+    "name": "Anastasia Myskina",
+    "sport": "Tennis",
+    "country": "Unknown",
+    "club": null,
+    "wikidataId": "Q203591",
+    "source": "wikipedia-grand-slam-singles-champions",
+    "wikipediaTitle": "Anastasia Myskina"
+  },
+  {
+    "id": "andres-gimeno",
+    "name": "Andrés Gimeno",
+    "sport": "Tennis",
+    "country": "Unknown",
+    "club": null,
+    "wikidataId": "Q315958",
+    "source": "wikipedia-grand-slam-singles-champions",
+    "wikipediaTitle": "Andrés Gimeno"
+  },
+  {
+    "id": "angela-mortimer",
+    "name": "Angela Mortimer",
+    "sport": "Tennis",
+    "country": "Unknown",
+    "club": null,
+    "wikidataId": "Q241727",
+    "source": "wikipedia-grand-slam-singles-champions",
+    "wikipediaTitle": "Angela Mortimer"
+  },
+  {
+    "id": "angelique-kerber",
+    "name": "Angelique Kerber",
+    "sport": "Tennis",
+    "country": "Unknown",
+    "club": null,
+    "wikidataId": "Q77178",
+    "source": "wikipedia-grand-slam-singles-champions",
+    "wikipediaTitle": "Angelique Kerber"
+  },
+  {
+    "id": "anita-lizana",
+    "name": "Anita Lizana",
+    "sport": "Tennis",
+    "country": "Unknown",
+    "club": null,
+    "wikidataId": "Q447534",
+    "source": "wikipedia-grand-slam-singles-champions",
+    "wikipediaTitle": "Anita Lizana"
+  },
+  {
+    "id": "ann-jones",
+    "name": "Ann Jones",
+    "sport": "Tennis",
+    "country": "Unknown",
+    "club": null,
+    "wikidataId": "Q259356",
+    "source": "wikipedia-grand-slam-singles-champions",
+    "wikipediaTitle": "Ann Jones (tennis)"
+  },
+  {
+    "id": "arantxa-sanchez-vicario",
+    "name": "Arantxa Sánchez Vicario",
+    "sport": "Tennis",
+    "country": "Unknown",
+    "club": null,
+    "wikidataId": "Q188080",
+    "source": "wikipedia-grand-slam-singles-champions",
+    "wikipediaTitle": "Arantxa Sánchez Vicario"
+  },
+  {
+    "id": "art-larsen",
+    "name": "Art Larsen",
+    "sport": "Tennis",
+    "country": "Unknown",
+    "club": null,
+    "wikidataId": "Q54531",
+    "source": "wikipedia-grand-slam-singles-champions",
+    "wikipediaTitle": "Art Larsen"
+  },
+  {
+    "id": "arthur-gore",
+    "name": "Arthur Gore",
+    "sport": "Tennis",
+    "country": "Unknown",
+    "club": null,
+    "wikidataId": "Q503183",
+    "source": "wikipedia-grand-slam-singles-champions",
+    "wikipediaTitle": "Arthur Gore (tennis)"
+  },
+  {
+    "id": "arthur-o-hara-wood",
+    "name": "Arthur O'Hara Wood",
+    "sport": "Tennis",
+    "country": "Unknown",
+    "club": null,
+    "wikidataId": "Q710891",
+    "source": "wikipedia-grand-slam-singles-champions",
+    "wikipediaTitle": "Arthur O'Hara Wood"
+  },
+  {
+    "id": "ashley-cooper",
+    "name": "Ashley Cooper",
+    "sport": "Tennis",
+    "country": "Unknown",
+    "club": null,
+    "wikidataId": "Q712208",
+    "source": "wikipedia-grand-slam-singles-champions",
+    "wikipediaTitle": "Ashley Cooper (tennis)"
+  },
+  {
+    "id": "beals-wright",
+    "name": "Beals Wright",
+    "sport": "Tennis",
+    "country": "Unknown",
+    "club": null,
+    "wikidataId": "Q499557",
+    "source": "wikipedia-grand-slam-singles-champions",
+    "wikipediaTitle": "Beals Wright"
+  },
+  {
+    "id": "bertha-townsend",
+    "name": "Bertha Townsend",
+    "sport": "Tennis",
+    "country": "Unknown",
+    "club": null,
+    "wikidataId": "Q453061",
+    "source": "wikipedia-grand-slam-singles-champions",
+    "wikipediaTitle": "Bertha Townsend"
+  },
+  {
+    "id": "beryl-penrose",
+    "name": "Beryl Penrose",
+    "sport": "Tennis",
+    "country": "Unknown",
+    "club": null,
+    "wikidataId": "Q447514",
+    "source": "wikipedia-grand-slam-singles-champions",
+    "wikipediaTitle": "Beryl Penrose"
+  },
+  {
+    "id": "betty-nuthall",
+    "name": "Betty Nuthall",
+    "sport": "Tennis",
+    "country": "Unknown",
+    "club": null,
+    "wikidataId": "Q467476",
+    "source": "wikipedia-grand-slam-singles-champions",
+    "wikipediaTitle": "Betty Nuthall"
+  },
+  {
+    "id": "bianca-andreescu",
+    "name": "Bianca Andreescu",
+    "sport": "Tennis",
+    "country": "Unknown",
+    "club": null,
+    "wikidataId": "Q22957410",
+    "source": "wikipedia-grand-slam-singles-champions",
+    "wikipediaTitle": "Bianca Andreescu"
+  },
+  {
+    "id": "bill-bowrey",
+    "name": "Bill Bowrey",
+    "sport": "Tennis",
+    "country": "Unknown",
+    "club": null,
+    "wikidataId": "Q577531",
+    "source": "wikipedia-grand-slam-singles-champions",
+    "wikipediaTitle": "Bill Bowrey"
+  },
+  {
+    "id": "blanche-bingley",
+    "name": "Blanche Bingley",
+    "sport": "Tennis",
+    "country": "Unknown",
+    "club": null,
+    "wikidataId": "Q273468",
+    "source": "wikipedia-grand-slam-singles-champions",
+    "wikipediaTitle": "Blanche Bingley"
+  },
+  {
+    "id": "bobby-riggs",
+    "name": "Bobby Riggs",
+    "sport": "Tennis",
+    "country": "Unknown",
+    "club": null,
+    "wikidataId": "Q54539",
+    "source": "wikipedia-grand-slam-singles-champions",
+    "wikipediaTitle": "Bobby Riggs"
+  },
+  {
+    "id": "brian-teacher",
+    "name": "Brian Teacher",
+    "sport": "Tennis",
+    "country": "Unknown",
+    "club": null,
+    "wikidataId": "Q54683",
+    "source": "wikipedia-grand-slam-singles-champions",
+    "wikipediaTitle": "Brian Teacher"
+  },
+  {
+    "id": "budge-patty",
+    "name": "Budge Patty",
+    "sport": "Tennis",
+    "country": "Unknown",
+    "club": null,
+    "wikidataId": "Q54549",
+    "source": "wikipedia-grand-slam-singles-champions",
+    "wikipediaTitle": "Budge Patty"
+  },
+  {
+    "id": "carlos-moya",
+    "name": "Carlos Moyá",
+    "sport": "Tennis",
+    "country": "Unknown",
+    "club": null,
+    "wikidataId": "Q193361",
+    "source": "wikipedia-grand-slam-singles-champions",
+    "wikipediaTitle": "Carlos Moyá"
+  },
+  {
+    "id": "caroline-wozniacki",
+    "name": "Caroline Wozniacki",
+    "sport": "Tennis",
+    "country": "Unknown",
+    "club": null,
+    "wikidataId": "Q30767",
+    "source": "wikipedia-grand-slam-singles-champions",
+    "wikipediaTitle": "Caroline Wozniacki"
+  },
+  {
+    "id": "charlotte-cooper",
+    "name": "Charlotte Cooper",
+    "sport": "Tennis",
+    "country": "Unknown",
+    "club": null,
+    "wikidataId": "Q233815",
+    "source": "wikipedia-grand-slam-singles-champions",
+    "wikipediaTitle": "Charlotte Cooper (tennis)"
+  },
+  {
+    "id": "chris-o-neil",
+    "name": "Chris O'Neil",
+    "sport": "Tennis",
+    "country": "Unknown",
+    "club": null,
+    "wikidataId": "Q289404",
+    "source": "wikipedia-grand-slam-singles-champions",
+    "wikipediaTitle": "Chris O'Neil (tennis)"
+  },
+  {
+    "id": "christine-truman",
+    "name": "Christine Truman",
+    "sport": "Tennis",
+    "country": "Unknown",
+    "club": null,
+    "wikidataId": "Q292954",
+    "source": "wikipedia-grand-slam-singles-champions",
+    "wikipediaTitle": "Christine Truman"
+  },
+  {
+    "id": "chuck-mckinley",
+    "name": "Chuck McKinley",
+    "sport": "Tennis",
+    "country": "Unknown",
+    "club": null,
+    "wikidataId": "Q54540",
+    "source": "wikipedia-grand-slam-singles-champions",
+    "wikipediaTitle": "Chuck McKinley"
+  },
+  {
+    "id": "colin-gregory",
+    "name": "Colin Gregory",
+    "sport": "Tennis",
+    "country": "Unknown",
+    "club": null,
+    "wikidataId": "Q722768",
+    "source": "wikipedia-grand-slam-singles-champions",
+    "wikipediaTitle": "Colin Gregory"
+  },
+  {
+    "id": "conchita-martinez",
+    "name": "Conchita Martínez",
+    "sport": "Tennis",
+    "country": "Unknown",
+    "club": null,
+    "wikidataId": "Q232618",
+    "source": "wikipedia-grand-slam-singles-champions",
+    "wikipediaTitle": "Conchita Martínez"
+  },
+  {
+    "id": "coral-buttsworth",
+    "name": "Coral Buttsworth",
+    "sport": "Tennis",
+    "country": "Unknown",
+    "club": null,
+    "wikidataId": "Q272271",
+    "source": "wikipedia-grand-slam-singles-champions",
+    "wikipediaTitle": "Coral Buttsworth"
+  },
+  {
+    "id": "daphne-akhurst",
+    "name": "Daphne Akhurst",
+    "sport": "Tennis",
+    "country": "Unknown",
+    "club": null,
+    "wikidataId": "Q436592",
+    "source": "wikipedia-grand-slam-singles-champions",
+    "wikipediaTitle": "Daphne Akhurst"
+  },
+  {
+    "id": "dinny-pails",
+    "name": "Dinny Pails",
+    "sport": "Tennis",
+    "country": "Unknown",
+    "club": null,
+    "wikidataId": "Q1226602",
+    "source": "wikipedia-grand-slam-singles-champions",
+    "wikipediaTitle": "Dinny Pails"
+  },
+  {
+    "id": "don-mcneill",
+    "name": "Don McNeill",
+    "sport": "Tennis",
+    "country": "Unknown",
+    "club": null,
+    "wikidataId": "Q491358",
+    "source": "wikipedia-grand-slam-singles-champions",
+    "wikipediaTitle": "Don McNeill (tennis)"
+  },
+  {
+    "id": "dora-boothby",
+    "name": "Dora Boothby",
+    "sport": "Tennis",
+    "country": "Unknown",
+    "club": null,
+    "wikidataId": "Q270974",
+    "source": "wikipedia-grand-slam-singles-champions",
+    "wikipediaTitle": "Dora Boothby"
+  },
+  {
+    "id": "edgar-moon",
+    "name": "Edgar Moon",
+    "sport": "Tennis",
+    "country": "Unknown",
+    "club": null,
+    "wikidataId": "Q489908",
+    "source": "wikipedia-grand-slam-singles-champions",
+    "wikipediaTitle": "Edgar Moon"
+  },
+  {
+    "id": "elisabeth-moore",
+    "name": "Elisabeth Moore",
+    "sport": "Tennis",
+    "country": "Unknown",
+    "club": null,
+    "wikidataId": "Q467237",
+    "source": "wikipedia-grand-slam-singles-champions",
+    "wikipediaTitle": "Elisabeth Moore"
+  },
+  {
+    "id": "ellen-hansell",
+    "name": "Ellen Hansell",
+    "sport": "Tennis",
+    "country": "Unknown",
+    "club": null,
+    "wikidataId": "Q273594",
+    "source": "wikipedia-grand-slam-singles-champions",
+    "wikipediaTitle": "Ellen Hansell"
+  },
+  {
+    "id": "ellen-roosevelt",
+    "name": "Ellen Roosevelt",
+    "sport": "Tennis",
+    "country": "Unknown",
+    "club": null,
+    "wikidataId": "Q436000",
+    "source": "wikipedia-grand-slam-singles-champions",
+    "wikipediaTitle": "Ellen Roosevelt"
+  },
+  {
+    "id": "emily-hood-westacott",
+    "name": "Emily Hood Westacott",
+    "sport": "Tennis",
+    "country": "Unknown",
+    "club": null,
+    "wikidataId": "Q433409",
+    "source": "wikipedia-grand-slam-singles-champions",
+    "wikipediaTitle": "Emily Hood Westacott"
+  },
+  {
+    "id": "ernest-renshaw",
+    "name": "Ernest Renshaw",
+    "sport": "Tennis",
+    "country": "Unknown",
+    "club": null,
+    "wikidataId": "Q505764",
+    "source": "wikipedia-grand-slam-singles-champions",
+    "wikipediaTitle": "Ernest Renshaw"
+  },
+  {
+    "id": "ernie-parker",
+    "name": "Ernie Parker",
+    "sport": "Tennis",
+    "country": "Unknown",
+    "club": null,
+    "wikidataId": "Q1356947",
+    "source": "wikipedia-grand-slam-singles-champions",
+    "wikipediaTitle": "Ernie Parker"
+  },
+  {
+    "id": "esna-boyd",
+    "name": "Esna Boyd",
+    "sport": "Tennis",
+    "country": "Unknown",
+    "club": null,
+    "wikidataId": "Q267064",
+    "source": "wikipedia-grand-slam-singles-champions",
+    "wikipediaTitle": "Esna Boyd"
+  },
+  {
+    "id": "ethel-thomson-larcombe",
+    "name": "Ethel Thomson Larcombe",
+    "sport": "Tennis",
+    "country": "Unknown",
+    "club": null,
+    "wikidataId": "Q267352",
+    "source": "wikipedia-grand-slam-singles-champions",
+    "wikipediaTitle": "Ethel Thomson Larcombe"
+  },
+  {
+    "id": "evelyn-sears",
+    "name": "Evelyn Sears",
+    "sport": "Tennis",
+    "country": "Unknown",
+    "club": null,
+    "wikidataId": "Q508925",
+    "source": "wikipedia-grand-slam-singles-champions",
+    "wikipediaTitle": "Evelyn Sears"
+  },
+  {
+    "id": "evonne-goolagong-cawley",
+    "name": "Evonne Goolagong Cawley",
+    "sport": "Tennis",
+    "country": "Unknown",
+    "club": null,
+    "wikidataId": "Q228559",
+    "source": "wikipedia-grand-slam-singles-champions",
+    "wikipediaTitle": "Evonne Goolagong Cawley"
+  },
+  {
+    "id": "flavia-pennetta",
+    "name": "Flavia Pennetta",
+    "sport": "Tennis",
+    "country": "Unknown",
+    "club": null,
+    "wikidataId": "Q207528",
+    "source": "wikipedia-grand-slam-singles-champions",
+    "wikipediaTitle": "Flavia Pennetta"
+  },
+  {
+    "id": "francesca-schiavone",
+    "name": "Francesca Schiavone",
+    "sport": "Tennis",
+    "country": "Unknown",
+    "club": null,
+    "wikidataId": "Q188107",
+    "source": "wikipedia-grand-slam-singles-champions",
+    "wikipediaTitle": "Francesca Schiavone"
+  },
+  {
+    "id": "frank-hadow",
+    "name": "Frank Hadow",
+    "sport": "Tennis",
+    "country": "Unknown",
+    "club": null,
+    "wikidataId": "Q469922",
+    "source": "wikipedia-grand-slam-singles-champions",
+    "wikipediaTitle": "Frank Hadow"
+  },
+  {
+    "id": "frank-parker",
+    "name": "Frank Parker",
+    "sport": "Tennis",
+    "country": "Unknown",
+    "club": null,
+    "wikidataId": "Q963755",
+    "source": "wikipedia-grand-slam-singles-champions",
+    "wikipediaTitle": "Frank Parker (tennis)"
+  },
+  {
+    "id": "frank-sedgman",
+    "name": "Frank Sedgman",
+    "sport": "Tennis",
+    "country": "Unknown",
+    "club": null,
+    "wikidataId": "Q962049",
+    "source": "wikipedia-grand-slam-singles-champions",
+    "wikipediaTitle": "Frank Sedgman"
+  },
+  {
+    "id": "francoise-durr",
+    "name": "Françoise Dürr",
+    "sport": "Tennis",
+    "country": "Unknown",
+    "club": null,
+    "wikidataId": "Q263134",
+    "source": "wikipedia-grand-slam-singles-champions",
+    "wikipediaTitle": "Françoise Dürr"
+  },
+  {
+    "id": "fred-alexander",
+    "name": "Fred Alexander",
+    "sport": "Tennis",
+    "country": "Unknown",
+    "club": null,
+    "wikidataId": "Q1333525",
+    "source": "wikipedia-grand-slam-singles-champions",
+    "wikipediaTitle": "Fred Alexander"
+  },
+  {
+    "id": "fred-perry",
+    "name": "Fred Perry",
+    "sport": "Tennis",
+    "country": "Unknown",
+    "club": null,
+    "wikidataId": "Q312639",
+    "source": "wikipedia-grand-slam-singles-champions",
+    "wikipediaTitle": "Fred Perry"
+  },
+  {
+    "id": "frederick-hovey",
+    "name": "Frederick Hovey",
+    "sport": "Tennis",
+    "country": "Unknown",
+    "club": null,
+    "wikidataId": "Q1452382",
+    "source": "wikipedia-grand-slam-singles-champions",
+    "wikipediaTitle": "Frederick Hovey"
+  },
+  {
+    "id": "garbine-muguruza",
+    "name": "Garbiñe Muguruza",
+    "sport": "Tennis",
+    "country": "Unknown",
+    "club": null,
+    "wikidataId": "Q34276",
+    "source": "wikipedia-grand-slam-singles-champions",
+    "wikipediaTitle": "Garbiñe Muguruza"
+  },
+  {
+    "id": "gaston-gaudio",
+    "name": "Gastón Gaudio",
+    "sport": "Tennis",
+    "country": "Unknown",
+    "club": null,
+    "wikidataId": "Q299960",
+    "source": "wikipedia-grand-slam-singles-champions",
+    "wikipediaTitle": "Gastón Gaudio"
+  },
+  {
+    "id": "geoff-hughes",
+    "name": "Geoff Hughes",
+    "sport": "Tennis",
+    "country": "Unknown",
+    "club": null,
+    "wikidataId": "Q20666681",
+    "source": "wikipedia-grand-slam-singles-champions",
+    "wikipediaTitle": "Geoff Hughes"
+  },
+  {
+    "id": "gerald-patterson",
+    "name": "Gerald Patterson",
+    "sport": "Tennis",
+    "country": "Unknown",
+    "club": null,
+    "wikidataId": "Q730856",
+    "source": "wikipedia-grand-slam-singles-champions",
+    "wikipediaTitle": "Gerald Patterson"
+  },
+  {
+    "id": "goran-ivanisevic",
+    "name": "Goran Ivanišević",
+    "sport": "Tennis",
+    "country": "Unknown",
+    "club": null,
+    "wikidataId": "Q204279",
+    "source": "wikipedia-grand-slam-singles-champions",
+    "wikipediaTitle": "Goran Ivanišević"
+  },
+  {
+    "id": "gordon-lowe",
+    "name": "Gordon Lowe",
+    "sport": "Tennis",
+    "country": "Unknown",
+    "club": null,
+    "wikidataId": "Q1371287",
+    "source": "wikipedia-grand-slam-singles-champions",
+    "wikipediaTitle": "Gordon Lowe"
+  },
+  {
+    "id": "guillermo-vilas",
+    "name": "Guillermo Vilas",
+    "sport": "Tennis",
+    "country": "Unknown",
+    "club": null,
+    "wikidataId": "Q201515",
+    "source": "wikipedia-grand-slam-singles-champions",
+    "wikipediaTitle": "Guillermo Vilas"
+  },
+  {
+    "id": "gustavo-kuerten",
+    "name": "Gustavo Kuerten",
+    "sport": "Tennis",
+    "country": "Unknown",
+    "club": null,
+    "wikidataId": "Q190723",
+    "source": "wikipedia-grand-slam-singles-champions",
+    "wikipediaTitle": "Gustavo Kuerten"
+  },
+  {
+    "id": "hana-mandlikova",
+    "name": "Hana Mandlíková",
+    "sport": "Tennis",
+    "country": "Unknown",
+    "club": null,
+    "wikidataId": "Q255011",
+    "source": "wikipedia-grand-slam-singles-champions",
+    "wikipediaTitle": "Hana Mandlíková"
+  },
+  {
+    "id": "harold-mahony",
+    "name": "Harold Mahony",
+    "sport": "Tennis",
+    "country": "Unknown",
+    "club": null,
+    "wikidataId": "Q465911",
+    "source": "wikipedia-grand-slam-singles-champions",
+    "wikipediaTitle": "Harold Mahony"
+  },
+  {
+    "id": "hazel-hotchkiss-wightman",
+    "name": "Hazel Hotchkiss Wightman",
+    "sport": "Tennis",
+    "country": "Unknown",
+    "club": null,
+    "wikidataId": "Q273519",
+    "source": "wikipedia-grand-slam-singles-champions",
+    "wikipediaTitle": "Hazel Hotchkiss Wightman"
+  },
+  {
+    "id": "helen-homans",
+    "name": "Helen Homans",
+    "sport": "Tennis",
+    "country": "Unknown",
+    "club": null,
+    "wikidataId": "Q508900",
+    "source": "wikipedia-grand-slam-singles-champions",
+    "wikipediaTitle": "Helen Homans"
+  },
+  {
+    "id": "helen-wills",
+    "name": "Helen Wills",
+    "sport": "Tennis",
+    "country": "Unknown",
+    "club": null,
+    "wikidataId": "Q54543",
+    "source": "wikipedia-grand-slam-singles-champions",
+    "wikipediaTitle": "Helen Wills"
+  },
+  {
+    "id": "helena-r-hellwig-pouch",
+    "name": "Helena R. Hellwig Pouch",
+    "sport": "Tennis",
+    "country": "Unknown",
+    "club": null,
+    "wikidataId": "Q462178",
+    "source": "wikipedia-grand-slam-singles-champions",
+    "wikipediaTitle": "Helena R. Hellwig Pouch"
+  },
+  {
+    "id": "henner-henkel",
+    "name": "Henner Henkel",
+    "sport": "Tennis",
+    "country": "Unknown",
+    "club": null,
+    "wikidataId": "Q647833",
+    "source": "wikipedia-grand-slam-singles-champions",
+    "wikipediaTitle": "Henner Henkel"
+  },
+  {
+    "id": "henri-cochet",
+    "name": "Henri Cochet",
+    "sport": "Tennis",
+    "country": "Unknown",
+    "club": null,
+    "wikidataId": "Q371971",
+    "source": "wikipedia-grand-slam-singles-champions",
+    "wikipediaTitle": "Henri Cochet"
+  },
+  {
+    "id": "henry-slocum",
+    "name": "Henry Slocum",
+    "sport": "Tennis",
+    "country": "Unknown",
+    "club": null,
+    "wikidataId": "Q1348581",
+    "source": "wikipedia-grand-slam-singles-champions",
+    "wikipediaTitle": "Henry Slocum (tennis)"
+  },
+  {
+    "id": "herbert-lawford",
+    "name": "Herbert Lawford",
+    "sport": "Tennis",
+    "country": "Unknown",
+    "club": null,
+    "wikidataId": "Q534897",
+    "source": "wikipedia-grand-slam-singles-champions",
+    "wikipediaTitle": "Herbert Lawford"
+  },
+  {
+    "id": "holcombe-ward",
+    "name": "Holcombe Ward",
+    "sport": "Tennis",
+    "country": "Unknown",
+    "club": null,
+    "wikidataId": "Q493765",
+    "source": "wikipedia-grand-slam-singles-champions",
+    "wikipediaTitle": "Holcombe Ward"
+  },
+  {
+    "id": "horace-rice",
+    "name": "Horace Rice",
+    "sport": "Tennis",
+    "country": "Unknown",
+    "club": null,
+    "wikidataId": "Q1371263",
+    "source": "wikipedia-grand-slam-singles-champions",
+    "wikipediaTitle": "Horace Rice"
+  },
+  {
+    "id": "iva-majoli",
+    "name": "Iva Majoli",
+    "sport": "Tennis",
+    "country": "Unknown",
+    "club": null,
+    "wikidataId": "Q232472",
+    "source": "wikipedia-grand-slam-singles-champions",
+    "wikipediaTitle": "Iva Majoli"
+  },
+  {
+    "id": "jack-crawford",
+    "name": "Jack Crawford",
+    "sport": "Tennis",
+    "country": "Unknown",
+    "club": null,
+    "wikidataId": "Q376581",
+    "source": "wikipedia-grand-slam-singles-champions",
+    "wikipediaTitle": "Jack Crawford (tennis)"
+  },
+  {
+    "id": "jack-kramer",
+    "name": "Jack Kramer",
+    "sport": "Tennis",
+    "country": "Unknown",
+    "club": null,
+    "wikidataId": "Q54529",
+    "source": "wikipedia-grand-slam-singles-champions",
+    "wikipediaTitle": "Jack Kramer"
+  },
+  {
+    "id": "james-cecil-parke",
+    "name": "James Cecil Parke",
+    "sport": "Tennis",
+    "country": "Unknown",
+    "club": null,
+    "wikidataId": "Q1255252",
+    "source": "wikipedia-grand-slam-singles-champions",
+    "wikipediaTitle": "James Cecil Parke"
+  },
+  {
+    "id": "jan-kodes",
+    "name": "Jan Kodeš",
+    "sport": "Tennis",
+    "country": "Unknown",
+    "club": null,
+    "wikidataId": "Q317431",
+    "source": "wikipedia-grand-slam-singles-champions",
+    "wikipediaTitle": "Jan Kodeš"
+  },
+  {
+    "id": "jana-novotna",
+    "name": "Jana Novotná",
+    "sport": "Tennis",
+    "country": "Unknown",
+    "club": null,
+    "wikidataId": "Q229121",
+    "source": "wikipedia-grand-slam-singles-champions",
+    "wikipediaTitle": "Jana Novotná"
+  },
+  {
+    "id": "jaroslav-drobny",
+    "name": "Jaroslav Drobný",
+    "sport": "Tennis",
+    "country": "Unknown",
+    "club": null,
+    "wikidataId": "Q365518",
+    "source": "wikipedia-grand-slam-singles-champions",
+    "wikipediaTitle": "Jaroslav Drobný"
+  },
+  {
+    "id": "jean-borotra",
+    "name": "Jean Borotra",
+    "sport": "Tennis",
+    "country": "Unknown",
+    "club": null,
+    "wikidataId": "Q327268",
+    "source": "wikipedia-grand-slam-singles-champions",
+    "wikipediaTitle": "Jean Borotra"
+  },
+  {
+    "id": "jelena-ostapenko",
+    "name": "Jeļena Ostapenko",
+    "sport": "Tennis",
+    "country": "Unknown",
+    "club": null,
+    "wikidataId": "Q5551564",
+    "source": "wikipedia-grand-slam-singles-champions",
+    "wikipediaTitle": "Jeļena Ostapenko"
+  },
+  {
+    "id": "joan-hartigan",
+    "name": "Joan Hartigan",
+    "sport": "Tennis",
+    "country": "Unknown",
+    "club": null,
+    "wikidataId": "Q434867",
+    "source": "wikipedia-grand-slam-singles-champions",
+    "wikipediaTitle": "Joan Hartigan"
+  },
+  {
+    "id": "joe-hunt",
+    "name": "Joe Hunt",
+    "sport": "Tennis",
+    "country": "Unknown",
+    "club": null,
+    "wikidataId": "Q373538",
+    "source": "wikipedia-grand-slam-singles-champions",
+    "wikipediaTitle": "Joe Hunt"
+  },
+  {
+    "id": "johan-kriek",
+    "name": "Johan Kriek",
+    "sport": "Tennis",
+    "country": "Unknown",
+    "club": null,
+    "wikidataId": "Q54530",
+    "source": "wikipedia-grand-slam-singles-champions",
+    "wikipediaTitle": "Johan Kriek"
+  },
+  {
+    "id": "john-bromwich",
+    "name": "John Bromwich",
+    "sport": "Tennis",
+    "country": "Unknown",
+    "club": null,
+    "wikidataId": "Q928386",
+    "source": "wikipedia-grand-slam-singles-champions",
+    "wikipediaTitle": "John Bromwich"
+  },
+  {
+    "id": "john-hartley",
+    "name": "John Hartley",
+    "sport": "Tennis",
+    "country": "Unknown",
+    "club": null,
+    "wikidataId": "Q538191",
+    "source": "wikipedia-grand-slam-singles-champions",
+    "wikipediaTitle": "John Hartley (tennis)"
+  },
+  {
+    "id": "john-hawkes",
+    "name": "John Hawkes",
+    "sport": "Tennis",
+    "country": "Unknown",
+    "club": null,
+    "wikidataId": "Q722783",
+    "source": "wikipedia-grand-slam-singles-champions",
+    "wikipediaTitle": "John Hawkes (tennis)"
+  },
+  {
+    "id": "john-newcombe",
+    "name": "John Newcombe",
+    "sport": "Tennis",
+    "country": "Unknown",
+    "club": null,
+    "wikidataId": "Q312464",
+    "source": "wikipedia-grand-slam-singles-champions",
+    "wikipediaTitle": "John Newcombe"
+  },
+  {
+    "id": "joshua-pim",
+    "name": "Joshua Pim",
+    "sport": "Tennis",
+    "country": "Unknown",
+    "club": null,
+    "wikidataId": "Q711192",
+    "source": "wikipedia-grand-slam-singles-champions",
+    "wikipediaTitle": "Joshua Pim"
+  },
+  {
+    "id": "juan-carlos-ferrero",
+    "name": "Juan Carlos Ferrero",
+    "sport": "Tennis",
+    "country": "Unknown",
+    "club": null,
+    "wikidataId": "Q185722",
+    "source": "wikipedia-grand-slam-singles-champions",
+    "wikipediaTitle": "Juan Carlos Ferrero"
+  },
+  {
+    "id": "juan-martin-del-potro",
+    "name": "Juan Martín del Potro",
+    "sport": "Tennis",
+    "country": "Unknown",
+    "club": null,
+    "wikidataId": "Q180535",
+    "source": "wikipedia-grand-slam-singles-champions",
+    "wikipediaTitle": "Juan Martín del Potro"
+  },
+  {
+    "id": "juliette-atkinson",
+    "name": "Juliette Atkinson",
+    "sport": "Tennis",
+    "country": "Unknown",
+    "club": null,
+    "wikidataId": "Q292962",
+    "source": "wikipedia-grand-slam-singles-champions",
+    "wikipediaTitle": "Juliette Atkinson"
+  },
+  {
+    "id": "jozsef-asboth",
+    "name": "József Asbóth",
+    "sport": "Tennis",
+    "country": "Unknown",
+    "club": null,
+    "wikidataId": "Q304729",
+    "source": "wikipedia-grand-slam-singles-champions",
+    "wikipediaTitle": "József Asbóth"
+  },
+  {
+    "id": "karen-susman",
+    "name": "Karen Susman",
+    "sport": "Tennis",
+    "country": "Unknown",
+    "club": null,
+    "wikidataId": "Q54674",
+    "source": "wikipedia-grand-slam-singles-champions",
+    "wikipediaTitle": "Karen Susman"
+  },
+  {
+    "id": "kathleen-mckane-godfree",
+    "name": "Kathleen McKane Godfree",
+    "sport": "Tennis",
+    "country": "Unknown",
+    "club": null,
+    "wikidataId": "Q253520",
+    "source": "wikipedia-grand-slam-singles-champions",
+    "wikipediaTitle": "Kathleen McKane Godfree"
+  },
+  {
+    "id": "kea-bouman",
+    "name": "Kea Bouman",
+    "sport": "Tennis",
+    "country": "Unknown",
+    "club": null,
+    "wikidataId": "Q266506",
+    "source": "wikipedia-grand-slam-singles-champions",
+    "wikipediaTitle": "Kea Bouman"
+  },
+  {
+    "id": "ken-mcgregor",
+    "name": "Ken McGregor",
+    "sport": "Tennis",
+    "country": "Unknown",
+    "club": null,
+    "wikidataId": "Q712779",
+    "source": "wikipedia-grand-slam-singles-champions",
+    "wikipediaTitle": "Ken McGregor"
+  },
+  {
+    "id": "ken-rosewall",
+    "name": "Ken Rosewall",
+    "sport": "Tennis",
+    "country": "Unknown",
+    "club": null,
+    "wikidataId": "Q312728",
+    "source": "wikipedia-grand-slam-singles-champions",
+    "wikipediaTitle": "Ken Rosewall"
+  },
+  {
+    "id": "kerry-melville",
+    "name": "Kerry Melville",
+    "sport": "Tennis",
+    "country": "Unknown",
+    "club": null,
+    "wikidataId": "Q259288",
+    "source": "wikipedia-grand-slam-singles-champions",
+    "wikipediaTitle": "Kerry Melville"
+  },
+  {
+    "id": "laurence-doherty",
+    "name": "Laurence Doherty",
+    "sport": "Tennis",
+    "country": "Unknown",
+    "club": null,
+    "wikidataId": "Q355520",
+    "source": "wikipedia-grand-slam-singles-champions",
+    "wikipediaTitle": "Laurence Doherty"
+  },
+  {
+    "id": "lena-rice",
+    "name": "Lena Rice",
+    "sport": "Tennis",
+    "country": "Unknown",
+    "club": null,
+    "wikidataId": "Q267303",
+    "source": "wikipedia-grand-slam-singles-champions",
+    "wikipediaTitle": "Lena Rice"
+  },
+  {
+    "id": "lesley-turner-bowrey",
+    "name": "Lesley Turner Bowrey",
+    "sport": "Tennis",
+    "country": "Unknown",
+    "club": null,
+    "wikidataId": "Q263129",
+    "source": "wikipedia-grand-slam-singles-champions",
+    "wikipediaTitle": "Lesley Turner Bowrey"
+  },
+  {
+    "id": "lew-hoad",
+    "name": "Lew Hoad",
+    "sport": "Tennis",
+    "country": "Unknown",
+    "club": null,
+    "wikidataId": "Q162639",
+    "source": "wikipedia-grand-slam-singles-champions",
+    "wikipediaTitle": "Lew Hoad"
+  },
+  {
+    "id": "li-na",
+    "name": "Li Na",
+    "sport": "Tennis",
+    "country": "Unknown",
+    "club": null,
+    "wikidataId": "Q180446",
+    "source": "wikipedia-grand-slam-singles-champions",
+    "wikipediaTitle": "Li Na"
+  },
+  {
+    "id": "lleyton-hewitt",
+    "name": "Lleyton Hewitt",
+    "sport": "Tennis",
+    "country": "Unknown",
+    "club": null,
+    "wikidataId": "Q180104",
+    "source": "wikipedia-grand-slam-singles-champions",
+    "wikipediaTitle": "Lleyton Hewitt"
+  },
+  {
+    "id": "mabel-cahill",
+    "name": "Mabel Cahill",
+    "sport": "Tennis",
+    "country": "Unknown",
+    "club": null,
+    "wikidataId": "Q440851",
+    "source": "wikipedia-grand-slam-singles-champions",
+    "wikipediaTitle": "Mabel Cahill"
+  },
+  {
+    "id": "mal-anderson",
+    "name": "Mal Anderson",
+    "sport": "Tennis",
+    "country": "Unknown",
+    "club": null,
+    "wikidataId": "Q963687",
+    "source": "wikipedia-grand-slam-singles-champions",
+    "wikipediaTitle": "Mal Anderson"
+  },
+  {
+    "id": "malcolm-whitman",
+    "name": "Malcolm Whitman",
+    "sport": "Tennis",
+    "country": "Unknown",
+    "club": null,
+    "wikidataId": "Q742271",
+    "source": "wikipedia-grand-slam-singles-champions",
+    "wikipediaTitle": "Malcolm Whitman"
+  },
+  {
+    "id": "manuel-orantes",
+    "name": "Manuel Orantes",
+    "sport": "Tennis",
+    "country": "Unknown",
+    "club": null,
+    "wikidataId": "Q318569",
+    "source": "wikipedia-grand-slam-singles-champions",
+    "wikipediaTitle": "Manuel Orantes"
+  },
+  {
+    "id": "manuel-santana",
+    "name": "Manuel Santana",
+    "sport": "Tennis",
+    "country": "Unknown",
+    "club": null,
+    "wikidataId": "Q445602",
+    "source": "wikipedia-grand-slam-singles-champions",
+    "wikipediaTitle": "Manuel Santana"
+  },
+  {
+    "id": "marcel-bernard",
+    "name": "Marcel Bernard",
+    "sport": "Tennis",
+    "country": "Unknown",
+    "club": null,
+    "wikidataId": "Q1892978",
+    "source": "wikipedia-grand-slam-singles-champions",
+    "wikipediaTitle": "Marcel Bernard"
+  },
+  {
+    "id": "margaret-molesworth",
+    "name": "Margaret Molesworth",
+    "sport": "Tennis",
+    "country": "Unknown",
+    "club": null,
+    "wikidataId": "Q434437",
+    "source": "wikipedia-grand-slam-singles-champions",
+    "wikipediaTitle": "Margaret Molesworth"
+  },
+  {
+    "id": "margaret-scriven",
+    "name": "Margaret Scriven",
+    "sport": "Tennis",
+    "country": "Unknown",
+    "club": null,
+    "wikidataId": "Q447885",
+    "source": "wikipedia-grand-slam-singles-champions",
+    "wikipediaTitle": "Margaret Scriven"
+  },
+  {
+    "id": "maria-bueno",
+    "name": "Maria Bueno",
+    "sport": "Tennis",
+    "country": "Unknown",
+    "club": null,
+    "wikidataId": "Q233247",
+    "source": "wikipedia-grand-slam-singles-champions",
+    "wikipediaTitle": "Maria Bueno"
+  },
+  {
+    "id": "marin-cilic",
+    "name": "Marin Čilić",
+    "sport": "Tennis",
+    "country": "Unknown",
+    "club": null,
+    "wikidataId": "Q245241",
+    "source": "wikipedia-grand-slam-singles-champions",
+    "wikipediaTitle": "Marin Čilić"
+  },
+  {
+    "id": "marion-jones-farquhar",
+    "name": "Marion Jones Farquhar",
+    "sport": "Tennis",
+    "country": "Unknown",
+    "club": null,
+    "wikidataId": "Q266296",
+    "source": "wikipedia-grand-slam-singles-champions",
+    "wikipediaTitle": "Marion Jones Farquhar"
+  },
+  {
+    "id": "mark-edmondson",
+    "name": "Mark Edmondson",
+    "sport": "Tennis",
+    "country": "Unknown",
+    "club": null,
+    "wikidataId": "Q506606",
+    "source": "wikipedia-grand-slam-singles-champions",
+    "wikipediaTitle": "Mark Edmondson"
+  },
+  {
+    "id": "mary-carter-reitano",
+    "name": "Mary Carter Reitano",
+    "sport": "Tennis",
+    "country": "Unknown",
+    "club": null,
+    "wikidataId": "Q434596",
+    "source": "wikipedia-grand-slam-singles-champions",
+    "wikipediaTitle": "Mary Carter Reitano"
+  },
+  {
+    "id": "mary-pierce",
+    "name": "Mary Pierce",
+    "sport": "Tennis",
+    "country": "Unknown",
+    "club": null,
+    "wikidataId": "Q210695",
+    "source": "wikipedia-grand-slam-singles-champions",
+    "wikipediaTitle": "Mary Pierce"
+  },
+  {
+    "id": "maud-watson",
+    "name": "Maud Watson",
+    "sport": "Tennis",
+    "country": "Unknown",
+    "club": null,
+    "wikidataId": "Q262027",
+    "source": "wikipedia-grand-slam-singles-champions",
+    "wikipediaTitle": "Maud Watson"
+  },
+  {
+    "id": "maurice-mcloughlin",
+    "name": "Maurice McLoughlin",
+    "sport": "Tennis",
+    "country": "Unknown",
+    "club": null,
+    "wikidataId": "Q1911399",
+    "source": "wikipedia-grand-slam-singles-champions",
+    "wikipediaTitle": "Maurice McLoughlin"
+  },
+  {
+    "id": "mervyn-rose",
+    "name": "Mervyn Rose",
+    "sport": "Tennis",
+    "country": "Unknown",
+    "club": null,
+    "wikidataId": "Q913948",
+    "source": "wikipedia-grand-slam-singles-champions",
+    "wikipediaTitle": "Mervyn Rose"
+  },
+  {
+    "id": "mima-jausovec",
+    "name": "Mima Jaušovec",
+    "sport": "Tennis",
+    "country": "Unknown",
+    "club": null,
+    "wikidataId": "Q239728",
+    "source": "wikipedia-grand-slam-singles-champions",
+    "wikipediaTitle": "Mima Jaušovec"
+  },
+  {
+    "id": "molla-mallory",
+    "name": "Molla Mallory",
+    "sport": "Tennis",
+    "country": "Unknown",
+    "club": null,
+    "wikidataId": "Q268870",
+    "source": "wikipedia-grand-slam-singles-champions",
+    "wikipediaTitle": "Molla Mallory"
+  },
+  {
+    "id": "muriel-robb",
+    "name": "Muriel Robb",
+    "sport": "Tennis",
+    "country": "Unknown",
+    "club": null,
+    "wikidataId": "Q267308",
+    "source": "wikipedia-grand-slam-singles-champions",
+    "wikipediaTitle": "Muriel Robb"
+  },
+  {
+    "id": "myrtle-mcateer",
+    "name": "Myrtle McAteer",
+    "sport": "Tennis",
+    "country": "Unknown",
+    "club": null,
+    "wikidataId": "Q461088",
+    "source": "wikipedia-grand-slam-singles-champions",
+    "wikipediaTitle": "Myrtle McAteer"
+  },
+  {
+    "id": "nancy-richey",
+    "name": "Nancy Richey",
+    "sport": "Tennis",
+    "country": "Unknown",
+    "club": null,
+    "wikidataId": "Q54546",
+    "source": "wikipedia-grand-slam-singles-champions",
+    "wikipediaTitle": "Nancy Richey"
+  },
+  {
+    "id": "nancye-wynne-bolton",
+    "name": "Nancye Wynne Bolton",
+    "sport": "Tennis",
+    "country": "Unknown",
+    "club": null,
+    "wikidataId": "Q261983",
+    "source": "wikipedia-grand-slam-singles-champions",
+    "wikipediaTitle": "Nancye Wynne Bolton"
+  },
+  {
+    "id": "neale-fraser",
+    "name": "Neale Fraser",
+    "sport": "Tennis",
+    "country": "Unknown",
+    "club": null,
+    "wikidataId": "Q715173",
+    "source": "wikipedia-grand-slam-singles-champions",
+    "wikipediaTitle": "Neale Fraser"
+  },
+  {
+    "id": "nelly-landry",
+    "name": "Nelly Landry",
+    "sport": "Tennis",
+    "country": "Unknown",
+    "club": null,
+    "wikidataId": "Q273558",
+    "source": "wikipedia-grand-slam-singles-champions",
+    "wikipediaTitle": "Nelly Landry"
+  },
+  {
+    "id": "nicola-pietrangeli",
+    "name": "Nicola Pietrangeli",
+    "sport": "Tennis",
+    "country": "Unknown",
+    "club": null,
+    "wikidataId": "Q709909",
+    "source": "wikipedia-grand-slam-singles-champions",
+    "wikipediaTitle": "Nicola Pietrangeli"
+  },
+  {
+    "id": "norman-brookes",
+    "name": "Norman Brookes",
+    "sport": "Tennis",
+    "country": "Unknown",
+    "club": null,
+    "wikidataId": "Q709724",
+    "source": "wikipedia-grand-slam-singles-champions",
+    "wikipediaTitle": "Norman Brookes"
+  },
+  {
+    "id": "oliver-campbell",
+    "name": "Oliver Campbell",
+    "sport": "Tennis",
+    "country": "Unknown",
+    "club": null,
+    "wikidataId": "Q963083",
+    "source": "wikipedia-grand-slam-singles-champions",
+    "wikipediaTitle": "Oliver Campbell"
+  },
+  {
+    "id": "pat-cash",
+    "name": "Pat Cash",
+    "sport": "Tennis",
+    "country": "Unknown",
+    "club": null,
+    "wikidataId": "Q298644",
+    "source": "wikipedia-grand-slam-singles-champions",
+    "wikipediaTitle": "Pat Cash"
+  },
+  {
+    "id": "pat-o-hara-wood",
+    "name": "Pat O'Hara Wood",
+    "sport": "Tennis",
+    "country": "Unknown",
+    "club": null,
+    "wikidataId": "Q1361793",
+    "source": "wikipedia-grand-slam-singles-champions",
+    "wikipediaTitle": "Pat O'Hara Wood"
+  },
+  {
+    "id": "pat-rafter",
+    "name": "Pat Rafter",
+    "sport": "Tennis",
+    "country": "Unknown",
+    "club": null,
+    "wikidataId": "Q204068",
+    "source": "wikipedia-grand-slam-singles-champions",
+    "wikipediaTitle": "Pat Rafter"
+  },
+  {
+    "id": "patricia-canning-todd",
+    "name": "Patricia Canning Todd",
+    "sport": "Tennis",
+    "country": "Unknown",
+    "club": null,
+    "wikidataId": "Q434577",
+    "source": "wikipedia-grand-slam-singles-champions",
+    "wikipediaTitle": "Patricia Canning Todd"
+  },
+  {
+    "id": "petr-korda",
+    "name": "Petr Korda",
+    "sport": "Tennis",
+    "country": "Unknown",
+    "club": null,
+    "wikidataId": "Q312717",
+    "source": "wikipedia-grand-slam-singles-champions",
+    "wikipediaTitle": "Petr Korda"
+  },
+  {
+    "id": "petra-kvitova",
+    "name": "Petra Kvitová",
+    "sport": "Tennis",
+    "country": "Unknown",
+    "club": null,
+    "wikidataId": "Q30812",
+    "source": "wikipedia-grand-slam-singles-champions",
+    "wikipediaTitle": "Petra Kvitová"
+  },
+  {
+    "id": "rafael-osuna",
+    "name": "Rafael Osuna",
+    "sport": "Tennis",
+    "country": "Unknown",
+    "club": null,
+    "wikidataId": "Q960939",
+    "source": "wikipedia-grand-slam-singles-champions",
+    "wikipediaTitle": "Rafael Osuna"
+  },
+  {
+    "id": "rene-lacoste",
+    "name": "René Lacoste",
+    "sport": "Tennis",
+    "country": "Unknown",
+    "club": null,
+    "wikidataId": "Q221454",
+    "source": "wikipedia-grand-slam-singles-champions",
+    "wikipediaTitle": "René Lacoste"
+  },
+  {
+    "id": "rice-gemmell",
+    "name": "Rice Gemmell",
+    "sport": "Tennis",
+    "country": "Unknown",
+    "club": null,
+    "wikidataId": "Q1306638",
+    "source": "wikipedia-grand-slam-singles-champions",
+    "wikipediaTitle": "Rice Gemmell"
+  },
+  {
+    "id": "richard-krajicek",
+    "name": "Richard Krajicek",
+    "sport": "Tennis",
+    "country": "Unknown",
+    "club": null,
+    "wikidataId": "Q309859",
+    "source": "wikipedia-grand-slam-singles-champions",
+    "wikipediaTitle": "Richard Krajicek"
+  },
+  {
+    "id": "richard-sears",
+    "name": "Richard Sears",
+    "sport": "Tennis",
+    "country": "Unknown",
+    "club": null,
+    "wikidataId": "Q470242",
+    "source": "wikipedia-grand-slam-singles-champions",
+    "wikipediaTitle": "Richard Sears (tennis)"
+  },
+  {
+    "id": "robert-lindley-murray",
+    "name": "Robert Lindley Murray",
+    "sport": "Tennis",
+    "country": "Unknown",
+    "club": null,
+    "wikidataId": "Q1658725",
+    "source": "wikipedia-grand-slam-singles-champions",
+    "wikipediaTitle": "Robert Lindley Murray"
+  },
+  {
+    "id": "robert-wrenn",
+    "name": "Robert Wrenn",
+    "sport": "Tennis",
+    "country": "Unknown",
+    "club": null,
+    "wikidataId": "Q931939",
+    "source": "wikipedia-grand-slam-singles-champions",
+    "wikipediaTitle": "Robert Wrenn"
+  },
+  {
+    "id": "rodney-heath",
+    "name": "Rodney Heath",
+    "sport": "Tennis",
+    "country": "Unknown",
+    "club": null,
+    "wikidataId": "Q593460",
+    "source": "wikipedia-grand-slam-singles-champions",
+    "wikipediaTitle": "Rodney Heath"
+  },
+  {
+    "id": "roscoe-tanner",
+    "name": "Roscoe Tanner",
+    "sport": "Tennis",
+    "country": "Unknown",
+    "club": null,
+    "wikidataId": "Q54681",
+    "source": "wikipedia-grand-slam-singles-champions",
+    "wikipediaTitle": "Roscoe Tanner"
+  },
+  {
+    "id": "roy-emerson",
+    "name": "Roy Emerson",
+    "sport": "Tennis",
+    "country": "Unknown",
+    "club": null,
+    "wikidataId": "Q312545",
+    "source": "wikipedia-grand-slam-singles-champions",
+    "wikipediaTitle": "Roy Emerson"
+  },
+  {
+    "id": "samantha-stosur",
+    "name": "Samantha Stosur",
+    "sport": "Tennis",
+    "country": "Unknown",
+    "club": null,
+    "wikidataId": "Q191766",
+    "source": "wikipedia-grand-slam-singles-champions",
+    "wikipediaTitle": "Samantha Stosur"
+  },
+  {
+    "id": "sarah-palfrey-cooke",
+    "name": "Sarah Palfrey Cooke",
+    "sport": "Tennis",
+    "country": "Unknown",
+    "club": null,
+    "wikidataId": "Q54547",
+    "source": "wikipedia-grand-slam-singles-champions",
+    "wikipediaTitle": "Sarah Palfrey Cooke"
+  },
+  {
+    "id": "sergi-bruguera",
+    "name": "Sergi Bruguera",
+    "sport": "Tennis",
+    "country": "Unknown",
+    "club": null,
+    "wikidataId": "Q311177",
+    "source": "wikipedia-grand-slam-singles-champions",
+    "wikipediaTitle": "Sergi Bruguera"
+  },
+  {
+    "id": "shirley-brasher",
+    "name": "Shirley Brasher",
+    "sport": "Tennis",
+    "country": "Unknown",
+    "club": null,
+    "wikidataId": "Q435255",
+    "source": "wikipedia-grand-slam-singles-champions",
+    "wikipediaTitle": "Shirley Brasher"
+  },
+  {
+    "id": "simona-halep",
+    "name": "Simona Halep",
+    "sport": "Tennis",
+    "country": "Unknown",
+    "club": null,
+    "wikidataId": "Q230156",
+    "source": "wikipedia-grand-slam-singles-champions",
+    "wikipediaTitle": "Simona Halep"
+  },
+  {
+    "id": "simonne-mathieu",
+    "name": "Simonne Mathieu",
+    "sport": "Tennis",
+    "country": "Unknown",
+    "club": null,
+    "wikidataId": "Q273491",
+    "source": "wikipedia-grand-slam-singles-champions",
+    "wikipediaTitle": "Simonne Mathieu"
+  },
+  {
+    "id": "sloane-stephens",
+    "name": "Sloane Stephens",
+    "sport": "Tennis",
+    "country": "Unknown",
+    "club": null,
+    "wikidataId": "Q54670",
+    "source": "wikipedia-grand-slam-singles-champions",
+    "wikipediaTitle": "Sloane Stephens"
+  },
+  {
+    "id": "spencer-gore",
+    "name": "Spencer Gore",
+    "sport": "Tennis",
+    "country": "Unknown",
+    "club": null,
+    "wikidataId": "Q469884",
+    "source": "wikipedia-grand-slam-singles-champions",
+    "wikipediaTitle": "Spencer Gore (sportsman)"
+  },
+  {
+    "id": "stan-wawrinka",
+    "name": "Stan Wawrinka",
+    "sport": "Tennis",
+    "country": "Unknown",
+    "club": null,
+    "wikidataId": "Q193661",
+    "source": "wikipedia-grand-slam-singles-champions",
+    "wikipediaTitle": "Stan Wawrinka"
+  },
+  {
+    "id": "sue-barker",
+    "name": "Sue Barker",
+    "sport": "Tennis",
+    "country": "Unknown",
+    "club": null,
+    "wikidataId": "Q239774",
+    "source": "wikipedia-grand-slam-singles-champions",
+    "wikipediaTitle": "Sue Barker"
+  },
+  {
+    "id": "suzanne-lenglen",
+    "name": "Suzanne Lenglen",
+    "sport": "Tennis",
+    "country": "Unknown",
+    "club": null,
+    "wikidataId": "Q232831",
+    "source": "wikipedia-grand-slam-singles-champions",
+    "wikipediaTitle": "Suzanne Lenglen"
+  },
+  {
+    "id": "sven-davidson",
+    "name": "Sven Davidson",
+    "sport": "Tennis",
+    "country": "Unknown",
+    "club": null,
+    "wikidataId": "Q709836",
+    "source": "wikipedia-grand-slam-singles-champions",
+    "wikipediaTitle": "Sven Davidson"
+  },
+  {
+    "id": "svetlana-kuznetsova",
+    "name": "Svetlana Kuznetsova",
+    "sport": "Tennis",
+    "country": "Unknown",
+    "club": null,
+    "wikidataId": "Q192064",
+    "source": "wikipedia-grand-slam-singles-champions",
+    "wikipediaTitle": "Svetlana Kuznetsova"
+  },
+  {
+    "id": "sylvia-lance-harper",
+    "name": "Sylvia Lance Harper",
+    "sport": "Tennis",
+    "country": "Unknown",
+    "club": null,
+    "wikidataId": "Q433460",
+    "source": "wikipedia-grand-slam-singles-champions",
+    "wikipediaTitle": "Sylvia Lance Harper"
+  },
+  {
+    "id": "thelma-coyne-long",
+    "name": "Thelma Coyne Long",
+    "sport": "Tennis",
+    "country": "Unknown",
+    "club": null,
+    "wikidataId": "Q272676",
+    "source": "wikipedia-grand-slam-singles-champions",
+    "wikipediaTitle": "Thelma Coyne Long"
+  },
+  {
+    "id": "thomas-johansson",
+    "name": "Thomas Johansson",
+    "sport": "Tennis",
+    "country": "Unknown",
+    "club": null,
+    "wikidataId": "Q277802",
+    "source": "wikipedia-grand-slam-singles-champions",
+    "wikipediaTitle": "Thomas Johansson"
+  },
+  {
+    "id": "thomas-muster",
+    "name": "Thomas Muster",
+    "sport": "Tennis",
+    "country": "Unknown",
+    "club": null,
+    "wikidataId": "Q219966",
+    "source": "wikipedia-grand-slam-singles-champions",
+    "wikipediaTitle": "Thomas Muster"
+  },
+  {
+    "id": "tony-roche",
+    "name": "Tony Roche",
+    "sport": "Tennis",
+    "country": "Unknown",
+    "club": null,
+    "wikidataId": "Q710119",
+    "source": "wikipedia-grand-slam-singles-champions",
+    "wikipediaTitle": "Tony Roche"
+  },
+  {
+    "id": "virginia-ruzici",
+    "name": "Virginia Ruzici",
+    "sport": "Tennis",
+    "country": "Unknown",
+    "club": null,
+    "wikidataId": "Q239647",
+    "source": "wikipedia-grand-slam-singles-champions",
+    "wikipediaTitle": "Virginia Ruzici"
+  },
+  {
+    "id": "virginia-wade",
+    "name": "Virginia Wade",
+    "sport": "Tennis",
+    "country": "Unknown",
+    "club": null,
+    "wikidataId": "Q233234",
+    "source": "wikipedia-grand-slam-singles-champions",
+    "wikipediaTitle": "Virginia Wade"
+  },
+  {
+    "id": "vitas-gerulaitis",
+    "name": "Vitas Gerulaitis",
+    "sport": "Tennis",
+    "country": "Unknown",
+    "club": null,
+    "wikidataId": "Q53547",
+    "source": "wikipedia-grand-slam-singles-champions",
+    "wikipediaTitle": "Vitas Gerulaitis"
+  },
+  {
+    "id": "vivian-mcgrath",
+    "name": "Vivian McGrath",
+    "sport": "Tennis",
+    "country": "Unknown",
+    "club": null,
+    "wikidataId": "Q1342349",
+    "source": "wikipedia-grand-slam-singles-champions",
+    "wikipediaTitle": "Vivian McGrath"
+  },
+  {
+    "id": "wilfred-baddeley",
+    "name": "Wilfred Baddeley",
+    "sport": "Tennis",
+    "country": "Unknown",
+    "club": null,
+    "wikidataId": "Q534873",
+    "source": "wikipedia-grand-slam-singles-champions",
+    "wikipediaTitle": "Wilfred Baddeley"
+  },
+  {
+    "id": "william-clothier",
+    "name": "William Clothier",
+    "sport": "Tennis",
+    "country": "Unknown",
+    "club": null,
+    "wikidataId": "Q730800",
+    "source": "wikipedia-grand-slam-singles-champions",
+    "wikipediaTitle": "William Clothier (tennis)"
+  },
+  {
+    "id": "william-larned",
+    "name": "William Larned",
+    "sport": "Tennis",
+    "country": "Unknown",
+    "club": null,
+    "wikidataId": "Q715138",
+    "source": "wikipedia-grand-slam-singles-champions",
+    "wikipediaTitle": "William Larned"
+  },
+  {
+    "id": "william-renshaw",
+    "name": "William Renshaw",
+    "sport": "Tennis",
+    "country": "Unknown",
+    "club": null,
+    "wikidataId": "Q365139",
+    "source": "wikipedia-grand-slam-singles-champions",
+    "wikipediaTitle": "William Renshaw"
+  },
+  {
+    "id": "williams-sisters",
+    "name": "Williams sisters",
+    "sport": "Tennis",
+    "country": "Unknown",
+    "club": null,
+    "wikidataId": "Q1180052",
+    "source": "wikipedia-grand-slam-singles-champions",
+    "wikipediaTitle": "Williams sisters"
+  },
+  {
+    "id": "willoughby-hamilton",
+    "name": "Willoughby Hamilton",
+    "sport": "Tennis",
+    "country": "Unknown",
+    "club": null,
+    "wikidataId": "Q46779",
+    "source": "wikipedia-grand-slam-singles-champions",
+    "wikipediaTitle": "Willoughby Hamilton"
+  },
+  {
+    "id": "wilmer-allison",
+    "name": "Wilmer Allison",
+    "sport": "Tennis",
+    "country": "Unknown",
+    "club": null,
+    "wikidataId": "Q521302",
+    "source": "wikipedia-grand-slam-singles-champions",
+    "wikipediaTitle": "Wilmer Allison"
+  },
+  {
+    "id": "yannick-noah",
+    "name": "Yannick Noah",
+    "sport": "Tennis",
+    "country": "Unknown",
+    "club": null,
+    "wikidataId": "Q221908",
+    "source": "wikipedia-grand-slam-singles-champions",
+    "wikipediaTitle": "Yannick Noah"
+  },
+  {
+    "id": "yvon-petra",
+    "name": "Yvon Petra",
+    "sport": "Tennis",
+    "country": "Unknown",
+    "club": null,
+    "wikidataId": "Q957935",
+    "source": "wikipedia-grand-slam-singles-champions",
+    "wikipediaTitle": "Yvon Petra"
+  },
+  {
+    "id": "zsuzsa-kormoczy",
+    "name": "Zsuzsa Körmöczy",
+    "sport": "Tennis",
+    "country": "Unknown",
+    "club": null,
+    "wikidataId": "Q227389",
+    "source": "wikipedia-grand-slam-singles-champions",
+    "wikipediaTitle": "Zsuzsa Körmöczy"
   }
 ]

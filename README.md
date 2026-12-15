@@ -82,6 +82,16 @@ npm run fetch-images
 npm run shard-athletes
 ```
 
+Import **Grand Slam singles champions** (Wikipedia categories → Wikidata):
+
+```bash
+npm run import-grand-slam-winners
+node scripts/fetch-athlete-data.mjs --only-missing
+npm run apply-peaks
+npm run fetch-images
+npm run shard-athletes
+```
+
 Import **former national-team footballers** (Wikidata; no open national-team membership):
 
 ```bash

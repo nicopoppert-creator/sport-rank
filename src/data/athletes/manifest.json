@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T16:18:46.367Z",
+  "generatedAt": "2026-12-15T16:44:29.582Z",
   "formula": {
     "overall": "Peak and Current are pure sporting indexes (titles, world standing, competitive awards, live form). Sports Icon is a separate cultural score for popularity, reach, and influence — it never feeds Peak or Current.",
     "peak": "Peak is a weighted sporting career-high: major titles (65%) and peak world standing (35%). Wikidata accolades are shown for context but do not feed Peak (too many honorary / media awards). No Wikipedia fame, sitelinks, or longevity. Peak standing uses Wikidata P1352 when present; otherwise majors + awards only. Sorted by peakScore by default.",
@@ -261,7 +261,9 @@
     "part-157.json",
     "part-158.json",
     "part-159.json",
-    "part-160.json"
+    "part-160.json",
+    "part-161.json",
+    "part-162.json"
   ],
-  "athleteCount": 12837
+  "athleteCount": 13029
 }
