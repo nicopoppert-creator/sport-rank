@@ -690,8 +690,8 @@ PEAK_MOMENTS = {
         "source": "NBA",
     },
     "federer": {
-        "year": 2009,
-        "game": "Wimbledon men's singles final vs Andy Roddick",
+        "year": 2006,
+        "game": "Wimbledon men's singles final vs Rafael Nadal (opened 6–0; fourth straight title)",
         "source": "ATP / Wimbledon",
     },
     "nadal": {
