@@ -16,6 +16,7 @@
     "import-serie-a": "node scripts/import-espn-league.mjs ita.1 serie-a",
     "import-super-lig": "node scripts/import-espn-league.mjs tur.1 super-lig",
     "import-primeira-liga": "node scripts/import-espn-league.mjs por.1 primeira-liga",
+    "import-brasileirao": "node scripts/import-espn-league.mjs bra.1 brasileirao",
     "import-espn-league": "node scripts/import-espn-league.mjs",
     "fetch-images": "node scripts/fetch-athlete-images.mjs",
     "shard-athletes": "node scripts/shard-athletes.mjs",
