@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T12:21:36.937Z",
+  "generatedAt": "2026-12-15T12:46:12.113Z",
   "formula": {
     "overall": "Peak and Current are pure sporting indexes (titles, world standing, competitive awards, live form). Sports Icon is a separate cultural score for popularity, reach, and influence — it never feeds Peak or Current.",
     "peak": "Peak is a weighted sporting career-high: major titles (65%) and peak world standing (35%). Wikidata accolades are shown for context but do not feed Peak (too many honorary / media awards). No Wikipedia fame, sitelinks, or longevity. Peak standing uses Wikidata P1352 when present; otherwise majors + awards only. Sorted by peakScore by default.",
@@ -81,6 +81,14 @@
         "NBA & WNBA points-per-game leaders (current basketball standing)",
         "Premier League, La Liga, Bundesliga, Serie A, Ligue 1, MLS, and UCL goal leaders (current football standing)",
         "Bundesliga (ger.1), Premier League (eng.1), La Liga (esp.1), Serie A (ita.1), Süper Lig (tur.1), Primeira Liga (por.1), and Brasileirão (bra.1) club rosters for squad import"
+      ]
+    },
+    {
+      "name": "Wikidata Germany / East Germany national teams",
+      "license": "CC0-1.0",
+      "url": "https://www.wikidata.org/",
+      "usedFor": [
+        "Former German internationals (men/women DE + DDR) without an open national-team membership"
       ]
     },
     {
@@ -169,7 +177,22 @@
     "part-073.json",
     "part-074.json",
     "part-075.json",
-    "part-076.json"
+    "part-076.json",
+    "part-077.json",
+    "part-078.json",
+    "part-079.json",
+    "part-080.json",
+    "part-081.json",
+    "part-082.json",
+    "part-083.json",
+    "part-084.json",
+    "part-085.json",
+    "part-086.json",
+    "part-087.json",
+    "part-088.json",
+    "part-089.json",
+    "part-090.json",
+    "part-091.json"
   ],
-  "athleteCount": 6146
+  "athleteCount": 7353
 }

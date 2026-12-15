@@ -1122,6 +1122,14 @@ async function main() {
           "Bundesliga (ger.1), Premier League (eng.1), La Liga (esp.1), Serie A (ita.1), Süper Lig (tur.1), Primeira Liga (por.1), and Brasileirão (bra.1) club rosters for squad import",
         ],
       },
+      {
+        name: "Wikidata Germany / East Germany national teams",
+        license: "CC0-1.0",
+        url: "https://www.wikidata.org/",
+        usedFor: [
+          "Former German internationals (men/women DE + DDR) without an open national-team membership",
+        ],
+      },
     ],
     athletes,
   }

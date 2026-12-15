@@ -74,6 +74,16 @@ npm run fetch-images
 npm run shard-athletes
 ```
 
+Import **former Germany / East Germany internationals** (Wikidata; no open national-team membership):
+
+```bash
+npm run import-german-former-internationals
+node scripts/fetch-athlete-data.mjs --only-missing
+npm run apply-peaks
+npm run fetch-images
+npm run shard-athletes
+```
+
 Refresh the full snapshot:
 
 ```bash
