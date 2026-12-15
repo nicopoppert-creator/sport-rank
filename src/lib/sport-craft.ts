@@ -140,13 +140,23 @@ const TENNIS: CraftDef[] = [
 
 const FOOTBALL: CraftDef[] = [
   {
-    key: "finishing",
-    label: "Finishing",
-    note: "Proxy from majors + standing (goal threat / decisive moments).",
+    key: "right_foot",
+    label: "Right Foot",
+    note: "Proxy for preferred-side striking quality (standing + majors + form).",
     weight: (s) => [
-      [s.majors, 0.45],
+      [s.standing, 0.4],
+      [s.majors, 0.35],
+      [s.form, 0.25],
+    ],
+  },
+  {
+    key: "left_foot",
+    label: "Left Foot",
+    note: "Proxy for weak-/second-foot quality (longevity + standing + accolades).",
+    weight: (s) => [
+      [s.longevity, 0.4],
       [s.standing, 0.35],
-      [s.form, 0.2],
+      [s.accolades, 0.25],
     ],
   },
   {
@@ -160,53 +170,73 @@ const FOOTBALL: CraftDef[] = [
     ],
   },
   {
-    key: "defending",
-    label: "Defending",
-    note: "Proxy from longevity + standing (positional discipline).",
+    key: "shot",
+    label: "Shot",
+    note: "Proxy for striking power / shot technique (standing + form + majors).",
+    weight: (s) => [
+      [s.standing, 0.4],
+      [s.form, 0.35],
+      [s.majors, 0.25],
+    ],
+  },
+  {
+    key: "finishing",
+    label: "Finishing",
+    note: "Proxy for box composure / conversion (majors + standing + form).",
+    weight: (s) => [
+      [s.majors, 0.45],
+      [s.standing, 0.35],
+      [s.form, 0.2],
+    ],
+  },
+  {
+    key: "positioning",
+    label: "Positioning",
+    note: "Proxy for Stellungsspiel — reading space (longevity + standing + majors).",
+    weight: (s) => [
+      [s.longevity, 0.4],
+      [s.standing, 0.35],
+      [s.majors, 0.25],
+    ],
+  },
+  {
+    key: "heading",
+    label: "Heading",
+    note: "Proxy for aerial presence (longevity + form + standing).",
+    weight: (s) => [
+      [s.longevity, 0.4],
+      [s.form, 0.35],
+      [s.standing, 0.25],
+    ],
+  },
+  {
+    key: "dribbling",
+    label: "Dribbling",
+    note: "Proxy for 1v1 / ball-carrying (form + standing + majors).",
+    weight: (s) => [
+      [s.form, 0.4],
+      [s.standing, 0.35],
+      [s.majors, 0.25],
+    ],
+  },
+  {
+    key: "tackling",
+    label: "Tackling",
+    note: "Proxy for defensive duel work (longevity + standing + accolades).",
     weight: (s) => [
       [s.longevity, 0.45],
       [s.standing, 0.35],
-      [s.majors, 0.2],
+      [s.accolades, 0.2],
     ],
   },
   {
-    key: "athleticism",
-    label: "Athleticism",
-    note: "Proxy from form + standing (pace / power curve).",
+    key: "pace",
+    label: "Pace",
+    note: "Proxy for speed / acceleration curve (form + standing).",
     weight: (s) => [
-      [s.form, 0.5],
-      [s.standing, 0.35],
-      [s.longevity, 0.15],
-    ],
-  },
-  {
-    key: "vision",
-    label: "Vision",
-    note: "Proxy from standing + majors + longevity (game reading).",
-    weight: (s) => [
-      [s.standing, 0.35],
-      [s.majors, 0.35],
-      [s.longevity, 0.3],
-    ],
-  },
-  {
-    key: "leadership",
-    label: "Leadership",
-    note: "Proxy from longevity + majors + accolades (dressing-room gravity).",
-    weight: (s) => [
-      [s.longevity, 0.4],
-      [s.majors, 0.35],
-      [s.accolades, 0.25],
-    ],
-  },
-  {
-    key: "composure",
-    label: "Composure",
-    note: "Proxy from majors + standing + form (big-match calm).",
-    weight: (s) => [
-      [s.majors, 0.5],
+      [s.form, 0.55],
       [s.standing, 0.3],
-      [s.form, 0.2],
+      [s.longevity, 0.15],
     ],
   },
 ]

@@ -6,7 +6,8 @@ Cross-sport athlete ranking with scores from **1–100**, computed from **open d
 
 Expanded athlete cards also show a **sport craft** profile — technique/style
 dimensions that change by sport (e.g. Tennis: Serve, Forehand, Backhand, Volley,
-Court Sense, Tactics, Nerves). These are modeled from open ranking/title signals
+Court Sense, Tactics, Nerves; Football: Right/Left Foot, Passing, Shot,
+Finishing, Positioning, …). These are modeled from open ranking/title signals
 and **never** feed Peak, Current, or Sports Icon.
 
 ## Peak vs Current vs Sports Icon

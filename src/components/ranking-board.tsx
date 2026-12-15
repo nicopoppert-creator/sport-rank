@@ -229,9 +229,10 @@ export function RankingBoard() {
                 <p className="pt-1 text-stone-500">{CRAFT_DISCLAIMER}</p>
                 <p className="text-stone-500">
                   Sport craft examples: Tennis (Serve, Forehand, Backhand,
-                  Volley, Court Sense, Tactics, Nerves); Football (Finishing,
-                  Passing, Defending, Athleticism, Vision, Leadership,
-                  Composure); Basketball and Formula 1 have their own sets.
+                  Volley, Court Sense, Tactics, Nerves); Football (Right Foot,
+                  Left Foot, Passing, Shot, Finishing, Positioning, Heading,
+                  Dribbling, Tackling, Pace); Basketball and Formula 1 have
+                  their own sets.
                 </p>
               </>
             ) : (
