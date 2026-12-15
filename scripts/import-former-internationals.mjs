@@ -54,6 +54,13 @@ const NATIONS = {
     // Spain men/women
     teams: ["Q42267", "Q168757"],
   },
+  brazil: {
+    label: "Brazil",
+    defaultCountry: "Brazil",
+    source: "wikidata-brazilian-former-internationals",
+    // Brazil men/women
+    teams: ["Q83459", "Q485984"],
+  },
 }
 
 const key = (process.argv[2] || "").toLowerCase()
