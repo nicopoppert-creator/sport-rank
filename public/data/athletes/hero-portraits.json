@@ -210,6 +210,18 @@
     "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/TechCrunch_Disrupt_2023_-_Day_1_%28cropped%29.jpg/250px-TechCrunch_Disrupt_2023_-_Day_1_%28cropped%29.jpg"
   },
   {
+    "id": "toni-kroos",
+    "name": "Toni Kroos",
+    "sport": "Football",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Toni_Kroos_Real_Madrid_2021.jpg/250px-Toni_Kroos_Real_Madrid_2021.jpg"
+  },
+  {
+    "id": "neuer",
+    "name": "Manuel Neuer",
+    "sport": "Football",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Manuel_Neuer_Ecuador_v_Germany_25_June_2026-148.jpg/250px-Manuel_Neuer_Ecuador_v_Germany_25_June_2026-148.jpg"
+  },
+  {
     "id": "putellas",
     "name": "Alexia Putellas",
     "sport": "Football",
@@ -294,6 +306,12 @@
     "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Xavi%2C_Persepolis_vs._Al_Sadd%2C_20190520_02_%28cropped%29.jpg/250px-Xavi%2C_Persepolis_vs._Al_Sadd%2C_20190520_02_%28cropped%29.jpg"
   },
   {
+    "id": "lahm",
+    "name": "Philipp Lahm",
+    "sport": "Football",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Philipp_Lahm_auf_der_Berlinale_2024%2C_Ausschnitt.jpg/250px-Philipp_Lahm_auf_der_Berlinale_2024%2C_Ausschnitt.jpg"
+  },
+  {
     "id": "zidane",
     "name": "Zinedine Zidane",
     "sport": "Football",
@@ -340,6 +358,12 @@
     "name": "Ronaldo",
     "sport": "Football",
     "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/12.12.2025_%E2%80%93_Cerim%C3%B4nia_de_lan%C3%A7amento_do_SBT_News_-_54980664160_%28cropped2%29.jpg/250px-12.12.2025_%E2%80%93_Cerim%C3%B4nia_de_lan%C3%A7amento_do_SBT_News_-_54980664160_%28cropped2%29.jpg"
+  },
+  {
+    "id": "thiago-silva",
+    "name": "Thiago Silva",
+    "sport": "Football",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/20180610_FIFA_Friendly_Match_Austria_vs._Brazil_Thiago_Silva_850_1582.jpg/250px-20180610_FIFA_Friendly_Match_Austria_vs._Brazil_Thiago_Silva_850_1582.jpg"
   },
   {
     "id": "osimhen",
@@ -396,39 +420,15 @@
     "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Megan_Rapinoe_%2848675274817%29_%28cropped%29.jpg/250px-Megan_Rapinoe_%2848675274817%29_%28cropped%29.jpg"
   },
   {
-    "id": "rodri",
-    "name": "Rodri",
+    "id": "van-dijk",
+    "name": "Virgil van Dijk",
     "sport": "Football",
-    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/Rodri_Argentina_v_Spain_19_July_2026-187_%28cropped%29.jpg/250px-Rodri_Argentina_v_Spain_19_July_2026-187_%28cropped%29.jpg"
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/20160604_AUT_NED_8876_%28cropped%29.jpg/250px-20160604_AUT_NED_8876_%28cropped%29.jpg"
   },
   {
-    "id": "david-beckham",
-    "name": "David Beckham",
+    "id": "mesut-ozil",
+    "name": "Mesut Özil",
     "sport": "Football",
-    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/David_Beckham_UNICEF_%28cropped2%29.jpg/250px-David_Beckham_UNICEF_%28cropped2%29.jpg"
-  },
-  {
-    "id": "maradona",
-    "name": "Diego Maradona",
-    "sport": "Football",
-    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/Argentina_celebrando_copa_%28cropped%29.jpg/250px-Argentina_celebrando_copa_%28cropped%29.jpg"
-  },
-  {
-    "id": "jennifer-capriati",
-    "name": "Jennifer Capriati",
-    "sport": "Tennis",
-    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/Jennifer_Capriati_Wimbledon_2004.jpg/250px-Jennifer_Capriati_Wimbledon_2004.jpg"
-  },
-  {
-    "id": "kerr-b",
-    "name": "Breanna Stewart",
-    "sport": "Basketball",
-    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Breanna_Stewart_12_United_States_20260910_%281%29_%28cropped%29.JPG/250px-Breanna_Stewart_12_United_States_20260910_%281%29_%28cropped%29.JPG"
-  },
-  {
-    "id": "kane",
-    "name": "Harry Kane",
-    "sport": "Football",
-    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Harry_Kane_England_v_Ghana_23_June_2026-219_%28cropped%29.jpg/250px-Harry_Kane_England_v_Ghana_23_June_2026-219_%28cropped%29.jpg"
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Mesut_%C3%96zil_at_Baku_before_2019_UEFA_Europe_League_Final.jpg/250px-Mesut_%C3%96zil_at_Baku_before_2019_UEFA_Europe_League_Final.jpg"
   }
 ]

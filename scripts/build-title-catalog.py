@@ -305,6 +305,179 @@ add(
     + years("UEFA Champions League", [2006, 2009, 2011], "UEFA", 8),
 )
 
+# Elite footballers whose Wikidata P166 majors are thin / missing — curated CV fill.
+add(
+    "van-dijk",
+    years("UEFA Champions League", [2019], "UEFA", 8)
+    + years("Premier League", [2020, 2025], "Premier League", 2)
+    + years("FIFA Club World Cup", [2019], "FIFA", 5)
+    + years("UEFA Super Cup", [2019], "UEFA", 3)
+    + years("FA Cup", [2022], "The FA", 2)
+    + years("EFL Cup", [2022, 2024], "EFL", 2)
+    + years("UEFA Men's Player of the Year", [2019], "UEFA", 6)
+    + years("PFA Players' Player of the Year", [2019], "PFA", 4)
+    + years("Premier League Player of the Season", [2019], "Premier League", 3),
+)
+add(
+    "alisson-becker",
+    years("UEFA Champions League", [2019], "UEFA", 8)
+    + years("Premier League", [2020, 2025], "Premier League", 2)
+    + years("FIFA Club World Cup", [2019], "FIFA", 5)
+    + years("UEFA Super Cup", [2019], "UEFA", 3)
+    + years("FA Cup", [2022], "The FA", 2)
+    + years("EFL Cup", [2022, 2024], "EFL", 2)
+    + years("Premier League Golden Glove", [2019, 2020, 2022], "Premier League", 2),
+)
+add(
+    "trent-alexander-arnold",
+    years("UEFA Champions League", [2019], "UEFA", 8)
+    + years("Premier League", [2020, 2025], "Premier League", 2)
+    + years("FIFA Club World Cup", [2019], "FIFA", 5)
+    + years("UEFA Super Cup", [2019], "UEFA", 3)
+    + years("FA Cup", [2022], "The FA", 2)
+    + years("EFL Cup", [2022, 2024], "EFL", 2),
+)
+add(
+    "andy-robertson",
+    years("UEFA Champions League", [2019], "UEFA", 8)
+    + years("Premier League", [2020, 2025], "Premier League", 2)
+    + years("FIFA Club World Cup", [2019], "FIFA", 5)
+    + years("UEFA Super Cup", [2019], "UEFA", 3)
+    + years("FA Cup", [2022], "The FA", 2)
+    + years("EFL Cup", [2022, 2024], "EFL", 2),
+)
+add(
+    "neuer",
+    years("FIFA World Cup", [2014], "FIFA", 10)
+    + years("UEFA Champions League", [2013, 2020], "UEFA", 8)
+    + years(
+        "Bundesliga",
+        [2013, 2014, 2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2025],
+        "DFL",
+        2,
+    )
+    + years("FIFA Club World Cup", [2013, 2020], "FIFA", 5)
+    + years("UEFA Super Cup", [2013, 2020], "UEFA", 3),
+)
+add(
+    "toni-kroos",
+    years("FIFA World Cup", [2014], "FIFA", 10)
+    + years("UEFA Champions League", [2013, 2016, 2017, 2018, 2022, 2024], "UEFA", 8)
+    + years("Bundesliga", [2013, 2014], "DFL", 2)
+    + years("La Liga", [2017, 2020, 2022, 2024], "Laliga", 2)
+    + years("FIFA Club World Cup", [2014, 2016, 2017, 2018, 2022], "FIFA", 5),
+)
+add(
+    "kimmich",
+    years("UEFA Champions League", [2020], "UEFA", 8)
+    + years(
+        "Bundesliga",
+        [2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2025],
+        "DFL",
+        2,
+    )
+    + years("FIFA Club World Cup", [2020], "FIFA", 5)
+    + years("UEFA Super Cup", [2020], "UEFA", 3)
+    + years("DFB-Pokal", [2016, 2019, 2020], "DFB", 2),
+)
+add(
+    "lahm",
+    years("FIFA World Cup", [2014], "FIFA", 10)
+    + years("UEFA Champions League", [2013], "UEFA", 8)
+    + years(
+        "Bundesliga",
+        [2003, 2005, 2006, 2008, 2010, 2013, 2014, 2015, 2016, 2017],
+        "DFL",
+        2,
+    )
+    + years("FIFA Club World Cup", [2013], "FIFA", 5),
+)
+add(
+    "griezmann",
+    years("FIFA World Cup", [2018], "FIFA", 10)
+    + years("UEFA Nations League", [2021], "UEFA", 5)
+    + years("UEFA Europa League", [2018], "UEFA", 6)
+    + years("UEFA European Championship runner-up", [2016], "UEFA", 3)
+    + years("La Liga", [2021], "Laliga", 2)
+    + years("UEFA Euro Golden Boot", [2016], "UEFA", 4),
+)
+add(
+    "mesut-ozil",
+    years("FIFA World Cup", [2014], "FIFA", 10)
+    + years("La Liga", [2012], "Laliga", 2)
+    + years("FA Cup", [2014, 2015, 2017, 2020], "The FA", 2)
+    + years("UEFA Cup", [2009], "UEFA", 6),
+)
+add(
+    "chiellini",
+    years("UEFA European Championship", [2020], "UEFA", 8)
+    + years("Serie A", [2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2020], "Lega Serie A", 2)
+    + years("FIFA World Cup runner-up", [2006], "FIFA", 4),
+)
+add(
+    "dias",
+    years("UEFA Champions League", [2023], "UEFA", 8)
+    + years("Premier League", [2021, 2022, 2023, 2024], "Premier League", 2)
+    + years("FIFA Club World Cup", [2023], "FIFA", 5)
+    + years("UEFA Nations League", [2019], "UEFA", 5)
+    + years("EFL Cup", [2021, 2024], "EFL", 2),
+)
+add(
+    "bernardo-silva",
+    years("UEFA Champions League", [2023], "UEFA", 8)
+    + years("Premier League", [2018, 2019, 2021, 2022, 2023, 2024], "Premier League", 2)
+    + years("FIFA Club World Cup", [2023], "FIFA", 5)
+    + years("UEFA Nations League", [2019], "UEFA", 5),
+)
+add(
+    "john-stones",
+    years("UEFA Champions League", [2023], "UEFA", 8)
+    + years("Premier League", [2018, 2019, 2021, 2022, 2023, 2024], "Premier League", 2)
+    + years("FIFA Club World Cup", [2023], "FIFA", 5)
+    + years("UEFA European Championship runner-up", [2021, 2024], "UEFA", 3),
+)
+add(
+    "rice-d",
+    years("FA Cup", [2020], "The FA", 2)
+    + years("UEFA European Championship runner-up", [2021, 2024], "UEFA", 3)
+    + years("FA Community Shield", [2023], "The FA", 1),
+)
+add(
+    "palmer",
+    years("UEFA Conference League", [2023], "UEFA", 4)
+    + years("Premier League Player of the Season", [2024], "Premier League", 3)
+    + years("PFA Young Player of the Year", [2024], "PFA", 3),
+)
+add(
+    "ngolo-kante",
+    years("FIFA World Cup", [2018], "FIFA", 10)
+    + years("UEFA Champions League", [2021], "UEFA", 8)
+    + years("Premier League", [2016, 2017], "Premier League", 2)
+    + years("UEFA Europa League", [2019], "UEFA", 6)
+    + years("FIFA Club World Cup", [2021], "FIFA", 5),
+)
+add(
+    "thiago-silva",
+    years("UEFA Champions League", [2021], "UEFA", 8)
+    + years("Ligue 1", [2013, 2014, 2015, 2016, 2018, 2019, 2020], "Ligue 1", 2)
+    + years("FIFA Club World Cup", [2011, 2021], "FIFA", 5)
+    + years("Copa Libertadores", [2011], "CONMEBOL", 7),
+)
+add(
+    "alphonso-davies",
+    years("UEFA Champions League", [2020], "UEFA", 8)
+    + years("Bundesliga", [2019, 2020, 2021, 2022, 2023, 2025], "DFL", 2)
+    + years("FIFA Club World Cup", [2020], "FIFA", 5)
+    + years("UEFA Super Cup", [2020], "UEFA", 3),
+)
+add(
+    "joao-cancelo",
+    years("Premier League", [2021, 2022], "Premier League", 2)
+    + years("Serie A", [2019], "Lega Serie A", 2)
+    + years("UEFA Nations League", [2019], "UEFA", 5)
+    + years("DFB-Pokal", [2023], "DFB", 2),
+)
+
 # Basketball
 add(
     "lebron",
@@ -450,6 +623,47 @@ PEAK_MOMENTS = {
         "game": "UEFA Champions League final vs Tottenham (Madrid)",
         "source": "UEFA",
     },
+    "van-dijk": {
+        "year": 2019,
+        "game": "UEFA Champions League final vs Tottenham (Madrid)",
+        "source": "UEFA",
+    },
+    "alisson-becker": {
+        "year": 2019,
+        "game": "UEFA Champions League final vs Tottenham (Madrid)",
+        "source": "UEFA",
+    },
+    "neuer": {
+        "year": 2014,
+        "game": "FIFA World Cup final vs Argentina (Rio de Janeiro)",
+        "source": "FIFA",
+    },
+    "toni-kroos": {
+        "year": 2014,
+        "game": "FIFA World Cup final vs Argentina (Rio de Janeiro)",
+        "source": "FIFA",
+    },
+    "griezmann": {
+        "year": 2018,
+        "game": "FIFA World Cup final vs Croatia (Luzhniki Stadium)",
+        "source": "FIFA",
+    },
+    "ngolo-kante": {
+        "year": 2018,
+        "game": "FIFA World Cup final vs Croatia (Luzhniki Stadium)",
+        "source": "FIFA",
+    },
+    "chiellini": {
+        "year": 2021,
+        "game": "UEFA Euro 2020 final vs England (Wembley)",
+        "source": "UEFA",
+    },
+    "dias": {
+        "year": 2023,
+        "game": "UEFA Champions League final vs Inter Milan (Istanbul)",
+        "source": "UEFA",
+    },
+
     "vinicius": {
         "year": 2022,
         "game": "UEFA Champions League final vs Liverpool (Paris)",

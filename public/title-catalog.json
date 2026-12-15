@@ -2453,6 +2453,1770 @@
         "source": "FIFA"
       }
     },
+    "van-dijk": {
+      "majors": [
+        {
+          "title": "UEFA Champions League",
+          "year": 2019,
+          "count": null,
+          "source": "UEFA",
+          "weight": 8,
+          "points": 8
+        },
+        {
+          "title": "Premier League",
+          "year": 2020,
+          "count": null,
+          "source": "Premier League",
+          "weight": 2,
+          "points": 2
+        },
+        {
+          "title": "Premier League",
+          "year": 2025,
+          "count": null,
+          "source": "Premier League",
+          "weight": 2,
+          "points": 2
+        },
+        {
+          "title": "FIFA Club World Cup",
+          "year": 2019,
+          "count": null,
+          "source": "FIFA",
+          "weight": 5,
+          "points": 5
+        },
+        {
+          "title": "UEFA Super Cup",
+          "year": 2019,
+          "count": null,
+          "source": "UEFA",
+          "weight": 3,
+          "points": 3
+        },
+        {
+          "title": "FA Cup",
+          "year": 2022,
+          "count": null,
+          "source": "The FA",
+          "weight": 2,
+          "points": 2
+        },
+        {
+          "title": "EFL Cup",
+          "year": 2022,
+          "count": null,
+          "source": "EFL",
+          "weight": 2,
+          "points": 2
+        },
+        {
+          "title": "EFL Cup",
+          "year": 2024,
+          "count": null,
+          "source": "EFL",
+          "weight": 2,
+          "points": 2
+        },
+        {
+          "title": "UEFA Men's Player of the Year",
+          "year": 2019,
+          "count": null,
+          "source": "UEFA",
+          "weight": 6,
+          "points": 6
+        },
+        {
+          "title": "PFA Players' Player of the Year",
+          "year": 2019,
+          "count": null,
+          "source": "PFA",
+          "weight": 4,
+          "points": 4
+        },
+        {
+          "title": "Premier League Player of the Season",
+          "year": 2019,
+          "count": null,
+          "source": "Premier League",
+          "weight": 3,
+          "points": 3
+        }
+      ],
+      "majorPoints": 39,
+      "majorCount": 11,
+      "peakMoment": {
+        "year": 2019,
+        "game": "UEFA Champions League final vs Tottenham (Madrid)",
+        "source": "UEFA"
+      }
+    },
+    "alisson-becker": {
+      "majors": [
+        {
+          "title": "UEFA Champions League",
+          "year": 2019,
+          "count": null,
+          "source": "UEFA",
+          "weight": 8,
+          "points": 8
+        },
+        {
+          "title": "Premier League",
+          "year": 2020,
+          "count": null,
+          "source": "Premier League",
+          "weight": 2,
+          "points": 2
+        },
+        {
+          "title": "Premier League",
+          "year": 2025,
+          "count": null,
+          "source": "Premier League",
+          "weight": 2,
+          "points": 2
+        },
+        {
+          "title": "FIFA Club World Cup",
+          "year": 2019,
+          "count": null,
+          "source": "FIFA",
+          "weight": 5,
+          "points": 5
+        },
+        {
+          "title": "UEFA Super Cup",
+          "year": 2019,
+          "count": null,
+          "source": "UEFA",
+          "weight": 3,
+          "points": 3
+        },
+        {
+          "title": "FA Cup",
+          "year": 2022,
+          "count": null,
+          "source": "The FA",
+          "weight": 2,
+          "points": 2
+        },
+        {
+          "title": "EFL Cup",
+          "year": 2022,
+          "count": null,
+          "source": "EFL",
+          "weight": 2,
+          "points": 2
+        },
+        {
+          "title": "EFL Cup",
+          "year": 2024,
+          "count": null,
+          "source": "EFL",
+          "weight": 2,
+          "points": 2
+        },
+        {
+          "title": "Premier League Golden Glove",
+          "year": 2019,
+          "count": null,
+          "source": "Premier League",
+          "weight": 2,
+          "points": 2
+        },
+        {
+          "title": "Premier League Golden Glove",
+          "year": 2020,
+          "count": null,
+          "source": "Premier League",
+          "weight": 2,
+          "points": 2
+        },
+        {
+          "title": "Premier League Golden Glove",
+          "year": 2022,
+          "count": null,
+          "source": "Premier League",
+          "weight": 2,
+          "points": 2
+        }
+      ],
+      "majorPoints": 32,
+      "majorCount": 11,
+      "peakMoment": {
+        "year": 2019,
+        "game": "UEFA Champions League final vs Tottenham (Madrid)",
+        "source": "UEFA"
+      }
+    },
+    "trent-alexander-arnold": {
+      "majors": [
+        {
+          "title": "UEFA Champions League",
+          "year": 2019,
+          "count": null,
+          "source": "UEFA",
+          "weight": 8,
+          "points": 8
+        },
+        {
+          "title": "Premier League",
+          "year": 2020,
+          "count": null,
+          "source": "Premier League",
+          "weight": 2,
+          "points": 2
+        },
+        {
+          "title": "Premier League",
+          "year": 2025,
+          "count": null,
+          "source": "Premier League",
+          "weight": 2,
+          "points": 2
+        },
+        {
+          "title": "FIFA Club World Cup",
+          "year": 2019,
+          "count": null,
+          "source": "FIFA",
+          "weight": 5,
+          "points": 5
+        },
+        {
+          "title": "UEFA Super Cup",
+          "year": 2019,
+          "count": null,
+          "source": "UEFA",
+          "weight": 3,
+          "points": 3
+        },
+        {
+          "title": "FA Cup",
+          "year": 2022,
+          "count": null,
+          "source": "The FA",
+          "weight": 2,
+          "points": 2
+        },
+        {
+          "title": "EFL Cup",
+          "year": 2022,
+          "count": null,
+          "source": "EFL",
+          "weight": 2,
+          "points": 2
+        },
+        {
+          "title": "EFL Cup",
+          "year": 2024,
+          "count": null,
+          "source": "EFL",
+          "weight": 2,
+          "points": 2
+        }
+      ],
+      "majorPoints": 26,
+      "majorCount": 8,
+      "peakMoment": {
+        "year": 2019,
+        "game": "UEFA Champions League final",
+        "source": "UEFA"
+      }
+    },
+    "andy-robertson": {
+      "majors": [
+        {
+          "title": "UEFA Champions League",
+          "year": 2019,
+          "count": null,
+          "source": "UEFA",
+          "weight": 8,
+          "points": 8
+        },
+        {
+          "title": "Premier League",
+          "year": 2020,
+          "count": null,
+          "source": "Premier League",
+          "weight": 2,
+          "points": 2
+        },
+        {
+          "title": "Premier League",
+          "year": 2025,
+          "count": null,
+          "source": "Premier League",
+          "weight": 2,
+          "points": 2
+        },
+        {
+          "title": "FIFA Club World Cup",
+          "year": 2019,
+          "count": null,
+          "source": "FIFA",
+          "weight": 5,
+          "points": 5
+        },
+        {
+          "title": "UEFA Super Cup",
+          "year": 2019,
+          "count": null,
+          "source": "UEFA",
+          "weight": 3,
+          "points": 3
+        },
+        {
+          "title": "FA Cup",
+          "year": 2022,
+          "count": null,
+          "source": "The FA",
+          "weight": 2,
+          "points": 2
+        },
+        {
+          "title": "EFL Cup",
+          "year": 2022,
+          "count": null,
+          "source": "EFL",
+          "weight": 2,
+          "points": 2
+        },
+        {
+          "title": "EFL Cup",
+          "year": 2024,
+          "count": null,
+          "source": "EFL",
+          "weight": 2,
+          "points": 2
+        }
+      ],
+      "majorPoints": 26,
+      "majorCount": 8,
+      "peakMoment": {
+        "year": 2019,
+        "game": "UEFA Champions League final",
+        "source": "UEFA"
+      }
+    },
+    "neuer": {
+      "majors": [
+        {
+          "title": "FIFA World Cup",
+          "year": 2014,
+          "count": null,
+          "source": "FIFA",
+          "weight": 10,
+          "points": 10
+        },
+        {
+          "title": "UEFA Champions League",
+          "year": 2013,
+          "count": null,
+          "source": "UEFA",
+          "weight": 8,
+          "points": 8
+        },
+        {
+          "title": "UEFA Champions League",
+          "year": 2020,
+          "count": null,
+          "source": "UEFA",
+          "weight": 8,
+          "points": 8
+        },
+        {
+          "title": "Bundesliga",
+          "year": 2013,
+          "count": null,
+          "source": "DFL",
+          "weight": 2,
+          "points": 2
+        },
+        {
+          "title": "Bundesliga",
+          "year": 2014,
+          "count": null,
+          "source": "DFL",
+          "weight": 2,
+          "points": 2
+        },
+        {
+          "title": "Bundesliga",
+          "year": 2015,
+          "count": null,
+          "source": "DFL",
+          "weight": 2,
+          "points": 2
+        },
+        {
+          "title": "Bundesliga",
+          "year": 2016,
+          "count": null,
+          "source": "DFL",
+          "weight": 2,
+          "points": 2
+        },
+        {
+          "title": "Bundesliga",
+          "year": 2017,
+          "count": null,
+          "source": "DFL",
+          "weight": 2,
+          "points": 2
+        },
+        {
+          "title": "Bundesliga",
+          "year": 2018,
+          "count": null,
+          "source": "DFL",
+          "weight": 2,
+          "points": 2
+        },
+        {
+          "title": "Bundesliga",
+          "year": 2019,
+          "count": null,
+          "source": "DFL",
+          "weight": 2,
+          "points": 2
+        },
+        {
+          "title": "Bundesliga",
+          "year": 2020,
+          "count": null,
+          "source": "DFL",
+          "weight": 2,
+          "points": 2
+        },
+        {
+          "title": "Bundesliga",
+          "year": 2021,
+          "count": null,
+          "source": "DFL",
+          "weight": 2,
+          "points": 2
+        },
+        {
+          "title": "Bundesliga",
+          "year": 2022,
+          "count": null,
+          "source": "DFL",
+          "weight": 2,
+          "points": 2
+        },
+        {
+          "title": "Bundesliga",
+          "year": 2023,
+          "count": null,
+          "source": "DFL",
+          "weight": 2,
+          "points": 2
+        },
+        {
+          "title": "Bundesliga",
+          "year": 2025,
+          "count": null,
+          "source": "DFL",
+          "weight": 2,
+          "points": 2
+        },
+        {
+          "title": "FIFA Club World Cup",
+          "year": 2013,
+          "count": null,
+          "source": "FIFA",
+          "weight": 5,
+          "points": 5
+        },
+        {
+          "title": "FIFA Club World Cup",
+          "year": 2020,
+          "count": null,
+          "source": "FIFA",
+          "weight": 5,
+          "points": 5
+        },
+        {
+          "title": "UEFA Super Cup",
+          "year": 2013,
+          "count": null,
+          "source": "UEFA",
+          "weight": 3,
+          "points": 3
+        },
+        {
+          "title": "UEFA Super Cup",
+          "year": 2020,
+          "count": null,
+          "source": "UEFA",
+          "weight": 3,
+          "points": 3
+        }
+      ],
+      "majorPoints": 66,
+      "majorCount": 19,
+      "peakMoment": {
+        "year": 2014,
+        "game": "FIFA World Cup final vs Argentina (Rio de Janeiro)",
+        "source": "FIFA"
+      }
+    },
+    "toni-kroos": {
+      "majors": [
+        {
+          "title": "FIFA World Cup",
+          "year": 2014,
+          "count": null,
+          "source": "FIFA",
+          "weight": 10,
+          "points": 10
+        },
+        {
+          "title": "UEFA Champions League",
+          "year": 2013,
+          "count": null,
+          "source": "UEFA",
+          "weight": 8,
+          "points": 8
+        },
+        {
+          "title": "UEFA Champions League",
+          "year": 2016,
+          "count": null,
+          "source": "UEFA",
+          "weight": 8,
+          "points": 8
+        },
+        {
+          "title": "UEFA Champions League",
+          "year": 2017,
+          "count": null,
+          "source": "UEFA",
+          "weight": 8,
+          "points": 8
+        },
+        {
+          "title": "UEFA Champions League",
+          "year": 2018,
+          "count": null,
+          "source": "UEFA",
+          "weight": 8,
+          "points": 8
+        },
+        {
+          "title": "UEFA Champions League",
+          "year": 2022,
+          "count": null,
+          "source": "UEFA",
+          "weight": 8,
+          "points": 8
+        },
+        {
+          "title": "UEFA Champions League",
+          "year": 2024,
+          "count": null,
+          "source": "UEFA",
+          "weight": 8,
+          "points": 8
+        },
+        {
+          "title": "Bundesliga",
+          "year": 2013,
+          "count": null,
+          "source": "DFL",
+          "weight": 2,
+          "points": 2
+        },
+        {
+          "title": "Bundesliga",
+          "year": 2014,
+          "count": null,
+          "source": "DFL",
+          "weight": 2,
+          "points": 2
+        },
+        {
+          "title": "La Liga",
+          "year": 2017,
+          "count": null,
+          "source": "Laliga",
+          "weight": 2,
+          "points": 2
+        },
+        {
+          "title": "La Liga",
+          "year": 2020,
+          "count": null,
+          "source": "Laliga",
+          "weight": 2,
+          "points": 2
+        },
+        {
+          "title": "La Liga",
+          "year": 2022,
+          "count": null,
+          "source": "Laliga",
+          "weight": 2,
+          "points": 2
+        },
+        {
+          "title": "La Liga",
+          "year": 2024,
+          "count": null,
+          "source": "Laliga",
+          "weight": 2,
+          "points": 2
+        },
+        {
+          "title": "FIFA Club World Cup",
+          "year": 2014,
+          "count": null,
+          "source": "FIFA",
+          "weight": 5,
+          "points": 5
+        },
+        {
+          "title": "FIFA Club World Cup",
+          "year": 2016,
+          "count": null,
+          "source": "FIFA",
+          "weight": 5,
+          "points": 5
+        },
+        {
+          "title": "FIFA Club World Cup",
+          "year": 2017,
+          "count": null,
+          "source": "FIFA",
+          "weight": 5,
+          "points": 5
+        },
+        {
+          "title": "FIFA Club World Cup",
+          "year": 2018,
+          "count": null,
+          "source": "FIFA",
+          "weight": 5,
+          "points": 5
+        },
+        {
+          "title": "FIFA Club World Cup",
+          "year": 2022,
+          "count": null,
+          "source": "FIFA",
+          "weight": 5,
+          "points": 5
+        }
+      ],
+      "majorPoints": 95,
+      "majorCount": 18,
+      "peakMoment": {
+        "year": 2014,
+        "game": "FIFA World Cup final vs Argentina (Rio de Janeiro)",
+        "source": "FIFA"
+      }
+    },
+    "kimmich": {
+      "majors": [
+        {
+          "title": "UEFA Champions League",
+          "year": 2020,
+          "count": null,
+          "source": "UEFA",
+          "weight": 8,
+          "points": 8
+        },
+        {
+          "title": "Bundesliga",
+          "year": 2016,
+          "count": null,
+          "source": "DFL",
+          "weight": 2,
+          "points": 2
+        },
+        {
+          "title": "Bundesliga",
+          "year": 2017,
+          "count": null,
+          "source": "DFL",
+          "weight": 2,
+          "points": 2
+        },
+        {
+          "title": "Bundesliga",
+          "year": 2018,
+          "count": null,
+          "source": "DFL",
+          "weight": 2,
+          "points": 2
+        },
+        {
+          "title": "Bundesliga",
+          "year": 2019,
+          "count": null,
+          "source": "DFL",
+          "weight": 2,
+          "points": 2
+        },
+        {
+          "title": "Bundesliga",
+          "year": 2020,
+          "count": null,
+          "source": "DFL",
+          "weight": 2,
+          "points": 2
+        },
+        {
+          "title": "Bundesliga",
+          "year": 2021,
+          "count": null,
+          "source": "DFL",
+          "weight": 2,
+          "points": 2
+        },
+        {
+          "title": "Bundesliga",
+          "year": 2022,
+          "count": null,
+          "source": "DFL",
+          "weight": 2,
+          "points": 2
+        },
+        {
+          "title": "Bundesliga",
+          "year": 2023,
+          "count": null,
+          "source": "DFL",
+          "weight": 2,
+          "points": 2
+        },
+        {
+          "title": "Bundesliga",
+          "year": 2025,
+          "count": null,
+          "source": "DFL",
+          "weight": 2,
+          "points": 2
+        },
+        {
+          "title": "FIFA Club World Cup",
+          "year": 2020,
+          "count": null,
+          "source": "FIFA",
+          "weight": 5,
+          "points": 5
+        },
+        {
+          "title": "UEFA Super Cup",
+          "year": 2020,
+          "count": null,
+          "source": "UEFA",
+          "weight": 3,
+          "points": 3
+        },
+        {
+          "title": "DFB-Pokal",
+          "year": 2016,
+          "count": null,
+          "source": "DFB",
+          "weight": 2,
+          "points": 2
+        },
+        {
+          "title": "DFB-Pokal",
+          "year": 2019,
+          "count": null,
+          "source": "DFB",
+          "weight": 2,
+          "points": 2
+        },
+        {
+          "title": "DFB-Pokal",
+          "year": 2020,
+          "count": null,
+          "source": "DFB",
+          "weight": 2,
+          "points": 2
+        }
+      ],
+      "majorPoints": 40,
+      "majorCount": 15,
+      "peakMoment": {
+        "year": 2020,
+        "game": "UEFA Champions League final",
+        "source": "UEFA"
+      }
+    },
+    "lahm": {
+      "majors": [
+        {
+          "title": "FIFA World Cup",
+          "year": 2014,
+          "count": null,
+          "source": "FIFA",
+          "weight": 10,
+          "points": 10
+        },
+        {
+          "title": "UEFA Champions League",
+          "year": 2013,
+          "count": null,
+          "source": "UEFA",
+          "weight": 8,
+          "points": 8
+        },
+        {
+          "title": "Bundesliga",
+          "year": 2003,
+          "count": null,
+          "source": "DFL",
+          "weight": 2,
+          "points": 2
+        },
+        {
+          "title": "Bundesliga",
+          "year": 2005,
+          "count": null,
+          "source": "DFL",
+          "weight": 2,
+          "points": 2
+        },
+        {
+          "title": "Bundesliga",
+          "year": 2006,
+          "count": null,
+          "source": "DFL",
+          "weight": 2,
+          "points": 2
+        },
+        {
+          "title": "Bundesliga",
+          "year": 2008,
+          "count": null,
+          "source": "DFL",
+          "weight": 2,
+          "points": 2
+        },
+        {
+          "title": "Bundesliga",
+          "year": 2010,
+          "count": null,
+          "source": "DFL",
+          "weight": 2,
+          "points": 2
+        },
+        {
+          "title": "Bundesliga",
+          "year": 2013,
+          "count": null,
+          "source": "DFL",
+          "weight": 2,
+          "points": 2
+        },
+        {
+          "title": "Bundesliga",
+          "year": 2014,
+          "count": null,
+          "source": "DFL",
+          "weight": 2,
+          "points": 2
+        },
+        {
+          "title": "Bundesliga",
+          "year": 2015,
+          "count": null,
+          "source": "DFL",
+          "weight": 2,
+          "points": 2
+        },
+        {
+          "title": "Bundesliga",
+          "year": 2016,
+          "count": null,
+          "source": "DFL",
+          "weight": 2,
+          "points": 2
+        },
+        {
+          "title": "Bundesliga",
+          "year": 2017,
+          "count": null,
+          "source": "DFL",
+          "weight": 2,
+          "points": 2
+        },
+        {
+          "title": "FIFA Club World Cup",
+          "year": 2013,
+          "count": null,
+          "source": "FIFA",
+          "weight": 5,
+          "points": 5
+        }
+      ],
+      "majorPoints": 43,
+      "majorCount": 13,
+      "peakMoment": {
+        "year": 2014,
+        "game": "FIFA World Cup final",
+        "source": "FIFA"
+      }
+    },
+    "griezmann": {
+      "majors": [
+        {
+          "title": "FIFA World Cup",
+          "year": 2018,
+          "count": null,
+          "source": "FIFA",
+          "weight": 10,
+          "points": 10
+        },
+        {
+          "title": "UEFA Nations League",
+          "year": 2021,
+          "count": null,
+          "source": "UEFA",
+          "weight": 5,
+          "points": 5
+        },
+        {
+          "title": "UEFA Europa League",
+          "year": 2018,
+          "count": null,
+          "source": "UEFA",
+          "weight": 6,
+          "points": 6
+        },
+        {
+          "title": "UEFA European Championship runner-up",
+          "year": 2016,
+          "count": null,
+          "source": "UEFA",
+          "weight": 3,
+          "points": 3
+        },
+        {
+          "title": "La Liga",
+          "year": 2021,
+          "count": null,
+          "source": "Laliga",
+          "weight": 2,
+          "points": 2
+        },
+        {
+          "title": "UEFA Euro Golden Boot",
+          "year": 2016,
+          "count": null,
+          "source": "UEFA",
+          "weight": 4,
+          "points": 4
+        }
+      ],
+      "majorPoints": 30,
+      "majorCount": 6,
+      "peakMoment": {
+        "year": 2018,
+        "game": "FIFA World Cup final vs Croatia (Luzhniki Stadium)",
+        "source": "FIFA"
+      }
+    },
+    "mesut-ozil": {
+      "majors": [
+        {
+          "title": "FIFA World Cup",
+          "year": 2014,
+          "count": null,
+          "source": "FIFA",
+          "weight": 10,
+          "points": 10
+        },
+        {
+          "title": "La Liga",
+          "year": 2012,
+          "count": null,
+          "source": "Laliga",
+          "weight": 2,
+          "points": 2
+        },
+        {
+          "title": "FA Cup",
+          "year": 2014,
+          "count": null,
+          "source": "The FA",
+          "weight": 2,
+          "points": 2
+        },
+        {
+          "title": "FA Cup",
+          "year": 2015,
+          "count": null,
+          "source": "The FA",
+          "weight": 2,
+          "points": 2
+        },
+        {
+          "title": "FA Cup",
+          "year": 2017,
+          "count": null,
+          "source": "The FA",
+          "weight": 2,
+          "points": 2
+        },
+        {
+          "title": "FA Cup",
+          "year": 2020,
+          "count": null,
+          "source": "The FA",
+          "weight": 2,
+          "points": 2
+        },
+        {
+          "title": "UEFA Cup",
+          "year": 2009,
+          "count": null,
+          "source": "UEFA",
+          "weight": 6,
+          "points": 6
+        }
+      ],
+      "majorPoints": 26,
+      "majorCount": 7,
+      "peakMoment": {
+        "year": 2014,
+        "game": "FIFA World Cup final",
+        "source": "FIFA"
+      }
+    },
+    "chiellini": {
+      "majors": [
+        {
+          "title": "UEFA European Championship",
+          "year": 2020,
+          "count": null,
+          "source": "UEFA",
+          "weight": 8,
+          "points": 8
+        },
+        {
+          "title": "Serie A",
+          "year": 2012,
+          "count": null,
+          "source": "Lega Serie A",
+          "weight": 2,
+          "points": 2
+        },
+        {
+          "title": "Serie A",
+          "year": 2013,
+          "count": null,
+          "source": "Lega Serie A",
+          "weight": 2,
+          "points": 2
+        },
+        {
+          "title": "Serie A",
+          "year": 2014,
+          "count": null,
+          "source": "Lega Serie A",
+          "weight": 2,
+          "points": 2
+        },
+        {
+          "title": "Serie A",
+          "year": 2015,
+          "count": null,
+          "source": "Lega Serie A",
+          "weight": 2,
+          "points": 2
+        },
+        {
+          "title": "Serie A",
+          "year": 2016,
+          "count": null,
+          "source": "Lega Serie A",
+          "weight": 2,
+          "points": 2
+        },
+        {
+          "title": "Serie A",
+          "year": 2017,
+          "count": null,
+          "source": "Lega Serie A",
+          "weight": 2,
+          "points": 2
+        },
+        {
+          "title": "Serie A",
+          "year": 2018,
+          "count": null,
+          "source": "Lega Serie A",
+          "weight": 2,
+          "points": 2
+        },
+        {
+          "title": "Serie A",
+          "year": 2019,
+          "count": null,
+          "source": "Lega Serie A",
+          "weight": 2,
+          "points": 2
+        },
+        {
+          "title": "Serie A",
+          "year": 2020,
+          "count": null,
+          "source": "Lega Serie A",
+          "weight": 2,
+          "points": 2
+        },
+        {
+          "title": "FIFA World Cup runner-up",
+          "year": 2006,
+          "count": null,
+          "source": "FIFA",
+          "weight": 4,
+          "points": 4
+        }
+      ],
+      "majorPoints": 30,
+      "majorCount": 11,
+      "peakMoment": {
+        "year": 2021,
+        "game": "UEFA Euro 2020 final vs England (Wembley)",
+        "source": "UEFA"
+      }
+    },
+    "dias": {
+      "majors": [
+        {
+          "title": "UEFA Champions League",
+          "year": 2023,
+          "count": null,
+          "source": "UEFA",
+          "weight": 8,
+          "points": 8
+        },
+        {
+          "title": "Premier League",
+          "year": 2021,
+          "count": null,
+          "source": "Premier League",
+          "weight": 2,
+          "points": 2
+        },
+        {
+          "title": "Premier League",
+          "year": 2022,
+          "count": null,
+          "source": "Premier League",
+          "weight": 2,
+          "points": 2
+        },
+        {
+          "title": "Premier League",
+          "year": 2023,
+          "count": null,
+          "source": "Premier League",
+          "weight": 2,
+          "points": 2
+        },
+        {
+          "title": "Premier League",
+          "year": 2024,
+          "count": null,
+          "source": "Premier League",
+          "weight": 2,
+          "points": 2
+        },
+        {
+          "title": "FIFA Club World Cup",
+          "year": 2023,
+          "count": null,
+          "source": "FIFA",
+          "weight": 5,
+          "points": 5
+        },
+        {
+          "title": "UEFA Nations League",
+          "year": 2019,
+          "count": null,
+          "source": "UEFA",
+          "weight": 5,
+          "points": 5
+        },
+        {
+          "title": "EFL Cup",
+          "year": 2021,
+          "count": null,
+          "source": "EFL",
+          "weight": 2,
+          "points": 2
+        },
+        {
+          "title": "EFL Cup",
+          "year": 2024,
+          "count": null,
+          "source": "EFL",
+          "weight": 2,
+          "points": 2
+        }
+      ],
+      "majorPoints": 30,
+      "majorCount": 9,
+      "peakMoment": {
+        "year": 2023,
+        "game": "UEFA Champions League final vs Inter Milan (Istanbul)",
+        "source": "UEFA"
+      }
+    },
+    "bernardo-silva": {
+      "majors": [
+        {
+          "title": "UEFA Champions League",
+          "year": 2023,
+          "count": null,
+          "source": "UEFA",
+          "weight": 8,
+          "points": 8
+        },
+        {
+          "title": "Premier League",
+          "year": 2018,
+          "count": null,
+          "source": "Premier League",
+          "weight": 2,
+          "points": 2
+        },
+        {
+          "title": "Premier League",
+          "year": 2019,
+          "count": null,
+          "source": "Premier League",
+          "weight": 2,
+          "points": 2
+        },
+        {
+          "title": "Premier League",
+          "year": 2021,
+          "count": null,
+          "source": "Premier League",
+          "weight": 2,
+          "points": 2
+        },
+        {
+          "title": "Premier League",
+          "year": 2022,
+          "count": null,
+          "source": "Premier League",
+          "weight": 2,
+          "points": 2
+        },
+        {
+          "title": "Premier League",
+          "year": 2023,
+          "count": null,
+          "source": "Premier League",
+          "weight": 2,
+          "points": 2
+        },
+        {
+          "title": "Premier League",
+          "year": 2024,
+          "count": null,
+          "source": "Premier League",
+          "weight": 2,
+          "points": 2
+        },
+        {
+          "title": "FIFA Club World Cup",
+          "year": 2023,
+          "count": null,
+          "source": "FIFA",
+          "weight": 5,
+          "points": 5
+        },
+        {
+          "title": "UEFA Nations League",
+          "year": 2019,
+          "count": null,
+          "source": "UEFA",
+          "weight": 5,
+          "points": 5
+        }
+      ],
+      "majorPoints": 30,
+      "majorCount": 9,
+      "peakMoment": {
+        "year": 2023,
+        "game": "UEFA Champions League final",
+        "source": "UEFA"
+      }
+    },
+    "john-stones": {
+      "majors": [
+        {
+          "title": "UEFA Champions League",
+          "year": 2023,
+          "count": null,
+          "source": "UEFA",
+          "weight": 8,
+          "points": 8
+        },
+        {
+          "title": "Premier League",
+          "year": 2018,
+          "count": null,
+          "source": "Premier League",
+          "weight": 2,
+          "points": 2
+        },
+        {
+          "title": "Premier League",
+          "year": 2019,
+          "count": null,
+          "source": "Premier League",
+          "weight": 2,
+          "points": 2
+        },
+        {
+          "title": "Premier League",
+          "year": 2021,
+          "count": null,
+          "source": "Premier League",
+          "weight": 2,
+          "points": 2
+        },
+        {
+          "title": "Premier League",
+          "year": 2022,
+          "count": null,
+          "source": "Premier League",
+          "weight": 2,
+          "points": 2
+        },
+        {
+          "title": "Premier League",
+          "year": 2023,
+          "count": null,
+          "source": "Premier League",
+          "weight": 2,
+          "points": 2
+        },
+        {
+          "title": "Premier League",
+          "year": 2024,
+          "count": null,
+          "source": "Premier League",
+          "weight": 2,
+          "points": 2
+        },
+        {
+          "title": "FIFA Club World Cup",
+          "year": 2023,
+          "count": null,
+          "source": "FIFA",
+          "weight": 5,
+          "points": 5
+        },
+        {
+          "title": "UEFA European Championship runner-up",
+          "year": 2021,
+          "count": null,
+          "source": "UEFA",
+          "weight": 3,
+          "points": 3
+        },
+        {
+          "title": "UEFA European Championship runner-up",
+          "year": 2024,
+          "count": null,
+          "source": "UEFA",
+          "weight": 3,
+          "points": 3
+        }
+      ],
+      "majorPoints": 31,
+      "majorCount": 10,
+      "peakMoment": {
+        "year": 2023,
+        "game": "UEFA Champions League final",
+        "source": "UEFA"
+      }
+    },
+    "rice-d": {
+      "majors": [
+        {
+          "title": "FA Cup",
+          "year": 2020,
+          "count": null,
+          "source": "The FA",
+          "weight": 2,
+          "points": 2
+        },
+        {
+          "title": "UEFA European Championship runner-up",
+          "year": 2021,
+          "count": null,
+          "source": "UEFA",
+          "weight": 3,
+          "points": 3
+        },
+        {
+          "title": "UEFA European Championship runner-up",
+          "year": 2024,
+          "count": null,
+          "source": "UEFA",
+          "weight": 3,
+          "points": 3
+        },
+        {
+          "title": "FA Community Shield",
+          "year": 2023,
+          "count": null,
+          "source": "The FA",
+          "weight": 1,
+          "points": 1
+        }
+      ],
+      "majorPoints": 9,
+      "majorCount": 4,
+      "peakMoment": {
+        "year": 2023,
+        "game": "UEFA Europa Conference League final (West Ham)",
+        "source": "UEFA"
+      }
+    },
+    "palmer": {
+      "majors": [
+        {
+          "title": "UEFA Conference League",
+          "year": 2023,
+          "count": null,
+          "source": "UEFA",
+          "weight": 4,
+          "points": 4
+        },
+        {
+          "title": "Premier League Player of the Season",
+          "year": 2024,
+          "count": null,
+          "source": "Premier League",
+          "weight": 3,
+          "points": 3
+        },
+        {
+          "title": "PFA Young Player of the Year",
+          "year": 2024,
+          "count": null,
+          "source": "PFA",
+          "weight": 3,
+          "points": 3
+        }
+      ],
+      "majorPoints": 10,
+      "majorCount": 3,
+      "peakMoment": {
+        "year": 2024,
+        "game": "Premier League breakout season (Chelsea)",
+        "source": "Premier League"
+      }
+    },
+    "ngolo-kante": {
+      "majors": [
+        {
+          "title": "FIFA World Cup",
+          "year": 2018,
+          "count": null,
+          "source": "FIFA",
+          "weight": 10,
+          "points": 10
+        },
+        {
+          "title": "UEFA Champions League",
+          "year": 2021,
+          "count": null,
+          "source": "UEFA",
+          "weight": 8,
+          "points": 8
+        },
+        {
+          "title": "Premier League",
+          "year": 2016,
+          "count": null,
+          "source": "Premier League",
+          "weight": 2,
+          "points": 2
+        },
+        {
+          "title": "Premier League",
+          "year": 2017,
+          "count": null,
+          "source": "Premier League",
+          "weight": 2,
+          "points": 2
+        },
+        {
+          "title": "UEFA Europa League",
+          "year": 2019,
+          "count": null,
+          "source": "UEFA",
+          "weight": 6,
+          "points": 6
+        },
+        {
+          "title": "FIFA Club World Cup",
+          "year": 2021,
+          "count": null,
+          "source": "FIFA",
+          "weight": 5,
+          "points": 5
+        }
+      ],
+      "majorPoints": 33,
+      "majorCount": 6,
+      "peakMoment": {
+        "year": 2018,
+        "game": "FIFA World Cup final vs Croatia (Luzhniki Stadium)",
+        "source": "FIFA"
+      }
+    },
+    "thiago-silva": {
+      "majors": [
+        {
+          "title": "UEFA Champions League",
+          "year": 2021,
+          "count": null,
+          "source": "UEFA",
+          "weight": 8,
+          "points": 8
+        },
+        {
+          "title": "Ligue 1",
+          "year": 2013,
+          "count": null,
+          "source": "Ligue 1",
+          "weight": 2,
+          "points": 2
+        },
+        {
+          "title": "Ligue 1",
+          "year": 2014,
+          "count": null,
+          "source": "Ligue 1",
+          "weight": 2,
+          "points": 2
+        },
+        {
+          "title": "Ligue 1",
+          "year": 2015,
+          "count": null,
+          "source": "Ligue 1",
+          "weight": 2,
+          "points": 2
+        },
+        {
+          "title": "Ligue 1",
+          "year": 2016,
+          "count": null,
+          "source": "Ligue 1",
+          "weight": 2,
+          "points": 2
+        },
+        {
+          "title": "Ligue 1",
+          "year": 2018,
+          "count": null,
+          "source": "Ligue 1",
+          "weight": 2,
+          "points": 2
+        },
+        {
+          "title": "Ligue 1",
+          "year": 2019,
+          "count": null,
+          "source": "Ligue 1",
+          "weight": 2,
+          "points": 2
+        },
+        {
+          "title": "Ligue 1",
+          "year": 2020,
+          "count": null,
+          "source": "Ligue 1",
+          "weight": 2,
+          "points": 2
+        },
+        {
+          "title": "FIFA Club World Cup",
+          "year": 2011,
+          "count": null,
+          "source": "FIFA",
+          "weight": 5,
+          "points": 5
+        },
+        {
+          "title": "FIFA Club World Cup",
+          "year": 2021,
+          "count": null,
+          "source": "FIFA",
+          "weight": 5,
+          "points": 5
+        },
+        {
+          "title": "Copa Libertadores",
+          "year": 2011,
+          "count": null,
+          "source": "CONMEBOL",
+          "weight": 7,
+          "points": 7
+        }
+      ],
+      "majorPoints": 39,
+      "majorCount": 11,
+      "peakMoment": {
+        "year": 2021,
+        "game": "UEFA Champions League final",
+        "source": "UEFA"
+      }
+    },
+    "alphonso-davies": {
+      "majors": [
+        {
+          "title": "UEFA Champions League",
+          "year": 2020,
+          "count": null,
+          "source": "UEFA",
+          "weight": 8,
+          "points": 8
+        },
+        {
+          "title": "Bundesliga",
+          "year": 2019,
+          "count": null,
+          "source": "DFL",
+          "weight": 2,
+          "points": 2
+        },
+        {
+          "title": "Bundesliga",
+          "year": 2020,
+          "count": null,
+          "source": "DFL",
+          "weight": 2,
+          "points": 2
+        },
+        {
+          "title": "Bundesliga",
+          "year": 2021,
+          "count": null,
+          "source": "DFL",
+          "weight": 2,
+          "points": 2
+        },
+        {
+          "title": "Bundesliga",
+          "year": 2022,
+          "count": null,
+          "source": "DFL",
+          "weight": 2,
+          "points": 2
+        },
+        {
+          "title": "Bundesliga",
+          "year": 2023,
+          "count": null,
+          "source": "DFL",
+          "weight": 2,
+          "points": 2
+        },
+        {
+          "title": "Bundesliga",
+          "year": 2025,
+          "count": null,
+          "source": "DFL",
+          "weight": 2,
+          "points": 2
+        },
+        {
+          "title": "FIFA Club World Cup",
+          "year": 2020,
+          "count": null,
+          "source": "FIFA",
+          "weight": 5,
+          "points": 5
+        },
+        {
+          "title": "UEFA Super Cup",
+          "year": 2020,
+          "count": null,
+          "source": "UEFA",
+          "weight": 3,
+          "points": 3
+        }
+      ],
+      "majorPoints": 28,
+      "majorCount": 9,
+      "peakMoment": {
+        "year": 2020,
+        "game": "UEFA Champions League final",
+        "source": "UEFA"
+      }
+    },
+    "joao-cancelo": {
+      "majors": [
+        {
+          "title": "Premier League",
+          "year": 2021,
+          "count": null,
+          "source": "Premier League",
+          "weight": 2,
+          "points": 2
+        },
+        {
+          "title": "Premier League",
+          "year": 2022,
+          "count": null,
+          "source": "Premier League",
+          "weight": 2,
+          "points": 2
+        },
+        {
+          "title": "Serie A",
+          "year": 2019,
+          "count": null,
+          "source": "Lega Serie A",
+          "weight": 2,
+          "points": 2
+        },
+        {
+          "title": "UEFA Nations League",
+          "year": 2019,
+          "count": null,
+          "source": "UEFA",
+          "weight": 5,
+          "points": 5
+        },
+        {
+          "title": "DFB-Pokal",
+          "year": 2023,
+          "count": null,
+          "source": "DFB",
+          "weight": 2,
+          "points": 2
+        }
+      ],
+      "majorPoints": 13,
+      "majorCount": 5,
+      "peakMoment": {
+        "year": 2019,
+        "game": "UEFA Nations League",
+        "source": "UEFA"
+      }
+    },
     "lebron": {
       "majors": [
         {
@@ -3857,16 +5621,6 @@
         "source": "LPGA"
       }
     },
-    "rice-d": {
-      "majors": [],
-      "majorPoints": 0,
-      "majorCount": 0,
-      "peakMoment": {
-        "year": 2023,
-        "game": "UEFA Europa Conference League final (West Ham)",
-        "source": "UEFA"
-      }
-    },
     "havertz": {
       "majors": [],
       "majorPoints": 0,
@@ -3924,16 +5678,6 @@
       "peakMoment": {
         "year": 2023,
         "game": "Premier League title race season with Arsenal",
-        "source": "Premier League"
-      }
-    },
-    "palmer": {
-      "majors": [],
-      "majorPoints": 0,
-      "majorCount": 0,
-      "peakMoment": {
-        "year": 2024,
-        "game": "Premier League breakout season (Chelsea)",
         "source": "Premier League"
       }
     },
