@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T11:45:24.580Z",
+  "generatedAt": "2026-12-15T12:01:59.655Z",
   "formula": {
     "overall": "Peak and Current are pure sporting indexes (titles, world standing, competitive awards, live form). Sports Icon is a separate cultural score for popularity, reach, and influence — it never feeds Peak or Current.",
     "peak": "Peak is a weighted sporting career-high: major titles (65%) and peak world standing (35%). Wikidata accolades are shown for context but do not feed Peak (too many honorary / media awards). No Wikipedia fame, sitelinks, or longevity. Peak standing uses Wikidata P1352 when present; otherwise majors + awards only. Sorted by peakScore by default.",
@@ -80,7 +80,7 @@
       "usedFor": [
         "NBA & WNBA points-per-game leaders (current basketball standing)",
         "Premier League, La Liga, Bundesliga, Serie A, Ligue 1, MLS, and UCL goal leaders (current football standing)",
-        "Bundesliga (ger.1), Premier League (eng.1), La Liga (esp.1), Serie A (ita.1), and Süper Lig (tur.1) club rosters for squad import"
+        "Bundesliga (ger.1), Premier League (eng.1), La Liga (esp.1), Serie A (ita.1), Süper Lig (tur.1), and Primeira Liga (por.1) club rosters for squad import"
       ]
     },
     {
@@ -152,7 +152,14 @@
     "part-056.json",
     "part-057.json",
     "part-058.json",
-    "part-059.json"
+    "part-059.json",
+    "part-060.json",
+    "part-061.json",
+    "part-062.json",
+    "part-063.json",
+    "part-064.json",
+    "part-065.json",
+    "part-066.json"
   ],
-  "athleteCount": 4740
+  "athleteCount": 5289
 }

@@ -3132,7 +3132,7 @@
     "name": "Luis Suárez",
     "sport": "Football",
     "country": "Uruguay",
-    "club": null,
+    "club": "Sporting CP",
     "wikidataId": "Q26517"
   },
   {
@@ -17132,7 +17132,7 @@
     "name": "Bernardo",
     "sport": "Football",
     "country": "Brazil",
-    "club": "TSG Hoffenheim",
+    "club": "Braga",
     "wikidataId": "Q15521306"
   },
   {
@@ -19114,7 +19114,7 @@
     "name": "Costinha",
     "sport": "Football",
     "country": "Portugal",
-    "club": "Brighton & Hove Albion",
+    "club": "Arouca",
     "wikidataId": "Q311087",
     "espnId": "274285",
     "source": "espn-premier-league-roster"
@@ -34334,7 +34334,7 @@
     "name": "Mohamed Kaba",
     "sport": "Football",
     "country": "France",
-    "club": "Lecce",
+    "club": "Gil Vicente",
     "wikidataId": "Q107743711",
     "espnId": "223292",
     "source": "espn-serie-a-roster"
@@ -40434,7 +40434,7 @@
     "name": "Janderson",
     "sport": "Football",
     "country": "Brazil",
-    "club": "Goztepe",
+    "club": "Moreirense",
     "wikidataId": "Q18412813",
     "espnId": "358165",
     "source": "espn-super-lig-roster"
@@ -42928,5 +42928,5495 @@
     "wikidataId": "Q136565504",
     "espnId": "376207",
     "source": "espn-super-lig-roster"
+  },
+  {
+    "id": "juan-soriano",
+    "name": "Juan Soriano",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "Académico de Viseu",
+    "wikidataId": "Q26704640",
+    "espnId": "212327",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "marcos-lavin",
+    "name": "Marcos Lavín",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "Académico de Viseu",
+    "wikidataId": "Q56513476",
+    "espnId": "262096",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "ewerton",
+    "name": "Ewerton",
+    "sport": "Football",
+    "country": "Brazil",
+    "club": "Académico de Viseu",
+    "wikidataId": "Q125804411",
+    "espnId": "286700",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "matheus-sampaio",
+    "name": "Matheus Sampaio",
+    "sport": "Football",
+    "country": "Brazil",
+    "club": "Académico de Viseu",
+    "wikidataId": "Q140855409",
+    "espnId": "384019",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "niklaos-michelis",
+    "name": "Niklaos Michelis",
+    "sport": "Football",
+    "country": "Greece",
+    "club": "Académico de Viseu",
+    "wikidataId": null,
+    "espnId": "278901",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "valery-fernandez",
+    "name": "Valery Fernández",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "Académico de Viseu",
+    "wikidataId": "Q58100326",
+    "espnId": "282669",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "anthony-correia",
+    "name": "Anthony Correia",
+    "sport": "Football",
+    "country": "France",
+    "club": "Académico de Viseu",
+    "wikidataId": "Q2106776",
+    "espnId": "303126",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "hugo-gambor",
+    "name": "Hugo Gambor",
+    "sport": "Football",
+    "country": "Central African Republic",
+    "club": "Académico de Viseu",
+    "wikidataId": "Q121333757",
+    "espnId": "305776",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "miguel-angel-brau",
+    "name": "Miguel Ángel Brau",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "Académico de Viseu",
+    "wikidataId": "Q104970363",
+    "espnId": "340205",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "ruben-pereira",
+    "name": "Rúben Pereira",
+    "sport": "Football",
+    "country": "Portugal",
+    "club": "Académico de Viseu",
+    "wikidataId": "Q970209",
+    "espnId": "340896",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "tomas-domingos",
+    "name": "Tomás Domingos",
+    "sport": "Football",
+    "country": "Portugal",
+    "club": "Académico de Viseu",
+    "wikidataId": "Q105890059",
+    "espnId": "344846",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "pedro-barcelos",
+    "name": "Pedro Barcelos",
+    "sport": "Football",
+    "country": "Brazil",
+    "club": "Académico de Viseu",
+    "wikidataId": "Q140855379",
+    "espnId": "351547",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "igor-milioransa",
+    "name": "Igor Milioransa",
+    "sport": "Football",
+    "country": "Brazil",
+    "club": "Académico de Viseu",
+    "wikidataId": "Q140855415",
+    "espnId": "351550",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "gu-costa",
+    "name": "Gu Costa",
+    "sport": "Football",
+    "country": "Portugal",
+    "club": "Académico de Viseu",
+    "wikidataId": "Q140855405",
+    "espnId": "411414",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "daniel-sarmento-carrasco",
+    "name": "Daniel Sarmento Carrasco",
+    "sport": "Football",
+    "country": "Unknown",
+    "club": "Académico de Viseu",
+    "wikidataId": null,
+    "espnId": "5335731",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "luis-silva",
+    "name": "Luís Silva",
+    "sport": "Football",
+    "country": "Portugal",
+    "club": "Académico de Viseu",
+    "wikidataId": "Q1159720",
+    "espnId": "192419",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "cihan-kahraman",
+    "name": "Cihan Kahraman",
+    "sport": "Football",
+    "country": "Türkiye",
+    "club": "Académico de Viseu",
+    "wikidataId": "Q66423138",
+    "espnId": "233987",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "cristian-ferreira",
+    "name": "Cristian Ferreira",
+    "sport": "Football",
+    "country": "Argentina",
+    "club": "Académico de Viseu",
+    "wikidataId": "Q42685760",
+    "espnId": "252098",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "soufiane-messeguem",
+    "name": "Soufiane Messeguem",
+    "sport": "Football",
+    "country": "Germany",
+    "club": "Académico de Viseu",
+    "wikidataId": "Q107644175",
+    "espnId": "321256",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "andre-ceitil",
+    "name": "André Ceitil",
+    "sport": "Football",
+    "country": "Portugal",
+    "club": "Académico de Viseu",
+    "wikidataId": "Q55760936",
+    "espnId": "351479",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "andro-babic",
+    "name": "Andro Babic",
+    "sport": "Football",
+    "country": "Croatia",
+    "club": "Académico de Viseu",
+    "wikidataId": "Q141321308",
+    "espnId": "356065",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "joao-guilherme",
+    "name": "João Guilherme",
+    "sport": "Football",
+    "country": "Brazil",
+    "club": "Académico de Viseu",
+    "wikidataId": "Q128107235",
+    "espnId": "384207",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "alejandro-mestanza",
+    "name": "Alejandro Mestanza",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "Académico de Viseu",
+    "wikidataId": "Q137697893",
+    "espnId": "416642",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "andre-clovis",
+    "name": "André Clóvis",
+    "sport": "Football",
+    "country": "Brazil",
+    "club": "Académico de Viseu",
+    "wikidataId": "Q96108188",
+    "espnId": "270648",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "robinho",
+    "name": "Robinho",
+    "sport": "Football",
+    "country": "Portugal",
+    "club": "Estrela",
+    "wikidataId": "Q58441",
+    "espnId": "286966",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "nils-mortimer",
+    "name": "Nils Mortimer",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "Académico de Viseu",
+    "wikidataId": "Q113321030",
+    "espnId": "297367",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "mohamed-bouldini",
+    "name": "Mohamed Bouldini",
+    "sport": "Football",
+    "country": "Morocco",
+    "club": "Académico de Viseu",
+    "wikidataId": "Q26271404",
+    "espnId": "323030",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "alvaro-zamora",
+    "name": "Álvaro Zamora",
+    "sport": "Football",
+    "country": "Costa Rica",
+    "club": "Académico de Viseu",
+    "wikidataId": "Q114031549",
+    "espnId": "350718",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "paulinho",
+    "name": "Paulinho",
+    "sport": "Football",
+    "country": "Portugal",
+    "club": "Académico de Viseu",
+    "wikidataId": "Q73082",
+    "espnId": "358463",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "lorougnon-gohi",
+    "name": "Lorougnon Gohi",
+    "sport": "Football",
+    "country": "Unknown",
+    "club": "Académico de Viseu",
+    "wikidataId": "Q140855395",
+    "espnId": "411406",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "andre-paulo",
+    "name": "André Paulo",
+    "sport": "Football",
+    "country": "Portugal",
+    "club": "Alverca",
+    "wikidataId": "Q106916473",
+    "espnId": "85096",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "jhonatan",
+    "name": "Jhonatan",
+    "sport": "Football",
+    "country": "Brazil",
+    "club": "Alverca",
+    "wikidataId": "Q18221569",
+    "espnId": "202442",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "matheus-mendes",
+    "name": "Matheus Mendes",
+    "sport": "Football",
+    "country": "Brazil",
+    "club": "Alverca",
+    "wikidataId": "Q105825021",
+    "espnId": "302601",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "noah-raveyre",
+    "name": "Noah Raveyre",
+    "sport": "Football",
+    "country": "France",
+    "club": "Alverca",
+    "wikidataId": "Q112206412",
+    "espnId": "346393",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "sergi-gomez",
+    "name": "Sergi Gómez",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "Alverca",
+    "wikidataId": "Q125945",
+    "espnId": "120708",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "julian-martinez",
+    "name": "Julián Martinez",
+    "sport": "Football",
+    "country": "Honduras",
+    "club": "Alverca",
+    "wikidataId": "Q5956140",
+    "espnId": "360071",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "steven-baseya",
+    "name": "Steven Baseya",
+    "sport": "Football",
+    "country": "France",
+    "club": "Alverca",
+    "wikidataId": "Q129455653",
+    "espnId": "364697",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "mofe-jemide",
+    "name": "Mofe Jemide",
+    "sport": "Football",
+    "country": "England",
+    "club": "Alverca",
+    "wikidataId": "Q123377763",
+    "espnId": "366068",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "bastien-meupiyou",
+    "name": "Bastien Meupiyou",
+    "sport": "Football",
+    "country": "France",
+    "club": "Alverca",
+    "wikidataId": "Q118876868",
+    "espnId": "367550",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "yahya-bojang",
+    "name": "Yahya Bojang",
+    "sport": "Football",
+    "country": "Gambia",
+    "club": "Alverca",
+    "wikidataId": null,
+    "espnId": "373196",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "chissumba",
+    "name": "Chissumba",
+    "sport": "Football",
+    "country": "Portugal",
+    "club": "Alverca",
+    "wikidataId": "Q21413402",
+    "espnId": "379620",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "isaac-james",
+    "name": "Isaac James",
+    "sport": "Football",
+    "country": "Nigeria",
+    "club": "Alverca",
+    "wikidataId": "Q113687148",
+    "espnId": "380857",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "diogo-spencer",
+    "name": "Diogo Spencer",
+    "sport": "Football",
+    "country": "Portugal",
+    "club": "Alverca",
+    "wikidataId": "Q136204005",
+    "espnId": "381436",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "ikker-julian",
+    "name": "Ikker Julian",
+    "sport": "Football",
+    "country": "Belgium",
+    "club": "Alverca",
+    "wikidataId": "Q135395413",
+    "espnId": "385396",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "oscar-torrellas-duran",
+    "name": "Óscar Torrellas Durán",
+    "sport": "Football",
+    "country": "Unknown",
+    "club": "Alverca",
+    "wikidataId": null,
+    "espnId": "3139277",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "ze-rafael",
+    "name": "Zé Rafael",
+    "sport": "Football",
+    "country": "Brazil",
+    "club": "Alverca",
+    "wikidataId": "Q19519846",
+    "espnId": "201660",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "sabit-abdulai",
+    "name": "Sabit Abdulai",
+    "sport": "Football",
+    "country": "Ghana",
+    "club": "Alverca",
+    "wikidataId": "Q96970840",
+    "espnId": "303812",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "ian-luccas",
+    "name": "Ian Luccas",
+    "sport": "Football",
+    "country": "Brazil",
+    "club": "Alverca",
+    "wikidataId": "Q116780489",
+    "espnId": "304380",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "rayan-lucas",
+    "name": "Rayan Lucas",
+    "sport": "Football",
+    "country": "Brazil",
+    "club": "Alverca",
+    "wikidataId": "Q136384610",
+    "espnId": "359450",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "davy-gui",
+    "name": "Davy Gui",
+    "sport": "Football",
+    "country": "Unknown",
+    "club": "Alverca",
+    "wikidataId": "Q135395438",
+    "espnId": "399003",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "vasco-moreira",
+    "name": "Vasco Moreira",
+    "sport": "Football",
+    "country": "Portugal",
+    "club": "Alverca",
+    "wikidataId": "Q137970067",
+    "espnId": "411399",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "zakaria-kessary",
+    "name": "Zakaria Kessary",
+    "sport": "Football",
+    "country": "Morocco",
+    "club": "Alverca",
+    "wikidataId": null,
+    "espnId": "417824",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "andre-vidigal",
+    "name": "André Vidigal",
+    "sport": "Football",
+    "country": "Angola",
+    "club": "Alverca",
+    "wikidataId": "Q28561087",
+    "espnId": "260804",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "nabili-touaizi",
+    "name": "Nabili Touaizi",
+    "sport": "Football",
+    "country": "Morocco",
+    "club": "Alverca",
+    "wikidataId": null,
+    "espnId": "276256",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "lucas-figueiredo",
+    "name": "Lucas Figueiredo",
+    "sport": "Football",
+    "country": "Luxembourg",
+    "club": "Alverca",
+    "wikidataId": "Q69981675",
+    "espnId": "314864",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "matheus-franca",
+    "name": "Matheus França",
+    "sport": "Football",
+    "country": "Brazil",
+    "club": "Alverca",
+    "wikidataId": "Q109318489",
+    "espnId": "318087",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "chiquinho",
+    "name": "Chiquinho",
+    "sport": "Football",
+    "country": "Portugal",
+    "club": "Alverca",
+    "wikidataId": "Q17486571",
+    "espnId": "321359",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "dawda-camara",
+    "name": "Dawda Camara",
+    "sport": "Football",
+    "country": "Mauritania",
+    "club": "Alverca",
+    "wikidataId": "Q109497337",
+    "espnId": "329667",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "vivaldo-semedo",
+    "name": "Vivaldo Semedo",
+    "sport": "Football",
+    "country": "Portugal",
+    "club": "Alverca",
+    "wikidataId": "Q116505544",
+    "espnId": "349681",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "samy-jr-merheg",
+    "name": "Samy Jr. Merheg",
+    "sport": "Football",
+    "country": "Lebanon",
+    "club": "Alverca",
+    "wikidataId": "Q126089769",
+    "espnId": "380621",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "cedric-nuozzi",
+    "name": "Cédric Nuozzi",
+    "sport": "Football",
+    "country": "Belgium",
+    "club": "Alverca",
+    "wikidataId": "Q115441761",
+    "espnId": "406867",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "toni-tamarit",
+    "name": "Toni Tamarit",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "Alverca",
+    "wikidataId": "Q135901193",
+    "espnId": "409256",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "ignacio-de-arruabarrena",
+    "name": "Ignacio De Arruabarrena",
+    "sport": "Football",
+    "country": "Uruguay",
+    "club": "Arouca",
+    "wikidataId": "Q37350829",
+    "espnId": "217556",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "jakub-vinarcik",
+    "name": "Jakub Vinarcik",
+    "sport": "Football",
+    "country": "Slovakia",
+    "club": "Arouca",
+    "wikidataId": "Q139666481",
+    "espnId": "356001",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "martim-duarte",
+    "name": "Martim Duarte",
+    "sport": "Football",
+    "country": "Unknown",
+    "club": "Arouca",
+    "wikidataId": "Q140855425",
+    "espnId": "3100743",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "javi-sanchez",
+    "name": "Javi Sánchez",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "Arouca",
+    "wikidataId": "Q3807468",
+    "espnId": "191899",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "orest-lebedenko",
+    "name": "Orest Lebedenko",
+    "sport": "Football",
+    "country": "Ukraine",
+    "club": "Arouca",
+    "wikidataId": "Q33870335",
+    "espnId": "286545",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "tiago-esgaio",
+    "name": "Tiago Esgaio",
+    "sport": "Football",
+    "country": "Portugal",
+    "club": "Arouca",
+    "wikidataId": "Q67931156",
+    "espnId": "291193",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "jose-fontan",
+    "name": "José Fontán",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "Arouca",
+    "wikidataId": "Q83688358",
+    "espnId": "301904",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "boris-popovic",
+    "name": "Boris Popovic",
+    "sport": "Football",
+    "country": "Serbia",
+    "club": "Arouca",
+    "wikidataId": "Q4372677",
+    "espnId": "307191",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "diogo-monteiro",
+    "name": "Diogo Monteiro",
+    "sport": "Football",
+    "country": "Portugal",
+    "club": "Arouca",
+    "wikidataId": "Q106486439",
+    "espnId": "312132",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "mario-climent",
+    "name": "Mario Climent",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "Arouca",
+    "wikidataId": "Q131626510",
+    "espnId": "354651",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "leo-shahar",
+    "name": "Leo Shahar",
+    "sport": "Football",
+    "country": "England",
+    "club": "Arouca",
+    "wikidataId": "Q119522327",
+    "espnId": "374219",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "mamadu-balde",
+    "name": "Mamadu Balde",
+    "sport": "Football",
+    "country": "Unknown",
+    "club": "Arouca",
+    "wikidataId": null,
+    "espnId": "3139867",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "mateo-flores",
+    "name": "Mateo Flores",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "Arouca",
+    "wikidataId": "Q130569371",
+    "espnId": "285232",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "pablo-gozalbez",
+    "name": "Pablo Gozálbez",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "Arouca",
+    "wikidataId": "Q121364124",
+    "espnId": "300121",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "taichi-fukui",
+    "name": "Taichi Fukui",
+    "sport": "Football",
+    "country": "Japan",
+    "club": "Arouca",
+    "wikidataId": "Q105744757",
+    "espnId": "316899",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "lee-hyun-ju",
+    "name": "Lee Hyun-Ju",
+    "sport": "Football",
+    "country": "Unknown",
+    "club": "Arouca",
+    "wikidataId": "Q115792726",
+    "espnId": "346774",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "pedro-santos",
+    "name": "Pedro Santos",
+    "sport": "Football",
+    "country": "Portugal",
+    "club": "FC Famalicao",
+    "wikidataId": "Q7159785",
+    "espnId": "355525",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "espen-van-ee",
+    "name": "Espen Van Ee",
+    "sport": "Football",
+    "country": "Netherlands",
+    "club": "Arouca",
+    "wikidataId": "Q123463400",
+    "espnId": "367717",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "brian-mansilla",
+    "name": "Brian Mansilla",
+    "sport": "Football",
+    "country": "Uruguay",
+    "club": "Arouca",
+    "wikidataId": "Q20890271",
+    "espnId": "217150",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "nais-djouahra",
+    "name": "Näis Djouahra",
+    "sport": "Football",
+    "country": "France",
+    "club": "Arouca",
+    "wikidataId": "Q59915046",
+    "espnId": "281113",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "alfonso-trezza",
+    "name": "Alfonso Trezza",
+    "sport": "Football",
+    "country": "Uruguay",
+    "club": "Arouca",
+    "wikidataId": "Q99308368",
+    "espnId": "284853",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "miguel-puche",
+    "name": "Miguel Puche",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "Arouca",
+    "wikidataId": "Q108114732",
+    "espnId": "324959",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "gabrijel-rukavina",
+    "name": "Gabrijel Rukavina",
+    "sport": "Football",
+    "country": "Croatia",
+    "club": "Arouca",
+    "wikidataId": "Q118113032",
+    "espnId": "345658",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "fally-mayulu",
+    "name": "Fally Mayulu",
+    "sport": "Football",
+    "country": "France",
+    "club": "Arouca",
+    "wikidataId": "Q110980279",
+    "espnId": "364534",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "dylan-nandin",
+    "name": "Dylan Nandín",
+    "sport": "Football",
+    "country": "Uruguay",
+    "club": "Arouca",
+    "wikidataId": "Q105823480",
+    "espnId": "381385",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "si-hoo-park",
+    "name": "Si-Hoo Park",
+    "sport": "Football",
+    "country": "Unknown",
+    "club": "Arouca",
+    "wikidataId": "Q140855426",
+    "espnId": "3105756",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "barbero",
+    "name": "Barbero",
+    "sport": "Football",
+    "country": "Unknown",
+    "club": "Arouca",
+    "wikidataId": "Q927350",
+    "espnId": "5334947",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "anatoliy-trubin",
+    "name": "Anatoliy Trubin",
+    "sport": "Football",
+    "country": "Ukraine",
+    "club": "Benfica",
+    "wikidataId": "Q61741633",
+    "espnId": "286109",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "samuel-soares",
+    "name": "Samuel Soares",
+    "sport": "Football",
+    "country": "Portugal",
+    "club": "Benfica",
+    "wikidataId": "Q108114745",
+    "espnId": "307631",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "diogo-ferreira",
+    "name": "Diogo Ferreira",
+    "sport": "Football",
+    "country": "Portugal",
+    "club": "Benfica",
+    "wikidataId": "Q5279196",
+    "espnId": "405541",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "clement-lenglet",
+    "name": "Clément Lenglet",
+    "sport": "Football",
+    "country": "France",
+    "club": "Benfica",
+    "wikidataId": "Q16236859",
+    "espnId": "193917",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "alexander-bah",
+    "name": "Alexander Bah",
+    "sport": "Football",
+    "country": "Denmark",
+    "club": "Benfica",
+    "wikidataId": "Q57408482",
+    "espnId": "265944",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "souffian-el-karouani",
+    "name": "Souffian El Karouani",
+    "sport": "Football",
+    "country": "Morocco",
+    "club": "Benfica",
+    "wikidataId": "Q66360728",
+    "espnId": "291730",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "samuel-dahl",
+    "name": "Samuel Dahl",
+    "sport": "Football",
+    "country": "Sweden",
+    "club": "Benfica",
+    "wikidataId": "Q74223837",
+    "espnId": "329653",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "tomas-araujo",
+    "name": "Tomás Araújo",
+    "sport": "Football",
+    "country": "Portugal",
+    "club": "Benfica",
+    "wikidataId": "Q99617294",
+    "espnId": "329691",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "alessandro-circati",
+    "name": "Alessandro Circati",
+    "sport": "Football",
+    "country": "Australia",
+    "club": "Benfica",
+    "wikidataId": "Q111020508",
+    "espnId": "332081",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "gabriel-indio",
+    "name": "Gabriel Indio",
+    "sport": "Football",
+    "country": "Brazil",
+    "club": "Benfica",
+    "wikidataId": "Q140762043",
+    "espnId": "338713",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "joao-fonseca",
+    "name": "João Fonseca",
+    "sport": "Football",
+    "country": "Portugal",
+    "club": "Benfica",
+    "wikidataId": "Q116855500",
+    "espnId": "399408",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "daniel-banjaqui",
+    "name": "Daniel Banjaqui",
+    "sport": "Football",
+    "country": "Portugal",
+    "club": "Benfica",
+    "wikidataId": "Q134610038",
+    "espnId": "403874",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "jose-neto",
+    "name": "José Neto",
+    "sport": "Football",
+    "country": "Portugal",
+    "club": "Benfica",
+    "wikidataId": "Q134621531",
+    "espnId": "403878",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "rui-silva",
+    "name": "Rui Silva",
+    "sport": "Football",
+    "country": "Portugal",
+    "club": "Sporting CP",
+    "wikidataId": "Q16236537",
+    "espnId": "405542",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "rafa-silva",
+    "name": "Rafa Silva",
+    "sport": "Football",
+    "country": "Portugal",
+    "club": "Benfica",
+    "wikidataId": "Q15907851",
+    "espnId": "192421",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "fredrik-aursnes",
+    "name": "Fredrik Aursnes",
+    "sport": "Football",
+    "country": "Norway",
+    "club": "Benfica",
+    "wikidataId": "Q20090180",
+    "espnId": "212900",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "joao-palhinha",
+    "name": "João Palhinha",
+    "sport": "Football",
+    "country": "Portugal",
+    "club": "Benfica",
+    "wikidataId": "Q16236952",
+    "espnId": "224144",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "leandro-barreiro",
+    "name": "Leandro Barreiro",
+    "sport": "Football",
+    "country": "Luxembourg",
+    "club": "Benfica",
+    "wikidataId": "Q50827917",
+    "espnId": "271854",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "enzo-barrenechea",
+    "name": "Enzo Barrenechea",
+    "sport": "Football",
+    "country": "Argentina",
+    "club": "Benfica",
+    "wikidataId": "Q102045930",
+    "espnId": "292921",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "georgiy-sudakov",
+    "name": "Georgiy Sudakov",
+    "sport": "Football",
+    "country": "Ukraine",
+    "club": "Benfica",
+    "wikidataId": "Q100708799",
+    "espnId": "308603",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "manu-silva",
+    "name": "Manu Silva",
+    "sport": "Football",
+    "country": "Portugal",
+    "club": "Benfica",
+    "wikidataId": "Q116856091",
+    "espnId": "358451",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "claudio-echeverri",
+    "name": "Claudio Echeverri",
+    "sport": "Football",
+    "country": "Argentina",
+    "club": "Benfica",
+    "wikidataId": "Q116463164",
+    "espnId": "361355",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "tiago-dias-freitas",
+    "name": "Tiago Dias Freitas",
+    "sport": "Football",
+    "country": "Portugal",
+    "club": "Benfica",
+    "wikidataId": "Q114826300",
+    "espnId": "400474",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "goncalo-moreira",
+    "name": "Gonçalo Moreira",
+    "sport": "Football",
+    "country": "Portugal",
+    "club": "Benfica",
+    "wikidataId": "Q141551463",
+    "espnId": "411353",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "miguel-figueiredo",
+    "name": "Miguel Figueiredo",
+    "sport": "Football",
+    "country": "Portugal",
+    "club": "Benfica",
+    "wikidataId": "Q137117970",
+    "espnId": "414316",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "vangelis-pavlidis",
+    "name": "Vangelis Pavlidis",
+    "sport": "Football",
+    "country": "Greece",
+    "club": "Benfica",
+    "wikidataId": "Q24231840",
+    "espnId": "220819",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "dodi-lukebakio",
+    "name": "Dodi Lukébakio",
+    "sport": "Football",
+    "country": "Belgium",
+    "club": "Benfica",
+    "wikidataId": "Q21281344",
+    "espnId": "229443",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "jhon-duran",
+    "name": "Jhon Durán",
+    "sport": "Football",
+    "country": "Colombia",
+    "club": "Benfica",
+    "wikidataId": "Q64748320",
+    "espnId": "285629",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "jakub-kaminski",
+    "name": "Jakub Kaminski",
+    "sport": "Football",
+    "country": "Poland",
+    "club": "Benfica",
+    "wikidataId": "Q73235453",
+    "espnId": "304933",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "andreas-schjelderup",
+    "name": "Andreas Schjelderup",
+    "sport": "Football",
+    "country": "Norway",
+    "club": "Benfica",
+    "wikidataId": "Q106099213",
+    "espnId": "313415",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "gianluca-prestianni",
+    "name": "Gianluca Prestianni",
+    "sport": "Football",
+    "country": "Argentina",
+    "club": "Benfica",
+    "wikidataId": "Q112128716",
+    "espnId": "339191",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "anisio-cabral",
+    "name": "Anísio Cabral",
+    "sport": "Football",
+    "country": "Portugal",
+    "club": "Benfica",
+    "wikidataId": "Q134609381",
+    "espnId": "403873",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "tiago-sa",
+    "name": "Tiago Sá",
+    "sport": "Football",
+    "country": "Portugal",
+    "club": "Braga",
+    "wikidataId": "Q16236996",
+    "espnId": "151272",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "joao-carvalho",
+    "name": "João Carvalho",
+    "sport": "Football",
+    "country": "Portugal",
+    "club": "Estoril",
+    "wikidataId": "Q136850073",
+    "espnId": "370134",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "sikou-niakate",
+    "name": "Sikou Niakate",
+    "sport": "Football",
+    "country": "Mali",
+    "club": "Braga",
+    "wikidataId": "Q38198180",
+    "espnId": "255249",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "victor-gomez",
+    "name": "Víctor Gómez",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "Braga",
+    "wikidataId": "Q120852415",
+    "espnId": "265984",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "bright-arrey-mbi",
+    "name": "Bright Arrey-Mbi",
+    "sport": "Football",
+    "country": "Germany",
+    "club": "Braga",
+    "wikidataId": "Q99473715",
+    "espnId": "301417",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "sergio-barcia",
+    "name": "Sergio Barcia",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "Braga",
+    "wikidataId": "Q101337123",
+    "espnId": "310231",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "adrian-leon-barisic",
+    "name": "Adrian Leon Barisic",
+    "sport": "Football",
+    "country": "Bosnia and Herzegovina",
+    "club": "Braga",
+    "wikidataId": "Q110583520",
+    "espnId": "322209",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "gustaf-lagerbielke",
+    "name": "Gustaf Lagerbielke",
+    "sport": "Football",
+    "country": "Sweden",
+    "club": "Braga",
+    "wikidataId": "Q107316383",
+    "espnId": "324930",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "adrian-bajrami",
+    "name": "Adrian Bajrami",
+    "sport": "Football",
+    "country": "Switzerland",
+    "club": "Braga",
+    "wikidataId": "Q111734096",
+    "espnId": "338057",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "diogo-travassos",
+    "name": "Diogo Travassos",
+    "sport": "Football",
+    "country": "Portugal",
+    "club": "Braga",
+    "wikidataId": "Q130442684",
+    "espnId": "352651",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "diogo-antunes-lobo",
+    "name": "Diogo Antunes Lobo",
+    "sport": "Football",
+    "country": "Unknown",
+    "club": "Braga",
+    "wikidataId": null,
+    "espnId": "3113485",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "joao-moutinho",
+    "name": "João Moutinho",
+    "sport": "Football",
+    "country": "Portugal",
+    "club": "Braga",
+    "wikidataId": "Q222151",
+    "espnId": "50959",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "vitor-carvalho",
+    "name": "Vítor Carvalho",
+    "sport": "Football",
+    "country": "Brazil",
+    "club": "Braga",
+    "wikidataId": "Q136105698",
+    "espnId": "250906",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "gorby",
+    "name": "Gorby",
+    "sport": "Football",
+    "country": "France",
+    "club": "Braga",
+    "wikidataId": "Q37007265",
+    "espnId": "326029",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "demir-ege-tiknaz",
+    "name": "Demir Ege Tiknaz",
+    "sport": "Football",
+    "country": "Türkiye",
+    "club": "Braga",
+    "wikidataId": "Q115961466",
+    "espnId": "328795",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "denis-huseinbasic",
+    "name": "Denis Huseinbasic",
+    "sport": "Football",
+    "country": "Bosnia and Herzegovina",
+    "club": "Braga",
+    "wikidataId": "Q112127502",
+    "espnId": "343969",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "mario-dorgeles",
+    "name": "Mario Dorgeles",
+    "sport": "Football",
+    "country": "Ivory Coast",
+    "club": "Braga",
+    "wikidataId": "Q118840339",
+    "espnId": "347459",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "diego-rodrigues",
+    "name": "Diego Rodrigues",
+    "sport": "Football",
+    "country": "Portugal",
+    "club": "Braga",
+    "wikidataId": "Q132459367",
+    "espnId": "398386",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "tomas-marques",
+    "name": "Tomás Marqués",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "Braga",
+    "wikidataId": "Q28741783",
+    "espnId": "403590",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "joao-trovisco",
+    "name": "João Trovisco",
+    "sport": "Football",
+    "country": "Portugal",
+    "club": "Braga",
+    "wikidataId": "Q141961938",
+    "espnId": "3113466",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "gabri-martinez",
+    "name": "Gabri Martínez",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "Braga",
+    "wikidataId": "Q108202408",
+    "espnId": "98573",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "ricardo-horta",
+    "name": "Ricardo Horta",
+    "sport": "Football",
+    "country": "Portugal",
+    "club": "Braga",
+    "wikidataId": "Q14258335",
+    "espnId": "184423",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "jonas-wind",
+    "name": "Jonas Wind",
+    "sport": "Football",
+    "country": "Denmark",
+    "club": "Braga",
+    "wikidataId": "Q52084298",
+    "espnId": "271215",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "fran-navarro",
+    "name": "Fran Navarro",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "Braga",
+    "wikidataId": "Q70743408",
+    "espnId": "285434",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "gabriel-silva",
+    "name": "Gabriel Silva",
+    "sport": "Football",
+    "country": "Brazil",
+    "club": "Braga",
+    "wikidataId": "Q117354834",
+    "espnId": "297080",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "pau-victor",
+    "name": "Pau Víctor",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "Braga",
+    "wikidataId": "Q97585789",
+    "espnId": "303808",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "jovan-milosevic",
+    "name": "Jovan Milosevic",
+    "sport": "Football",
+    "country": "Serbia",
+    "club": "Braga",
+    "wikidataId": "Q113138312",
+    "espnId": "364204",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "ruben-furtado",
+    "name": "Rúben Furtado",
+    "sport": "Football",
+    "country": "Portugal",
+    "club": "Braga",
+    "wikidataId": "Q133865925",
+    "espnId": "401307",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "joao-aragao",
+    "name": "João Aragão",
+    "sport": "Football",
+    "country": "Portugal",
+    "club": "Braga",
+    "wikidataId": "Q134617603",
+    "espnId": "403877",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "flinto-augusto-patrao-da-costa",
+    "name": "Flinto Augusto Patrão Da Costa",
+    "sport": "Football",
+    "country": "Unknown",
+    "club": "Braga",
+    "wikidataId": null,
+    "espnId": "3113464",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "joao-goncalves",
+    "name": "João Gonçalves",
+    "sport": "Football",
+    "country": "Portugal",
+    "club": "Santa Clara",
+    "wikidataId": "Q120411358",
+    "espnId": "289498",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "kevyn",
+    "name": "Kevyn",
+    "sport": "Football",
+    "country": "Brazil",
+    "club": "Moreirense",
+    "wikidataId": "Q29021100",
+    "espnId": "368528",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "renato-marin",
+    "name": "Renato Marin",
+    "sport": "Football",
+    "country": "Italy",
+    "club": "C.D. Nacional",
+    "wikidataId": "Q130545775",
+    "espnId": "379089",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "leo-santos",
+    "name": "Léo Santos",
+    "sport": "Football",
+    "country": "Brazil",
+    "club": "C.D. Nacional",
+    "wikidataId": "Q27909437",
+    "espnId": "225543",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "ivanildo-fernandes",
+    "name": "Ivanildo Fernandes",
+    "sport": "Football",
+    "country": "Portugal",
+    "club": "C.D. Nacional",
+    "wikidataId": "Q21621285",
+    "espnId": "264019",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "wesley-gasolina",
+    "name": "Wesley Gasolina",
+    "sport": "Football",
+    "country": "Brazil",
+    "club": "C.D. Nacional",
+    "wikidataId": "Q85814968",
+    "espnId": "266671",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "ulisses",
+    "name": "Ulisses",
+    "sport": "Football",
+    "country": "Brazil",
+    "club": "C.D. Nacional",
+    "wikidataId": "Q840768",
+    "espnId": "269954",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "william-kokolo",
+    "name": "William Kokolo",
+    "sport": "Football",
+    "country": "France",
+    "club": "C.D. Nacional",
+    "wikidataId": "Q59656498",
+    "espnId": "283177",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "ze-vitor",
+    "name": "Zé Vitor",
+    "sport": "Football",
+    "country": "Brazil",
+    "club": "C.D. Nacional",
+    "wikidataId": "Q109282539",
+    "espnId": "317232",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "daniel-de-la-cruz",
+    "name": "Daniel de La Cruz",
+    "sport": "Football",
+    "country": "Ecuador",
+    "club": "C.D. Nacional",
+    "wikidataId": "Q118958496",
+    "espnId": "336876",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "jose-gomes",
+    "name": "José Gomes",
+    "sport": "Football",
+    "country": "Portugal",
+    "club": "C.D. Nacional",
+    "wikidataId": "Q6292355",
+    "espnId": "351497",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "francisco-goncalves",
+    "name": "Francisco Gonçalves",
+    "sport": "Football",
+    "country": "Portugal",
+    "club": "C.D. Nacional",
+    "wikidataId": "Q9262163",
+    "espnId": "351581",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "matias-silva",
+    "name": "Matias Silva",
+    "sport": "Football",
+    "country": "Unknown",
+    "club": "C.D. Nacional",
+    "wikidataId": "Q125694407",
+    "espnId": "3128975",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "filipe-soares",
+    "name": "Filipe Soares",
+    "sport": "Football",
+    "country": "Portugal",
+    "club": "C.D. Nacional",
+    "wikidataId": "Q16236553",
+    "espnId": "183972",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "matheus-dias-moreira-salgado",
+    "name": "Matheus Dias Moreira Salgado",
+    "sport": "Football",
+    "country": "Brazil",
+    "club": "C.D. Nacional",
+    "wikidataId": null,
+    "espnId": "216371",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "liziero",
+    "name": "Liziero",
+    "sport": "Football",
+    "country": "Brazil",
+    "club": "C.D. Nacional",
+    "wikidataId": "Q50948979",
+    "espnId": "228403",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "matchoi-djolo",
+    "name": "Matchoi Djoló",
+    "sport": "Football",
+    "country": "Portugal",
+    "club": "C.D. Nacional",
+    "wikidataId": null,
+    "espnId": "290503",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "stavros-gavriel",
+    "name": "Stavros Gavriel",
+    "sport": "Football",
+    "country": "Cyprus",
+    "club": "C.D. Nacional",
+    "wikidataId": "Q104771410",
+    "espnId": "305923",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "miguel-baeza",
+    "name": "Miguel Baeza",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "C.D. Nacional",
+    "wikidataId": "Q98815315",
+    "espnId": "306580",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "chiheb-labidi",
+    "name": "Chiheb Labidi",
+    "sport": "Football",
+    "country": "Tunisia",
+    "club": "C.D. Nacional",
+    "wikidataId": "Q105964197",
+    "espnId": "318755",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "daniel-junior",
+    "name": "Daniel Júnior",
+    "sport": "Football",
+    "country": "Brazil",
+    "club": "C.D. Nacional",
+    "wikidataId": "Q114344624",
+    "espnId": "335241",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "danel-dongmo",
+    "name": "Danel Dongmo",
+    "sport": "Football",
+    "country": "Cameroon",
+    "club": "C.D. Nacional",
+    "wikidataId": "Q116158131",
+    "espnId": "345371",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "joel-silva",
+    "name": "Joel Silva",
+    "sport": "Football",
+    "country": "Portugal",
+    "club": "C.D. Nacional",
+    "wikidataId": "Q6213954",
+    "espnId": "346832",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "markus-jensen",
+    "name": "Markus Jensen",
+    "sport": "Football",
+    "country": "Denmark",
+    "club": "C.D. Nacional",
+    "wikidataId": "Q118849065",
+    "espnId": "362770",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "mateus-iseppe",
+    "name": "Mateus Iseppe",
+    "sport": "Football",
+    "country": "Brazil",
+    "club": "C.D. Nacional",
+    "wikidataId": "Q135977058",
+    "espnId": "383036",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "deivison",
+    "name": "Deivison",
+    "sport": "Football",
+    "country": "Brazil",
+    "club": "C.D. Nacional",
+    "wikidataId": "Q60736732",
+    "espnId": "406871",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "song-min-kyu",
+    "name": "Song Min-Kyu",
+    "sport": "Football",
+    "country": "South Korea",
+    "club": "C.D. Nacional",
+    "wikidataId": "Q62960681",
+    "espnId": "316511",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "allen-obando",
+    "name": "Allen Obando",
+    "sport": "Football",
+    "country": "Ecuador",
+    "club": "C.D. Nacional",
+    "wikidataId": "Q117441033",
+    "espnId": "347042",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "fernando-nava",
+    "name": "Fernando Nava",
+    "sport": "Football",
+    "country": "Bolivia",
+    "club": "C.D. Nacional",
+    "wikidataId": "Q5859974",
+    "espnId": "361361",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "pablo-ruan",
+    "name": "Pablo Ruan",
+    "sport": "Football",
+    "country": "Brazil",
+    "club": "C.D. Nacional",
+    "wikidataId": "Q135394966",
+    "espnId": "369840",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "njoya-kader",
+    "name": "Njoya Kader",
+    "sport": "Football",
+    "country": "Cameroon",
+    "club": "C.D. Nacional",
+    "wikidataId": "Q124750380",
+    "espnId": "405951",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "patrick-sequeira",
+    "name": "Patrick Sequeira",
+    "sport": "Football",
+    "country": "Costa Rica",
+    "club": "Casa Pia",
+    "wikidataId": "Q24282656",
+    "espnId": "228458",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "andre-gomes",
+    "name": "André Gomes",
+    "sport": "Football",
+    "country": "Portugal",
+    "club": "Casa Pia",
+    "wikidataId": "Q519008",
+    "espnId": "346589",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "ivan-mandic",
+    "name": "Ivan Mandic",
+    "sport": "Football",
+    "country": "Croatia",
+    "club": "Casa Pia",
+    "wikidataId": "Q135616279",
+    "espnId": "358088",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "daniel-azevedo",
+    "name": "Daniel Azevedo",
+    "sport": "Football",
+    "country": "Portugal",
+    "club": "Casa Pia",
+    "wikidataId": "Q64740083",
+    "espnId": "373547",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "andre-geraldes",
+    "name": "André Geraldes",
+    "sport": "Football",
+    "country": "Portugal",
+    "club": "Casa Pia",
+    "wikidataId": "Q518780",
+    "espnId": "149660",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "abdu-conte",
+    "name": "Abdu Conté",
+    "sport": "Football",
+    "country": "Portugal",
+    "club": "Casa Pia",
+    "wikidataId": "Q28595234",
+    "espnId": "258918",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "kaique-rocha",
+    "name": "Kaique Rocha",
+    "sport": "Football",
+    "country": "Brazil",
+    "club": "Casa Pia",
+    "wikidataId": "Q66685929",
+    "espnId": "283147",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "david-sousa",
+    "name": "David Sousa",
+    "sport": "Football",
+    "country": "Brazil",
+    "club": "Casa Pia",
+    "wikidataId": "Q97176079",
+    "espnId": "301593",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "felipe-florencio-da-silva",
+    "name": "Felipe Florencio Da Silva",
+    "sport": "Football",
+    "country": "Brazil",
+    "club": "Casa Pia",
+    "wikidataId": "Q115804275",
+    "espnId": "322793",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "joao-goulart",
+    "name": "Joao Goulart",
+    "sport": "Football",
+    "country": "Portugal",
+    "club": "Casa Pia",
+    "wikidataId": "Q130212432",
+    "espnId": "328225",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "pedro-rosas",
+    "name": "Pedro Rosas",
+    "sport": "Football",
+    "country": "Portugal",
+    "club": "Casa Pia",
+    "wikidataId": "Q138007021",
+    "espnId": "373713",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "kaly",
+    "name": "Kaly",
+    "sport": "Football",
+    "country": "Angola",
+    "club": "Casa Pia",
+    "wikidataId": "Q26188",
+    "espnId": "386143",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "sebastian-perez",
+    "name": "Sebastián Pérez",
+    "sport": "Football",
+    "country": "Colombia",
+    "club": "Casa Pia",
+    "wikidataId": "Q17127349",
+    "espnId": "156818",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "lawrence-ofori",
+    "name": "Lawrence Ofori",
+    "sport": "Football",
+    "country": "Ghana",
+    "club": "Casa Pia",
+    "wikidataId": "Q61957797",
+    "espnId": "285846",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "silvi-clua",
+    "name": "Silvi Clua",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "Casa Pia",
+    "wikidataId": "Q121767992",
+    "espnId": "367661",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "gabi-pereira",
+    "name": "Gabi Pereira",
+    "sport": "Football",
+    "country": "Portugal",
+    "club": "Casa Pia",
+    "wikidataId": null,
+    "espnId": "373716",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "jp",
+    "name": "JP",
+    "sport": "Football",
+    "country": "Brazil",
+    "club": "Casa Pia",
+    "wikidataId": "Q17",
+    "espnId": "379268",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "joao-rego",
+    "name": "João Rêgo",
+    "sport": "Football",
+    "country": "Portugal",
+    "club": "Casa Pia",
+    "wikidataId": "Q123274546",
+    "espnId": "384419",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "abdu-dafe",
+    "name": "Abdu Dafe",
+    "sport": "Football",
+    "country": "Guinea-Bissau",
+    "club": "Casa Pia",
+    "wikidataId": "Q141321279",
+    "espnId": "421533",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "cassiano",
+    "name": "Cassiano",
+    "sport": "Football",
+    "country": "Brazil",
+    "club": "Casa Pia",
+    "wikidataId": "Q21285944",
+    "espnId": "201763",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "rochinha",
+    "name": "Rochinha",
+    "sport": "Football",
+    "country": "Portugal",
+    "club": "Casa Pia",
+    "wikidataId": "Q118433026",
+    "espnId": "215742",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "jeremy-livolant",
+    "name": "Jeremy Livolant",
+    "sport": "Football",
+    "country": "France",
+    "club": "Casa Pia",
+    "wikidataId": "Q22006336",
+    "espnId": "231196",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "alassana-jatta",
+    "name": "Alassana Jatta",
+    "sport": "Football",
+    "country": "Gambia",
+    "club": "Casa Pia",
+    "wikidataId": "Q65262790",
+    "espnId": "321068",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "henrique-araujo",
+    "name": "Henrique Araújo",
+    "sport": "Football",
+    "country": "Portugal",
+    "club": "Casa Pia",
+    "wikidataId": "Q102355655",
+    "espnId": "334530",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "mohamed-salah-el-boukammiri",
+    "name": "Mohamed Salah El Boukammiri",
+    "sport": "Football",
+    "country": "Belgium",
+    "club": "Casa Pia",
+    "wikidataId": "Q113463035",
+    "espnId": "345624",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "evans-maurin",
+    "name": "Evans Maurin",
+    "sport": "Football",
+    "country": "France",
+    "club": "Casa Pia",
+    "wikidataId": "Q132861790",
+    "espnId": "364133",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "kevin-prieto",
+    "name": "Kevin Prieto",
+    "sport": "Football",
+    "country": "Uruguay",
+    "club": "Casa Pia",
+    "wikidataId": "Q133176470",
+    "espnId": "380131",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "benjamin-pauwels",
+    "name": "Benjamin Pauwels",
+    "sport": "Football",
+    "country": "Belgium",
+    "club": "Casa Pia",
+    "wikidataId": "Q121368405",
+    "espnId": "385189",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "aymen-zouin",
+    "name": "Aymen Zouin",
+    "sport": "Football",
+    "country": "Unknown",
+    "club": "Casa Pia",
+    "wikidataId": "Q141321282",
+    "espnId": "3119835",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "joel-robles",
+    "name": "Joel Robles",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "Estoril",
+    "wikidataId": "Q547296",
+    "espnId": "141624",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "martin-turk",
+    "name": "Martin Turk",
+    "sport": "Football",
+    "country": "Slovenia",
+    "club": "Estoril",
+    "wikidataId": "Q107138021",
+    "espnId": "309597",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "diogo-dias",
+    "name": "Diogo Dias",
+    "sport": "Football",
+    "country": "Portugal",
+    "club": "Estoril",
+    "wikidataId": "Q453238",
+    "espnId": "365799",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "fletcher-lowe",
+    "name": "Fletcher Lowe",
+    "sport": "Football",
+    "country": "South Africa",
+    "club": "Estoril",
+    "wikidataId": null,
+    "espnId": "404664",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "ferro",
+    "name": "Ferro",
+    "sport": "Football",
+    "country": "Portugal",
+    "club": "Estoril",
+    "wikidataId": "Q22959121",
+    "espnId": "238901",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "ricard-sanchez",
+    "name": "Ricard Sánchez",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "Estoril",
+    "wikidataId": "Q83894000",
+    "espnId": "290047",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "antef-tsoungui",
+    "name": "Antef Tsoungui",
+    "sport": "Football",
+    "country": "Belgium",
+    "club": "Estoril",
+    "wikidataId": "Q108258085",
+    "espnId": "294295",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "xavier-sintes",
+    "name": "Xavier Sintes",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "Estoril",
+    "wikidataId": "Q118645392",
+    "espnId": "297364",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "roko-jurisic",
+    "name": "Roko Jurišic",
+    "sport": "Football",
+    "country": "Croatia",
+    "club": "Estoril",
+    "wikidataId": "Q115929671",
+    "espnId": "310038",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "stelios-andreou",
+    "name": "Stelios Andreou",
+    "sport": "Football",
+    "country": "Cyprus",
+    "club": "Estoril",
+    "wikidataId": "Q105124268",
+    "espnId": "316645",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "fernando-medrano",
+    "name": "Fernando Medrano",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "Estoril",
+    "wikidataId": "Q110730110",
+    "espnId": "323837",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "samuel-amissah",
+    "name": "Samuel Amissah",
+    "sport": "Football",
+    "country": "England",
+    "club": "Estoril",
+    "wikidataId": "Q138842781",
+    "espnId": "365953",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "pedro-carvalho",
+    "name": "Pedro Carvalho",
+    "sport": "Football",
+    "country": "Portugal",
+    "club": "Estoril",
+    "wikidataId": "Q130214626",
+    "espnId": "373605",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "isma-sierra",
+    "name": "Isma Sierra",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "Estoril",
+    "wikidataId": null,
+    "espnId": "375393",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "kazim",
+    "name": "Kazim",
+    "sport": "Football",
+    "country": "Brazil",
+    "club": "Estoril",
+    "wikidataId": "Q19816591",
+    "espnId": "398931",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "tiago-parente",
+    "name": "Tiago Parente",
+    "sport": "Football",
+    "country": "Portugal",
+    "club": "Estoril",
+    "wikidataId": "Q136198303",
+    "espnId": "401300",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "jan-montes",
+    "name": "Jan Montes",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "Estoril",
+    "wikidataId": null,
+    "espnId": "419290",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "jordan-arnolin",
+    "name": "Jordan Arnolin",
+    "sport": "Football",
+    "country": "Unknown",
+    "club": "Estoril",
+    "wikidataId": "Q141321264",
+    "espnId": "3121615",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "jordan-holsgrove",
+    "name": "Jordan Holsgrove",
+    "sport": "Football",
+    "country": "Scotland",
+    "club": "Estoril",
+    "wikidataId": "Q104684591",
+    "espnId": "243734",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "rafik-guitane",
+    "name": "Rafik Guitane",
+    "sport": "Football",
+    "country": "Algeria",
+    "club": "Estoril",
+    "wikidataId": "Q41547628",
+    "espnId": "245913",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "xeka",
+    "name": "Xeka",
+    "sport": "Football",
+    "country": "Portugal",
+    "club": "Estoril",
+    "wikidataId": "Q16235171",
+    "espnId": "249093",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "milan-robin",
+    "name": "Milan Robin",
+    "sport": "Football",
+    "country": "France",
+    "club": "Estoril",
+    "wikidataId": "Q134435740",
+    "espnId": "332827",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "tiago-brito",
+    "name": "Tiago Brito",
+    "sport": "Football",
+    "country": "Portugal",
+    "club": "Estoril",
+    "wikidataId": "Q134489103",
+    "espnId": "361726",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "luis-gomes",
+    "name": "Luís Gomes",
+    "sport": "Football",
+    "country": "Portugal",
+    "club": "FC Porto",
+    "wikidataId": "Q120637786",
+    "espnId": "393124",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "yanis-begraoui",
+    "name": "Yanis Begraoui",
+    "sport": "Football",
+    "country": "Morocco",
+    "club": "Estoril",
+    "wikidataId": "Q51868085",
+    "espnId": "272488",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "axel-camblan",
+    "name": "Axel Camblan",
+    "sport": "Football",
+    "country": "France",
+    "club": "Estoril",
+    "wikidataId": "Q114565945",
+    "espnId": "325330",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "nail-omerovic",
+    "name": "Nail Omerovic",
+    "sport": "Football",
+    "country": "Bosnia and Herzegovina",
+    "club": "Estoril",
+    "wikidataId": "Q124475069",
+    "espnId": "364182",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "peixinho",
+    "name": "Peixinho",
+    "sport": "Football",
+    "country": "Portugal",
+    "club": "Estoril",
+    "wikidataId": "Q16235724",
+    "espnId": "365812",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "fabricio-andrade",
+    "name": "Fabrício Andrade",
+    "sport": "Football",
+    "country": "Unknown",
+    "club": "Estoril",
+    "wikidataId": "Q115898881",
+    "espnId": "367588",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "israel-salazar",
+    "name": "Israel Salazar",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "Estoril",
+    "wikidataId": "Q114577440",
+    "espnId": "377763",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "andre-lacximicant",
+    "name": "André Lacximicant",
+    "sport": "Football",
+    "country": "Portugal",
+    "club": "Estoril",
+    "wikidataId": "Q124732708",
+    "espnId": "379981",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "kelian-baruti-liamba",
+    "name": "Kelian Baruti Liamba",
+    "sport": "Football",
+    "country": "Unknown",
+    "club": "Estoril",
+    "wikidataId": null,
+    "espnId": "5336518",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "leo-linck",
+    "name": "Leo Linck",
+    "sport": "Football",
+    "country": "Brazil",
+    "club": "Estrela",
+    "wikidataId": "Q116872137",
+    "espnId": "310822",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "diogo-pinto",
+    "name": "Diogo Pinto",
+    "sport": "Football",
+    "country": "Portugal",
+    "club": "Estrela",
+    "wikidataId": "Q66817588",
+    "espnId": "362113",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "david-grilo",
+    "name": "David Grilo",
+    "sport": "Football",
+    "country": "Portugal",
+    "club": "Estrela",
+    "wikidataId": "Q135395337",
+    "espnId": "373606",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "rafael-monteiro",
+    "name": "Rafael Monteiro",
+    "sport": "Football",
+    "country": "Brazil",
+    "club": "Estrela",
+    "wikidataId": "Q28861636",
+    "espnId": "421628",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "rafa-soares",
+    "name": "Rafa Soares",
+    "sport": "Football",
+    "country": "Portugal",
+    "club": "Estrela",
+    "wikidataId": "Q98086053",
+    "espnId": "219663",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "jefferson-encada",
+    "name": "Jefferson Encada",
+    "sport": "Football",
+    "country": "Guinea-Bissau",
+    "club": "Estrela",
+    "wikidataId": "Q59180346",
+    "espnId": "295087",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "luan-patrick",
+    "name": "Luan Patrick",
+    "sport": "Football",
+    "country": "Brazil",
+    "club": "Estrela",
+    "wikidataId": "Q85713545",
+    "espnId": "297764",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "bernardo-schappo",
+    "name": "Bernardo Schappo",
+    "sport": "Football",
+    "country": "Brazil",
+    "club": "Estrela",
+    "wikidataId": "Q115676064",
+    "espnId": "303631",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "atanas-chernev",
+    "name": "Atanas Chernev",
+    "sport": "Football",
+    "country": "Bulgaria",
+    "club": "Estrela",
+    "wikidataId": "Q135395349",
+    "espnId": "338229",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "stefan-lekovic",
+    "name": "Stefan Lekovic",
+    "sport": "Football",
+    "country": "Serbia",
+    "club": "Estrela",
+    "wikidataId": "Q112978315",
+    "espnId": "342146",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "max-scholze",
+    "name": "Max Scholze",
+    "sport": "Football",
+    "country": "Germany",
+    "club": "Estrela",
+    "wikidataId": "Q121037094",
+    "espnId": "352178",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "lucas-mincarelli",
+    "name": "Lucas Mincarelli",
+    "sport": "Football",
+    "country": "France",
+    "club": "Estrela",
+    "wikidataId": "Q121422644",
+    "espnId": "367924",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "joan-jordan",
+    "name": "Joan Jordán",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "Estrela",
+    "wikidataId": "Q17712747",
+    "espnId": "208850",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "tom-moustier",
+    "name": "Tom Moustier",
+    "sport": "Football",
+    "country": "France",
+    "club": "Estrela",
+    "wikidataId": "Q134576566",
+    "espnId": "340086",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "lovro-zvonarek",
+    "name": "Lovro Zvonarek",
+    "sport": "Football",
+    "country": "Croatia",
+    "club": "Estrela",
+    "wikidataId": "Q106962979",
+    "espnId": "346760",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "kevin-hoog-jansson",
+    "name": "Kevin Höög Jansson",
+    "sport": "Football",
+    "country": "Sweden",
+    "club": "Estrela",
+    "wikidataId": "Q87907791",
+    "espnId": "364988",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "santiago-serra",
+    "name": "Santiago Serra",
+    "sport": "Football",
+    "country": "Portugal",
+    "club": "Estrela",
+    "wikidataId": "Q140855467",
+    "espnId": "403376",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "emerson-vanga",
+    "name": "Emerson Vanga",
+    "sport": "Football",
+    "country": "France",
+    "club": "Estrela",
+    "wikidataId": "Q141321286",
+    "espnId": "409905",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "eddy-doue",
+    "name": "Eddy Doué",
+    "sport": "Football",
+    "country": "France",
+    "club": "Estrela",
+    "wikidataId": "Q137939471",
+    "espnId": "418107",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "benito",
+    "name": "Bénito",
+    "sport": "Football",
+    "country": "France",
+    "club": "Estrela",
+    "wikidataId": "Q19826489",
+    "espnId": "3100742",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "vuk-pavicevic",
+    "name": "Vuk Pavićević",
+    "sport": "Football",
+    "country": "Unknown",
+    "club": "Estrela",
+    "wikidataId": "Q141321285",
+    "espnId": "3117306",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "ianis-stoica",
+    "name": "Ianis Stoica",
+    "sport": "Football",
+    "country": "Romania",
+    "club": "Estrela",
+    "wikidataId": "Q42325958",
+    "espnId": "267578",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "abraham-marcus",
+    "name": "Abraham Marcus",
+    "sport": "Football",
+    "country": "Nigeria",
+    "club": "Estrela",
+    "wikidataId": "Q105956253",
+    "espnId": "319827",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "leandro-antonetti",
+    "name": "Leandro Antonetti",
+    "sport": "Football",
+    "country": "Puerto Rico",
+    "club": "Estrela",
+    "wikidataId": "Q112107744",
+    "espnId": "332252",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "jeremy-arevalo",
+    "name": "Jeremy Arévalo",
+    "sport": "Football",
+    "country": "Ecuador",
+    "club": "Estrela",
+    "wikidataId": "Q121410218",
+    "espnId": "367725",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "rodrigo-dudok",
+    "name": "Rodrigo Dudok",
+    "sport": "Football",
+    "country": "Uruguay",
+    "club": "Estrela",
+    "wikidataId": "Q124258490",
+    "espnId": "380121",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "alisson-souza",
+    "name": "Alisson Souza",
+    "sport": "Football",
+    "country": "Brazil",
+    "club": "Estrela",
+    "wikidataId": "Q137970466",
+    "espnId": "399173",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "rene-mitongo",
+    "name": "René Mitongo",
+    "sport": "Football",
+    "country": "Belgium",
+    "club": "Estrela",
+    "wikidataId": "Q134410138",
+    "espnId": "403318",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "henrique-poniewas",
+    "name": "Henrique Poniewas",
+    "sport": "Football",
+    "country": "Brazil",
+    "club": "Estrela",
+    "wikidataId": "Q141321290",
+    "espnId": "418460",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "si-woo-yang",
+    "name": "Si-Woo Yang",
+    "sport": "Football",
+    "country": "Unknown",
+    "club": "Estrela",
+    "wikidataId": "Q141321287",
+    "espnId": "3110098",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "ivan-zlobin",
+    "name": "Ivan Zlobin",
+    "sport": "Football",
+    "country": "Russia",
+    "club": "FC Famalicao",
+    "wikidataId": "Q27927825",
+    "espnId": "240259",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "lazar-carevic",
+    "name": "Lazar Carevic",
+    "sport": "Football",
+    "country": "Montenegro",
+    "club": "FC Famalicao",
+    "wikidataId": "Q57315510",
+    "espnId": "330458",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "gabriel-cabral",
+    "name": "Gabriel Cabral",
+    "sport": "Football",
+    "country": "Brazil",
+    "club": "FC Famalicao",
+    "wikidataId": "Q111475274",
+    "espnId": "335033",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "leo-realpe",
+    "name": "Léo Realpe",
+    "sport": "Football",
+    "country": "Ecuador",
+    "club": "FC Famalicao",
+    "wikidataId": "Q81405188",
+    "espnId": "287018",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "gustavo-garcia",
+    "name": "Gustavo Garcia",
+    "sport": "Football",
+    "country": "Brazil",
+    "club": "FC Famalicao",
+    "wikidataId": "Q44681373",
+    "espnId": "289899",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "pedro-bondo",
+    "name": "Pedro Bondo",
+    "sport": "Football",
+    "country": "Angola",
+    "club": "FC Famalicao",
+    "wikidataId": "Q109553241",
+    "espnId": "313915",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "finn-van-breemen",
+    "name": "Finn van Breemen",
+    "sport": "Football",
+    "country": "Netherlands",
+    "club": "FC Famalicao",
+    "wikidataId": "Q113639422",
+    "espnId": "340623",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "leny-meyer",
+    "name": "Leny Meyer",
+    "sport": "Football",
+    "country": "Switzerland",
+    "club": "FC Famalicao",
+    "wikidataId": "Q123142569",
+    "espnId": "343906",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "vojin-serafimovic",
+    "name": "Vojin Serafimovic",
+    "sport": "Football",
+    "country": "Serbia",
+    "club": "FC Famalicao",
+    "wikidataId": "Q122664562",
+    "espnId": "347632",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "victor-rofino",
+    "name": "Víctor Rofino",
+    "sport": "Football",
+    "country": "Guinea-Bissau",
+    "club": "FC Famalicao",
+    "wikidataId": "Q121363993",
+    "espnId": "362592",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "rodrigo-pinheiro",
+    "name": "Rodrigo Pinheiro",
+    "sport": "Football",
+    "country": "Portugal",
+    "club": "FC Famalicao",
+    "wikidataId": "Q66859295",
+    "espnId": "366785",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "matheus-mattara",
+    "name": "Matheus Mattara",
+    "sport": "Football",
+    "country": "Brazil",
+    "club": "FC Famalicao",
+    "wikidataId": "Q141321255",
+    "espnId": "410799",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "juvenal-augusto-gomes-correia",
+    "name": "Juvenal Augusto Gomes Correia",
+    "sport": "Football",
+    "country": "Unknown",
+    "club": "FC Famalicao",
+    "wikidataId": null,
+    "espnId": "5326312",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "tom-van-de-looi",
+    "name": "Tom van de Looi",
+    "sport": "Football",
+    "country": "Netherlands",
+    "club": "FC Famalicao",
+    "wikidataId": "Q47487018",
+    "espnId": "261366",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "marcos-pena",
+    "name": "Marcos Peña",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "FC Famalicao",
+    "wikidataId": "Q125125381",
+    "espnId": "338888",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "tamas-szucs",
+    "name": "Tamás Szücs",
+    "sport": "Football",
+    "country": "Hungary",
+    "club": "FC Famalicao",
+    "wikidataId": "Q113414660",
+    "espnId": "343966",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "paulo-moreira",
+    "name": "Paulo Moreira",
+    "sport": "Football",
+    "country": "Portugal",
+    "club": "FC Famalicao",
+    "wikidataId": "Q106281631",
+    "espnId": "351541",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "mathias-de-amorim",
+    "name": "Mathias De Amorim",
+    "sport": "Football",
+    "country": "Portugal",
+    "club": "FC Famalicao",
+    "wikidataId": "Q124093284",
+    "espnId": "368008",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "mathis-jangeal",
+    "name": "Mathis Jangeal",
+    "sport": "Football",
+    "country": "France",
+    "club": "FC Famalicao",
+    "wikidataId": "Q136388980",
+    "espnId": "411463",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "patricio-salas",
+    "name": "Patricio Salas",
+    "sport": "Football",
+    "country": "Mexico",
+    "club": "FC Famalicao",
+    "wikidataId": "Q122971913",
+    "espnId": "115044",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "gil-dias",
+    "name": "Gil Dias",
+    "sport": "Football",
+    "country": "Portugal",
+    "club": "FC Famalicao",
+    "wikidataId": "Q17501954",
+    "espnId": "229573",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "oscar-aranda",
+    "name": "Óscar Aranda",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "FC Famalicao",
+    "wikidataId": "Q115492548",
+    "espnId": "297368",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "georgios-koutsias",
+    "name": "Georgios Koutsias",
+    "sport": "Football",
+    "country": "Greece",
+    "club": "FC Famalicao",
+    "wikidataId": "Q99461452",
+    "espnId": "304317",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "sorriso",
+    "name": "Sorriso",
+    "sport": "Football",
+    "country": "Brazil",
+    "club": "Santa Clara",
+    "wikidataId": "Q99981890",
+    "espnId": "314606",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "romeo-beney",
+    "name": "Roméo Beney",
+    "sport": "Football",
+    "country": "Switzerland",
+    "club": "FC Famalicao",
+    "wikidataId": "Q123743037",
+    "espnId": "362774",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "umar-abubakar",
+    "name": "Umar Abubakar",
+    "sport": "Football",
+    "country": "Nigeria",
+    "club": "FC Famalicao",
+    "wikidataId": "Q135616267",
+    "espnId": "407398",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "joao-costa",
+    "name": "João Costa",
+    "sport": "Football",
+    "country": "Portugal",
+    "club": "FC Porto",
+    "wikidataId": "Q130735967",
+    "espnId": "28261",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "claudio-ramos",
+    "name": "Cláudio Ramos",
+    "sport": "Football",
+    "country": "Portugal",
+    "club": "FC Porto",
+    "wikidataId": "Q5137255",
+    "espnId": "142670",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "diogo-costa",
+    "name": "Diogo Costa",
+    "sport": "Football",
+    "country": "Portugal",
+    "club": "FC Porto",
+    "wikidataId": "Q26255578",
+    "espnId": "238903",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "joao-afonso",
+    "name": "João Afonso",
+    "sport": "Football",
+    "country": "Portugal",
+    "club": "FC Porto",
+    "wikidataId": "Q108437827",
+    "espnId": "396599",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "chris-smalling",
+    "name": "Chris Smalling",
+    "sport": "Football",
+    "country": "England",
+    "club": "FC Porto",
+    "wikidataId": "Q29491",
+    "espnId": "123605",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "jan-bednarek",
+    "name": "Jan Bednarek",
+    "sport": "Football",
+    "country": "Poland",
+    "club": "FC Porto",
+    "wikidataId": "Q16212492",
+    "espnId": "221788",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "nehuen-perez",
+    "name": "Nehuén Pérez",
+    "sport": "Football",
+    "country": "Argentina",
+    "club": "FC Porto",
+    "wikidataId": "Q58754676",
+    "espnId": "268437",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "moura",
+    "name": "Moura",
+    "sport": "Football",
+    "country": "Portugal",
+    "club": "FC Porto",
+    "wikidataId": "Q19611277",
+    "espnId": "274289",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "zaidu-sanusi",
+    "name": "Zaidu Sanusi",
+    "sport": "Football",
+    "country": "Nigeria",
+    "club": "FC Porto",
+    "wikidataId": "Q67616315",
+    "espnId": "289513",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "jakub-kiwior",
+    "name": "Jakub Kiwior",
+    "sport": "Football",
+    "country": "Poland",
+    "club": "FC Porto",
+    "wikidataId": "Q61744153",
+    "espnId": "304965",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "dominik-prpic",
+    "name": "Dominik Prpic",
+    "sport": "Football",
+    "country": "Croatia",
+    "club": "FC Porto",
+    "wikidataId": "Q116762661",
+    "espnId": "345752",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "alberto-costa",
+    "name": "Alberto Costa",
+    "sport": "Football",
+    "country": "Portugal",
+    "club": "FC Porto",
+    "wikidataId": "Q366556",
+    "espnId": "346111",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "martim-fernandes",
+    "name": "Martim Fernandes",
+    "sport": "Football",
+    "country": "Portugal",
+    "club": "FC Porto",
+    "wikidataId": "Q118858754",
+    "espnId": "364657",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "souza",
+    "name": "Souza",
+    "sport": "Football",
+    "country": "Brazil",
+    "club": "FC Porto",
+    "wikidataId": "Q124661440",
+    "espnId": "371532",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "seko-fofana",
+    "name": "Seko Fofana",
+    "sport": "Football",
+    "country": "Ivory Coast",
+    "club": "FC Porto",
+    "wikidataId": "Q18635274",
+    "espnId": "184118",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "tiago-silva",
+    "name": "Tiago Silva",
+    "sport": "Football",
+    "country": "Portugal",
+    "club": "FC Porto",
+    "wikidataId": "Q131110378",
+    "espnId": "194289",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "pablo-rosario",
+    "name": "Pablo Rosario",
+    "sport": "Football",
+    "country": "Dominican Republic",
+    "club": "FC Porto",
+    "wikidataId": "Q20972416",
+    "espnId": "223776",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "hwang-in-beom",
+    "name": "Hwang In-Beom",
+    "sport": "Football",
+    "country": "South Korea",
+    "club": "FC Porto",
+    "wikidataId": "Q19603924",
+    "espnId": "280061",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "gabri-veiga",
+    "name": "Gabri Veiga",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "FC Porto",
+    "wikidataId": "Q99485150",
+    "espnId": "307381",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "alan-varela",
+    "name": "Alan Varela",
+    "sport": "Football",
+    "country": "Argentina",
+    "club": "FC Porto",
+    "wikidataId": "Q104375627",
+    "espnId": "307601",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "vasco-sousa",
+    "name": "Vasco Sousa",
+    "sport": "Football",
+    "country": "Portugal",
+    "club": "FC Porto",
+    "wikidataId": "Q17388783",
+    "espnId": "332687",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "victor-froholdt",
+    "name": "Victor Froholdt",
+    "sport": "Football",
+    "country": "Denmark",
+    "club": "FC Porto",
+    "wikidataId": "Q123349034",
+    "espnId": "373520",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "joao-teixeira",
+    "name": "João Teixeira",
+    "sport": "Football",
+    "country": "Portugal",
+    "club": "FC Porto",
+    "wikidataId": "Q6298361",
+    "espnId": "399216",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "mateus-mide",
+    "name": "Mateus Mide",
+    "sport": "Football",
+    "country": "Portugal",
+    "club": "FC Porto",
+    "wikidataId": "Q134609145",
+    "espnId": "403762",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "andre-silva",
+    "name": "André Silva",
+    "sport": "Football",
+    "country": "Portugal",
+    "club": "FC Porto",
+    "wikidataId": "Q135196491",
+    "espnId": "3368",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "pepe",
+    "name": "Pepê",
+    "sport": "Football",
+    "country": "Brazil",
+    "club": "FC Porto",
+    "wikidataId": "Q485697",
+    "espnId": "256909",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "santiago-gimenez",
+    "name": "Santiago Gimenez",
+    "sport": "Football",
+    "country": "Mexico",
+    "club": "FC Porto",
+    "wikidataId": "Q33296979",
+    "espnId": "260775",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "borja-sainz",
+    "name": "Borja Sainz",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "FC Porto",
+    "wikidataId": "Q66741038",
+    "espnId": "292268",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "samu-aghehowa",
+    "name": "Samu Aghehowa",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "FC Porto",
+    "wikidataId": "Q116923606",
+    "espnId": "364815",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "oskar-pietuszewski",
+    "name": "Oskar Pietuszewski",
+    "sport": "Football",
+    "country": "Poland",
+    "club": "FC Porto",
+    "wikidataId": "Q131520969",
+    "espnId": "375383",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "william-gomes",
+    "name": "William Gomes",
+    "sport": "Football",
+    "country": "Brazil",
+    "club": "FC Porto",
+    "wikidataId": "Q124055329",
+    "espnId": "376664",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "gabriel-mec",
+    "name": "Gabriel Mec",
+    "sport": "Football",
+    "country": "Brazil",
+    "club": "FC Porto",
+    "wikidataId": "Q130553755",
+    "espnId": "399421",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "duarte-cunha",
+    "name": "Duarte Cunha",
+    "sport": "Football",
+    "country": "Portugal",
+    "club": "FC Porto",
+    "wikidataId": "Q134621146",
+    "espnId": "403875",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "eduardo-ferreira",
+    "name": "Eduardo Ferreira",
+    "sport": "Football",
+    "country": "Portugal",
+    "club": "FC Porto",
+    "wikidataId": "Q5340606",
+    "espnId": "3116605",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "samuel-portugal",
+    "name": "Samuel Portugal",
+    "sport": "Football",
+    "country": "Brazil",
+    "club": "Gil Vicente",
+    "wikidataId": "Q17490171",
+    "espnId": "202301",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "lucao",
+    "name": "Lucão",
+    "sport": "Football",
+    "country": "Brazil",
+    "club": "Gil Vicente",
+    "wikidataId": "Q108704114",
+    "espnId": "266667",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "andre-picornell",
+    "name": "André Picornell",
+    "sport": "Football",
+    "country": "Sweden",
+    "club": "Gil Vicente",
+    "wikidataId": "Q117479507",
+    "espnId": "345832",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "tiago-ferreira",
+    "name": "Tiago Ferreira",
+    "sport": "Football",
+    "country": "Unknown",
+    "club": "Gil Vicente",
+    "wikidataId": "Q2001511",
+    "espnId": "3123943",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "ricardo-esgaio",
+    "name": "Ricardo Esgaio",
+    "sport": "Football",
+    "country": "Portugal",
+    "club": "Gil Vicente",
+    "wikidataId": "Q794914",
+    "espnId": "169400",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "buatu",
+    "name": "Buatu",
+    "sport": "Football",
+    "country": "Angola",
+    "club": "Gil Vicente",
+    "wikidataId": "Q134555118",
+    "espnId": "183070",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "weverson",
+    "name": "Weverson",
+    "sport": "Football",
+    "country": "Brazil",
+    "club": "Gil Vicente",
+    "wikidataId": "Q10393442",
+    "espnId": "266675",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "marvin-elimbi",
+    "name": "Marvin Elimbi",
+    "sport": "Football",
+    "country": "France",
+    "club": "Gil Vicente",
+    "wikidataId": "Q131412613",
+    "espnId": "313888",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "antonio-espigares",
+    "name": "Antonio Espigares",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "Gil Vicente",
+    "wikidataId": "Q118809292",
+    "espnId": "354375",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "arthur-tchaptchet",
+    "name": "Arthur Tchaptchet",
+    "sport": "Football",
+    "country": "France",
+    "club": "Gil Vicente",
+    "wikidataId": "Q123573362",
+    "espnId": "376504",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "jose-silva",
+    "name": "José Silva",
+    "sport": "Football",
+    "country": "Portugal",
+    "club": "Gil Vicente",
+    "wikidataId": "Q18223783",
+    "espnId": "400593",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "david-moreira",
+    "name": "David Moreira",
+    "sport": "Football",
+    "country": "Cape Verde Islands",
+    "club": "Gil Vicente",
+    "wikidataId": "Q134580058",
+    "espnId": "402224",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "manuel-maria-torres-teixeira",
+    "name": "Manuel Maria Torres Teixeira",
+    "sport": "Football",
+    "country": "Unknown",
+    "club": "Gil Vicente",
+    "wikidataId": null,
+    "espnId": "3141013",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "malick-gning",
+    "name": "Malick Gning",
+    "sport": "Football",
+    "country": "Unknown",
+    "club": "Gil Vicente",
+    "wikidataId": null,
+    "espnId": "5327049",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "santi-garcia",
+    "name": "Santi García",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "Gil Vicente",
+    "wikidataId": "Q110287750",
+    "espnId": "332042",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "ze-carlos",
+    "name": "Zé Carlos",
+    "sport": "Football",
+    "country": "Portugal",
+    "club": "Rio Ave",
+    "wikidataId": "Q2334475",
+    "espnId": "338296",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "mohamed-bamba",
+    "name": "Mohamed Bamba",
+    "sport": "Football",
+    "country": "France",
+    "club": "Gil Vicente",
+    "wikidataId": "Q121380794",
+    "espnId": "345529",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "martin-fernandez",
+    "name": "Martín Fernández",
+    "sport": "Football",
+    "country": "Uruguay",
+    "club": "Gil Vicente",
+    "wikidataId": "Q109282884",
+    "espnId": "358927",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "diogo-prioste",
+    "name": "Diogo Prioste",
+    "sport": "Football",
+    "country": "Portugal",
+    "club": "Gil Vicente",
+    "wikidataId": "Q111734171",
+    "espnId": "364640",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "guilherme-gomes",
+    "name": "Guilherme Gomes",
+    "sport": "Football",
+    "country": "Brazil",
+    "club": "Gil Vicente",
+    "wikidataId": "Q131300424",
+    "espnId": "379497",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "gui-beleza",
+    "name": "Gui Beleza",
+    "sport": "Football",
+    "country": "Portugal",
+    "club": "Gil Vicente",
+    "wikidataId": "Q136202623",
+    "espnId": "388696",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "gil-martins",
+    "name": "Gil Martins",
+    "sport": "Football",
+    "country": "Portugal",
+    "club": "Gil Vicente",
+    "wikidataId": "Q27893353",
+    "espnId": "405552",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "goncalo-maia",
+    "name": "Gonçalo Maia",
+    "sport": "Football",
+    "country": "Portugal",
+    "club": "Gil Vicente",
+    "wikidataId": "Q136202639",
+    "espnId": "409513",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "andreas-lausen",
+    "name": "Andreas Lausen",
+    "sport": "Football",
+    "country": "Denmark",
+    "club": "Gil Vicente",
+    "wikidataId": "Q140855493",
+    "espnId": "3100746",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "hector-hernandez",
+    "name": "Hector Hernández",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "Gil Vicente",
+    "wikidataId": "Q728506",
+    "espnId": "123865",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "murilo",
+    "name": "Murilo",
+    "sport": "Football",
+    "country": "Brazil",
+    "club": "Gil Vicente",
+    "wikidataId": "Q21285744",
+    "espnId": "172285",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "sergio-bermejo",
+    "name": "Sergio Bermejo",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "Gil Vicente",
+    "wikidataId": "Q73507659",
+    "espnId": "279658",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "joelson-mendes",
+    "name": "Joelson Mendes",
+    "sport": "Football",
+    "country": "Portugal",
+    "club": "Gil Vicente",
+    "wikidataId": null,
+    "espnId": "303866",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "tidjany-toure",
+    "name": "Tidjany Touré",
+    "sport": "Football",
+    "country": "France",
+    "club": "Gil Vicente",
+    "wikidataId": "Q118341361",
+    "espnId": "358444",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "bassco-soyer",
+    "name": "Bassco Soyer",
+    "sport": "Football",
+    "country": "Peru",
+    "club": "Gil Vicente",
+    "wikidataId": "Q124215268",
+    "espnId": "366579",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "walace-franca",
+    "name": "Walace França",
+    "sport": "Football",
+    "country": "Brazil",
+    "club": "Gil Vicente",
+    "wikidataId": "Q140855492",
+    "espnId": "382870",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "agustin-moreira",
+    "name": "Agustín Moreira",
+    "sport": "Football",
+    "country": "Uruguay",
+    "club": "Gil Vicente",
+    "wikidataId": "Q125974808",
+    "espnId": "407341",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "alfonso-pastor",
+    "name": "Alfonso Pastor",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "Maritimo",
+    "wikidataId": "Q99561941",
+    "espnId": "265987",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "fran-vieites",
+    "name": "Fran Vieites",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "Maritimo",
+    "wikidataId": "Q98998042",
+    "espnId": "271914",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "kimiss",
+    "name": "Kimiss",
+    "sport": "Football",
+    "country": "Mozambique",
+    "club": "Maritimo",
+    "wikidataId": "Q140855458",
+    "espnId": "328306",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "goncalo-tabuaco",
+    "name": "Gonçalo Tabuaço",
+    "sport": "Football",
+    "country": "Portugal",
+    "club": "Maritimo",
+    "wikidataId": "Q115104480",
+    "espnId": "338297",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "igor-juliao",
+    "name": "Igor Julião",
+    "sport": "Football",
+    "country": "Brazil",
+    "club": "Maritimo",
+    "wikidataId": "Q4181600",
+    "espnId": "200659",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "paulo-henrique",
+    "name": "Paulo Henrique",
+    "sport": "Football",
+    "country": "Portugal",
+    "club": "Maritimo",
+    "wikidataId": "Q16229965",
+    "espnId": "222217",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "romain-correia",
+    "name": "Romain Correia",
+    "sport": "Football",
+    "country": "Portugal",
+    "club": "Maritimo",
+    "wikidataId": "Q56678390",
+    "espnId": "274283",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "nathanael-ogbeta",
+    "name": "Nathanael Ogbeta",
+    "sport": "Football",
+    "country": "England",
+    "club": "Maritimo",
+    "wikidataId": "Q105080182",
+    "espnId": "276255",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "tomas-tavares",
+    "name": "Tomas Tavares",
+    "sport": "Football",
+    "country": "Portugal",
+    "club": "Maritimo",
+    "wikidataId": "Q65956786",
+    "espnId": "288899",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "nilton",
+    "name": "Nilton",
+    "sport": "Football",
+    "country": "Portugal",
+    "club": "Maritimo",
+    "wikidataId": "Q21285862",
+    "espnId": "296555",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "rafael-fernandes",
+    "name": "Rafael Fernandes",
+    "sport": "Football",
+    "country": "Portugal",
+    "club": "Maritimo",
+    "wikidataId": "Q1786863",
+    "espnId": "346675",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "gabor-szalai",
+    "name": "Gábor Szalai",
+    "sport": "Football",
+    "country": "Hungary",
+    "club": "Maritimo",
+    "wikidataId": "Q118612113",
+    "espnId": "363445",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "raphael-guzzo",
+    "name": "Raphael Guzzo",
+    "sport": "Football",
+    "country": "Portugal",
+    "club": "Maritimo",
+    "wikidataId": "Q10551729",
+    "espnId": "219235",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "maxime-dominguez",
+    "name": "Maxime Dominguez",
+    "sport": "Football",
+    "country": "Switzerland",
+    "club": "Maritimo",
+    "wikidataId": "Q16021107",
+    "espnId": "233707",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "vladan-danilovic",
+    "name": "Vladan Danilovic",
+    "sport": "Football",
+    "country": "Unknown",
+    "club": "Maritimo",
+    "wikidataId": "Q50898230",
+    "espnId": "305116",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "rodrigo-andrade",
+    "name": "Rodrigo Andrade",
+    "sport": "Football",
+    "country": "Portugal",
+    "club": "Maritimo",
+    "wikidataId": "Q108821965",
+    "espnId": "324713",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "yellu-santiago",
+    "name": "Yellu Santiago",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "Maritimo",
+    "wikidataId": "Q111717577",
+    "espnId": "340196",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "martin-tejon",
+    "name": "Martín Tejón",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "Maritimo",
+    "wikidataId": "Q129259801",
+    "espnId": "367656",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "ibrahim-alani",
+    "name": "Ibrahim Alani",
+    "sport": "Football",
+    "country": "Nigeria",
+    "club": "Maritimo",
+    "wikidataId": "Q134463020",
+    "espnId": "403460",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "israel-ayuma",
+    "name": "Israel Ayuma",
+    "sport": "Football",
+    "country": "Nigeria",
+    "club": "Maritimo",
+    "wikidataId": null,
+    "espnId": "404674",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "nelio-batista",
+    "name": "Nélio Batista",
+    "sport": "Football",
+    "country": "Portugal",
+    "club": "Maritimo",
+    "wikidataId": "Q140855460",
+    "espnId": "412218",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "francisco-silva",
+    "name": "Francisco Silva",
+    "sport": "Football",
+    "country": "Unknown",
+    "club": "Sporting CP",
+    "wikidataId": "Q10285157",
+    "espnId": "3122352",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "mons-bassouamina",
+    "name": "Mons Bassouamina",
+    "sport": "Football",
+    "country": "Congo",
+    "club": "Maritimo",
+    "wikidataId": "Q56065094",
+    "espnId": "276452",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "adrian-butzke",
+    "name": "Adrián Butzke",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "Maritimo",
+    "wikidataId": "Q109853527",
+    "espnId": "300872",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "bryan-limbombe",
+    "name": "Bryan Limbombe",
+    "sport": "Football",
+    "country": "Belgium",
+    "club": "Maritimo",
+    "wikidataId": "Q83780921",
+    "espnId": "300981",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "simo",
+    "name": "Simo",
+    "sport": "Football",
+    "country": "Morocco",
+    "club": "Maritimo",
+    "wikidataId": "Q985400",
+    "espnId": "331788",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "samuel-bamba",
+    "name": "Samuel Bamba",
+    "sport": "Football",
+    "country": "Germany",
+    "club": "Maritimo",
+    "wikidataId": "Q119350762",
+    "espnId": "355101",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "maurice-boakye",
+    "name": "Maurice Boakye",
+    "sport": "Football",
+    "country": "Unknown",
+    "club": "Maritimo",
+    "wikidataId": "Q131361286",
+    "espnId": "3106155",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "andre-ferreira",
+    "name": "André Ferreira",
+    "sport": "Football",
+    "country": "Portugal",
+    "club": "Moreirense",
+    "wikidataId": "Q137971155",
+    "espnId": "75433",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "aranha",
+    "name": "Aranha",
+    "sport": "Football",
+    "country": "Brazil",
+    "club": "Moreirense",
+    "wikidataId": "Q37082793",
+    "espnId": "382967",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "francisco-barbosa-sampaio",
+    "name": "Francisco Barbosa Sampaio",
+    "sport": "Football",
+    "country": "Unknown",
+    "club": "Moreirense",
+    "wikidataId": null,
+    "espnId": "3141342",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "jobson-maracas",
+    "name": "Jóbson Maracás",
+    "sport": "Football",
+    "country": "Brazil",
+    "club": "Moreirense",
+    "wikidataId": null,
+    "espnId": "219004",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "dinis-pinto",
+    "name": "Dinis Pinto",
+    "sport": "Football",
+    "country": "Portugal",
+    "club": "Moreirense",
+    "wikidataId": "Q110321700",
+    "espnId": "333090",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "gilberto-batista",
+    "name": "Gilberto Batista",
+    "sport": "Football",
+    "country": "Guinea-Bissau",
+    "club": "Moreirense",
+    "wikidataId": "Q125972524",
+    "espnId": "365774",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "alvaro-martinez",
+    "name": "Álvaro Martínez",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "Moreirense",
+    "wikidataId": "Q102560598",
+    "espnId": "393761",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "leandro-santos",
+    "name": "Leandro Santos",
+    "sport": "Football",
+    "country": "Portugal",
+    "club": "Moreirense",
+    "wikidataId": "Q105973025",
+    "espnId": "395893",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "kiko",
+    "name": "Kiko",
+    "sport": "Football",
+    "country": "Portugal",
+    "club": "Moreirense",
+    "wikidataId": "Q120556021",
+    "espnId": "406868",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "pedro-jesus",
+    "name": "Pedro Jesus",
+    "sport": "Football",
+    "country": "Brazil",
+    "club": "Moreirense",
+    "wikidataId": "Q64768238",
+    "espnId": "3125442",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "guilherme-liberato",
+    "name": "Guilherme Liberato",
+    "sport": "Football",
+    "country": "Brazil",
+    "club": "Moreirense",
+    "wikidataId": "Q130221817",
+    "espnId": "301820",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "nile-john",
+    "name": "Nile John",
+    "sport": "Football",
+    "country": "England",
+    "club": "Moreirense",
+    "wikidataId": "Q105666033",
+    "espnId": "314574",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "rodri-alonso",
+    "name": "Rodri Alonso",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "Moreirense",
+    "wikidataId": null,
+    "espnId": "343635",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "jimi-gower",
+    "name": "Jimi Gower",
+    "sport": "Football",
+    "country": "England",
+    "club": "Moreirense",
+    "wikidataId": "Q134029256",
+    "espnId": "351061",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "mateja-stjepanovic",
+    "name": "Mateja Stjepanovic",
+    "sport": "Football",
+    "country": "Serbia",
+    "club": "Moreirense",
+    "wikidataId": "Q118984440",
+    "espnId": "359248",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "rafael-lima",
+    "name": "Rafael Lima",
+    "sport": "Football",
+    "country": "Brazil",
+    "club": "Moreirense",
+    "wikidataId": "Q132158614",
+    "espnId": "381277",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "afonso-assis",
+    "name": "Afonso Assis",
+    "sport": "Football",
+    "country": "Portugal",
+    "club": "Moreirense",
+    "wikidataId": "Q136388719",
+    "espnId": "398750",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "manuel-mendonca",
+    "name": "Manuel Mendonça",
+    "sport": "Football",
+    "country": "Portugal",
+    "club": "Moreirense",
+    "wikidataId": "Q137328730",
+    "espnId": "400267",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "joao-veloso",
+    "name": "João Veloso",
+    "sport": "Football",
+    "country": "Portugal",
+    "club": "Moreirense",
+    "wikidataId": "Q114634917",
+    "espnId": "403154",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "miguel-silva",
+    "name": "Miguel Silva",
+    "sport": "Football",
+    "country": "Portugal",
+    "club": "Moreirense",
+    "wikidataId": "Q55956321",
+    "espnId": "418383",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "alexandre-parsemain",
+    "name": "Alexandre Parsemain",
+    "sport": "Football",
+    "country": "France",
+    "club": "Moreirense",
+    "wikidataId": "Q136341087",
+    "espnId": "306836",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "kiko-bondoso",
+    "name": "Kiko Bondoso",
+    "sport": "Football",
+    "country": "Portugal",
+    "club": "Moreirense",
+    "wikidataId": "Q105963345",
+    "espnId": "321375",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "koby-mottoh",
+    "name": "Koby Mottoh",
+    "sport": "Football",
+    "country": "England",
+    "club": "Moreirense",
+    "wikidataId": "Q124318357",
+    "espnId": "353954",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "michael-dacosta-gonzalez",
+    "name": "Michael Dacosta Gonzalez",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "Moreirense",
+    "wikidataId": "Q116187040",
+    "espnId": "357254",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "landerson",
+    "name": "Landerson",
+    "sport": "Football",
+    "country": "Brazil",
+    "club": "Moreirense",
+    "wikidataId": "Q136203985",
+    "espnId": "359433",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "leonardo-vonic",
+    "name": "Leonardo Vonic",
+    "sport": "Football",
+    "country": "Croatia",
+    "club": "Moreirense",
+    "wikidataId": "Q123740992",
+    "espnId": "366820",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "songa-chipyoka",
+    "name": "Songa Chipyoka",
+    "sport": "Football",
+    "country": "Zambia",
+    "club": "Moreirense",
+    "wikidataId": null,
+    "espnId": "391113",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "yan-maranhao",
+    "name": "Yan Maranhão",
+    "sport": "Football",
+    "country": "Brazil",
+    "club": "Moreirense",
+    "wikidataId": "Q133898180",
+    "espnId": "394475",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "tiago-andrade",
+    "name": "Tiago Andrade",
+    "sport": "Football",
+    "country": "Portugal",
+    "club": "Moreirense",
+    "wikidataId": "Q137576953",
+    "espnId": "420165",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "afonso-vieira",
+    "name": "Afonso Vieira",
+    "sport": "Football",
+    "country": "Unknown",
+    "club": "Moreirense",
+    "wikidataId": "Q141321302",
+    "espnId": "3101772",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "rodrigo-bernardino-soares",
+    "name": "Rodrigo Bernardino Soares",
+    "sport": "Football",
+    "country": "Unknown",
+    "club": "Moreirense",
+    "wikidataId": null,
+    "espnId": "3129085",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "dante-dias-de-brito",
+    "name": "Dante Dias De Brito",
+    "sport": "Football",
+    "country": "Unknown",
+    "club": "Moreirense",
+    "wikidataId": null,
+    "espnId": "5331650",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "kevin-chamorro",
+    "name": "Kevin Chamorro",
+    "sport": "Football",
+    "country": "Costa Rica",
+    "club": "Rio Ave",
+    "wikidataId": "Q60679163",
+    "espnId": "265901",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "cezary-miszta",
+    "name": "Cezary Miszta",
+    "sport": "Football",
+    "country": "Poland",
+    "club": "Rio Ave",
+    "wikidataId": "Q65159287",
+    "espnId": "275479",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "ennio-van-der-gouw",
+    "name": "Ennio van der Gouw",
+    "sport": "Football",
+    "country": "Netherlands",
+    "club": "Rio Ave",
+    "wikidataId": "Q114000545",
+    "espnId": "298877",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "vitor-hugo",
+    "name": "Vitor Hugo ",
+    "sport": "Football",
+    "country": "Brazil",
+    "club": "Rio Ave",
+    "wikidataId": "Q18891568",
+    "espnId": "315111",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "jakub-brabec",
+    "name": "Jakub Brabec",
+    "sport": "Football",
+    "country": "Czechia",
+    "club": "Rio Ave",
+    "wikidataId": "Q6125492",
+    "espnId": "206601",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "pedro-amaral",
+    "name": "Pedro Amaral",
+    "sport": "Football",
+    "country": "Portugal",
+    "club": "Rio Ave",
+    "wikidataId": "Q26869299",
+    "espnId": "284764",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "nelson-abbey",
+    "name": "Nelson Abbey",
+    "sport": "Football",
+    "country": "England",
+    "club": "Rio Ave",
+    "wikidataId": "Q99395704",
+    "espnId": "306864",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "andreas-ntoi",
+    "name": "Andreas Ntoi",
+    "sport": "Football",
+    "country": "Greece",
+    "club": "Rio Ave",
+    "wikidataId": "Q109497193",
+    "espnId": "325226",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "francisco-petrasso",
+    "name": "Francisco Petrasso",
+    "sport": "Football",
+    "country": "Argentina",
+    "club": "Rio Ave",
+    "wikidataId": "Q126365808",
+    "espnId": "358393",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "julien-lomboto",
+    "name": "Julien Lomboto",
+    "sport": "Football",
+    "country": "France",
+    "club": "Rio Ave",
+    "wikidataId": "Q121439100",
+    "espnId": "360362",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "joao-tome",
+    "name": "João Tomé",
+    "sport": "Football",
+    "country": "Portugal",
+    "club": "Rio Ave",
+    "wikidataId": "Q113535241",
+    "espnId": "361902",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "simon-garcia",
+    "name": "Simón García",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "Rio Ave",
+    "wikidataId": "Q132129914",
+    "espnId": "371612",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "gustavo-mancha",
+    "name": "Gustavo Mancha",
+    "sport": "Football",
+    "country": "Brazil",
+    "club": "Rio Ave",
+    "wikidataId": "Q133890399",
+    "espnId": "400882",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "caike",
+    "name": "Caike",
+    "sport": "Football",
+    "country": "Unknown",
+    "club": "Rio Ave",
+    "wikidataId": "Q141321272",
+    "espnId": "3125445",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "georgios-liavas",
+    "name": "Georgios Liavas",
+    "sport": "Football",
+    "country": "Greece",
+    "club": "Rio Ave",
+    "wikidataId": null,
+    "espnId": "278788",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "malik-sellouki",
+    "name": "Malik Sellouki",
+    "sport": "Football",
+    "country": "France",
+    "club": "Rio Ave",
+    "wikidataId": "Q105550892",
+    "espnId": "306837",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "brandon-aguilera",
+    "name": "Brandon Aguilera",
+    "sport": "Football",
+    "country": "Costa Rica",
+    "club": "Rio Ave",
+    "wikidataId": "Q96116141",
+    "espnId": "310001",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "ryan-guilherme",
+    "name": "Ryan Guilherme",
+    "sport": "Football",
+    "country": "Brazil",
+    "club": "Rio Ave",
+    "wikidataId": "Q136306881",
+    "espnId": "314907",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "tobias-medina",
+    "name": "Tobias Medina",
+    "sport": "Football",
+    "country": "Argentina",
+    "club": "Rio Ave",
+    "wikidataId": "Q129259494",
+    "espnId": "361313",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "tamas-nikitscher",
+    "name": "Tamás Nikitscher",
+    "sport": "Football",
+    "country": "Hungary",
+    "club": "Rio Ave",
+    "wikidataId": "Q130256806",
+    "espnId": "364176",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "diogo-nascimento",
+    "name": "Diogo Nascimento",
+    "sport": "Football",
+    "country": "Portugal",
+    "club": "Rio Ave",
+    "wikidataId": "Q111734187",
+    "espnId": "365808",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "antoine-wenck",
+    "name": "Antoine Wenck",
+    "sport": "Football",
+    "country": "Unknown",
+    "club": "Rio Ave",
+    "wikidataId": "Q141321274",
+    "espnId": "3125444",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "miguel-patricio",
+    "name": "Miguel Patrício",
+    "sport": "Football",
+    "country": "Unknown",
+    "club": "Rio Ave",
+    "wikidataId": "Q141321277",
+    "espnId": "3125446",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "marios-vrousai",
+    "name": "Marios Vrousai",
+    "sport": "Football",
+    "country": "Greece",
+    "club": "Rio Ave",
+    "wikidataId": "Q56752569",
+    "espnId": "249163",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "dario-spikic",
+    "name": "Dario Spikic",
+    "sport": "Football",
+    "country": "Croatia",
+    "club": "Rio Ave",
+    "wikidataId": "Q100319774",
+    "espnId": "277705",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "roland-galcik",
+    "name": "Roland Galcik",
+    "sport": "Football",
+    "country": "Slovakia",
+    "club": "Rio Ave",
+    "wikidataId": "Q62387419",
+    "espnId": "326484",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "diogo-bezerra",
+    "name": "Diogo Bezerra",
+    "sport": "Football",
+    "country": "Brazil",
+    "club": "Rio Ave",
+    "wikidataId": "Q135472126",
+    "espnId": "335153",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "tamble",
+    "name": "Tamble",
+    "sport": "Football",
+    "country": "Guinea-Bissau",
+    "club": "Rio Ave",
+    "wikidataId": "Q125547966",
+    "espnId": "353127",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "jalen-blesa",
+    "name": "Jalen Blesa",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "Rio Ave",
+    "wikidataId": "Q124684547",
+    "espnId": "380563",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "radek-siler",
+    "name": "Radek Siler",
+    "sport": "Football",
+    "country": "Czechia",
+    "club": "Rio Ave",
+    "wikidataId": "Q137271826",
+    "espnId": "386396",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "sebastian-clemmensen",
+    "name": "Sebastian Clemmensen",
+    "sport": "Football",
+    "country": "Denmark",
+    "club": "Rio Ave",
+    "wikidataId": "Q130741333",
+    "espnId": "390390",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "samuel-alves",
+    "name": "Samuel Alves",
+    "sport": "Football",
+    "country": "Brazil",
+    "club": "Rio Ave",
+    "wikidataId": "Q29840891",
+    "espnId": "417957",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "lucas-franca",
+    "name": "Lucas França",
+    "sport": "Football",
+    "country": "Brazil",
+    "club": "Santa Clara",
+    "wikidataId": "Q33059826",
+    "espnId": "236200",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "neneca",
+    "name": "Neneca",
+    "sport": "Football",
+    "country": "Brazil",
+    "club": "Santa Clara",
+    "wikidataId": "Q129905663",
+    "espnId": "338678",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "tome-sousa",
+    "name": "Tomé Sousa",
+    "sport": "Football",
+    "country": "Portugal",
+    "club": "Santa Clara",
+    "wikidataId": "Q131346962",
+    "espnId": "367634",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "pedro-pacheco",
+    "name": "Pedro Pacheco",
+    "sport": "Football",
+    "country": "Portugal",
+    "club": "Santa Clara",
+    "wikidataId": "Q978508",
+    "espnId": "141692",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "guilherme-romao",
+    "name": "Guilherme Romão",
+    "sport": "Football",
+    "country": "Brazil",
+    "club": "Santa Clara",
+    "wikidataId": "Q47154616",
+    "espnId": "256866",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "lucas-soares",
+    "name": "Lucas Soares",
+    "sport": "Football",
+    "country": "Brazil",
+    "club": "Santa Clara",
+    "wikidataId": "Q67222758",
+    "espnId": "271772",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "mt",
+    "name": "MT",
+    "sport": "Football",
+    "country": "Brazil",
+    "club": "Santa Clara",
+    "wikidataId": "Q191118",
+    "espnId": "314863",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "ythallo",
+    "name": "Ythallo",
+    "sport": "Football",
+    "country": "Brazil",
+    "club": "Santa Clara",
+    "wikidataId": "Q124949932",
+    "espnId": "365558",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "kamika",
+    "name": "Kamika",
+    "sport": "Football",
+    "country": "Portugal",
+    "club": "Santa Clara",
+    "wikidataId": "Q25906276",
+    "espnId": "365815",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "henrique-silva",
+    "name": "Henrique Silva",
+    "sport": "Football",
+    "country": "Brazil",
+    "club": "Santa Clara",
+    "wikidataId": "Q141717827",
+    "espnId": "383095",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "emanuel-moreira",
+    "name": "Emanuel Moreira",
+    "sport": "Football",
+    "country": "Unknown",
+    "club": "Santa Clara",
+    "wikidataId": "Q140855516",
+    "espnId": "3100806",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "rodrigo-tomas-dias",
+    "name": "Rodrigo Tomás Dias",
+    "sport": "Football",
+    "country": "Unknown",
+    "club": "Santa Clara",
+    "wikidataId": null,
+    "espnId": "5334916",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "edgar-antunes",
+    "name": "Edgar Antunes",
+    "sport": "Football",
+    "country": "Unknown",
+    "club": "Santa Clara",
+    "wikidataId": null,
+    "espnId": "5336519",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "pedro-ferreira",
+    "name": "Pedro Ferreira",
+    "sport": "Football",
+    "country": "Portugal",
+    "club": "Santa Clara",
+    "wikidataId": "Q63117981",
+    "espnId": "306663",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "daniel-borges",
+    "name": "Daniel Borges",
+    "sport": "Football",
+    "country": "Brazil",
+    "club": "Santa Clara",
+    "wikidataId": "Q18921609",
+    "espnId": "318190",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "tiago-ribeiro",
+    "name": "Tiago Ribeiro",
+    "sport": "Football",
+    "country": "Portugal",
+    "club": "Santa Clara",
+    "wikidataId": "Q104833088",
+    "espnId": "334366",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "frederico-silva",
+    "name": "Frederico Silva",
+    "sport": "Football",
+    "country": "Portugal",
+    "club": "Santa Clara",
+    "wikidataId": "Q99494207",
+    "espnId": "354100",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "vitinho",
+    "name": "Vitinho",
+    "sport": "Football",
+    "country": "Brazil",
+    "club": "Santa Clara",
+    "wikidataId": "Q107211123",
+    "espnId": "380102",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "dje",
+    "name": "Djé",
+    "sport": "Football",
+    "country": "Cape Verde Islands",
+    "club": "Santa Clara",
+    "wikidataId": "Q136648157",
+    "espnId": "403567",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "doque-seydou-fofana",
+    "name": "Doqué Seydou Fofana",
+    "sport": "Football",
+    "country": "Unknown",
+    "club": "Santa Clara",
+    "wikidataId": null,
+    "espnId": "3135320",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "goncalo-paciencia",
+    "name": "Gonçalo Paciência",
+    "sport": "Football",
+    "country": "Portugal",
+    "club": "Santa Clara",
+    "wikidataId": "Q16236424",
+    "espnId": "215726",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "welinton-torrao",
+    "name": "Welinton Torrão",
+    "sport": "Football",
+    "country": "Brazil",
+    "club": "Santa Clara",
+    "wikidataId": null,
+    "espnId": "290439",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "vinicius-lopes",
+    "name": "Vinícius Lopes",
+    "sport": "Football",
+    "country": "Brazil",
+    "club": "Santa Clara",
+    "wikidataId": "Q495841",
+    "espnId": "298067",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "brenner",
+    "name": "Brenner",
+    "sport": "Football",
+    "country": "Brazil",
+    "club": "Santa Clara",
+    "wikidataId": "Q909257",
+    "espnId": "338644",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "leo-jaco",
+    "name": "Leo Jacó",
+    "sport": "Football",
+    "country": "Brazil",
+    "club": "Santa Clara",
+    "wikidataId": "Q348351",
+    "espnId": "357900",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "fernando",
+    "name": "Fernando",
+    "sport": "Football",
+    "country": "Brazil",
+    "club": "Santa Clara",
+    "wikidataId": "Q18115751",
+    "espnId": "374766",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "tiago-duarte",
+    "name": "Tiago Duarte",
+    "sport": "Football",
+    "country": "Portugal",
+    "club": "Santa Clara",
+    "wikidataId": "Q38544981",
+    "espnId": "412880",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "afonso-duarte",
+    "name": "Afonso Duarte",
+    "sport": "Football",
+    "country": "Unknown",
+    "club": "Santa Clara",
+    "wikidataId": "Q140855547",
+    "espnId": "3105950",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "diego-callai",
+    "name": "Diego Callai",
+    "sport": "Football",
+    "country": "Brazil",
+    "club": "Sporting CP",
+    "wikidataId": "Q125118783",
+    "espnId": "329031",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "kaique",
+    "name": "Kaique",
+    "sport": "Football",
+    "country": "Brazil",
+    "club": "Sporting CP",
+    "wikidataId": "Q114090509",
+    "espnId": "332352",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "ibrahima-ba",
+    "name": "Ibrahima Ba",
+    "sport": "Football",
+    "country": "Senegal",
+    "club": "Sporting CP",
+    "wikidataId": "Q133891199",
+    "espnId": "105237",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "nuno-santos",
+    "name": "Nuno Santos",
+    "sport": "Football",
+    "country": "Portugal",
+    "club": "Sporting CP",
+    "wikidataId": "Q55195701",
+    "espnId": "124204",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "eduardo-quaresma",
+    "name": "Eduardo Quaresma",
+    "sport": "Football",
+    "country": "Portugal",
+    "club": "Sporting CP",
+    "wikidataId": "Q96064959",
+    "espnId": "290590",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "georgios-vagiannidis",
+    "name": "Georgios Vagiannidis",
+    "sport": "Football",
+    "country": "Greece",
+    "club": "Sporting CP",
+    "wikidataId": "Q85317544",
+    "espnId": "300514",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "goncalo-inacio",
+    "name": "Gonçalo Inácio",
+    "sport": "Football",
+    "country": "Portugal",
+    "club": "Sporting CP",
+    "wikidataId": "Q99955331",
+    "espnId": "304106",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "zeno-debast",
+    "name": "Zeno Debast",
+    "sport": "Football",
+    "country": "Belgium",
+    "club": "Sporting CP",
+    "wikidataId": "Q106686485",
+    "espnId": "314473",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "ivan-fresneda",
+    "name": "Iván Fresneda",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "Sporting CP",
+    "wikidataId": "Q110426807",
+    "espnId": "333209",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "lucas-taibo",
+    "name": "Lucas Taibo",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "Sporting CP",
+    "wikidataId": "Q126283247",
+    "espnId": "394429",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "moncef-zekri",
+    "name": "Moncef Zekri",
+    "sport": "Football",
+    "country": "Morocco",
+    "club": "Sporting CP",
+    "wikidataId": "Q133885761",
+    "espnId": "403413",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "salvador-blopa",
+    "name": "Salvador Blopa",
+    "sport": "Football",
+    "country": "Portugal",
+    "club": "Sporting CP",
+    "wikidataId": "Q136677136",
+    "espnId": "414124",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "rodrigo-dias",
+    "name": "Rodrigo Dias",
+    "sport": "Football",
+    "country": "Portugal",
+    "club": "Sporting CP",
+    "wikidataId": "Q19520099",
+    "espnId": "416643",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "maxi-araujo",
+    "name": "Maxi Araújo",
+    "sport": "Football",
+    "country": "Uruguay",
+    "club": "Sporting CP",
+    "wikidataId": "Q58011167",
+    "espnId": "287025",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "rodrigo-zalazar",
+    "name": "Rodrigo Zalazar",
+    "sport": "Football",
+    "country": "Uruguay",
+    "club": "Sporting CP",
+    "wikidataId": "Q60842159",
+    "espnId": "287494",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "geny-catamo",
+    "name": "Geny Catamo",
+    "sport": "Football",
+    "country": "Mozambique",
+    "club": "Sporting CP",
+    "wikidataId": "Q67671549",
+    "espnId": "296969",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "pedro-lima",
+    "name": "Pedro Lima",
+    "sport": "Football",
+    "country": "Brazil",
+    "club": "Sporting CP",
+    "wikidataId": "Q125548367",
+    "espnId": "307930",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "mateo-tanlongo",
+    "name": "Mateo Tanlongo",
+    "sport": "Football",
+    "country": "Argentina",
+    "club": "Sporting CP",
+    "wikidataId": "Q104764627",
+    "espnId": "309478",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "sergi-altimira",
+    "name": "Sergi Altimira",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "Sporting CP",
+    "wikidataId": "Q113675439",
+    "espnId": "331426",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "silas-andersen",
+    "name": "Silas Andersen",
+    "sport": "Football",
+    "country": "Denmark",
+    "club": "Sporting CP",
+    "wikidataId": "Q122331794",
+    "espnId": "355408",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "samuel-justo",
+    "name": "Samuel Justo",
+    "sport": "Football",
+    "country": "Portugal",
+    "club": "Sporting CP",
+    "wikidataId": "Q120551213",
+    "espnId": "364672",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "issa-doumbia",
+    "name": "Issa Doumbia",
+    "sport": "Football",
+    "country": "Italy",
+    "club": "Sporting CP",
+    "wikidataId": "Q129243520",
+    "espnId": "386592",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "joao-simoes",
+    "name": "João Simões",
+    "sport": "Football",
+    "country": "Portugal",
+    "club": "Sporting CP",
+    "wikidataId": "Q363887",
+    "espnId": "392622",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "eduardo-felicissimo",
+    "name": "Eduardo Felicíssimo",
+    "sport": "Football",
+    "country": "Portugal",
+    "club": "Sporting CP",
+    "wikidataId": "Q132722974",
+    "espnId": "398054",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "fotis-ioannidis",
+    "name": "Fotis Ioannidis",
+    "sport": "Football",
+    "country": "Greece",
+    "club": "Sporting CP",
+    "wikidataId": "Q47492840",
+    "espnId": "266318",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "nestory-irankunda",
+    "name": "Nestory Irankunda",
+    "sport": "Football",
+    "country": "Australia",
+    "club": "Sporting CP",
+    "wikidataId": "Q110486192",
+    "espnId": "328535",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "mauro-couto",
+    "name": "Mauro Couto",
+    "sport": "Football",
+    "country": "Portugal",
+    "club": "Sporting CP",
+    "wikidataId": "Q118559486",
+    "espnId": "349812",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "luis-guilherme",
+    "name": "Luis Guilherme",
+    "sport": "Football",
+    "country": "Brazil",
+    "club": "Sporting CP",
+    "wikidataId": "Q114825343",
+    "espnId": "361429",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "jesse-derry",
+    "name": "Jesse Derry",
+    "sport": "Football",
+    "country": "England",
+    "club": "Sporting CP",
+    "wikidataId": "Q137370106",
+    "espnId": "373759",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "rafael-nel",
+    "name": "Rafael Nel",
+    "sport": "Football",
+    "country": "Portugal",
+    "club": "Sporting CP",
+    "wikidataId": "Q130443234",
+    "espnId": "380529",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "rodrigo-rodrigues",
+    "name": "Rodrigo Rodrigues",
+    "sport": "Football",
+    "country": "Portugal",
+    "club": "Sporting CP",
+    "wikidataId": "Q10363935",
+    "espnId": "403524",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "flavio-goncalves",
+    "name": "Flávio Gonçalves",
+    "sport": "Football",
+    "country": "Portugal",
+    "club": "Sporting CP",
+    "wikidataId": "Q136680436",
+    "espnId": "414123",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "paulo-yanick-moreno-vieira-sanches-cardoso",
+    "name": "Paulo Yanick Moreno Vieira Sanches Cardoso",
+    "sport": "Football",
+    "country": "Unknown",
+    "club": "Sporting CP",
+    "wikidataId": null,
+    "espnId": "3124013",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "oliwier-zych",
+    "name": "Oliwier Zych",
+    "sport": "Football",
+    "country": "Poland",
+    "club": "Vitória de Guimaraes",
+    "wikidataId": "Q105104357",
+    "espnId": "312523",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "juan-castillo",
+    "name": "Juan Castillo",
+    "sport": "Football",
+    "country": "Colombia",
+    "club": "Vitória de Guimaraes",
+    "wikidataId": "Q60299972",
+    "espnId": "341739",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "lucas-furtado",
+    "name": "Lucas Furtado",
+    "sport": "Football",
+    "country": "Brazil",
+    "club": "Vitória de Guimaraes",
+    "wikidataId": "Q141321261",
+    "espnId": "358241",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "gui",
+    "name": "Gui",
+    "sport": "Football",
+    "country": "Portugal",
+    "club": "Vitória de Guimaraes",
+    "wikidataId": "Q1006",
+    "espnId": "359933",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "toni-borevkovic",
+    "name": "Toni Borevkovic",
+    "sport": "Football",
+    "country": "Croatia",
+    "club": "Vitória de Guimaraes",
+    "wikidataId": "Q56233291",
+    "espnId": "275239",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "miguel-maga",
+    "name": "Miguel Maga",
+    "sport": "Football",
+    "country": "Portugal",
+    "club": "Vitória de Guimaraes",
+    "wikidataId": "Q111326777",
+    "espnId": "324007",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "ahmed-sidibe",
+    "name": "Ahmed Sidibé",
+    "sport": "Football",
+    "country": "France",
+    "club": "Vitória de Guimaraes",
+    "wikidataId": "Q2827663",
+    "espnId": "327899",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "oscar-rivas",
+    "name": "Óscar Rivas",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "Vitória de Guimaraes",
+    "wikidataId": "Q110150572",
+    "espnId": "332660",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "joao-mendes",
+    "name": "João Mendes",
+    "sport": "Football",
+    "country": "Portugal",
+    "club": "Vitória de Guimaraes",
+    "wikidataId": "Q10311878",
+    "espnId": "332686",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "yeimar-mosquera",
+    "name": "Yeimar Mosquera",
+    "sport": "Football",
+    "country": "Colombia",
+    "club": "Vitória de Guimaraes",
+    "wikidataId": "Q129521751",
+    "espnId": "361427",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "thiago-balieiro",
+    "name": "Thiago Balieiro",
+    "sport": "Football",
+    "country": "Brazil",
+    "club": "Vitória de Guimaraes",
+    "wikidataId": "Q127606063",
+    "espnId": "361500",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "tony-strata",
+    "name": "Tony Strata",
+    "sport": "Football",
+    "country": "Romania",
+    "club": "Vitória de Guimaraes",
+    "wikidataId": "Q122750893",
+    "espnId": "362062",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "mohammed-kebdani",
+    "name": "Mohammed Kebdani",
+    "sport": "Football",
+    "country": "Morocco",
+    "club": "Vitória de Guimaraes",
+    "wikidataId": "Q136537061",
+    "espnId": "411099",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "francisco-dias",
+    "name": "Francisco Dias",
+    "sport": "Football",
+    "country": "Portugal",
+    "club": "Vitória de Guimaraes",
+    "wikidataId": "Q125037315",
+    "espnId": "420907",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "tomas-ferreira-rodrigues",
+    "name": "Tomás Ferreira Rodrigues",
+    "sport": "Football",
+    "country": "Unknown",
+    "club": "Vitória de Guimaraes",
+    "wikidataId": null,
+    "espnId": "3113930",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "samu",
+    "name": "Samu",
+    "sport": "Football",
+    "country": "Portugal",
+    "club": "Vitória de Guimaraes",
+    "wikidataId": "Q11892285",
+    "espnId": "206714",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "alan",
+    "name": "Alan",
+    "sport": "Football",
+    "country": "Brazil",
+    "club": "Vitória de Guimaraes",
+    "wikidataId": "Q294833",
+    "espnId": "266670",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "beni-mukendi",
+    "name": "Beni Mukendi",
+    "sport": "Football",
+    "country": "Angola",
+    "club": "Vitória de Guimaraes",
+    "wikidataId": "Q116681385",
+    "espnId": "297037",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "lohann-doucet",
+    "name": "Lohann Doucet",
+    "sport": "Football",
+    "country": "France",
+    "club": "Vitória de Guimaraes",
+    "wikidataId": "Q111554243",
+    "espnId": "333208",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "goncalo-nogueira",
+    "name": "Gonçalo Nogueira",
+    "sport": "Football",
+    "country": "Portugal",
+    "club": "Vitória de Guimaraes",
+    "wikidataId": "Q134451615",
+    "espnId": "345751",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "matija-mitrovic",
+    "name": "Matija Mitrovic",
+    "sport": "Football",
+    "country": "Serbia",
+    "club": "Vitória de Guimaraes",
+    "wikidataId": "Q120641426",
+    "espnId": "370770",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "santi-verdi",
+    "name": "Santi Verdi",
+    "sport": "Football",
+    "country": "Portugal",
+    "club": "Vitória de Guimaraes",
+    "wikidataId": null,
+    "espnId": "403885",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "arnel-jakupovic",
+    "name": "Arnel Jakupovic",
+    "sport": "Football",
+    "country": "Austria",
+    "club": "Vitória de Guimaraes",
+    "wikidataId": "Q26836963",
+    "espnId": "238907",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "oumar-camara",
+    "name": "Oumar Camara",
+    "sport": "Football",
+    "country": "France",
+    "club": "Vitória de Guimaraes",
+    "wikidataId": "Q135395766",
+    "espnId": "252095",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "telmo-arcanjo",
+    "name": "Telmo Arcanjo",
+    "sport": "Football",
+    "country": "Cape Verde Islands",
+    "club": "Vitória de Guimaraes",
+    "wikidataId": "Q97580948",
+    "espnId": "304076",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "alioune-ndoye",
+    "name": "Alioune Ndoye",
+    "sport": "Football",
+    "country": "Senegal",
+    "club": "Vitória de Guimaraes",
+    "wikidataId": "Q112988045",
+    "espnId": "322491",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "victor-andersson",
+    "name": "Victor Andersson",
+    "sport": "Football",
+    "country": "Sweden",
+    "club": "Vitória de Guimaraes",
+    "wikidataId": "Q114402797",
+    "espnId": "334029",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "gustavo-da-silva",
+    "name": "Gustavo da Silva",
+    "sport": "Football",
+    "country": "Brazil",
+    "club": "Vitória de Guimaraes",
+    "wikidataId": "Q10293155",
+    "espnId": "351586",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "macedo",
+    "name": "Macedo",
+    "sport": "Football",
+    "country": "Portugal",
+    "club": "Vitória de Guimaraes",
+    "wikidataId": "Q221",
+    "espnId": "355526",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "patrick-ouotro",
+    "name": "Patrick Ouotro",
+    "sport": "Football",
+    "country": "Ivory Coast",
+    "club": "Vitória de Guimaraes",
+    "wikidataId": "Q131617874",
+    "espnId": "384523",
+    "source": "espn-primeira-liga-roster"
+  },
+  {
+    "id": "miguel-nogueira",
+    "name": "Miguel Nogueira",
+    "sport": "Football",
+    "country": "Portugal",
+    "club": "Vitória de Guimaraes",
+    "wikidataId": "Q141669908",
+    "espnId": "409828",
+    "source": "espn-primeira-liga-roster"
   }
 ]
