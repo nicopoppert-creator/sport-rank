@@ -80,11 +80,48 @@ export function RankingBoard() {
     let cancelled = false
     ;(async () => {
       try {
-        const res = await fetch("/api/athletes")
-        if (!res.ok) throw new Error(`Could not load athletes (${res.status})`)
-        const json = (await res.json()) as AthletesBundle
+        const metaRes = await fetch("/api/athletes")
+        if (!metaRes.ok) {
+          throw new Error(`Could not load athletes (${metaRes.status})`)
+        }
+        const meta = (await metaRes.json()) as {
+          generatedAt: string
+          formula: AthletesBundle["formula"]
+          sources: AthletesBundle["sources"]
+          parts: string[]
+          athleteCount?: number
+        }
+        if (!Array.isArray(meta.parts) || meta.parts.length === 0) {
+          throw new Error("Athletes index has no parts")
+        }
+
+        // Load shards in waves so we stay under browser connection limits.
+        const athletes: Athlete[] = []
+        const wave = 24
+        for (let i = 0; i < meta.parts.length; i += wave) {
+          const slice = meta.parts.slice(i, i + wave)
+          const chunks = await Promise.all(
+            slice.map(async (part) => {
+              const res = await fetch(
+                `/api/athletes/part/${encodeURIComponent(part)}`
+              )
+              if (!res.ok) {
+                throw new Error(`Could not load ${part} (${res.status})`)
+              }
+              return (await res.json()) as Athlete[]
+            })
+          )
+          for (const chunk of chunks) athletes.push(...chunk)
+          if (cancelled) return
+        }
+
         if (!cancelled) {
-          setBundle(json)
+          setBundle({
+            generatedAt: meta.generatedAt,
+            formula: meta.formula,
+            sources: meta.sources,
+            athletes,
+          })
           setLoadError(null)
         }
       } catch (err) {
