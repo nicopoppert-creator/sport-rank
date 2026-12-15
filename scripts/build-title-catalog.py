@@ -548,6 +548,49 @@ add("swiatek", counted("Grand Slam singles titles", 5, "WTA/ITF", 8))
 add("serena", counted("Grand Slam singles titles", 23, "WTA/ITF", 8))
 add("gauff", counted("Grand Slam singles titles", 1, "WTA/ITF", 8))
 add("sabalenka", counted("Grand Slam singles titles", 3, "WTA/ITF", 8))
+
+# Tennis legends / slam winners missing from the thin first catalog pass.
+# Without these, Peak collapses to standing-only (or near-zero) and active
+# top-10 players without majors outrank slam champions — which is nonsense.
+add("sampras", counted("Grand Slam singles titles", 14, "ATP/ITF", 8))
+add("agassi", counted("Grand Slam singles titles", 8, "ATP/ITF", 8))
+add(
+    "goran-ivanisevic",
+    years("Wimbledon men's singles", [2001], "ATP / Wimbledon", 8),
+)
+add("graf", counted("Grand Slam singles titles", 22, "WTA/ITF", 8))
+add("navratilova", counted("Grand Slam singles titles", 18, "WTA/ITF", 8))
+add("borg", counted("Grand Slam singles titles", 11, "ATP/ITF", 8))
+add("evert", counted("Grand Slam singles titles", 18, "WTA/ITF", 8))
+add("court", counted("Grand Slam singles titles", 24, "ITF", 8))
+add("king-b", counted("Grand Slam singles titles", 12, "ITF", 8))
+add("lendl", counted("Grand Slam singles titles", 8, "ATP/ITF", 8))
+add("mcenroe", counted("Grand Slam singles titles", 7, "ATP/ITF", 8))
+add("connors", counted("Grand Slam singles titles", 8, "ATP/ITF", 8))
+add("wilander", counted("Grand Slam singles titles", 7, "ATP/ITF", 8))
+add("edberg", counted("Grand Slam singles titles", 6, "ATP/ITF", 8))
+add("becker", counted("Grand Slam singles titles", 6, "ATP/ITF", 8))
+add("jim-courier", counted("Grand Slam singles titles", 4, "ATP/ITF", 8))
+add("marat-safin", counted("Grand Slam singles titles", 2, "ATP/ITF", 8))
+add("lleyton-hewitt", counted("Grand Slam singles titles", 2, "ATP/ITF", 8))
+add("andy-roddick", counted("Grand Slam singles titles", 1, "ATP/ITF", 8))
+add("federer-active-peer", counted("Grand Slam singles titles", 3, "ATP/ITF", 8))  # Andy Murray
+add("stan-wawrinka", counted("Grand Slam singles titles", 3, "ATP/ITF", 8))
+add("gustavo-kuerten", counted("Grand Slam singles titles", 3, "ATP/ITF", 8))
+add("seles", counted("Grand Slam singles titles", 9, "WTA/ITF", 8))
+add("henin", counted("Grand Slam singles titles", 7, "WTA/ITF", 8))
+add("clijsters", counted("Grand Slam singles titles", 4, "WTA/ITF", 8))
+add("williams-venus", counted("Grand Slam singles titles", 7, "WTA/ITF", 8))
+add("sharapova", counted("Grand Slam singles titles", 5, "WTA/ITF", 8))
+add("hingis", counted("Grand Slam singles titles", 5, "WTA/ITF", 8))
+add("jennifer-capriati", counted("Grand Slam singles titles", 3, "WTA/ITF", 8))
+add(
+    "medvedev",
+    years("US Open men's singles", [2021], "ATP / USTA", 8),
+)
+# Active high-rank players without majors stay catalog-empty on purpose:
+# Peak should not invent titles for Tsitsipas / Ruud / etc.
+
 add("verstappen", counted("Formula 1 World Championships", 4, "FIA", 10))
 add("hamilton", counted("Formula 1 World Championships", 7, "FIA", 10))
 add("schumacher", counted("Formula 1 World Championships", 7, "FIA", 10))
@@ -703,6 +746,36 @@ PEAK_MOMENTS = {
         "year": 2011,
         "game": "US Open men's singles final vs Rafael Nadal",
         "source": "ATP / USTA",
+    },
+    "sampras": {
+        "year": 1999,
+        "game": "Wimbledon men's singles final vs Andre Agassi",
+        "source": "ATP / Wimbledon",
+    },
+    "agassi": {
+        "year": 1999,
+        "game": "French Open men's singles final vs Andrei Medvedev (Career Slam)",
+        "source": "ATP / FFT",
+    },
+    "goran-ivanisevic": {
+        "year": 2001,
+        "game": "Wimbledon men's singles final vs Patrick Rafter",
+        "source": "ATP / Wimbledon",
+    },
+    "graf": {
+        "year": 1988,
+        "game": "Olympic / Calendar Golden Slam season peak",
+        "source": "WTA / ITF / IOC",
+    },
+    "navratilova": {
+        "year": 1983,
+        "game": "Peak dominance season (three majors; Wimbledon title run)",
+        "source": "WTA / ITF",
+    },
+    "borg": {
+        "year": 1980,
+        "game": "Wimbledon men's singles final vs John McEnroe",
+        "source": "ATP / Wimbledon",
     },
     "serena": {
         "year": 2012,

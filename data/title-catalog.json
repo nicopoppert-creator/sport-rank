@@ -5013,6 +5013,461 @@
         "source": "WTA / ITF"
       }
     },
+    "sampras": {
+      "majors": [
+        {
+          "title": "Grand Slam singles titles",
+          "year": null,
+          "count": 14,
+          "source": "ATP/ITF",
+          "weight": 8,
+          "points": 112
+        }
+      ],
+      "majorPoints": 112,
+      "majorCount": 14,
+      "peakMoment": {
+        "year": 1999,
+        "game": "Wimbledon men's singles final vs Andre Agassi",
+        "source": "ATP / Wimbledon"
+      }
+    },
+    "agassi": {
+      "majors": [
+        {
+          "title": "Grand Slam singles titles",
+          "year": null,
+          "count": 8,
+          "source": "ATP/ITF",
+          "weight": 8,
+          "points": 64
+        }
+      ],
+      "majorPoints": 64,
+      "majorCount": 8,
+      "peakMoment": {
+        "year": 1999,
+        "game": "French Open men's singles final vs Andrei Medvedev (Career Slam)",
+        "source": "ATP / FFT"
+      }
+    },
+    "goran-ivanisevic": {
+      "majors": [
+        {
+          "title": "Wimbledon men's singles",
+          "year": 2001,
+          "count": null,
+          "source": "ATP / Wimbledon",
+          "weight": 8,
+          "points": 8
+        }
+      ],
+      "majorPoints": 8,
+      "majorCount": 1,
+      "peakMoment": {
+        "year": 2001,
+        "game": "Wimbledon men's singles final vs Patrick Rafter",
+        "source": "ATP / Wimbledon"
+      }
+    },
+    "graf": {
+      "majors": [
+        {
+          "title": "Grand Slam singles titles",
+          "year": null,
+          "count": 22,
+          "source": "WTA/ITF",
+          "weight": 8,
+          "points": 176
+        }
+      ],
+      "majorPoints": 176,
+      "majorCount": 22,
+      "peakMoment": {
+        "year": 1988,
+        "game": "Olympic / Calendar Golden Slam season peak",
+        "source": "WTA / ITF / IOC"
+      }
+    },
+    "navratilova": {
+      "majors": [
+        {
+          "title": "Grand Slam singles titles",
+          "year": null,
+          "count": 18,
+          "source": "WTA/ITF",
+          "weight": 8,
+          "points": 144
+        }
+      ],
+      "majorPoints": 144,
+      "majorCount": 18,
+      "peakMoment": {
+        "year": 1983,
+        "game": "Peak dominance season (three majors; Wimbledon title run)",
+        "source": "WTA / ITF"
+      }
+    },
+    "borg": {
+      "majors": [
+        {
+          "title": "Grand Slam singles titles",
+          "year": null,
+          "count": 11,
+          "source": "ATP/ITF",
+          "weight": 8,
+          "points": 88
+        }
+      ],
+      "majorPoints": 88,
+      "majorCount": 11,
+      "peakMoment": {
+        "year": 1980,
+        "game": "Wimbledon men's singles final vs John McEnroe",
+        "source": "ATP / Wimbledon"
+      }
+    },
+    "evert": {
+      "majors": [
+        {
+          "title": "Grand Slam singles titles",
+          "year": null,
+          "count": 18,
+          "source": "WTA/ITF",
+          "weight": 8,
+          "points": 144
+        }
+      ],
+      "majorPoints": 144,
+      "majorCount": 18
+    },
+    "court": {
+      "majors": [
+        {
+          "title": "Grand Slam singles titles",
+          "year": null,
+          "count": 24,
+          "source": "ITF",
+          "weight": 8,
+          "points": 192
+        }
+      ],
+      "majorPoints": 192,
+      "majorCount": 24
+    },
+    "king-b": {
+      "majors": [
+        {
+          "title": "Grand Slam singles titles",
+          "year": null,
+          "count": 12,
+          "source": "ITF",
+          "weight": 8,
+          "points": 96
+        }
+      ],
+      "majorPoints": 96,
+      "majorCount": 12
+    },
+    "lendl": {
+      "majors": [
+        {
+          "title": "Grand Slam singles titles",
+          "year": null,
+          "count": 8,
+          "source": "ATP/ITF",
+          "weight": 8,
+          "points": 64
+        }
+      ],
+      "majorPoints": 64,
+      "majorCount": 8
+    },
+    "mcenroe": {
+      "majors": [
+        {
+          "title": "Grand Slam singles titles",
+          "year": null,
+          "count": 7,
+          "source": "ATP/ITF",
+          "weight": 8,
+          "points": 56
+        }
+      ],
+      "majorPoints": 56,
+      "majorCount": 7
+    },
+    "connors": {
+      "majors": [
+        {
+          "title": "Grand Slam singles titles",
+          "year": null,
+          "count": 8,
+          "source": "ATP/ITF",
+          "weight": 8,
+          "points": 64
+        }
+      ],
+      "majorPoints": 64,
+      "majorCount": 8
+    },
+    "wilander": {
+      "majors": [
+        {
+          "title": "Grand Slam singles titles",
+          "year": null,
+          "count": 7,
+          "source": "ATP/ITF",
+          "weight": 8,
+          "points": 56
+        }
+      ],
+      "majorPoints": 56,
+      "majorCount": 7
+    },
+    "edberg": {
+      "majors": [
+        {
+          "title": "Grand Slam singles titles",
+          "year": null,
+          "count": 6,
+          "source": "ATP/ITF",
+          "weight": 8,
+          "points": 48
+        }
+      ],
+      "majorPoints": 48,
+      "majorCount": 6
+    },
+    "becker": {
+      "majors": [
+        {
+          "title": "Grand Slam singles titles",
+          "year": null,
+          "count": 6,
+          "source": "ATP/ITF",
+          "weight": 8,
+          "points": 48
+        }
+      ],
+      "majorPoints": 48,
+      "majorCount": 6
+    },
+    "jim-courier": {
+      "majors": [
+        {
+          "title": "Grand Slam singles titles",
+          "year": null,
+          "count": 4,
+          "source": "ATP/ITF",
+          "weight": 8,
+          "points": 32
+        }
+      ],
+      "majorPoints": 32,
+      "majorCount": 4
+    },
+    "marat-safin": {
+      "majors": [
+        {
+          "title": "Grand Slam singles titles",
+          "year": null,
+          "count": 2,
+          "source": "ATP/ITF",
+          "weight": 8,
+          "points": 16
+        }
+      ],
+      "majorPoints": 16,
+      "majorCount": 2
+    },
+    "lleyton-hewitt": {
+      "majors": [
+        {
+          "title": "Grand Slam singles titles",
+          "year": null,
+          "count": 2,
+          "source": "ATP/ITF",
+          "weight": 8,
+          "points": 16
+        }
+      ],
+      "majorPoints": 16,
+      "majorCount": 2
+    },
+    "andy-roddick": {
+      "majors": [
+        {
+          "title": "Grand Slam singles titles",
+          "year": null,
+          "count": 1,
+          "source": "ATP/ITF",
+          "weight": 8,
+          "points": 8
+        }
+      ],
+      "majorPoints": 8,
+      "majorCount": 1
+    },
+    "federer-active-peer": {
+      "majors": [
+        {
+          "title": "Grand Slam singles titles",
+          "year": null,
+          "count": 3,
+          "source": "ATP/ITF",
+          "weight": 8,
+          "points": 24
+        }
+      ],
+      "majorPoints": 24,
+      "majorCount": 3
+    },
+    "stan-wawrinka": {
+      "majors": [
+        {
+          "title": "Grand Slam singles titles",
+          "year": null,
+          "count": 3,
+          "source": "ATP/ITF",
+          "weight": 8,
+          "points": 24
+        }
+      ],
+      "majorPoints": 24,
+      "majorCount": 3
+    },
+    "gustavo-kuerten": {
+      "majors": [
+        {
+          "title": "Grand Slam singles titles",
+          "year": null,
+          "count": 3,
+          "source": "ATP/ITF",
+          "weight": 8,
+          "points": 24
+        }
+      ],
+      "majorPoints": 24,
+      "majorCount": 3
+    },
+    "seles": {
+      "majors": [
+        {
+          "title": "Grand Slam singles titles",
+          "year": null,
+          "count": 9,
+          "source": "WTA/ITF",
+          "weight": 8,
+          "points": 72
+        }
+      ],
+      "majorPoints": 72,
+      "majorCount": 9
+    },
+    "henin": {
+      "majors": [
+        {
+          "title": "Grand Slam singles titles",
+          "year": null,
+          "count": 7,
+          "source": "WTA/ITF",
+          "weight": 8,
+          "points": 56
+        }
+      ],
+      "majorPoints": 56,
+      "majorCount": 7
+    },
+    "clijsters": {
+      "majors": [
+        {
+          "title": "Grand Slam singles titles",
+          "year": null,
+          "count": 4,
+          "source": "WTA/ITF",
+          "weight": 8,
+          "points": 32
+        }
+      ],
+      "majorPoints": 32,
+      "majorCount": 4
+    },
+    "williams-venus": {
+      "majors": [
+        {
+          "title": "Grand Slam singles titles",
+          "year": null,
+          "count": 7,
+          "source": "WTA/ITF",
+          "weight": 8,
+          "points": 56
+        }
+      ],
+      "majorPoints": 56,
+      "majorCount": 7
+    },
+    "sharapova": {
+      "majors": [
+        {
+          "title": "Grand Slam singles titles",
+          "year": null,
+          "count": 5,
+          "source": "WTA/ITF",
+          "weight": 8,
+          "points": 40
+        }
+      ],
+      "majorPoints": 40,
+      "majorCount": 5
+    },
+    "hingis": {
+      "majors": [
+        {
+          "title": "Grand Slam singles titles",
+          "year": null,
+          "count": 5,
+          "source": "WTA/ITF",
+          "weight": 8,
+          "points": 40
+        }
+      ],
+      "majorPoints": 40,
+      "majorCount": 5
+    },
+    "jennifer-capriati": {
+      "majors": [
+        {
+          "title": "Grand Slam singles titles",
+          "year": null,
+          "count": 3,
+          "source": "WTA/ITF",
+          "weight": 8,
+          "points": 24
+        }
+      ],
+      "majorPoints": 24,
+      "majorCount": 3
+    },
+    "medvedev": {
+      "majors": [
+        {
+          "title": "US Open men's singles",
+          "year": 2021,
+          "count": null,
+          "source": "ATP / USTA",
+          "weight": 8,
+          "points": 8
+        }
+      ],
+      "majorPoints": 8,
+      "majorCount": 1,
+      "peakMoment": {
+        "year": 2021,
+        "game": "US Open men's singles",
+        "source": "ATP / USTA"
+      }
+    },
     "verstappen": {
       "majors": [
         {
