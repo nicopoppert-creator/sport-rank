@@ -82,6 +82,13 @@ const NATIONS = {
     // Morocco men/women
     teams: ["Q207337", "Q1810721"],
   },
+  "ivory-coast": {
+    label: "Ivory Coast",
+    defaultCountry: "Ivory Coast",
+    source: "wikidata-ivorian-former-internationals",
+    // Ivory Coast men/women
+    teams: ["Q175145", "Q1544423"],
+  },
 }
 
 const key = (process.argv[2] || "").toLowerCase()

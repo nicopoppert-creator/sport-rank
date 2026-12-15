@@ -26,6 +26,7 @@
     "import-argentine-former-internationals": "node scripts/import-former-internationals.mjs argentina",
     "import-senegalese-former-internationals": "node scripts/import-former-internationals.mjs senegal",
     "import-moroccan-former-internationals": "node scripts/import-former-internationals.mjs morocco",
+    "import-ivorian-former-internationals": "node scripts/import-former-internationals.mjs ivory-coast",
     "import-espn-league": "node scripts/import-espn-league.mjs",
     "fetch-images": "node scripts/fetch-athlete-images.mjs",
     "shard-athletes": "node scripts/shard-athletes.mjs",
