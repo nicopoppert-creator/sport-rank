@@ -1,4 +1,5 @@
-import { athletes, type Athlete } from "@/lib/athletes"
+import type { Athlete } from "@/lib/athletes"
+import { findAthleteById } from "@/lib/athletes-data"
 import type {
   AthleteMediaPayload,
   MediaLink,
@@ -11,7 +12,7 @@ const UA =
   "FieldIndex/1.0 (athlete media; open ranking demo; https://cursor.com)"
 
 export function findAthlete(id: string): Athlete | undefined {
-  return athletes.find((a) => a.id === id)
+  return findAthleteById(id)
 }
 
 export function mediaSearchUrls(athlete: Athlete) {

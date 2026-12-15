@@ -9,7 +9,6 @@ import { Input } from "@/components/ui/input"
 import {
   SKILL_KEYS,
   SKILL_LABELS,
-  athletes as allAthletes,
   statusLabel,
   type Athlete,
 } from "@/lib/athletes"
@@ -31,12 +30,14 @@ function barColor(score: number): string {
 
 function AthletePicker({
   label,
+  athletes,
   selected,
   excludeId,
   onSelect,
   onClear,
 }: {
   label: string
+  athletes: Athlete[]
   selected: Athlete | null
   excludeId?: string | null
   onSelect: (athlete: Athlete) => void
@@ -48,7 +49,7 @@ function AthletePicker({
   const suggestions = useMemo(() => {
     const q = deferred.trim().toLowerCase()
     if (q.length < 1) return [] as Athlete[]
-    return allAthletes
+    return athletes
       .filter((a) => {
         if (excludeId && a.id === excludeId) return false
         if (selected && a.id === selected.id) return false
@@ -57,7 +58,7 @@ function AthletePicker({
           .includes(q)
       })
       .slice(0, 8)
-  }, [deferred, excludeId, selected])
+  }, [athletes, deferred, excludeId, selected])
 
   return (
     <div className="rounded-2xl border border-stone-200 bg-white p-4">
@@ -229,19 +230,21 @@ const QUICK_DUELS: [string, string][] = [
 ]
 
 export function AthleteCompare({
+  athletes,
   initialLeftId = null,
   initialRightId = null,
 }: {
+  athletes: Athlete[]
   initialLeftId?: string | null
   initialRightId?: string | null
 }) {
   const byId = useMemo(
-    () => new Map(allAthletes.map((a) => [a.id, a])),
-    []
+    () => new Map(athletes.map((a) => [a.id, a])),
+    [athletes]
   )
   const byName = useMemo(
-    () => new Map(allAthletes.map((a) => [a.name, a])),
-    []
+    () => new Map(athletes.map((a) => [a.name, a])),
+    [athletes]
   )
 
   const [leftId, setLeftId] = useState<string | null>(initialLeftId)
@@ -312,6 +315,7 @@ export function AthleteCompare({
       <div className="grid gap-4 lg:grid-cols-[1fr_auto_1fr] lg:items-start">
         <AthletePicker
           label="Athlete A"
+          athletes={athletes}
           selected={left}
           excludeId={rightId}
           onSelect={(a) => setLeftId(a.id)}
@@ -332,6 +336,7 @@ export function AthleteCompare({
         </div>
         <AthletePicker
           label="Athlete B"
+          athletes={athletes}
           selected={right}
           excludeId={leftId}
           onSelect={(a) => setRightId(a.id)}

@@ -1,6 +1,6 @@
 "use client"
 
-import { useDeferredValue, useMemo, useState } from "react"
+import { useDeferredValue, useEffect, useMemo, useState } from "react"
 import {
   ChevronDown,
   Database,
@@ -31,13 +31,13 @@ import {
   SKILL_KEYS,
   SKILL_LABELS,
   TIER_LABELS,
+  type Athlete,
+  type AthletesBundle,
   type SortKey,
-  dataBundle,
   formatGeneratedAt,
   rankAthletes,
   statusLabel,
   uniqueSports,
-  athletes as allAthletes,
 } from "@/lib/athletes"
 import { cn } from "cn"
 
@@ -70,7 +70,33 @@ export function RankingBoard() {
   const [sortBy, setSortBy] = useState<SortKey>("peak")
   const [expandedId, setExpandedId] = useState<string | null>(null)
   const [compareLeftId, setCompareLeftId] = useState<string | null>(null)
+  const [bundle, setBundle] = useState<AthletesBundle | null>(null)
+  const [loadError, setLoadError] = useState<string | null>(null)
   const deferredQuery = useDeferredValue(query)
+
+  useEffect(() => {
+    let cancelled = false
+    ;(async () => {
+      try {
+        const res = await fetch("/api/athletes")
+        if (!res.ok) throw new Error(`Could not load athletes (${res.status})`)
+        const json = (await res.json()) as AthletesBundle
+        if (!cancelled) {
+          setBundle(json)
+          setLoadError(null)
+        }
+      } catch (err) {
+        if (!cancelled) {
+          setLoadError(
+            err instanceof Error ? err.message : "Could not load athletes"
+          )
+        }
+      }
+    })()
+    return () => {
+      cancelled = true
+    }
+  }, [])
 
   function openCompare(athleteId: string) {
     setCompareLeftId(athleteId)
@@ -78,7 +104,9 @@ export function RankingBoard() {
     setExpandedId(null)
   }
 
-  const sports = useMemo(() => uniqueSports(allAthletes), [])
+  const allAthletes: Athlete[] = bundle?.athletes ?? []
+
+  const sports = useMemo(() => uniqueSports(allAthletes), [allAthletes])
 
   const ranked = useMemo(() => {
     const filtered = allAthletes.filter((athlete) => {
@@ -91,16 +119,11 @@ export function RankingBoard() {
       return matchesSport && matchesQuery
     })
     return rankAthletes(filtered, sortBy)
-  }, [deferredQuery, sport, sortBy])
+  }, [allAthletes, deferredQuery, sport, sortBy])
 
   const topScore = ranked[0]?.displayScore ?? 0
-  const formula = dataBundle.formula as {
-    overall: string
-    peak?: string
-    current?: string
-    normalization: string
-    dimensions: Record<string, string>
-  }
+  const formula = bundle?.formula
+  const sources = bundle?.sources ?? []
 
   return (
     <section id="ranking" className="mx-auto w-full max-w-5xl px-4 pb-20 sm:px-6">
@@ -114,20 +137,30 @@ export function RankingBoard() {
           </h2>
           <p className="mt-2 max-w-2xl text-stone-600">
             Open-data peak and current levels — plus a visitor Top 10 that
-            builds the community board. Snapshot:{" "}
-            {formatGeneratedAt(dataBundle.generatedAt)} (Vienna).
+            builds the community board.
+            {bundle?.generatedAt
+              ? ` Snapshot: ${formatGeneratedAt(bundle.generatedAt)} (Vienna).`
+              : " Loading snapshot…"}
           </p>
         </div>
         <div className="flex items-center gap-2 text-sm text-stone-500">
           <Trophy className="size-4 text-emerald-700" />
           <span>
-            {allAthletes.length} athletes
+            {bundle
+              ? `${allAthletes.length} athletes`
+              : "Loading athletes…"}
             {boardMode === "data" && ranked.length > 0
               ? ` · Top ${topScore}`
               : ""}
           </span>
         </div>
       </div>
+
+      {loadError ? (
+        <p className="mb-6 rounded-2xl border border-red-200 bg-red-50 px-4 py-3 text-sm text-red-800">
+          {loadError}
+        </p>
+      ) : null}
 
       <div className="mb-6 flex flex-wrap gap-2">
         {(
@@ -157,11 +190,14 @@ export function RankingBoard() {
       </div>
 
       {boardMode === "compare" ? (
-        <AthleteCompare initialLeftId={compareLeftId} />
+        <AthleteCompare
+          athletes={allAthletes}
+          initialLeftId={compareLeftId}
+        />
       ) : null}
 
       {boardMode === "community" || boardMode === "mine" ? (
-        <VisitorRankingPanel mode={boardMode} />
+        <VisitorRankingPanel mode={boardMode} athletes={allAthletes} />
       ) : null}
 
       {boardMode === "data" ? (
@@ -171,20 +207,26 @@ export function RankingBoard() {
           <Database className="mt-0.5 size-5 shrink-0 text-emerald-800" />
           <div className="space-y-2 text-sm text-stone-600">
             <p className="font-medium text-stone-800">How the 1–100 levels are built</p>
-            <p>{formula.overall}</p>
-            {formula.peak ? <p>{formula.peak}</p> : null}
-            {formula.current ? <p>{formula.current}</p> : null}
-            <p>{formula.normalization}</p>
-            <ul className="grid gap-1 sm:grid-cols-2">
-              {SKILL_KEYS.map((key) => (
-                <li key={key}>
-                  <span className="font-medium text-stone-800">
-                    {SKILL_LABELS[key]}:
-                  </span>{" "}
-                  {formula.dimensions[key]}
-                </li>
-              ))}
-            </ul>
+            {formula ? (
+              <>
+                <p>{formula.overall}</p>
+                {formula.peak ? <p>{formula.peak}</p> : null}
+                {formula.current ? <p>{formula.current}</p> : null}
+                <p>{formula.normalization}</p>
+                <ul className="grid gap-1 sm:grid-cols-2">
+                  {SKILL_KEYS.map((key) => (
+                    <li key={key}>
+                      <span className="font-medium text-stone-800">
+                        {SKILL_LABELS[key]}:
+                      </span>{" "}
+                      {formula.dimensions[key]}
+                    </li>
+                  ))}
+                </ul>
+              </>
+            ) : (
+              <p>Loading ranking formula…</p>
+            )}
           </div>
         </div>
       </div>
@@ -237,7 +279,14 @@ export function RankingBoard() {
       </div>
 
       <div className="mt-6 space-y-3">
-        {ranked.length === 0 ? (
+        {!bundle && !loadError ? (
+          <div className="rounded-2xl border border-dashed border-stone-300 bg-white/60 px-6 py-16 text-center">
+            <p className="font-display text-xl text-stone-800">Loading athletes…</p>
+            <p className="mt-2 text-stone-500">
+              Fetching the open-data ranking snapshot.
+            </p>
+          </div>
+        ) : ranked.length === 0 ? (
           <div className="rounded-2xl border border-dashed border-stone-300 bg-white/60 px-6 py-16 text-center">
             <p className="font-display text-xl text-stone-800">No matches</p>
             <p className="mt-2 text-stone-500">
@@ -590,8 +639,8 @@ export function RankingBoard() {
       <div id="sources" className="mt-12 rounded-2xl border border-stone-200 bg-white/70 p-5">
         <h3 className="font-display text-2xl text-stone-900">Data sources</h3>
         <ul className="mt-4 space-y-3 text-sm text-stone-600">
-          {dataBundle.sources.map((source) => (
-            <li key={source.url}>
+          {sources.map((source) => (
+            <li key={`${source.name}-${source.url}`}>
               <a
                 href={source.url}
                 className="font-medium text-emerald-900 underline-offset-2 hover:underline"

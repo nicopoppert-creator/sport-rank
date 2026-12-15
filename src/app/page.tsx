@@ -1,12 +1,8 @@
 import Link from "next/link"
 
 import { RankingBoard } from "@/components/ranking-board"
-import { athletes, dataBundle, formatGeneratedAt } from "@/lib/athletes"
-
-const athleteCount = athletes.length
-const avgIndex = Math.round(
-  athletes.reduce((sum, athlete) => sum + athlete.score, 0) / athletes.length
-)
+import { formatGeneratedAt } from "@/lib/athletes"
+import { athletesMeta } from "@/lib/athletes-meta"
 
 export default function Home() {
   return (
@@ -67,8 +63,8 @@ export default function Home() {
               Open ranking
             </Link>
             <p className="text-sm text-emerald-100/80">
-              {athleteCount} athletes · avg index {avgIndex} · updated{" "}
-              {formatGeneratedAt(dataBundle.generatedAt)}
+              {athletesMeta.count} athletes · avg index {athletesMeta.avgIndex} ·
+              updated {formatGeneratedAt(athletesMeta.generatedAt)}
             </p>
           </div>
         </div>

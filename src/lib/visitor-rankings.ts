@@ -1,4 +1,4 @@
-import { athletes } from "@/lib/athletes"
+import { athletes } from "@/lib/athletes-data"
 import { MAX_RANKED } from "@/lib/ranking-constants"
 
 export { MAX_RANKED }

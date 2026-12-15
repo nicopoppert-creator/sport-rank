@@ -1,5 +1,3 @@
-import generated from "@/data/athletes.generated.json"
-
 export type SkillKey =
   | "standing"
   | "accolades"
@@ -72,6 +70,24 @@ export type Athlete = {
   statusReason: string
 }
 
+export type AthletesBundle = {
+  generatedAt: string
+  formula: {
+    overall: string
+    peak?: string
+    current?: string
+    normalization: string
+    dimensions: Record<string, string>
+  }
+  sources: Array<{
+    name: string
+    license: string
+    url: string
+    usedFor: string[]
+  }>
+  athletes: Athlete[]
+}
+
 export const SKILL_LABELS: Record<SkillKey, string> = {
   standing: "World Standing",
   accolades: "Accolades",
@@ -82,10 +98,6 @@ export const SKILL_LABELS: Record<SkillKey, string> = {
 }
 
 export const SKILL_KEYS = Object.keys(SKILL_LABELS) as SkillKey[]
-
-export const dataBundle = generated
-
-export const athletes = generated.athletes as Athlete[]
 
 export function overallScore(skills: Record<string, number>): number {
   const values = Object.values(skills)
@@ -118,7 +130,7 @@ export type RankedAthlete = Athlete & {
 }
 
 export function rankAthletes(
-  list: Athlete[] = athletes,
+  list: Athlete[],
   sortSkill: SortKey = "peak"
 ): RankedAthlete[] {
   const scored = list
@@ -145,7 +157,7 @@ export function rankAthletes(
   return scored.map((athlete, index) => ({ ...athlete, rank: index + 1 }))
 }
 
-export function uniqueSports(list: Athlete[] = athletes): string[] {
+export function uniqueSports(list: Athlete[]): string[] {
   return [...new Set(list.map((athlete) => athlete.sport))].sort((a, b) =>
     a.localeCompare(b, "en")
   )

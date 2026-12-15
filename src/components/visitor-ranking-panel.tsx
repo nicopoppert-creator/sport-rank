@@ -7,10 +7,7 @@ import { AthletePortrait } from "@/components/athlete-portrait"
 import { Badge } from "@/components/ui/badge"
 import { Button } from "@/components/ui/button"
 import { Input } from "@/components/ui/input"
-import {
-  athletes as allAthletes,
-  type Athlete,
-} from "@/lib/athletes"
+import type { Athlete } from "@/lib/athletes"
 import { MAX_RANKED } from "@/lib/ranking-constants"
 import { cn } from "cn"
 
@@ -36,13 +33,18 @@ type RankingPayload = {
   }[]
 }
 
-const byId = new Map(allAthletes.map((a) => [a.id, a]))
-
 export function VisitorRankingPanel({
   mode,
+  athletes,
 }: {
   mode: "community" | "mine"
+  athletes: Athlete[]
 }) {
+  const byId = useMemo(
+    () => new Map(athletes.map((a) => [a.id, a])),
+    [athletes]
+  )
+  const allAthletes = athletes
   const [data, setData] = useState<RankingPayload | null>(null)
   const [error, setError] = useState<string | null>(null)
   const [loading, setLoading] = useState(true)

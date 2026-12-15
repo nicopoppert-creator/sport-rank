@@ -1,6 +1,6 @@
 import { NextResponse } from "next/server"
 
-import { athletes } from "@/lib/athletes"
+import { athletes } from "@/lib/athletes-data"
 import { sql } from "@/lib/db"
 import {
   newVisitorId,
