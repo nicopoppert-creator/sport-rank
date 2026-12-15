@@ -1,37 +1,18 @@
 import Link from "next/link"
 
+import { HeroMosaic } from "@/components/hero-mosaic"
 import { RankingBoard } from "@/components/ranking-board"
 import { formatGeneratedAt } from "@/lib/athletes"
 import { athletesMeta } from "@/lib/athletes-meta"
+import { getHeroPortraits } from "@/lib/hero-athletes"
 
 export default function Home() {
+  const portraits = getHeroPortraits(72)
+
   return (
     <main className="flex flex-1 flex-col">
       <header className="relative isolate min-h-[100svh] overflow-hidden">
-        <div
-          aria-hidden
-          className="absolute inset-0 bg-[linear-gradient(145deg,#0b3d2a_0%,#14532d_38%,#0f766e_72%,#134e4a_100%)]"
-        />
-        <div
-          aria-hidden
-          className="field-grid absolute inset-0 opacity-40 mix-blend-soft-light"
-        />
-        <div
-          aria-hidden
-          className="absolute inset-x-0 bottom-0 h-2/5 bg-[radial-gradient(ellipse_at_bottom,rgba(255,255,255,0.18),transparent_60%)]"
-        />
-        <div
-          aria-hidden
-          className="absolute top-[18%] right-[-8%] h-[42vmin] w-[42vmin] rounded-full border border-white/15"
-        />
-        <div
-          aria-hidden
-          className="absolute top-[28%] right-[6%] h-[22vmin] w-[22vmin] rounded-full border border-white/10"
-        />
-        <div
-          aria-hidden
-          className="absolute bottom-[12%] left-[-6%] h-[28vmin] w-[70vmin] rotate-[-8deg] rounded-[999px] border border-white/10"
-        />
+        <HeroMosaic portraits={portraits} />
 
         <nav className="relative z-10 mx-auto flex w-full max-w-5xl items-center justify-between px-4 py-5 sm:px-6">
           <p className="font-display brand-mark text-2xl tracking-[0.08em] text-emerald-50 uppercase">
