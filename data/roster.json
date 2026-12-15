@@ -93231,5 +93231,6089 @@
     "club": null,
     "wikidataId": "Q2400634",
     "source": "wikidata-english-former-internationals"
+  },
+  {
+    "id": "sergio-ramos",
+    "name": "Sergio Ramos",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q483309",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "andoni-zubizarreta",
+    "name": "Andoni Zubizarreta",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q215963",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "david-silva",
+    "name": "David Silva",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q161069",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "xabi-alonso",
+    "name": "Xabi Alonso",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q208104",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "fernando-torres",
+    "name": "Fernando Torres",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q42731",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "jordi-alba",
+    "name": "Jordi Alba",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q187159",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "fernando-hierro",
+    "name": "Fernando Hierro",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q205499",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "alvaro-morata",
+    "name": "Álvaro Morata",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q48770",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "jose-antonio-camacho",
+    "name": "José Antonio Camacho",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q311227",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "santi-cazorla",
+    "name": "Santi Cazorla",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q185225",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "rafael-gordillo",
+    "name": "Rafael Gordillo",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q461587",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "carlos-marchena",
+    "name": "Carlos Marchena",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q186415",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "emilio-butragueno",
+    "name": "Emilio Butragueño",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q41235",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "luis-arconada",
+    "name": "Luis Arconada",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q350644",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "michel",
+    "name": "Míchel",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q558689",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "luis-enrique",
+    "name": "Luis Enrique",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q222789",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "miguel-angel-nadal",
+    "name": "Miguel Ángel Nadal",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q311200",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "joan-capdevila",
+    "name": "Joan Capdevila",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q188793",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "jesus-navas",
+    "name": "Jesús Navas",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q185093",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "julio-salinas",
+    "name": "Julio Salinas",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q155290",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "santillana",
+    "name": "Santillana",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q32763",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "sergi-barjuan",
+    "name": "Sergi Barjuan",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q342223",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "alvaro-arbeloa",
+    "name": "Álvaro Arbeloa",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q250901",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "abelardo-fernandez",
+    "name": "Abelardo Fernández",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q318546",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "rafael-alkorta",
+    "name": "Rafael Alkorta",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q122329",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "joseba-etxeberria",
+    "name": "Joseba Etxeberria",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q310354",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "michel-salgado",
+    "name": "Míchel Salgado",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q216816",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "david-albelda",
+    "name": "David Albelda",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q294852",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "joaquin",
+    "name": "Joaquín",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q294204",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "jose-angel-iribar",
+    "name": "José Ángel Iribar",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q529173",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "manuel-sanchis-hontiyuelo",
+    "name": "Manuel Sanchís Hontiyuelo",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q318956",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "fernando-morientes",
+    "name": "Fernando Morientes",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q45567",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "ivan-helguera",
+    "name": "Iván Helguera",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q296975",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "pep-guardiola",
+    "name": "Pep Guardiola",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q164038",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "juan-carlos-valeron",
+    "name": "Juan Carlos Valerón",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q311089",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "ricardo-zamora",
+    "name": "Ricardo Zamora",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q296337",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "santiago-canizares",
+    "name": "Santiago Cañizares",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q270311",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "thiago-alcantara",
+    "name": "Thiago Alcântara",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q17493",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "cesar-azpilicueta",
+    "name": "César Azpilicueta",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q294806",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "paco-gento",
+    "name": "Paco Gento",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q493081",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "ruben-baraja",
+    "name": "Rubén Baraja",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q299488",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "amancio-amaro",
+    "name": "Amancio Amaro",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q453653",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "ricardo-gallego",
+    "name": "Ricardo Gallego",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q461568",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "juan-antonio-senor",
+    "name": "Juan Antonio Señor",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q2329115",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "juan-mata",
+    "name": "Juan Mata",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q168740",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "julen-guerrero",
+    "name": "Julen Guerrero",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q350851",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "pirri",
+    "name": "Pirri",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q442441",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "gaizka-mendieta",
+    "name": "Gaizka Mendieta",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q295410",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "andoni-goikoetxea",
+    "name": "Andoni Goikoetxea",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q358424",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "alfonso-perez",
+    "name": "Alfonso Pérez",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q317322",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "rafael-martin-vazquez",
+    "name": "Rafael Martín Vázquez",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q365121",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "vicente-rodriguez",
+    "name": "Vicente Rodríguez",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q296180",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "guillermo-amor",
+    "name": "Guillermo Amor",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q342808",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "albert-ferrer",
+    "name": "Albert Ferrer",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q316809",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "antonio-maceda",
+    "name": "Antonio Maceda",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q155251",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "gallego",
+    "name": "Gallego",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q2632685",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "jon-andoni-goikoetxea",
+    "name": "Jon Andoni Goikoetxea",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q358222",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "pepe-reina",
+    "name": "Pepe Reina",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q163666",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "antoni-ramallets",
+    "name": "Antoni Ramallets",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q536867",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "lobo-carrasco",
+    "name": "Lobo Carrasco",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q388282",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "jose-ramon-alexanko",
+    "name": "José Ramón Alexanko",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q442537",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "juanito",
+    "name": "Juanito",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q464652",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "julio-alberto",
+    "name": "Julio Alberto",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q1947271",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "agustin-gainza",
+    "name": "Agustín Gaínza",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q399271",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "jesus-maria-satrustegui",
+    "name": "Jesús María Satrústegui",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q562421",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "jesus-maria-zamora",
+    "name": "Jesús María Zamora",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q940723",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "jose-mari-bakero",
+    "name": "José Mari Bakero",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q325950",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "nacho",
+    "name": "Nacho",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q503137",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "agustin-aranzabal",
+    "name": "Agustín Aranzábal",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q338794",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "genar-andrinua",
+    "name": "Genar Andrinúa",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q2288833",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "juan-cruz-sol",
+    "name": "Juan Cruz Sol",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q1996640",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "manolo",
+    "name": "Manolo",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q715097",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "marcos-senna",
+    "name": "Marcos Senna",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q194439",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "miguel-tendillo",
+    "name": "Miguel Tendillo",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q718402",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "pablo-sarabia",
+    "name": "Pablo Sarabia",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q510165",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "chendo",
+    "name": "Chendo",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q461591",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "feliciano-rivilla",
+    "name": "Feliciano Rivilla",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q1363074",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "daniel-ruiz-bazan",
+    "name": "Daniel Ruiz-Bazán",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q1162416",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "ignacio-zoco",
+    "name": "Ignacio Zoco",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q268412",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "ismael-urzaiz",
+    "name": "Ismael Urzaiz",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q360177",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "jacinto-quincoces",
+    "name": "Jacinto Quincoces",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q529087",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "joan-segarra",
+    "name": "Joan Segarra",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q554698",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "luis-regueiro",
+    "name": "Luis Regueiro",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q704337",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "diego-costa",
+    "name": "Diego Costa",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q459707",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "fernando-llorente",
+    "name": "Fernando Llorente",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q187891",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "antonio-puchades",
+    "name": "Antonio Puchades",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q2418305",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "enrique-saura",
+    "name": "Enrique Saura",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q288833",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "jose-claramunt",
+    "name": "José Claramunt",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q945408",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "estanislau-basora",
+    "name": "Estanislau Basora",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q455814",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "goyo-benito",
+    "name": "Goyo Benito",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q1545256",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "hipolito-rincon",
+    "name": "Hipólito Rincón",
+    "sport": "Football",
+    "country": "Burundi",
+    "club": null,
+    "wikidataId": "Q652400",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "juan-antonio-pizzi",
+    "name": "Juan Antonio Pizzi",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q508489",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "juanfran-torres",
+    "name": "Juanfran Torres",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q210914",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "nacho-monreal",
+    "name": "Nacho Monreal",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q342219",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "tonono",
+    "name": "Tonono",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q3993167",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "txiki-begiristain",
+    "name": "Txiki Begiristain",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q317201",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "daniel-gonzalez-guiza",
+    "name": "Daniel González Güiza",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q19041",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "inigo-martinez",
+    "name": "Iñigo Martínez",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q1028020",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "josep-samitier",
+    "name": "Josep Samitier",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q342435",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "jose-antonio-reyes",
+    "name": "José Antonio Reyes",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q276399",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "jose-luis-caminero",
+    "name": "José Luis Caminero",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q347402",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "jose-maria-pena",
+    "name": "José María Peña",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q3186453",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "paco-jemez",
+    "name": "Paco Jémez",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q2311040",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "pedro-munitis",
+    "name": "Pedro Munitis",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q372326",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "alvaro-negredo",
+    "name": "Álvaro Negredo",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q210916",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "francisco-gamborena",
+    "name": "Francisco Gamborena",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q3750995",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "jesus-glaria",
+    "name": "Jesús Glaría",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q2707858",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "luis-garcia",
+    "name": "Luis García",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q295416",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "severino-reija",
+    "name": "Severino Reija",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q290615",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "telmo-zarra",
+    "name": "Telmo Zarra",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q312408",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "guillermo-gorostiza",
+    "name": "Guillermo Gorostiza",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q716545",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "laszlo-kubala",
+    "name": "László Kubala",
+    "sport": "Football",
+    "country": "Hungary",
+    "club": null,
+    "wikidataId": "Q295732",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "paco-alcacer",
+    "name": "Paco Alcácer",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q507190",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "tomas-renones-crego",
+    "name": "Tomás Reñones Crego",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q2311356",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "ferran-olivella",
+    "name": "Ferran Olivella",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q715668",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "ignacio-eizaguirre",
+    "name": "Ignacio Eizaguirre",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q2275675",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "javi-martinez",
+    "name": "Javi Martínez",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q201752",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "jose-eulogio-garate",
+    "name": "José Eulogio Gárate",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q552946",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "jose-francisco-rojo",
+    "name": "José Francisco Rojo",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q2724693",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "miguel-angel-gonzalez-suarez",
+    "name": "Miguel Ángel González Suárez",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q723640",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "ramon-caldere",
+    "name": "Ramón Calderé",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q786047",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "albert-luque",
+    "name": "Albert Luque",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q311372",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "alberto-belsue",
+    "name": "Alberto Belsué",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q2330843",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "eduardo-gonzalez-ruiz",
+    "name": "Eduardo González Ruiz",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q23682365",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "joselu",
+    "name": "Joselu",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q134729",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "albert-riera",
+    "name": "Albert Riera",
+    "sport": "Football",
+    "country": "Slovenia",
+    "club": null,
+    "wikidataId": "Q215435",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "antonio-lopez",
+    "name": "Antonio López",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q299360",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "enrique-collar",
+    "name": "Enrique Collar",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q1344010",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "jesus-castro-gonzalez",
+    "name": "Jesús Castro González",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q966469",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "jose-santamaria",
+    "name": "José Santamaría",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q503248",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "jose-ufarte",
+    "name": "José Ufarte",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q2638092",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "luis-del-sol",
+    "name": "Luis del Sol",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q162892",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "mariano-gonzalvo",
+    "name": "Mariano Gonzalvo",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q647523",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "nolito",
+    "name": "Nolito",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q456617",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "carles-rexach",
+    "name": "Carles Rexach",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q358414",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "diego-tristan",
+    "name": "Diego Tristán",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q12278088",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "eloy-olaya",
+    "name": "Eloy Olaya",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q597357",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "epifanio-fernandez",
+    "name": "Epifanio Fernández",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q38658",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "eusebio-sacristan",
+    "name": "Eusebio Sacristán",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q366816",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "ignacio-churruca",
+    "name": "Ignacio Churruca",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q1747808",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "jesus-maria-pereda",
+    "name": "Jesús María Pereda",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q630966",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "jose-emilio-amavisca",
+    "name": "José Emilio Amavisca",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q456326",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "juan-vizcaino",
+    "name": "Juan Vizcaíno",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q624918",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "manuel-jimenez-jimenez",
+    "name": "Manuel Jiménez Jiménez",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q27687",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "manuel-sarabia",
+    "name": "Manuel Sarabia",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q930130",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "marcial-pina",
+    "name": "Marcial Pina",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q956974",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "martin-marculeta",
+    "name": "Martín Marculeta",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q950676",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "miguel-gonzalez-perez",
+    "name": "Miguel González Pérez",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q339682",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "quique-sanchez-flores",
+    "name": "Quique Sánchez Flores",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q352313",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "roberto-lopez-ufarte",
+    "name": "Roberto López Ufarte",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q2722051",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "vicente-piera",
+    "name": "Vicente Piera",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q961112",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "adelardo-rodriguez",
+    "name": "Adelardo Rodríguez",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q354150",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "ciriaco-errasti",
+    "name": "Ciriaco Errasti",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q722523",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "enrique-lora",
+    "name": "Enrique Lora",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q5833500",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "francisco-jose-camarasa",
+    "name": "Francisco José Camarasa",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q516019",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "francisco-villarroya",
+    "name": "Francisco Villarroya",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q2445124",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "jose-antonio-grande",
+    "name": "José Antonio Grande",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q9088357",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "jose-luis-panizo",
+    "name": "José Luis Panizo",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q31980",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "jose-luis-violeta",
+    "name": "José Luis Violeta",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q3573096",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "leonardo-cilaurren",
+    "name": "Leonardo Cilaurren",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q2275903",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "marcelino-martinez",
+    "name": "Marcelino Martínez",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q2561998",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "ramon-grosso",
+    "name": "Ramón Grosso",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q1379008",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "raul-bravo",
+    "name": "Raúl Bravo",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q314494",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "santiago-urquiaga",
+    "name": "Santiago Urquiaga",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q2319371",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "vicente-engonga",
+    "name": "Vicente Engonga",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q2442188",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "antonio-olmo",
+    "name": "Antonio Olmo",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q386134",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "aritz-aduriz",
+    "name": "Aritz Aduriz",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q54105",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "carlos-lapetra",
+    "name": "Carlos Lapetra",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q2687414",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "david-lopez-fernandez",
+    "name": "David López Fernández",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q5236878",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "eugenio-leal",
+    "name": "Eugenio Leal",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q1999035",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "guti",
+    "name": "Guti",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q194461",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "isacio-calleja",
+    "name": "Isacio Calleja",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q2565378",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "isidoro-san-jose",
+    "name": "Isidoro San José",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q1999411",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "javier-manjarin",
+    "name": "Javier Manjarín",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q2327907",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "jose-luis-capon",
+    "name": "José Luis Capón",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q3810475",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "manuel-pablo",
+    "name": "Manuel Pablo",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q350300",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "marcelino-perez",
+    "name": "Marcelino Pérez",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q2459679",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "pedro-valentin-mora",
+    "name": "Pedro Valentín Mora",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q11698634",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "quique-costas",
+    "name": "Quique Costas",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q2435745",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "raul-tamudo",
+    "name": "Raúl Tamudo",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q312946",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "alberto-gorriz",
+    "name": "Alberto Górriz",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q2447832",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "cesar-martin",
+    "name": "César Martín",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q454257",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "cesar-rodriguez-alvarez",
+    "name": "César Rodríguez Álvarez",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q348763",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "donato-gama-da-silveira",
+    "name": "Donato Gama da Silveira",
+    "sport": "Football",
+    "country": "Brazil",
+    "club": null,
+    "wikidataId": "Q2176725",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "isidro-langara",
+    "name": "Isidro Lángara",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q470448",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "javier-de-pedro",
+    "name": "Javier de Pedro",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q462237",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "marti-ventolra",
+    "name": "Martí Ventolrà",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q553080",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "pedro-vallana",
+    "name": "Pedro Vallana",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q2837686",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "roberto-soldado",
+    "name": "Roberto Soldado",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q218401",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "roberto-solozabal",
+    "name": "Roberto Solozábal",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q669825",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "ruben-cano",
+    "name": "Rubén Cano",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q1648909",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "luis-aragones",
+    "name": "Luis Aragonés",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q576614",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "domingo-acedo",
+    "name": "Domingo Acedo",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q3354684",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "fernando-giner",
+    "name": "Fernando Giner",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q974333",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "gustau-biosca",
+    "name": "Gustau Biosca",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q540249",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "juan-bernat",
+    "name": "Juan Bernat",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q19367",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "juan-manuel-lopez",
+    "name": "Juan Manuel López",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q2550681",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "juanfran",
+    "name": "Juanfran",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q372879",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "manuel-sanchis-martinez",
+    "name": "Manuel Sanchís Martínez",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q776310",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "marcelino-vaquero-gonzalez-del-rio",
+    "name": "Marcelino Vaquero González del Río",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q3845484",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "mariano-pernia",
+    "name": "Mariano Pernía",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q316992",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "miguel-angel-angulo",
+    "name": "Miguel Ángel Angulo",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q313308",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "ramon-zabalo",
+    "name": "Ramón Zabalo",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q1901320",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "roberto-rios",
+    "name": "Roberto Ríos",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q2722053",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "sergi-roberto",
+    "name": "Sergi Roberto",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q703269",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "sergio-gonzalez-soriano",
+    "name": "Sergio González Soriano",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q145808",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "venancio-perez-garcia",
+    "name": "Venancio Pérez García",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q4009461",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "antonio-munoz-gomez",
+    "name": "Antonio Muñoz Gómez",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q3497818",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "asier-del-horno",
+    "name": "Asier del Horno",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q312120",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "bruno-soriano",
+    "name": "Bruno Soriano",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q370395",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "eladio-silvestre",
+    "name": "Eladio Silvestre",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q1120877",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "enric-gensana",
+    "name": "Enric Gensana",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q163003",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "enrique-romero",
+    "name": "Enrique Romero",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q538457",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "manuel-velazquez",
+    "name": "Manuel Velázquez",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q1367175",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "salvador-sadurni",
+    "name": "Salvador Sadurní",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q386439",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "sigfrid-gracia",
+    "name": "Sígfrid Gràcia",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q2522957",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "cundi",
+    "name": "Cundi",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q1381530",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "enrique-ramos-gonzalez",
+    "name": "Enrique Ramos González",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q5379802",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "fidel-uriarte",
+    "name": "Fidel Uriarte",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q1411240",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "francisco-garcia-gomez",
+    "name": "Francisco García Gómez",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q3821012",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "felix-quesada",
+    "name": "Félix Quesada",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q5511634",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "gerardo-miranda",
+    "name": "Gerardo Miranda",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q684333",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "jorge-otero",
+    "name": "Jorge Otero",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q516407",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "jose-francisco-molina",
+    "name": "José Francisco Molina",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q448451",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "jose-muguerza",
+    "name": "José Muguerza",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q659448",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "juan-manuel-asensi",
+    "name": "Juan Manuel Asensi",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q517704",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "miquel-soler",
+    "name": "Miquel Soler",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q919720",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "quini",
+    "name": "Quini",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q379756",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "ruben-oscar-valdez",
+    "name": "Rubén Óscar Valdez",
+    "sport": "Football",
+    "country": "Argentina",
+    "club": null,
+    "wikidataId": "Q4025485",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "voro",
+    "name": "Voro",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q460497",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "crisant-bosch",
+    "name": "Crisant Bosch",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q2529113",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "eulogio-martinez",
+    "name": "Eulogio Martínez",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q974364",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "fernando-gomez-colomer",
+    "name": "Fernando Gómez Colomer",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q969994",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "fernando-munoz",
+    "name": "Fernando Muñoz",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q644033",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "felix-sesumaga",
+    "name": "Félix Sesúmaga",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q1611261",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "josep-maria-fuste",
+    "name": "Josep Maria Fusté",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q716432",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "jose-gonzalvo",
+    "name": "José Gonzalvo",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q974303",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "jose-maria-zarraga",
+    "name": "José María Zárraga",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q784837",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "julio-cardenosa",
+    "name": "Julio Cardeñosa",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q1381559",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "nando-gonzalez",
+    "name": "Nando González",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q658548",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "pachin",
+    "name": "Pachín",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q1999847",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "ramon-montesinos",
+    "name": "Ramón Montesinos",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q7290534",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "ramon-de-la-fuente-leal",
+    "name": "Ramón de la Fuente Leal",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q2419901",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "victor-sanchez",
+    "name": "Víctor Sánchez",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q545968",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "andoni-iraola",
+    "name": "Andoni Iraola",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q317216",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "anton-arieta",
+    "name": "Antón Arieta",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q1747791",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "carlos-aguilera",
+    "name": "Carlos Aguilera",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q616370",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "daniel-solsona",
+    "name": "Daniel Solsona",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q3014711",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "francisco-buyo",
+    "name": "Francisco Buyo",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q439067",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "francisco-pagazaurtundua",
+    "name": "Francisco Pagazaurtundúa",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q3354680",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "jose-iraragorri",
+    "name": "José Iraragorri",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q554923",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "jose-maria-maguregui",
+    "name": "José María Maguregui",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q2398734",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "jose-parra-martinez",
+    "name": "José Parra Martínez",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q2627412",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "jose-vicente-train",
+    "name": "José Vicente Train",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q956740",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "juan-santisteban",
+    "name": "Juan Santisteban",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q2448088",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "koldo-aguirre",
+    "name": "Koldo Aguirre",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q1747795",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "luis-garcia-fernandez",
+    "name": "Luis García Fernández",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q440855",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "luis-molowny",
+    "name": "Luis Molowny",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q522348",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "manuel-meana",
+    "name": "Manuel Meana",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q9027949",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "mikel-san-jose",
+    "name": "Mikel San José",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q312437",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "pedro-maria-zabalza",
+    "name": "Pedro María Zabalza",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q2719849",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "rafael-paz",
+    "name": "Rafael Paz",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q2719569",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "roberto-etxebarria-arruti",
+    "name": "Roberto Etxebarria Arruti",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q576509",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "simon-lecue",
+    "name": "Simón Lecue",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q2707029",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "agustin-gajate-vidriales",
+    "name": "Agustín Gajate Vidriales",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q3751885",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "andreu-bosch-i-pujol",
+    "name": "Andreu Bosch i Pujol",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q8198879",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "antonio-garcia-navajas",
+    "name": "Antonio García Navajas",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q3619636",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "antonio-de-la-cruz",
+    "name": "Antonio de la Cruz",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q606105",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "carlos-antonio-munoz-cobo",
+    "name": "Carlos Antonio Muñoz Cobo",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q606707",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "claudio-barragan",
+    "name": "Claudio Barragán",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q3322324",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "cristobal-parralo",
+    "name": "Cristóbal Parralo",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q2049205",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "eduardo-herrera-bueno",
+    "name": "Eduardo Herrera Bueno",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q38742",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "felipe-minambres",
+    "name": "Felipe Miñambres",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q1339327",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "francisco-garcia-hernandez",
+    "name": "Francisco García Hernández",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q2919224",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "francisco-higuera",
+    "name": "Francisco Higuera",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q2632151",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "gerard-lopez",
+    "name": "Gerard López",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q443338",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "german-gomez",
+    "name": "Germán Gómez",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q5552304",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "javier-irureta",
+    "name": "Javier Irureta",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q505659",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "jose-araquistain",
+    "name": "José Araquistáin",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q1367004",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "jose-artetxe",
+    "name": "José Artetxe",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q579278",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "juan-antonio-ipina",
+    "name": "Juan Antonio Ipiña",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q962013",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "juan-armet",
+    "name": "Juan Armet",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q6298907",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "luis-pasarin",
+    "name": "Luis Pasarín",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q6700973",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "mariano-arrate",
+    "name": "Mariano Arrate",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q3354661",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "miguel-angel-portugal",
+    "name": "Miguel Ángel Portugal",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q2704604",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "paco-campos",
+    "name": "Paco Campos",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q38261",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "ricardo-serna",
+    "name": "Ricardo Serna",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q2536375",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "salvador-garcia",
+    "name": "Salvador García",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q2608990",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "sergio-reguilon",
+    "name": "Sergio Reguilón",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q24258610",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "vicente-asensi",
+    "name": "Vicente Asensi",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q1355207",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "vicente-guillot",
+    "name": "Vicente Guillot",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q2445807",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "alfonso-silva",
+    "name": "Alfonso Silva",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q628508",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "antoni-torres",
+    "name": "Antoni Torres",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q2792597",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "antonio-argiles",
+    "name": "Antonio Argilés",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q4776414",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "curro-torres",
+    "name": "Curro Torres",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q169983",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "daniel-garcia-lara",
+    "name": "Daniel García Lara",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q928403",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "domingo-zaldua",
+    "name": "Domingo Zaldúa",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q12256324",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "eduardo-cubells-ridaura",
+    "name": "Eduardo Cubells Ridaura",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q7664556",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "fernando-ansola",
+    "name": "Fernando Ansola",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q3742881",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "gabriel-moya",
+    "name": "Gabriel Moya",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q3777225",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "gregorio-blasco",
+    "name": "Gregorio Blasco",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q978132",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "hector-rial",
+    "name": "Héctor Rial",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q447706",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "ivan-de-la-pena",
+    "name": "Iván de la Peña",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q317004",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "jaime-lazcano-escola",
+    "name": "Jaime Lazcano Escolá",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q1367202",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "javi-moreno",
+    "name": "Javi Moreno",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q554928",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "javier-urruticoechea",
+    "name": "Javier Urruticoechea",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q440927",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "joaquin-navarro-perona",
+    "name": "Joaquín Navarro Perona",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q3817630",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "joaquin-peiro",
+    "name": "Joaquín Peiró",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q982732",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "jose-callejon",
+    "name": "José Callejón",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q54084",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "jose-ferrer-selma",
+    "name": "José Ferrer Selma",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q6292204",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "jose-maria-yermo",
+    "name": "José Maria Yermo",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q9014526",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "jose-padron",
+    "name": "José Padrón",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q10432361",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "juan-francisco-rodriguez-herrera",
+    "name": "Juan Francisco Rodríguez Herrera",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q4889162",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "juan-velasco-damas",
+    "name": "Juan Velasco Damas",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q538387",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "juanele",
+    "name": "Juanele",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q972356",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "manuel-ruiz-sosa",
+    "name": "Manuel Ruiz Sosa",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q6752856",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "marcelino-agirrezabala",
+    "name": "Marcelino Agirrezabala",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q12263008",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "marcelino-elena",
+    "name": "Marcelino Elena",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q955830",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "mauricio-lauzirika",
+    "name": "Mauricio Lauzirika",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q3852464",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "miguel-pardeza",
+    "name": "Miguel Pardeza",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q461311",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "miguel-reina",
+    "name": "Miguel Reina",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q459238",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "miguel-angel-bustillo",
+    "name": "Miguel Ángel Bustillo",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q2837409",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "patricio-arabolaza",
+    "name": "Patricio Arabolaza",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q3749662",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "paulino-alcantara",
+    "name": "Paulino Alcántara",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q277365",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "rafael-moreno-aranzadi",
+    "name": "Rafael Moreno Aranzadi",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q71237",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "ramon-gabilondo",
+    "name": "Ramón Gabilondo",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q3371087",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "roberto-juan-martinez",
+    "name": "Roberto Juan Martínez",
+    "sport": "Football",
+    "country": "Argentina",
+    "club": null,
+    "wikidataId": "Q2414634",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "angel-lopez",
+    "name": "Ángel López",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q251767",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "adolfo-aldana",
+    "name": "Adolfo Aldana",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q2824718",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "albert-celades",
+    "name": "Albert Celades",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q459099",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "alberto-martorell",
+    "name": "Alberto Martorell",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q8193532",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "alberto-moreno",
+    "name": "Alberto Moreno",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q4712133",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "benat-etxebarria",
+    "name": "Beñat Etxebarria",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q454950",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "brais-mendez",
+    "name": "Brais Méndez",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q40953842",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "capi",
+    "name": "Capi",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q556790",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "delfi-geli",
+    "name": "Delfí Geli",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q1184161",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "francisco-antunez",
+    "name": "Francisco Antúnez",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q1999861",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "francisco-rodriguez-garcia",
+    "name": "Francisco Rodríguez García",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q1442198",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "felix-ruiz",
+    "name": "Félix Ruiz",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q657583",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "gregorio-fonseca",
+    "name": "Gregorio Fonseca",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q4888873",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "ignacio-agirrezabala",
+    "name": "Ignacio Agirrezabala",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q3792243",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "inaxio-kortabarria",
+    "name": "Inaxio Kortabarria",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q1764423",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "isaac-oceja",
+    "name": "Isaac Oceja",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q2835468",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "ivan-campo",
+    "name": "Iván Campo",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q316692",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "javi-navarro",
+    "name": "Javi Navarro",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q164073",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "joaquim-rife",
+    "name": "Joaquim Rifé",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q929232",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "josep-seguer",
+    "name": "Josep Seguer",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q1423311",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "jose-antonio-ramos-huete",
+    "name": "José Antonio Ramos Huete",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q5938058",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "jose-luis-veloso",
+    "name": "José Luis Veloso",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q6292877",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "jose-luis-zabala-arrondo",
+    "name": "José Luis Zabala Arrondo",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q11929124",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "jose-mari",
+    "name": "José Mari",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q382074",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "jose-maria-vidal",
+    "name": "José María Vidal",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q3810528",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "juan-carlos-ablanedo",
+    "name": "Juan Carlos Ablanedo",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q2451439",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "juan-carlos-arteche",
+    "name": "Juan Carlos Arteche",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q2088549",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "juan-carlos-rojo",
+    "name": "Juan Carlos Rojo",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q5572968",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "juan-jose-jimenez-collar",
+    "name": "Juan José Jiménez Collar",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q1748196",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "juan-manuel-canos",
+    "name": "Juan Manuel Canós",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q16298102",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "luis-lopez-rekarte",
+    "name": "Luis López Rekarte",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q2163238",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "luis-manuel-arias-vega",
+    "name": "Luis Manuel Arias Vega",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q9025188",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "luis-maria-echeberria",
+    "name": "Luis María Echeberría",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q1366401",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "luis-olaso",
+    "name": "Luis Olaso",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q6700940",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "luis-otero",
+    "name": "Luis Otero",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q3321905",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "maranon",
+    "name": "Marañón",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q421810",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "marti-verges",
+    "name": "Martí Vergés",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q1905931",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "miguel-aracil",
+    "name": "Miguel Aracil",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q6844433",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "narcis-marti-filosia",
+    "name": "Narcís Martí Filosia",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q4888181",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "pablo-hernandez-dominguez",
+    "name": "Pablo Hernández Domínguez",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q277533",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "pablo-orbaiz",
+    "name": "Pablo Orbaiz",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q325886",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "pedro-maria-artola",
+    "name": "Pedro María Artola",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q940539",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "pedro-regueiro",
+    "name": "Pedro Regueiro",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q2066751",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "pedro-sole",
+    "name": "Pedro Solé",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q600810",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "rosendo-hernandez",
+    "name": "Rosendo Hernández",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q726846",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "salva-ballesta",
+    "name": "Salva Ballesta",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q703661",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "serafin-aedo",
+    "name": "Serafín Aedo",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q2271995",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "alvaro-cervera",
+    "name": "Álvaro Cervera",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q250859",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "oscar-tellez",
+    "name": "Óscar Téllez",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q2707825",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "adrian-escudero",
+    "name": "Adrián Escudero",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q377873",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "agustin-sancho",
+    "name": "Agustín Sancho",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q2537893",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "antonio-benitez-fernandez",
+    "name": "Antonio Benítez Fernández",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q4776450",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "antonio-biosca",
+    "name": "Antonio Biosca",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q1999418",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "bernardino-perez-elizaran",
+    "name": "Bernardino Pérez Elizarán",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q289652",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "bittor-alkiza",
+    "name": "Bittor Alkiza",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q2722211",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "campanal-i",
+    "name": "Campanal I",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q2412226",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "catanha",
+    "name": "Catanha",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q2441504",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "clemente-fernandez-lopez",
+    "name": "Clemente Fernández López",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q5131455",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "cristobal-marti",
+    "name": "Cristóbal Martí",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q8351764",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "curta",
+    "name": "Curta",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q3810555",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "edmundo-suarez",
+    "name": "Edmundo Suárez",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q940035",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "eduardo-gonzalez-valino",
+    "name": "Eduardo González Valiño",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q2708343",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "eneko-arieta",
+    "name": "Eneko Arieta",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q1646505",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "enrique-mateos",
+    "name": "Enrique Mateos",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q1329060",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "enrique-montero",
+    "name": "Enrique Montero",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q5379765",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "esteban-vigo",
+    "name": "Esteban Vigo",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q3310722",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "federico-saiz",
+    "name": "Federico Sáiz",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q2635186",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "francisco-javier-aguilar-garcia",
+    "name": "Francisco Javier Aguilar García",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q5483487",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "francisco-rufete",
+    "name": "Francisco Rufete",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q534178",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "gabri-garcia",
+    "name": "Gabri García",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q356399",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "guillermo-eizaguirre",
+    "name": "Guillermo Eizaguirre",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q2719874",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "inaki-saez",
+    "name": "Iñaki Sáez",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q372351",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "jesus-alonso-fernandez",
+    "name": "Jesús Alonso Fernández",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q8345926",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "jesus-aranguren",
+    "name": "Jesús Aranguren",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q2606708",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "jordi-lardin",
+    "name": "Jordi Lardín",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q2636688",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "jose-antonio-garcia-calvo",
+    "name": "José Antonio García Calvo",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q954985",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "jose-antonio-zaldua",
+    "name": "José Antonio Zaldúa",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q958389",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "jose-manuel-pesudo",
+    "name": "José Manuel Pesudo",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q225431",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "jose-maria-belauste",
+    "name": "José María Belauste",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q2703823",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "jose-orue",
+    "name": "José Orúe",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q1646510",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "juan-carlos-heredia",
+    "name": "Juan Carlos Heredia",
+    "sport": "Football",
+    "country": "Argentina",
+    "club": null,
+    "wikidataId": "Q2457750",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "juan-manuel-villa",
+    "name": "Juan Manuel Villa",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q2448579",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "manuel-gonzalez-etura",
+    "name": "Manuel González Etura",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q3845001",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "mariano-martin",
+    "name": "Mariano Martín",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q554710",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "mario-gaspar-perez",
+    "name": "Mario Gaspar Pérez",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q512377",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "martin-dominguez",
+    "name": "Martín Domínguez",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q2918636",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "paco-clos",
+    "name": "Paco Clos",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q3774376",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "pahino",
+    "name": "Pahiño",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q525599",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "pedro-pablo-areso-aramburu",
+    "name": "Pedro Pablo Areso Aramburu",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q5291946",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "pedro-uralde",
+    "name": "Pedro Uralde",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q2554252",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "pichi-alonso",
+    "name": "Pichi Alonso",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q2618093",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "quique-estebaranz",
+    "name": "Quique Estebaranz",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q2546416",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "quique-setien",
+    "name": "Quique Setién",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q2444534",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "ramon-eguiazabal",
+    "name": "Ramón Eguiazábal",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q930287",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "ramon-guzman",
+    "name": "Ramón Guzmán",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q584525",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "ramon-vazquez-garcia",
+    "name": "Ramón Vázquez García",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q3392992",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "toni-jimenez",
+    "name": "Toni Jiménez",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q2144303",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "urbano-ortega",
+    "name": "Urbano Ortega",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q2081245",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "vicente-del-bosque",
+    "name": "Vicente del Bosque",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q657360",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "angel-castellanos-cespedes",
+    "name": "Ángel Castellanos Céspedes",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q9098270",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "abel-resino",
+    "name": "Abel Resino",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q318494",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "adrian-lopez-alvarez",
+    "name": "Adrián López Álvarez",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q314113",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "alberto-vitoria",
+    "name": "Alberto Vitoria",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q2831851",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "alfonso-rodriguez-salas",
+    "name": "Alfonso Rodríguez Salas",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q3611243",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "ander-herrera",
+    "name": "Ander Herrera",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q1639968",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "ander-iturraspe",
+    "name": "Ander Iturraspe",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q369764",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "andoni-orbea-nespral",
+    "name": "Andoni Orbea Nespral",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q2398827",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "andres-sabido",
+    "name": "Andrés Sabido",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q3616518",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "antoni-alcazar-i-alonso",
+    "name": "Antoni Alcázar i Alonso",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q555372",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "antonio-betancort",
+    "name": "Antonio Betancort",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q2531416",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "antonio-guzman-nunez",
+    "name": "Antonio Guzmán Núñez",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q1999055",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "armando-alvarez",
+    "name": "Armando Álvarez",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q3321164",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "borja-oubina",
+    "name": "Borja Oubiña",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q392718",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "carmelo-cedrun",
+    "name": "Carmelo Cedrún",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q1043577",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "diego-capel",
+    "name": "Diego Capel",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q314315",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "emilio-alonso-larrazabal",
+    "name": "Emilio Alonso Larrazábal",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q1337392",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "emilio-morollon",
+    "name": "Emilio Morollón",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q5254002",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "emilin",
+    "name": "Emilín",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q8775604",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "enric-ribelles",
+    "name": "Enric Ribelles",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q5833743",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "enrique-galan",
+    "name": "Enrique Galán",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q16492722",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "enrique-martin-monreal",
+    "name": "Enrique Martín Monreal",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q3814015",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "estanislao-argote",
+    "name": "Estanislao Argote",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q937797",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "fernando-martinez-perales",
+    "name": "Fernando Martínez Perales",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q3325518",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "fernando-navarro",
+    "name": "Fernando Navarro",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q310022",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "fernando-sanchez-cipitria",
+    "name": "Fernando Sánchez Cipitria",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q2783837",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "francisco-bizcocho",
+    "name": "Francisco Bizcocho",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q5483200",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "francisco-calvet",
+    "name": "Francisco Calvet",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q2479529",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "francisco-javier-uria",
+    "name": "Francisco Javier Uría",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q1381567",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "francisco-lopez-alfaro",
+    "name": "Francisco López Alfaro",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q2444760",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "francisco-pineda",
+    "name": "Francisco Pineda",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q3751032",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "gaztelu",
+    "name": "Gaztelu",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q8963655",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "iker-muniain",
+    "name": "Iker Muníain",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q314259",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "javi-garcia",
+    "name": "Javi García",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q310330",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "javier-farinos",
+    "name": "Javier Farinós",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q763807",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "josep-escola",
+    "name": "Josep Escolà",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q517604",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "jose-carrete-de-julian",
+    "name": "José Carrete de Julián",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q6291878",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "jose-ignacio-saenz",
+    "name": "José Ignacio Sáenz",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q2398042",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "jose-juncosa",
+    "name": "José Juncosa",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q586164",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "jose-maria-querejeta-alberro",
+    "name": "José María Querejeta Alberro",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q5943392",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "jose-vicente-sanchez",
+    "name": "José Vicente Sánchez",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q2405134",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "jose-angel-ziganda",
+    "name": "José Ángel Ziganda",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q704571",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "juan-alonso",
+    "name": "Juan Alonso",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q1710330",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "juan-artola",
+    "name": "Juan Artola",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q3354703",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "juan-arza",
+    "name": "Juan Arza",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q978159",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "juan-carlos-perez-lopez",
+    "name": "Juan Carlos Pérez López",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q1961360",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "juan-carlos-alvarez",
+    "name": "Juan Carlos Álvarez",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q4845193",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "juan-guedes-rodriguez",
+    "name": "Juan Guedes Rodriguez",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q3810850",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "juan-jose-mieza",
+    "name": "Juan José Mieza",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q3810862",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "juan-marrero-perez",
+    "name": "Juan Marrero Pérez",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q549553",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "luciano-sanchez",
+    "name": "Luciano Sánchez",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q264532",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "manuel-badenes",
+    "name": "Manuel Badenes",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q951937",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "manuel-bueno-cabral",
+    "name": "Manuel Bueno Cabral",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q581395",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "manuel-mesa",
+    "name": "Manuel Mesa",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q6752742",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "manuel-rios-quintanilla",
+    "name": "Manuel Ríos Quintanilla",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q11690710",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "mariano-garcia-remon",
+    "name": "Mariano García Remón",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q144698",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "mariano-yurrita-llorente",
+    "name": "Mariano Yurrita Llorente",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q5998020",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "marianin",
+    "name": "Marianín",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q963541",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "marquitos",
+    "name": "Marquitos",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q725746",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "matias-aranzabal",
+    "name": "Matías Aranzábal",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q21207220",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "miguel-de-andres",
+    "name": "Miguel de Andrés",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q1648912",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "migueli",
+    "name": "Migueli",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q459056",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "mikel-lasa",
+    "name": "Mikel Lasa",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q937833",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "mista",
+    "name": "Mista",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q1787955",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "oli",
+    "name": "Oli",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q3780217",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "paco-bienzobas",
+    "name": "Paco Bienzobas",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q1366488",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "paco-castellano",
+    "name": "Paco Castellano",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q6056869",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "paco-melo",
+    "name": "Paco Melo",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q3390485",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "patxi-ferreira",
+    "name": "Patxi Ferreira",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q3897989",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "patxi-salinas",
+    "name": "Patxi Salinas",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q2606664",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "pepin",
+    "name": "Pepín",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q2568993",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "periko-alonso",
+    "name": "Periko Alonso",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q605880",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "rafael-alsua",
+    "name": "Rafael Alsúa",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q6096965",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "rafael-iriondo",
+    "name": "Rafael Iriondo",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q962800",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "ramon-gil",
+    "name": "Ramón Gil",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q1811892",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "ramon-polo-pardo",
+    "name": "Ramón Polo Pardo",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q16766429",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "ricardo",
+    "name": "Ricardo",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q442911",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "ricardo-bango",
+    "name": "Ricardo Bango",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q3324203",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "roberto-bertol",
+    "name": "Roberto Bertol",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q3938617",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "sabino-bilbao",
+    "name": "Sabino Bilbao",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q3354656",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "santi-denia",
+    "name": "Santi Denia",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q2112743",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "sergio-garcia-de-la-fuente",
+    "name": "Sergio García de la Fuente",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q313201",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "thomas-christiansen",
+    "name": "Thomas Christiansen",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q505800",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "alvaro-dominguez",
+    "name": "Álvaro Domínguez",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q182482",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "alvaro-rodriguez-ros",
+    "name": "Álvaro Rodríguez Ros",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q8076752",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "angel-arocha",
+    "name": "Ángel Arocha",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q251503",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "angel-cuellar",
+    "name": "Ángel Cuéllar",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q962627",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "angel-zubieta",
+    "name": "Ángel Zubieta",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q251977",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "agustin-guisasola",
+    "name": "Agustín Guisasola",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q3606943",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "agustin-sauto-arana",
+    "name": "Agustín Sauto Arana",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q31873",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "aitor-karanka",
+    "name": "Aitor Karanka",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q373064",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "aitor-lopez-rekarte",
+    "name": "Aitor López Rekarte",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q410881",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "aleix-vidal",
+    "name": "Aleix Vidal",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q620792",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "andoni-imaz",
+    "name": "Andoni Imaz",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q2606449",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "antonio-arrillaga",
+    "name": "Antonio Arrillaga",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q21207231",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "antonio-fuertes",
+    "name": "Antonio Fuertes",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q5698349",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "antonio-gonzalez-alvarez",
+    "name": "Antonio González Álvarez",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q4776674",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "antonio-guayre",
+    "name": "Antonio Guayre",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q602380",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "antonio-juantegui",
+    "name": "Antonio Juantegui",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q8201369",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "antonio-puerta",
+    "name": "Antonio Puerta",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q207586",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "antonio-vidal-caturla",
+    "name": "Antonio Vidal Caturla",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q5700061",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "bertoli",
+    "name": "Bertolí",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q3799018",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "borja-valero",
+    "name": "Borja Valero",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q283824",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "canito",
+    "name": "Canito",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q1648765",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "chano",
+    "name": "Chano",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q4888740",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "cholin",
+    "name": "Cholín",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q9007829",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "cristian-tello",
+    "name": "Cristian Tello",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q54055",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "cesar-sanchez",
+    "name": "César Sánchez",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q315043",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "dani-aranzubia",
+    "name": "Dani Aranzubia",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q311938",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "diego-orejuela",
+    "name": "Diego Orejuela",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q5274761",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "diego-rodriguez-fernandez",
+    "name": "Diego Rodríguez Fernández",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q742304",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "eduardo-arbide",
+    "name": "Eduardo Arbide",
+    "sport": "Football",
+    "country": "Argentina",
+    "club": null,
+    "wikidataId": "Q936511",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "eduardo-manchon",
+    "name": "Eduardo Manchón",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q1291069",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "eleuterio-santos",
+    "name": "Eleuterio Santos",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q5359487",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "emilio-aldecoa",
+    "name": "Emilio Aldecoa",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q3751906",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "emilio-sagi-barba",
+    "name": "Emilio Sagi-Barba",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q1337552",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "enrique-larrinaga",
+    "name": "Enrique Larrinaga",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q1344023",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "enrique-soladrero",
+    "name": "Enrique Soladrero",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q3726164",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "ernesto-dominguez",
+    "name": "Ernesto Domínguez",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q5015272",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "ernesto-valverde",
+    "name": "Ernesto Valverde",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q359118",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "esteban-areta",
+    "name": "Esteban Areta",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q2586327",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "eusebio-rios",
+    "name": "Eusebio Ríos",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q3324820",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "fernando-argila",
+    "name": "Fernando Argila",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q2885394",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "fernando-barrachina",
+    "name": "Fernando Barrachina",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q16334287",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "fernando-garcia-lorenzo",
+    "name": "Fernando García Lorenzo",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q1406678",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "fernando-serena",
+    "name": "Fernando Serena",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q3742965",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "francisco-aguilar-fernandez",
+    "name": "Francisco Aguilar Fernández",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q3750959",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "francisco-arencibia",
+    "name": "Francisco Arencibia",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q3750967",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "francisco-lesmes",
+    "name": "Francisco Lesmes",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q5483579",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "francisco-llorente-gento",
+    "name": "Francisco Llorente Gento",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q3780189",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "francisco-santamaria",
+    "name": "Francisco Santamaría",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q3751044",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "felix-huete",
+    "name": "Félix Huete",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q3755420",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "felix-perez-marcos",
+    "name": "Félix Pérez Marcos",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q5872396",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "heraldo-bezerra",
+    "name": "Heraldo Bezerra",
+    "sport": "Football",
+    "country": "Brazil",
+    "club": null,
+    "wikidataId": "Q3785125",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "heriberto-herrera",
+    "name": "Heriberto Herrera",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q929079",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "ignacio-camacho",
+    "name": "Ignacio Camacho",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q47487",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "ignacio-conte",
+    "name": "Ignacio Conte",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q4886694",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "ignacio-salcedo",
+    "name": "Ignacio Salcedo",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q3792268",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "ito",
+    "name": "Ito",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q2857529",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "inigo-larrainzar",
+    "name": "Iñigo Larrainzar",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q1113283",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "inigo-liceranzu",
+    "name": "Iñigo Liceranzu",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q1648762",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "javier-escalza",
+    "name": "Javier Escalza",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q1522880",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "javier-subirats",
+    "name": "Javier Subirats",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q3820976",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "jesus-herrera-alonso",
+    "name": "Jesús Herrera Alonso",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q1112359",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "jesus-landaburu",
+    "name": "Jesús Landáburu",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q2081285",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "jesus-larraza",
+    "name": "Jesús Larraza",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q3808197",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "jesus-angel-solana",
+    "name": "Jesús Ángel Solana",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q2628934",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "joaquin-vazquez",
+    "name": "Joaquín Vázquez",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q431104",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "josep-artigas-morraja",
+    "name": "Josep Artigas Morraja",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q21038323",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "josep-obiols-navarro",
+    "name": "Josep Obiols Navarro",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q11039796",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "josep-raich",
+    "name": "Josep Raich",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q2197790",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "jose-bravo",
+    "name": "José Bravo",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q2056018",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "jose-carlos-castillo-garcia-tudela",
+    "name": "José Carlos Castillo García-Tudela",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q551485",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "jose-diego-alvarez",
+    "name": "José Diego Álvarez",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q1381400",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "jose-fernando-martinez-rodilla",
+    "name": "José Fernando Martínez Rodilla",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q12391021",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "jose-iglesias-fernandez",
+    "name": "José Iglesias Fernández",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q1394422",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "jose-luis-garcia-traid",
+    "name": "José Luis García Traid",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q2014549",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "jose-manuel-martinez-toral",
+    "name": "José Manuel Martínez Toral",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q5638311",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "jose-manuel-ochotorena",
+    "name": "José Manuel Ochotorena",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q704934",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "jose-manuel-sempere",
+    "name": "José Manuel Sempere",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q1709408",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "jose-maria-araquistain",
+    "name": "José María Araquistáin",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q5942596",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "jose-maria-echevarria",
+    "name": "José María Echevarría",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q2396303",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "jose-maria-martin-rodriguez",
+    "name": "José María Martín Rodríguez",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q12386093",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "jose-mingorance",
+    "name": "José Mingorance",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q6293476",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "jose-trias",
+    "name": "José Trías",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q387350",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "jose-angel-rojo",
+    "name": "José Ángel Rojo",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q3810608",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "juan-antonio-deusto",
+    "name": "Juan Antonio Deusto",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q1747783",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "juan-antonio-larranaga",
+    "name": "Juan Antonio Larrañaga",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q2606882",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "juan-carlos-rodriguez",
+    "name": "Juan Carlos Rodríguez",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q2276748",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "juan-carlos-tourino",
+    "name": "Juan Carlos Touriño",
+    "sport": "Football",
+    "country": "Argentina",
+    "club": null,
+    "wikidataId": "Q3810813",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "juan-jose-estella",
+    "name": "Juan José Estella",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q3810859",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "juan-jose-nogues",
+    "name": "Juan José Nogués",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q429464",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "juan-sanchez-romero",
+    "name": "Juan Sánchez Romero",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q2447155",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "juan-urquizu",
+    "name": "Juan Urquizu",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q3810926",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "juan-zambudio-velasco",
+    "name": "Juan Zambudio Velasco",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q555581",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "julen-lopetegui",
+    "name": "Julen Lopetegui",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q115119",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "kiko-casilla",
+    "name": "Kiko Casilla",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q721600",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "lluis-pujol",
+    "name": "Lluís Pujol",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q3107792",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "luis-aranaz",
+    "name": "Luis Aranaz",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q21077454",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "luis-cembranos",
+    "name": "Luis Cembranos",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q2323759",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "luis-mariano-minguela-munoz",
+    "name": "Luis Mariano Minguela Muñoz",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q9025195",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "luis-valle-benitez",
+    "name": "Luis Valle Benítez",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q3266849",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "manuel-clares",
+    "name": "Manuel Clares",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q957013",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "manuel-jimenez-abalo",
+    "name": "Manuel Jiménez Abalo",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q623526",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "manuel-martinez-canales",
+    "name": "Manuel Martínez Canales",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q3845017",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "manuel-olivares",
+    "name": "Manuel Olivares",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q972470",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "manuel-vidal-hermosa",
+    "name": "Manuel Vidal Hermosa",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q9028208",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "manuel-zuniga",
+    "name": "Manuel Zúñiga",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q4890416",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "manuel-del-moral",
+    "name": "Manuel del Moral",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q359056",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "marcelino-galatas",
+    "name": "Marcelino Gálatas",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q6756318",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "marcos-vales",
+    "name": "Marcos Vales",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q3321870",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "mariano-pulido",
+    "name": "Mariano Pulido",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q10558991",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "markel-susaeta",
+    "name": "Markel Susaeta",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q350684",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "miguel-ayestaran",
+    "name": "Miguel Ayestarán",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q3857248",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "miguel-munoz",
+    "name": "Miguel Muñoz",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q361210",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "miguel-perez-cuesta",
+    "name": "Miguel Pérez Cuesta",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q350982",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "monchin-triana",
+    "name": "Monchín Triana",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q6021617",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "munir-el-haddadi",
+    "name": "Munir El Haddadi",
+    "sport": "Football",
+    "country": "Morocco",
+    "club": null,
+    "wikidataId": "Q15963931",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "paco-fortes",
+    "name": "Paco Fortes",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q509470",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "pedro-casado",
+    "name": "Pedro Casado",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q3898641",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "pedro-contreras",
+    "name": "Pedro Contreras",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q705432",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "pedro-zaballa",
+    "name": "Pedro Zaballa",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q2066840",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "pedro-de-felipe",
+    "name": "Pedro de Felipe",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q3898726",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "pier-luigi-cherubino",
+    "name": "Pier Luigi Cherubino",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q746128",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "rafael-garcia-cortes",
+    "name": "Rafael García Cortés",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q2061645",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "rafael-lesmes",
+    "name": "Rafael Lesmes",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q2032834",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "raimundo-perez-lezama",
+    "name": "Raimundo Pérez Lezama",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q2606155",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "ramon-marsal",
+    "name": "Ramón Marsal",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q2003314",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "ricardo-penella-arias",
+    "name": "Ricardo Penella Arias",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q2074189",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "roberto-marina",
+    "name": "Roberto Marina",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q560222",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "salvador-arqueta",
+    "name": "Salvador Arqueta",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q3945879",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "santiago-ezquerro",
+    "name": "Santiago Ezquerro",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q311972",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "santiago-idigoras",
+    "name": "Santiago Idígoras",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q7420288",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "sebastian-alabanda",
+    "name": "Sebastián Alabanda",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q6122812",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "sebastian-losada",
+    "name": "Sebastián Losada",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q2202196",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "sebastian-ontoria",
+    "name": "Sebastián Ontoria",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q1119062",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "sergio-rico",
+    "name": "Sergio Rico",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q6125605",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "silverio-izaguirre",
+    "name": "Silverio Izaguirre",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q3354695",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "silvestre-igoa",
+    "name": "Silvestre Igoa",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q771416",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "tiko",
+    "name": "Tiko",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q443597",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "tomas-hernandez",
+    "name": "Tomás Hernández",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q677890",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "unai-vergara",
+    "name": "Unai Vergara",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q2554293",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "vicente-miera",
+    "name": "Vicente Miera",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q1372383",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "vicente-piquer",
+    "name": "Vicente Piquer",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q7925187",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "victor-q636318",
+    "name": "Víctor",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q636318",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "xabier-etxeita",
+    "name": "Xabier Etxeita",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q579982",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "angel-javier-arizmendi",
+    "name": "Ángel Javier Arizmendi",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q336860",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "agustin-eizaguirre",
+    "name": "Agustín Eizaguirre",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q2827354",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "andres-palop",
+    "name": "Andrés Palop",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q212223",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "alberto-martinez-diaz",
+    "name": "Alberto Martínez Díaz",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q2599716",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "enzo-zidane",
+    "name": "Enzo Zidane",
+    "sport": "Football",
+    "country": "France",
+    "club": null,
+    "wikidataId": "Q326477",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "esteve-pedrol-i-albareda",
+    "name": "Esteve Pedrol i Albareda",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q3818533",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "francisco-guerri",
+    "name": "Francisco Güerri",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q16568999",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "gabriel-alonso",
+    "name": "Gabriel Alonso",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q2463646",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "ignacio-uribe",
+    "name": "Ignacio Uribe",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q3792271",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "jesus-garay",
+    "name": "Jesús Garay",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q1262966",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "joaquin-alonso",
+    "name": "Joaquín Alonso",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q2546148",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "jose-maria-garcia-lavilla",
+    "name": "José María García Lavilla",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q9014406",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "jose-maria-jauregi",
+    "name": "José María Jauregi",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q12260858",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "jose-vega-lago",
+    "name": "José Vega Lago",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q12391185",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "juan-lopez-hita",
+    "name": "Juan López Hita",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q9015726",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "juan-planelles",
+    "name": "Juan Planelles",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q6300797",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "justo-tejada",
+    "name": "Justo Tejada",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q975012",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "kiriki",
+    "name": "Kiriki",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q11687226",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "lucia-garcia",
+    "name": "Lucía García",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q27910556",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "luis-manuel-villa",
+    "name": "Luis Manuel Villa",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q610407",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "luis-marin-sabater",
+    "name": "Luis Marín Sabater",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q3840379",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "manuel-carrasco",
+    "name": "Manuel Carrasco",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q12262968",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "marcos-alonso-pena",
+    "name": "Marcos Alonso Peña",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q786680",
+    "source": "wikidata-spanish-former-internationals"
+  },
+  {
+    "id": "mario-suarez",
+    "name": "Mario Suárez",
+    "sport": "Football",
+    "country": "Spain",
+    "club": null,
+    "wikidataId": "Q370403",
+    "source": "wikidata-spanish-former-internationals"
   }
 ]

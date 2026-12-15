@@ -77,7 +77,7 @@ npm run shard-athletes
 Import **former national-team footballers** (Wikidata; no open national-team membership):
 
 ```bash
-npm run import-english-former-internationals  # or: import-italian-former-internationals / import-french-former-internationals / …
+npm run import-spanish-former-internationals  # or: import-english-former-internationals / import-italian-former-internationals / …
 node scripts/fetch-athlete-data.mjs --only-missing
 npm run apply-peaks
 npm run fetch-images

@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T14:09:08.827Z",
+  "generatedAt": "2026-12-15T14:34:22.696Z",
   "formula": {
     "overall": "Peak and Current are pure sporting indexes (titles, world standing, competitive awards, live form). Sports Icon is a separate cultural score for popularity, reach, and influence — it never feeds Peak or Current.",
     "peak": "Peak is a weighted sporting career-high: major titles (65%) and peak world standing (35%). Wikidata accolades are shown for context but do not feed Peak (too many honorary / media awards). No Wikipedia fame, sitelinks, or longevity. Peak standing uses Wikidata P1352 when present; otherwise majors + awards only. Sorted by peakScore by default.",
@@ -88,7 +88,7 @@
       "license": "CC0-1.0",
       "url": "https://www.wikidata.org/",
       "usedFor": [
-        "Former internationals (Germany/East Germany, France, Italy, England; men/women) without an open national-team membership"
+        "Former internationals (Germany/East Germany, France, Italy, England, Spain; men/women) without an open national-team membership"
       ]
     },
     {
@@ -228,7 +228,15 @@
     "part-124.json",
     "part-125.json",
     "part-126.json",
-    "part-127.json"
+    "part-127.json",
+    "part-128.json",
+    "part-129.json",
+    "part-130.json",
+    "part-131.json",
+    "part-132.json",
+    "part-133.json",
+    "part-134.json",
+    "part-135.json"
   ],
-  "athleteCount": 10173
+  "athleteCount": 10849
 }
