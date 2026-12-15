@@ -2556,7 +2556,7 @@
     "name": "Lautaro Martínez",
     "sport": "Football",
     "country": "Argentina",
-    "club": "Inter Milan",
+    "club": "Internazionale",
     "wikidataId": "Q21484126"
   },
   {
@@ -2788,7 +2788,7 @@
     "name": "Vitinha",
     "sport": "Football",
     "country": "Portugal",
-    "club": "Paris Saint-Germain",
+    "club": "Genoa",
     "wikidataId": "Q66818509"
   },
   {
@@ -2820,7 +2820,7 @@
     "name": "Nicolò Barella",
     "sport": "Football",
     "country": "Italy",
-    "club": "Inter Milan",
+    "club": "Internazionale",
     "wikidataId": "Q20090225"
   },
   {
@@ -2836,7 +2836,7 @@
     "name": "Marcus Thuram",
     "sport": "Football",
     "country": "France",
-    "club": "Inter Milan",
+    "club": "Internazionale",
     "wikidataId": "Q19903718"
   },
   {
@@ -22784,7 +22784,7 @@
     "name": "Nico González",
     "sport": "Football",
     "country": "Spain",
-    "club": "Newcastle United",
+    "club": "Juventus",
     "wikidataId": "Q43381082",
     "espnId": "323986",
     "source": "espn-premier-league-roster"
@@ -30208,5 +30208,6595 @@
     "wikidataId": null,
     "espnId": "3101324",
     "source": "espn-la-liga-roster"
+  },
+  {
+    "id": "pietro-terracciano",
+    "name": "Pietro Terracciano",
+    "sport": "Football",
+    "country": "Italy",
+    "club": "AC Milan",
+    "wikidataId": "Q4201935",
+    "espnId": "143100",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "mike-maignan",
+    "name": "Mike Maignan",
+    "sport": "Football",
+    "country": "France",
+    "club": "AC Milan",
+    "wikidataId": "Q17274709",
+    "espnId": "189026",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "lorenzo-torriani",
+    "name": "Lorenzo Torriani",
+    "sport": "Football",
+    "country": "Italy",
+    "club": "AC Milan",
+    "wikidataId": "Q130316144",
+    "espnId": "384305",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "leo-paul-bouyer",
+    "name": "Léo-Paul Bouyer",
+    "sport": "Football",
+    "country": "France",
+    "club": "AC Milan",
+    "wikidataId": "Q134614623",
+    "espnId": "403839",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "matteo-pittarella",
+    "name": "Matteo Pittarella",
+    "sport": "Football",
+    "country": "Italy",
+    "club": "AC Milan",
+    "wikidataId": "Q137604849",
+    "espnId": "407906",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "pervis-estupinan",
+    "name": "Pervis Estupiñán",
+    "sport": "Football",
+    "country": "Ecuador",
+    "club": "AC Milan",
+    "wikidataId": "Q20994068",
+    "espnId": "214689",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "fikayo-tomori",
+    "name": "Fikayo Tomori",
+    "sport": "Football",
+    "country": "England",
+    "club": "AC Milan",
+    "wikidataId": "Q24068577",
+    "espnId": "236210",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "matteo-gabbia",
+    "name": "Matteo Gabbia",
+    "sport": "Football",
+    "country": "Italy",
+    "club": "AC Milan",
+    "wikidataId": "Q37893002",
+    "espnId": "255922",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "strahinja-pavlovic",
+    "name": "Strahinja Pavlovic",
+    "sport": "Football",
+    "country": "Serbia",
+    "club": "AC Milan",
+    "wikidataId": "Q61899299",
+    "espnId": "290375",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "filippo-terracciano",
+    "name": "Filippo Terracciano",
+    "sport": "Football",
+    "country": "Italy",
+    "club": "AC Milan",
+    "wikidataId": "Q110137666",
+    "espnId": "303919",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "koni-de-winter",
+    "name": "Koni De Winter",
+    "sport": "Football",
+    "country": "Belgium",
+    "club": "AC Milan",
+    "wikidataId": "Q108200391",
+    "espnId": "309570",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "mario-gila",
+    "name": "Mario Gila",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "AC Milan",
+    "wikidataId": "Q109255453",
+    "espnId": "324097",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "davide-bartesaghi",
+    "name": "Davide Bartesaghi",
+    "sport": "Football",
+    "country": "Italy",
+    "club": "AC Milan",
+    "wikidataId": "Q122789756",
+    "espnId": "345637",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "sankhoun-diawara",
+    "name": "Sankhoun Diawara",
+    "sport": "Football",
+    "country": "France",
+    "club": "AC Milan",
+    "wikidataId": "Q139829416",
+    "espnId": "388239",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "valeri-vladimirov",
+    "name": "Valeri Vladimirov",
+    "sport": "Football",
+    "country": "Bulgaria",
+    "club": "AC Milan",
+    "wikidataId": "Q137179503",
+    "espnId": "409491",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "el-hadji-malick-cisse",
+    "name": "El Hadji Malick Cissé",
+    "sport": "Football",
+    "country": "Unknown",
+    "club": "AC Milan",
+    "wikidataId": "Q140157558",
+    "espnId": "5326343",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "nirash-raffaello-perera",
+    "name": "Nirash Raffaello Perera",
+    "sport": "Football",
+    "country": "Unknown",
+    "club": "AC Milan",
+    "wikidataId": null,
+    "espnId": "5326344",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "luka-modric",
+    "name": "Luka Modric",
+    "sport": "Football",
+    "country": "Croatia",
+    "club": "AC Milan",
+    "wikidataId": "Q483837",
+    "espnId": "76762",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "adrien-rabiot",
+    "name": "Adrien Rabiot",
+    "sport": "Football",
+    "country": "France",
+    "club": "AC Milan",
+    "wikidataId": "Q18962",
+    "espnId": "176203",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "ruben-loftus-cheek",
+    "name": "Ruben Loftus-Cheek",
+    "sport": "Football",
+    "country": "England",
+    "club": "AC Milan",
+    "wikidataId": "Q18616995",
+    "espnId": "186505",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "christian-pulisic",
+    "name": "Christian Pulisic",
+    "sport": "Football",
+    "country": "USA",
+    "club": "AC Milan",
+    "wikidataId": "Q22279773",
+    "espnId": "225607",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "ardon-jashari",
+    "name": "Ardon Jashari",
+    "sport": "Football",
+    "country": "Switzerland",
+    "club": "AC Milan",
+    "wikidataId": "Q98816361",
+    "espnId": "303973",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "yunus-musah",
+    "name": "Yunus Musah",
+    "sport": "Football",
+    "country": "USA",
+    "club": "AC Milan",
+    "wikidataId": "Q99304192",
+    "espnId": "307527",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "silvano-vos",
+    "name": "Silvano Vos",
+    "sport": "Football",
+    "country": "Netherlands",
+    "club": "AC Milan",
+    "wikidataId": "Q110928523",
+    "espnId": "335207",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "alphadjo-cisse",
+    "name": "Alphadjo Cissè",
+    "sport": "Football",
+    "country": "Italy",
+    "club": "AC Milan",
+    "wikidataId": "Q124880786",
+    "espnId": "359754",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "christian-comotto",
+    "name": "Christian Comotto",
+    "sport": "Football",
+    "country": "Italy",
+    "club": "AC Milan",
+    "wikidataId": "Q135528882",
+    "espnId": "403807",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "lorenzo-ossola",
+    "name": "Lorenzo Ossola",
+    "sport": "Football",
+    "country": "Unknown",
+    "club": "AC Milan",
+    "wikidataId": "Q140167508",
+    "espnId": "3110063",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "fabio-pandolfi",
+    "name": "Fabio Pandolfi",
+    "sport": "Football",
+    "country": "Unknown",
+    "club": "AC Milan",
+    "wikidataId": "Q140069679",
+    "espnId": "5335148",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "samuel-chukwueze",
+    "name": "Samuel Chukwueze",
+    "sport": "Football",
+    "country": "Nigeria",
+    "club": "AC Milan",
+    "wikidataId": "Q57017297",
+    "espnId": "228298",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "alexis-saelemaekers",
+    "name": "Alexis Saelemaekers",
+    "sport": "Football",
+    "country": "Belgium",
+    "club": "AC Milan",
+    "wikidataId": "Q49166190",
+    "espnId": "271132",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "goncalo-ramos",
+    "name": "Gonçalo Ramos",
+    "sport": "Football",
+    "country": "Portugal",
+    "club": "AC Milan",
+    "wikidataId": "Q60621615",
+    "espnId": "288896",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "omari-hutchinson",
+    "name": "Omari Hutchinson",
+    "sport": "Football",
+    "country": "England",
+    "club": "AC Milan",
+    "wikidataId": "Q111145131",
+    "espnId": "322771",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "diego-moreira",
+    "name": "Diego Moreira",
+    "sport": "Football",
+    "country": "Belgium",
+    "club": "AC Milan",
+    "wikidataId": "Q110616805",
+    "espnId": "340678",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "francesco-camarda",
+    "name": "Francesco Camarda",
+    "sport": "Football",
+    "country": "Italy",
+    "club": "AC Milan",
+    "wikidataId": "Q117263625",
+    "espnId": "377563",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "emanuele-borsani",
+    "name": "Emanuele Borsani",
+    "sport": "Football",
+    "country": "Italy",
+    "club": "AC Milan",
+    "wikidataId": null,
+    "espnId": "414987",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "luca-menon",
+    "name": "Luca Menon",
+    "sport": "Football",
+    "country": "Unknown",
+    "club": "AC Milan",
+    "wikidataId": "Q140088922",
+    "espnId": "5326345",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "pierluigi-gollini",
+    "name": "Pierluigi Gollini",
+    "sport": "Football",
+    "country": "Italy",
+    "club": "AS Roma",
+    "wikidataId": "Q18156147",
+    "espnId": "206587",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "devis-vasquez",
+    "name": "Devis Vásquez",
+    "sport": "Football",
+    "country": "Colombia",
+    "club": "AS Roma",
+    "wikidataId": "Q112658054",
+    "espnId": "234300",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "mile-svilar",
+    "name": "Mile Svilar",
+    "sport": "Football",
+    "country": "Serbia",
+    "club": "AS Roma",
+    "wikidataId": "Q38245742",
+    "espnId": "238798",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "giorgio-de-marzi",
+    "name": "Giorgio De Marzi",
+    "sport": "Football",
+    "country": "USA",
+    "club": "AS Roma",
+    "wikidataId": "Q131905664",
+    "espnId": "398120",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "levente-kilvinger",
+    "name": "Levente Kilvinger",
+    "sport": "Football",
+    "country": "Unknown",
+    "club": "AS Roma",
+    "wikidataId": null,
+    "espnId": "5331648",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "nahuel-molina",
+    "name": "Nahuel Molina",
+    "sport": "Football",
+    "country": "Argentina",
+    "club": "AS Roma",
+    "wikidataId": "Q22082590",
+    "espnId": "164826",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "gianluca-mancini",
+    "name": "Gianluca Mancini",
+    "sport": "Football",
+    "country": "Italy",
+    "club": "AS Roma",
+    "wikidataId": "Q28973528",
+    "espnId": "212597",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "mario-hermoso",
+    "name": "Mario Hermoso",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "AS Roma",
+    "wikidataId": "Q20719582",
+    "espnId": "222529",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "evan-ndicka",
+    "name": "Evan Ndicka",
+    "sport": "Football",
+    "country": "Ivory Coast",
+    "club": "AS Roma",
+    "wikidataId": "Q28971436",
+    "espnId": "242593",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "leonardo-balerdi",
+    "name": "Leonardo Balerdi",
+    "sport": "Football",
+    "country": "Argentina",
+    "club": "AS Roma",
+    "wikidataId": "Q50233588",
+    "espnId": "271555",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "devyne-rensch",
+    "name": "Devyne Rensch",
+    "sport": "Football",
+    "country": "Netherlands",
+    "club": "AS Roma",
+    "wikidataId": "Q63966349",
+    "espnId": "297300",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "wesley",
+    "name": "Wesley",
+    "sport": "Football",
+    "country": "Brazil",
+    "club": "AS Roma",
+    "wikidataId": "Q18420725",
+    "espnId": "332354",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "konstantinos-koulierakis",
+    "name": "Konstantinos Koulierakis",
+    "sport": "Football",
+    "country": "Greece",
+    "club": "AS Roma",
+    "wikidataId": "Q109605287",
+    "espnId": "336104",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "daniele-ghilardi",
+    "name": "Daniele Ghilardi",
+    "sport": "Football",
+    "country": "Italy",
+    "club": "AS Roma",
+    "wikidataId": "Q119292800",
+    "espnId": "340705",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "emanuele-lulli",
+    "name": "Emanuele Lulli",
+    "sport": "Football",
+    "country": "Italy",
+    "club": "AS Roma",
+    "wikidataId": "Q141169429",
+    "espnId": "409371",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "marten-de-roon",
+    "name": "Marten de Roon",
+    "sport": "Football",
+    "country": "Netherlands",
+    "club": "AS Roma",
+    "wikidataId": "Q285684",
+    "espnId": "146335",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "bryan-cristante",
+    "name": "Bryan Cristante",
+    "sport": "Football",
+    "country": "Italy",
+    "club": "AS Roma",
+    "wikidataId": "Q4241246",
+    "espnId": "169213",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "lorenzo-pellegrini",
+    "name": "Lorenzo Pellegrini",
+    "sport": "Football",
+    "country": "Italy",
+    "club": "AS Roma",
+    "wikidataId": "Q19773058",
+    "espnId": "204320",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "manu-kone",
+    "name": "Manu Koné",
+    "sport": "Football",
+    "country": "France",
+    "club": "AS Roma",
+    "wikidataId": "Q64029237",
+    "espnId": "285226",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "niccolo-pisilli",
+    "name": "Niccolò Pisilli",
+    "sport": "Football",
+    "country": "Italy",
+    "club": "AS Roma",
+    "wikidataId": "Q118188838",
+    "espnId": "360235",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "rodrigo-mora",
+    "name": "Rodrigo Mora",
+    "sport": "Football",
+    "country": "Portugal",
+    "club": "AS Roma",
+    "wikidataId": "Q122733082",
+    "espnId": "387204",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "alessandro-di-nunzio",
+    "name": "Alessandro Di Nunzio",
+    "sport": "Football",
+    "country": "Unknown",
+    "club": "AS Roma",
+    "wikidataId": "Q126290460",
+    "espnId": "3098218",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "valerio-maccaroni",
+    "name": "Valerio Maccaroni",
+    "sport": "Football",
+    "country": "Unknown",
+    "club": "AS Roma",
+    "wikidataId": null,
+    "espnId": "5331647",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "paulo-dybala",
+    "name": "Paulo Dybala",
+    "sport": "Football",
+    "country": "Argentina",
+    "club": "AS Roma",
+    "wikidataId": "Q166317",
+    "espnId": "164839",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "santiago-castro",
+    "name": "Santiago Castro",
+    "sport": "Football",
+    "country": "Argentina",
+    "club": "AS Roma",
+    "wikidataId": "Q108114747",
+    "espnId": "250284",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "donyell-malen",
+    "name": "Donyell Malen",
+    "sport": "Football",
+    "country": "Netherlands",
+    "club": "AS Roma",
+    "wikidataId": "Q24084301",
+    "espnId": "259481",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "matias-soule",
+    "name": "Matìas Soulè",
+    "sport": "Football",
+    "country": "Argentina",
+    "club": "AS Roma",
+    "wikidataId": "Q107075915",
+    "espnId": "323974",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "mandjou-camara",
+    "name": "Mandjou Camara",
+    "sport": "Football",
+    "country": "Guinea",
+    "club": "AS Roma",
+    "wikidataId": null,
+    "espnId": "377387",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "antonio-arena",
+    "name": "Antonio Arena",
+    "sport": "Football",
+    "country": "Italy",
+    "club": "AS Roma",
+    "wikidataId": "Q133189496",
+    "espnId": "404546",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "lorenzo-paratici",
+    "name": "Lorenzo Paratici",
+    "sport": "Football",
+    "country": "Italy",
+    "club": "AS Roma",
+    "wikidataId": null,
+    "espnId": "409634",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "francesco-rossi",
+    "name": "Francesco Rossi",
+    "sport": "Football",
+    "country": "Italy",
+    "club": "Atalanta",
+    "wikidataId": "Q102356782",
+    "espnId": "89216",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "marco-sportiello",
+    "name": "Marco Sportiello",
+    "sport": "Football",
+    "country": "Italy",
+    "club": "Atalanta",
+    "wikidataId": "Q6757719",
+    "espnId": "174915",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "marco-carnesecchi",
+    "name": "Marco Carnesecchi",
+    "sport": "Football",
+    "country": "Italy",
+    "club": "Atalanta",
+    "wikidataId": "Q64167417",
+    "espnId": "284804",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "piotr-pardel",
+    "name": "Piotr Pardel",
+    "sport": "Football",
+    "country": "Poland",
+    "club": "Atalanta",
+    "wikidataId": "Q136654805",
+    "espnId": "421471",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "thomas-pompei",
+    "name": "Thomas Pompei",
+    "sport": "Football",
+    "country": "Unknown",
+    "club": "Atalanta",
+    "wikidataId": "Q141321322",
+    "espnId": "3114443",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "mattia-sonzogni",
+    "name": "Mattia Sonzogni",
+    "sport": "Football",
+    "country": "Unknown",
+    "club": "Atalanta",
+    "wikidataId": null,
+    "espnId": "3130628",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "thomas-kristensen",
+    "name": "Thomas Kristensen",
+    "sport": "Football",
+    "country": "Denmark",
+    "club": "Atalanta",
+    "wikidataId": "Q2558049",
+    "espnId": "99909",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "sead-kolasinac",
+    "name": "Sead Kolasinac",
+    "sport": "Football",
+    "country": "Bosnia and Herzegovina",
+    "club": "Atalanta",
+    "wikidataId": "Q127914",
+    "espnId": "170553",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "davide-zappacosta",
+    "name": "Davide Zappacosta",
+    "sport": "Football",
+    "country": "Italy",
+    "club": "Atalanta",
+    "wikidataId": "Q5241591",
+    "espnId": "182627",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "raoul-bellanova",
+    "name": "Raoul Bellanova",
+    "sport": "Football",
+    "country": "Italy",
+    "club": "Atalanta",
+    "wikidataId": "Q59914100",
+    "espnId": "268452",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "odilon-kossounou",
+    "name": "Odilon Kossounou",
+    "sport": "Football",
+    "country": "Ivory Coast",
+    "club": "Atalanta",
+    "wikidataId": "Q64009388",
+    "espnId": "284822",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "lorenzo-bernasconi",
+    "name": "Lorenzo Bernasconi",
+    "sport": "Football",
+    "country": "Italy",
+    "club": "Atalanta",
+    "wikidataId": "Q130545519",
+    "espnId": "303988",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "giorgio-scalvini",
+    "name": "Giorgio Scalvini",
+    "sport": "Football",
+    "country": "Italy",
+    "club": "Atalanta",
+    "wikidataId": "Q109184766",
+    "espnId": "309812",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "isak-hien",
+    "name": "Isak Hien",
+    "sport": "Football",
+    "country": "Sweden",
+    "club": "Atalanta",
+    "wikidataId": "Q105127935",
+    "espnId": "312862",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "matteo-plaia",
+    "name": "Matteo Plaia",
+    "sport": "Football",
+    "country": "Italy",
+    "club": "Atalanta",
+    "wikidataId": "Q141496694",
+    "espnId": "378193",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "jacopo-mirra",
+    "name": "Jacopo Mirra",
+    "sport": "Football",
+    "country": "Italy",
+    "club": "Atalanta",
+    "wikidataId": "Q141494388",
+    "espnId": "384831",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "relja-obric",
+    "name": "Relja Obric",
+    "sport": "Football",
+    "country": "Slovenia",
+    "club": "Atalanta",
+    "wikidataId": "Q136318830",
+    "espnId": "399540",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "albert-navarro",
+    "name": "Albert Navarro",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "Atalanta",
+    "wikidataId": "Q123486170",
+    "espnId": "421472",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "isaac-collins-isoa",
+    "name": "Isaac Collins Isoa",
+    "sport": "Football",
+    "country": "Unknown",
+    "club": "Atalanta",
+    "wikidataId": null,
+    "espnId": "3128883",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "mario-pasalic",
+    "name": "Mario Pasalic",
+    "sport": "Football",
+    "country": "Croatia",
+    "club": "Atalanta",
+    "wikidataId": "Q14625183",
+    "espnId": "189668",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "franck-kessie",
+    "name": "Franck Kessié",
+    "sport": "Football",
+    "country": "Ivory Coast",
+    "club": "Atalanta",
+    "wikidataId": "Q18044401",
+    "espnId": "194711",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "eljif-elmas",
+    "name": "Eljif Elmas",
+    "sport": "Football",
+    "country": "North Macedonia",
+    "club": "Atalanta",
+    "wikidataId": "Q25409292",
+    "espnId": "237435",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "gianluca-gaetano",
+    "name": "Gianluca Gaetano",
+    "sport": "Football",
+    "country": "Italy",
+    "club": "Atalanta",
+    "wikidataId": "Q60607725",
+    "espnId": "276692",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "ederson",
+    "name": "Éderson",
+    "sport": "Football",
+    "country": "Brazil",
+    "club": "Atalanta",
+    "wikidataId": "Q14628966",
+    "espnId": "278210",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "nicola-zalewski",
+    "name": "Nicola Zalewski",
+    "sport": "Football",
+    "country": "Poland",
+    "club": "Atalanta",
+    "wikidataId": "Q64031898",
+    "espnId": "288488",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "lazar-samardzic",
+    "name": "Lazar Samardzic",
+    "sport": "Football",
+    "country": "Serbia",
+    "club": "Atalanta",
+    "wikidataId": "Q94723966",
+    "espnId": "303296",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "alberto-manzoni",
+    "name": "Alberto Manzoni",
+    "sport": "Football",
+    "country": "Italy",
+    "club": "Atalanta",
+    "wikidataId": "Q129172634",
+    "espnId": "377831",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "andrea-bonanomi",
+    "name": "Andrea Bonanomi",
+    "sport": "Football",
+    "country": "Italy",
+    "club": "Atalanta",
+    "wikidataId": "Q64537218",
+    "espnId": "378197",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "sergej-levak",
+    "name": "Sergej Levak",
+    "sport": "Football",
+    "country": "Croatia",
+    "club": "Atalanta",
+    "wikidataId": "Q118565552",
+    "espnId": "387841",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "federico-steffanoni",
+    "name": "Federico Steffanoni",
+    "sport": "Football",
+    "country": "Italy",
+    "club": "Atalanta",
+    "wikidataId": "Q140729739",
+    "espnId": "394493",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "javison-idele",
+    "name": "Javison Idele",
+    "sport": "Football",
+    "country": "Italy",
+    "club": "Atalanta",
+    "wikidataId": "Q141494241",
+    "espnId": "403445",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "digne-pounga",
+    "name": "Digne Pounga",
+    "sport": "Football",
+    "country": "Congo",
+    "club": "Atalanta",
+    "wikidataId": null,
+    "espnId": "410098",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "jon-rowe",
+    "name": "Jon Rowe",
+    "sport": "Football",
+    "country": "England",
+    "club": "Atalanta",
+    "wikidataId": "Q110320890",
+    "espnId": "118279",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "gianluca-scamacca",
+    "name": "Gianluca Scamacca",
+    "sport": "Football",
+    "country": "Italy",
+    "club": "Atalanta",
+    "wikidataId": "Q22237703",
+    "espnId": "233140",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "nikola-krstovic",
+    "name": "Nikola Krstovic",
+    "sport": "Football",
+    "country": "Montenegro",
+    "club": "Atalanta",
+    "wikidataId": "Q28099191",
+    "espnId": "258158",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "giacomo-raspadori",
+    "name": "Giacomo Raspadori",
+    "sport": "Football",
+    "country": "Italy",
+    "club": "Atalanta",
+    "wikidataId": "Q59914562",
+    "espnId": "271679",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "charles-de-ketelaere",
+    "name": "Charles De Ketelaere",
+    "sport": "Football",
+    "country": "Belgium",
+    "club": "Atalanta",
+    "wikidataId": "Q68607008",
+    "espnId": "296319",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "kamaldeen-sulemana",
+    "name": "Kamaldeen Sulemana",
+    "sport": "Football",
+    "country": "Ghana",
+    "club": "Atalanta",
+    "wikidataId": "Q86269576",
+    "espnId": "303115",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "tommaso-de-nipoti",
+    "name": "Tommaso De Nipoti",
+    "sport": "Football",
+    "country": "Italy",
+    "club": "Atalanta",
+    "wikidataId": "Q110651414",
+    "espnId": "334283",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "lukasz-skorupski",
+    "name": "Lukasz Skorupski",
+    "sport": "Football",
+    "country": "Poland",
+    "club": "Bologna",
+    "wikidataId": "Q8080968",
+    "espnId": "179358",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "massimo-pessina",
+    "name": "Massimo Pessina",
+    "sport": "Football",
+    "country": "Italy",
+    "club": "Bologna",
+    "wikidataId": "Q126326580",
+    "espnId": "388880",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "ukko-happonen",
+    "name": "Ukko Happonen",
+    "sport": "Football",
+    "country": "Finland",
+    "club": "Bologna",
+    "wikidataId": "Q123575101",
+    "espnId": "410822",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "matteo-franceschelli",
+    "name": "Matteo Franceschelli",
+    "sport": "Football",
+    "country": "Italy",
+    "club": "Bologna",
+    "wikidataId": null,
+    "espnId": "415168",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "giacomo-giacomone",
+    "name": "Giacomo Giacomone",
+    "sport": "Football",
+    "country": "Italy",
+    "club": "Bologna",
+    "wikidataId": null,
+    "espnId": "419966",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "lorenzo-de-silvestri",
+    "name": "Lorenzo De Silvestri",
+    "sport": "Football",
+    "country": "Italy",
+    "club": "Bologna",
+    "wikidataId": "Q441426",
+    "espnId": "68070",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "matteo-darmian",
+    "name": "Matteo Darmian",
+    "sport": "Football",
+    "country": "Italy",
+    "club": "Bologna",
+    "wikidataId": "Q44788",
+    "espnId": "91873",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "nicolo-casale",
+    "name": "Nicoló Casale",
+    "sport": "Football",
+    "country": "Italy",
+    "club": "Bologna",
+    "wikidataId": "Q43976179",
+    "espnId": "250707",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "juan-miranda",
+    "name": "Juan Miranda",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "Bologna",
+    "wikidataId": "Q38198371",
+    "espnId": "261616",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "torbjørn-heggem",
+    "name": "Torbjørn Heggem",
+    "sport": "Football",
+    "country": "Norway",
+    "club": "Bologna",
+    "wikidataId": "Q63968167",
+    "espnId": "272867",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "emil-holm",
+    "name": "Emil Holm",
+    "sport": "Football",
+    "country": "Sweden",
+    "club": "Bologna",
+    "wikidataId": "Q12309952",
+    "espnId": "286814",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "nadir-zortea",
+    "name": "Nadir Zortea",
+    "sport": "Football",
+    "country": "Italy",
+    "club": "Bologna",
+    "wikidataId": "Q69408385",
+    "espnId": "291560",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "arthur-theate",
+    "name": "Arthur Theate",
+    "sport": "Football",
+    "country": "Belgium",
+    "club": "Bologna",
+    "wikidataId": "Q97724521",
+    "espnId": "304222",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "martin-vitik",
+    "name": "Martin Vitík",
+    "sport": "Football",
+    "country": "Czechia",
+    "club": "Bologna",
+    "wikidataId": "Q100740623",
+    "espnId": "309110",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "rahim-alhassane",
+    "name": "Rahim Alhassane",
+    "sport": "Football",
+    "country": "Niger",
+    "club": "Bologna",
+    "wikidataId": "Q112304308",
+    "espnId": "331770",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "eivind-helland",
+    "name": "Eivind Helland",
+    "sport": "Football",
+    "country": "Norway",
+    "club": "Bologna",
+    "wikidataId": "Q124526287",
+    "espnId": "361818",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "lewis-ferguson",
+    "name": "Lewis Ferguson",
+    "sport": "Football",
+    "country": "Scotland",
+    "club": "Bologna",
+    "wikidataId": "Q47467341",
+    "espnId": "202429",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "nikola-moro",
+    "name": "Nikola Moro",
+    "sport": "Football",
+    "country": "Croatia",
+    "club": "Bologna",
+    "wikidataId": "Q27914817",
+    "espnId": "228333",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "tommaso-pobega",
+    "name": "Tommaso Pobega",
+    "sport": "Football",
+    "country": "Italy",
+    "club": "Bologna",
+    "wikidataId": "Q57242914",
+    "espnId": "276654",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "oussama-el-azzouzi",
+    "name": "Oussama El Azzouzi",
+    "sport": "Football",
+    "country": "Morocco",
+    "club": "Bologna",
+    "wikidataId": "Q108024285",
+    "espnId": "320947",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "mikel-amondarain",
+    "name": "Mikel Amondarain",
+    "sport": "Football",
+    "country": "Argentina",
+    "club": "Bologna",
+    "wikidataId": "Q135479094",
+    "espnId": "365160",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "marco-libra",
+    "name": "Marco Libra",
+    "sport": "Football",
+    "country": "Venezuela",
+    "club": "Bologna",
+    "wikidataId": "Q139906802",
+    "espnId": "410325",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "luca-lo-monaco",
+    "name": "Luca Lo Monaco",
+    "sport": "Football",
+    "country": "Unknown",
+    "club": "Bologna",
+    "wikidataId": null,
+    "espnId": "5326829",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "kwesi-sorotu-badori",
+    "name": "Kwesi Sorotu Badori",
+    "sport": "Football",
+    "country": "Unknown",
+    "club": "Bologna",
+    "wikidataId": null,
+    "espnId": "5334138",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "federico-bernardeschi",
+    "name": "Federico Bernardeschi",
+    "sport": "Football",
+    "country": "Italy",
+    "club": "Bologna",
+    "wikidataId": "Q15220993",
+    "espnId": "180956",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "artem-dovbyk",
+    "name": "Artem Dovbyk",
+    "sport": "Football",
+    "country": "Ukraine",
+    "club": "Bologna",
+    "wikidataId": "Q20066885",
+    "espnId": "226211",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "riccardo-orsolini",
+    "name": "Riccardo Orsolini",
+    "sport": "Football",
+    "country": "Italy",
+    "club": "Bologna",
+    "wikidataId": "Q27881421",
+    "espnId": "234426",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "jens-odgaard",
+    "name": "Jens Odgaard",
+    "sport": "Football",
+    "country": "Denmark",
+    "club": "Bologna",
+    "wikidataId": "Q26251603",
+    "espnId": "238407",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "roberto-piccoli",
+    "name": "Roberto Piccoli",
+    "sport": "Football",
+    "country": "Italy",
+    "club": "Bologna",
+    "wikidataId": "Q63244084",
+    "espnId": "285438",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "nicolo-cambiaghi",
+    "name": "Nicolò Cambiaghi",
+    "sport": "Football",
+    "country": "Italy",
+    "club": "Bologna",
+    "wikidataId": "Q99836889",
+    "espnId": "287790",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "jay-enem",
+    "name": "Jay Enem",
+    "sport": "Football",
+    "country": "Netherlands",
+    "club": "Bologna",
+    "wikidataId": "Q113367951",
+    "espnId": "337058",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "samuel-mbangula",
+    "name": "Samuel Mbangula",
+    "sport": "Football",
+    "country": "Belgium",
+    "club": "Bologna",
+    "wikidataId": "Q105955422",
+    "espnId": "355997",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "boris-radunovic",
+    "name": "Boris Radunovic",
+    "sport": "Football",
+    "country": "Serbia",
+    "club": "Cagliari",
+    "wikidataId": "Q16239746",
+    "espnId": "224187",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "elia-caprile",
+    "name": "Elia Caprile",
+    "sport": "Football",
+    "country": "Italy",
+    "club": "Cagliari",
+    "wikidataId": "Q59914213",
+    "espnId": "278987",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "alen-sherri",
+    "name": "Alen Sherri",
+    "sport": "Football",
+    "country": "Albania",
+    "club": "Cagliari",
+    "wikidataId": "Q20641475",
+    "espnId": "306210",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "yerry-mina",
+    "name": "Yerry Mina",
+    "sport": "Football",
+    "country": "Colombia",
+    "club": "Cagliari",
+    "wikidataId": "Q16648816",
+    "espnId": "196901",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "yukinari-sugawara",
+    "name": "Yukinari Sugawara",
+    "sport": "Football",
+    "country": "Japan",
+    "club": "Cagliari",
+    "wikidataId": "Q50073536",
+    "espnId": "265965",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "giuseppe-aurelio",
+    "name": "Giuseppe Aurelio",
+    "sport": "Football",
+    "country": "Italy",
+    "club": "Cagliari",
+    "wikidataId": "Q110832821",
+    "espnId": "303910",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "adam-obert",
+    "name": "Adam Obert",
+    "sport": "Football",
+    "country": "Slovakia",
+    "club": "Cagliari",
+    "wikidataId": "Q66466838",
+    "espnId": "322913",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "ze-pedro",
+    "name": "Zé Pedro",
+    "sport": "Football",
+    "country": "Portugal",
+    "club": "Cagliari",
+    "wikidataId": "Q19663630",
+    "espnId": "332684",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "raphael-kofler",
+    "name": "Raphael Kofler",
+    "sport": "Football",
+    "country": "Italy",
+    "club": "Cagliari",
+    "wikidataId": "Q127706432",
+    "espnId": "346596",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "juan-rodriguez",
+    "name": "Juan Rodríguez",
+    "sport": "Football",
+    "country": "Uruguay",
+    "club": "Cagliari",
+    "wikidataId": "Q20228733",
+    "espnId": "361506",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "riyad-idrissi",
+    "name": "Riyad Idrissi",
+    "sport": "Football",
+    "country": "Italy",
+    "club": "Cagliari",
+    "wikidataId": "Q135402391",
+    "espnId": "387036",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "marton-prettenhoffer",
+    "name": "Márton Prettenhoffer",
+    "sport": "Football",
+    "country": "Unknown",
+    "club": "Cagliari",
+    "wikidataId": null,
+    "espnId": "5331494",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "alessandro-romano",
+    "name": "Alessandro Romano",
+    "sport": "Football",
+    "country": "Switzerland",
+    "club": "Cagliari",
+    "wikidataId": "Q3610259",
+    "espnId": "6729",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "alessandro-deiola",
+    "name": "Alessandro Deiola",
+    "sport": "Football",
+    "country": "Italy",
+    "club": "Cagliari",
+    "wikidataId": "Q20949250",
+    "espnId": "186437",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "roberto-gagliardini",
+    "name": "Roberto Gagliardini",
+    "sport": "Football",
+    "country": "Italy",
+    "club": "Cagliari",
+    "wikidataId": "Q15964494",
+    "espnId": "193977",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "harry-winks",
+    "name": "Harry Winks",
+    "sport": "Football",
+    "country": "England",
+    "club": "Cagliari",
+    "wikidataId": "Q18638184",
+    "espnId": "202332",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "michel-adopo",
+    "name": "Michel Adopo",
+    "sport": "Football",
+    "country": "France",
+    "club": "Cagliari",
+    "wikidataId": "Q59914804",
+    "espnId": "272745",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "jacopo-fazzini",
+    "name": "Jacopo Fazzini",
+    "sport": "Football",
+    "country": "Italy",
+    "club": "Cagliari",
+    "wikidataId": "Q110624351",
+    "espnId": "333938",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "yanis-massolin",
+    "name": "Yanis Massolin",
+    "sport": "Football",
+    "country": "France",
+    "club": "Cagliari",
+    "wikidataId": "Q114840161",
+    "espnId": "345390",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "demi-akarakiri",
+    "name": "Demi Akarakiri",
+    "sport": "Football",
+    "country": "England",
+    "club": "Cagliari",
+    "wikidataId": "Q134619188",
+    "espnId": "399563",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "joseph-liteta",
+    "name": "Joseph Liteta",
+    "sport": "Football",
+    "country": "Zambia",
+    "club": "Cagliari",
+    "wikidataId": "Q136654968",
+    "espnId": "407930",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "ivan-sulev",
+    "name": "Ivan Sulev",
+    "sport": "Football",
+    "country": "Bulgaria",
+    "club": "Cagliari",
+    "wikidataId": "Q110590125",
+    "espnId": "407932",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "nicola-grandu",
+    "name": "Nicola Grandu",
+    "sport": "Football",
+    "country": "Italy",
+    "club": "Cagliari",
+    "wikidataId": "Q140855659",
+    "espnId": "411232",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "mbala-nzola",
+    "name": "M'Bala Nzola",
+    "sport": "Football",
+    "country": "Angola",
+    "club": "Cagliari",
+    "wikidataId": "Q30474499",
+    "espnId": "261173",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "mattia-felici",
+    "name": "Mattia Felici",
+    "sport": "Football",
+    "country": "Italy",
+    "club": "Cagliari",
+    "wikidataId": "Q64009899",
+    "espnId": "285937",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "daniel-maldini",
+    "name": "Daniel Maldini",
+    "sport": "Football",
+    "country": "Italy",
+    "club": "Cagliari",
+    "wikidataId": "Q84247209",
+    "espnId": "290545",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "kevin-carlos",
+    "name": "Kevin Carlos",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "Cagliari",
+    "wikidataId": "Q110114075",
+    "espnId": "304151",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "riccardo-ciervo",
+    "name": "Riccardo Ciervo",
+    "sport": "Football",
+    "country": "Italy",
+    "club": "Cagliari",
+    "wikidataId": "Q108669013",
+    "espnId": "307860",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "alieu-fadera",
+    "name": "Alieu Fadera",
+    "sport": "Football",
+    "country": "Gambia",
+    "club": "Cagliari",
+    "wikidataId": "Q91964356",
+    "espnId": "324705",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "alessandro-sugamele",
+    "name": "Alessandro Sugamele",
+    "sport": "Football",
+    "country": "Italy",
+    "club": "Cagliari",
+    "wikidataId": "Q141444486",
+    "espnId": "387844",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "yael-trepy",
+    "name": "Yael Trepy",
+    "sport": "Football",
+    "country": "France",
+    "club": "Cagliari",
+    "wikidataId": "Q137767362",
+    "espnId": "407931",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "paul-mendy",
+    "name": "Paul Mendy",
+    "sport": "Football",
+    "country": "Senegal",
+    "club": "Cagliari",
+    "wikidataId": "Q139254453",
+    "espnId": "418819",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "robert-sanchez",
+    "name": "Robert Sánchez",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "Como",
+    "wikidataId": "Q56043276",
+    "espnId": "108662",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "mauro-vigorito",
+    "name": "Mauro Vigorito",
+    "sport": "Football",
+    "country": "Italy",
+    "club": "Como",
+    "wikidataId": "Q3852953",
+    "espnId": "115025",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "jean-butez",
+    "name": "Jean Butez",
+    "sport": "Football",
+    "country": "France",
+    "club": "Como",
+    "wikidataId": "Q34089943",
+    "espnId": "214740",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "lorenzo-luigi-ginelli",
+    "name": "Lorenzo Luigi Ginelli",
+    "sport": "Football",
+    "country": "Unknown",
+    "club": "Como",
+    "wikidataId": null,
+    "espnId": "3140451",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "marc-oliver-kempf",
+    "name": "Marc-Oliver Kempf",
+    "sport": "Football",
+    "country": "Germany",
+    "club": "Como",
+    "wikidataId": "Q211812",
+    "espnId": "175887",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "edoardo-goldaniga",
+    "name": "Edoardo Goldaniga",
+    "sport": "Football",
+    "country": "Italy",
+    "club": "Como",
+    "wikidataId": "Q17198160",
+    "espnId": "181060",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "alex-valle",
+    "name": "Álex Valle",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "Como",
+    "wikidataId": "Q116681161",
+    "espnId": "192146",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "trevoh-chalobah",
+    "name": "Trevoh Chalobah",
+    "sport": "Football",
+    "country": "England",
+    "club": "Como",
+    "wikidataId": "Q36696865",
+    "espnId": "227784",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "alberto-dossena",
+    "name": "Alberto Dossena",
+    "sport": "Football",
+    "country": "Italy",
+    "club": "Como",
+    "wikidataId": "Q28973485",
+    "espnId": "252372",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "yan-couto",
+    "name": "Yan Couto",
+    "sport": "Football",
+    "country": "Brazil",
+    "club": "Como",
+    "wikidataId": "Q75057147",
+    "espnId": "297084",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "kaiki",
+    "name": "Kaiki",
+    "sport": "Football",
+    "country": "Brazil",
+    "club": "Como",
+    "wikidataId": "Q115937785",
+    "espnId": "317233",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "ivan-smolcic",
+    "name": "Ivan Smolcic",
+    "sport": "Football",
+    "country": "Croatia",
+    "club": "Como",
+    "wikidataId": "Q121755935",
+    "espnId": "323273",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "willy-kambwala",
+    "name": "Willy Kambwala",
+    "sport": "Football",
+    "country": "France",
+    "club": "Como",
+    "wikidataId": "Q116821409",
+    "espnId": "325553",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "jacobo-ramon",
+    "name": "Jacobo Ramón",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "Como",
+    "wikidataId": "Q121817143",
+    "espnId": "380318",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "cristiano-de-paoli",
+    "name": "Cristiano De Paoli",
+    "sport": "Football",
+    "country": "Italy",
+    "club": "Como",
+    "wikidataId": null,
+    "espnId": "404030",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "federico-grilli",
+    "name": "Federico Grilli",
+    "sport": "Football",
+    "country": "Unknown",
+    "club": "Como",
+    "wikidataId": "Q142023710",
+    "espnId": "5330604",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "luis-milla",
+    "name": "Luis Milla",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "Como",
+    "wikidataId": "Q47477260",
+    "espnId": "264211",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "maxence-caqueret",
+    "name": "Maxence Caqueret",
+    "sport": "Football",
+    "country": "France",
+    "club": "Como",
+    "wikidataId": "Q55865033",
+    "espnId": "265912",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "samuele-ricci",
+    "name": "Samuele Ricci",
+    "sport": "Football",
+    "country": "Italy",
+    "club": "Como",
+    "wikidataId": "Q69991564",
+    "espnId": "276822",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "lucas-da-cunha",
+    "name": "Lucas Da Cunha",
+    "sport": "Football",
+    "country": "France",
+    "club": "Como",
+    "wikidataId": "Q79058092",
+    "espnId": "291285",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "maximo-perrone",
+    "name": "Máximo Perrone",
+    "sport": "Football",
+    "country": "Argentina",
+    "club": "Como",
+    "wikidataId": "Q112338635",
+    "espnId": "309241",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "martin-baturina",
+    "name": "Martin Baturina",
+    "sport": "Football",
+    "country": "Croatia",
+    "club": "Como",
+    "wikidataId": "Q107446975",
+    "espnId": "311475",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "nico-paz",
+    "name": "Nico Paz",
+    "sport": "Football",
+    "country": "Argentina",
+    "club": "Como",
+    "wikidataId": "Q111336539",
+    "espnId": "337970",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "adrian-lahdo",
+    "name": "Adrian Lahdo",
+    "sport": "Football",
+    "country": "Sweden",
+    "club": "Como",
+    "wikidataId": "Q130603446",
+    "espnId": "380970",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "mattia-liberali",
+    "name": "Mattia Liberali",
+    "sport": "Football",
+    "country": "Italy",
+    "club": "Como",
+    "wikidataId": "Q121818389",
+    "espnId": "387723",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "matteo-papaccioli",
+    "name": "Matteo Papaccioli",
+    "sport": "Football",
+    "country": "Italy",
+    "club": "Como",
+    "wikidataId": "Q142022022",
+    "espnId": "411276",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "cristian-mazzara",
+    "name": "Cristian Mazzara",
+    "sport": "Football",
+    "country": "Unknown",
+    "club": "Como",
+    "wikidataId": null,
+    "espnId": "5334374",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "moise-kean",
+    "name": "Moise Kean",
+    "sport": "Football",
+    "country": "Italy",
+    "club": "Como",
+    "wikidataId": "Q27889974",
+    "espnId": "248633",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "tasos-douvikas",
+    "name": "Tasos Douvikas",
+    "sport": "Football",
+    "country": "Greece",
+    "club": "Como",
+    "wikidataId": "Q55357101",
+    "espnId": "262071",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "jayden-addai",
+    "name": "Jayden Addai",
+    "sport": "Football",
+    "country": "Netherlands",
+    "club": "Como",
+    "wikidataId": "Q113557117",
+    "espnId": "337858",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "assane-diao",
+    "name": "Assane Diao",
+    "sport": "Football",
+    "country": "Senegal",
+    "club": "Como",
+    "wikidataId": "Q120509822",
+    "espnId": "364742",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "jesus-rodriguez",
+    "name": "Jesús Rodriguez",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "Como",
+    "wikidataId": "Q115865010",
+    "espnId": "387491",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "zebedee-kennedy",
+    "name": "Zebedee Kennedy",
+    "sport": "Football",
+    "country": "Sweden",
+    "club": "Como",
+    "wikidataId": null,
+    "espnId": "419210",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "ettore-broggian",
+    "name": "Ettore Broggian",
+    "sport": "Football",
+    "country": "Unknown",
+    "club": "Como",
+    "wikidataId": null,
+    "espnId": "3099485",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "kevin-fustini",
+    "name": "Kevin Fustini",
+    "sport": "Football",
+    "country": "Unknown",
+    "club": "Como",
+    "wikidataId": null,
+    "espnId": "5334073",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "david-de-gea",
+    "name": "David de Gea",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "Fiorentina",
+    "wikidataId": "Q150268",
+    "espnId": "108482",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "luca-lezzerini",
+    "name": "Luca Lezzerini",
+    "sport": "Football",
+    "country": "Italy",
+    "club": "Fiorentina",
+    "wikidataId": "Q18812080",
+    "espnId": "164581",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "oliver-christensen",
+    "name": "Oliver Christensen",
+    "sport": "Football",
+    "country": "Denmark",
+    "club": "Fiorentina",
+    "wikidataId": "Q51128205",
+    "espnId": "249668",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "joao-mario",
+    "name": "João Mário",
+    "sport": "Football",
+    "country": "Portugal",
+    "club": "Fiorentina",
+    "wikidataId": "Q6298271",
+    "espnId": "139008",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "dodo",
+    "name": "Dodô",
+    "sport": "Football",
+    "country": "Brazil",
+    "club": "Fiorentina",
+    "wikidataId": "Q115102273",
+    "espnId": "168453",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "marin-pongracic",
+    "name": "Marin Pongracic",
+    "sport": "Football",
+    "country": "Croatia",
+    "club": "Fiorentina",
+    "wikidataId": "Q29427316",
+    "espnId": "255650",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "luca-ranieri",
+    "name": "Luca Ranieri",
+    "sport": "Football",
+    "country": "Italy",
+    "club": "Fiorentina",
+    "wikidataId": "Q58010154",
+    "espnId": "262481",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "fabiano-parisi",
+    "name": "Fabiano Parisi",
+    "sport": "Football",
+    "country": "Italy",
+    "club": "Fiorentina",
+    "wikidataId": "Q83643499",
+    "espnId": "308082",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "radu-dragusin",
+    "name": "Radu Dragusin",
+    "sport": "Football",
+    "country": "Romania",
+    "club": "Fiorentina",
+    "wikidataId": "Q86835512",
+    "espnId": "310216",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "viery",
+    "name": "Viery",
+    "sport": "Football",
+    "country": "Brazil",
+    "club": "Fiorentina",
+    "wikidataId": "Q133801098",
+    "espnId": "364156",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "alex-jimenez",
+    "name": "Álex Jiménez",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "Fiorentina",
+    "wikidataId": "Q104937918",
+    "espnId": "367861",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "victor-valdepenas",
+    "name": "Víctor Valdepeñas",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "Fiorentina",
+    "wikidataId": "Q133818258",
+    "espnId": "401558",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "robert-daniel-corduneanu",
+    "name": "Robert-Daniel Corduneanu",
+    "sport": "Football",
+    "country": "Unknown",
+    "club": "Fiorentina",
+    "wikidataId": null,
+    "espnId": "3097232",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "dennis-beldenti",
+    "name": "Dennis Beldenti",
+    "sport": "Football",
+    "country": "Unknown",
+    "club": "Fiorentina",
+    "wikidataId": null,
+    "espnId": "3099527",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "arnis-ademi",
+    "name": "Arnis Ademi",
+    "sport": "Football",
+    "country": "Unknown",
+    "club": "Fiorentina",
+    "wikidataId": null,
+    "espnId": "5324063",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "niccolo-turnone",
+    "name": "Niccolò Turnone",
+    "sport": "Football",
+    "country": "Unknown",
+    "club": "Fiorentina",
+    "wikidataId": null,
+    "espnId": "5335014",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "pedro-goncalves",
+    "name": "Pedro Gonçalves",
+    "sport": "Football",
+    "country": "Portugal",
+    "club": "Fiorentina",
+    "wikidataId": "Q56289593",
+    "espnId": "262591",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "marco-brescianini",
+    "name": "Marco Brescianini",
+    "sport": "Football",
+    "country": "Italy",
+    "club": "Fiorentina",
+    "wikidataId": "Q63117980",
+    "espnId": "276237",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "nicolo-fagioli",
+    "name": "Nicolò Fagioli",
+    "sport": "Football",
+    "country": "Italy",
+    "club": "Fiorentina",
+    "wikidataId": "Q56810114",
+    "espnId": "276254",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "arthur-atta",
+    "name": "Arthur Atta",
+    "sport": "Football",
+    "country": "France",
+    "club": "Fiorentina",
+    "wikidataId": "Q117208045",
+    "espnId": "356213",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "cher-ndour",
+    "name": "Cher Ndour",
+    "sport": "Football",
+    "country": "Italy",
+    "club": "Fiorentina",
+    "wikidataId": "Q106691309",
+    "espnId": "360061",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "christ-inao-oulai",
+    "name": "Christ Inao Oulaï",
+    "sport": "Football",
+    "country": "Ivory Coast",
+    "club": "Fiorentina",
+    "wikidataId": "Q136038808",
+    "espnId": "386989",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "salvatore-cianciulli",
+    "name": "Salvatore Cianciulli",
+    "sport": "Football",
+    "country": "Italy",
+    "club": "Fiorentina",
+    "wikidataId": null,
+    "espnId": "421785",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "antonio-pirro",
+    "name": "Antonio Pirrò",
+    "sport": "Football",
+    "country": "Italy",
+    "club": "Fiorentina",
+    "wikidataId": "Q68909660",
+    "espnId": "422138",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "sulayman-jallow",
+    "name": "Sulayman Jallow",
+    "sport": "Football",
+    "country": "Gambia",
+    "club": "Fiorentina",
+    "wikidataId": "Q42318723",
+    "espnId": "233515",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "beto",
+    "name": "Beto",
+    "sport": "Football",
+    "country": "Guinea-Bissau",
+    "club": "Fiorentina",
+    "wikidataId": "Q313955",
+    "espnId": "289511",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "wilfried-gnonto",
+    "name": "Wilfried Gnonto",
+    "sport": "Football",
+    "country": "Italy",
+    "club": "Fiorentina",
+    "wikidataId": "Q100792975",
+    "espnId": "297784",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "mateo-pellegrino",
+    "name": "Mateo Pellegrino",
+    "sport": "Football",
+    "country": "Argentina",
+    "club": "Fiorentina",
+    "wikidataId": "Q106308522",
+    "espnId": "312757",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "alieu-njie",
+    "name": "Alieu Njie",
+    "sport": "Football",
+    "country": "Sweden",
+    "club": "Fiorentina",
+    "wikidataId": "Q130361236",
+    "espnId": "367743",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "franco-mastantuono",
+    "name": "Franco Mastantuono",
+    "sport": "Football",
+    "country": "Argentina",
+    "club": "Fiorentina",
+    "wikidataId": "Q123289726",
+    "espnId": "376473",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "federico-croci",
+    "name": "Federico Croci",
+    "sport": "Football",
+    "country": "Italy",
+    "club": "Fiorentina",
+    "wikidataId": "Q140065551",
+    "espnId": "422953",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "brando-mazzeo",
+    "name": "Brando Mazzeo",
+    "sport": "Football",
+    "country": "Unknown",
+    "club": "Fiorentina",
+    "wikidataId": null,
+    "espnId": "3118047",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "matteo-pisseri",
+    "name": "Matteo Pisseri",
+    "sport": "Football",
+    "country": "Italy",
+    "club": "Frosinone",
+    "wikidataId": "Q6789691",
+    "espnId": "198150",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "sebastiano-desplanches",
+    "name": "Sebastiano Desplanches",
+    "sport": "Football",
+    "country": "Italy",
+    "club": "Frosinone",
+    "wikidataId": "Q119377811",
+    "espnId": "323108",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "lorenzo-palmisani",
+    "name": "Lorenzo Palmisani",
+    "sport": "Football",
+    "country": "Italy",
+    "club": "Frosinone",
+    "wikidataId": "Q124344630",
+    "espnId": "325056",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "kevin-akpoguma",
+    "name": "Kevin Akpoguma",
+    "sport": "Football",
+    "country": "Nigeria",
+    "club": "Frosinone",
+    "wikidataId": "Q982975",
+    "espnId": "177652",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "aleksa-terzic",
+    "name": "Aleksa Terzic",
+    "sport": "Football",
+    "country": "Serbia",
+    "club": "Frosinone",
+    "wikidataId": "Q55713818",
+    "espnId": "260005",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "ilario-monterisi",
+    "name": "Ilario Monterisi",
+    "sport": "Football",
+    "country": "Italy",
+    "club": "Frosinone",
+    "wikidataId": "Q113451304",
+    "espnId": "300001",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "anthony-oyono",
+    "name": "Anthony Oyono",
+    "sport": "Football",
+    "country": "Gabon",
+    "club": "Frosinone",
+    "wikidataId": "Q106266670",
+    "espnId": "315213",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "wisdom-amey",
+    "name": "Wisdom Amey",
+    "sport": "Football",
+    "country": "Italy",
+    "club": "Frosinone",
+    "wikidataId": "Q106823739",
+    "espnId": "318394",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "giorgio-cittadini",
+    "name": "Giorgio Cittadini",
+    "sport": "Football",
+    "country": "Italy",
+    "club": "Frosinone",
+    "wikidataId": "Q110493351",
+    "espnId": "333598",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "enzo-tchato",
+    "name": "Enzo Tchato",
+    "sport": "Football",
+    "country": "Cameroon",
+    "club": "Frosinone",
+    "wikidataId": "Q113469390",
+    "espnId": "334986",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "gabriele-bracaglia",
+    "name": "Gabriele Bracaglia",
+    "sport": "Football",
+    "country": "Italy",
+    "club": "Frosinone",
+    "wikidataId": "Q131357489",
+    "espnId": "346974",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "gabriele-calvani",
+    "name": "Gabriele Calvani",
+    "sport": "Football",
+    "country": "Italy",
+    "club": "Frosinone",
+    "wikidataId": "Q137598926",
+    "espnId": "352751",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "omar-fayed",
+    "name": "Omar Fayed",
+    "sport": "Football",
+    "country": "Egypt",
+    "club": "Frosinone",
+    "wikidataId": "Q121509768",
+    "espnId": "368011",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "florian-grillitsch",
+    "name": "Florian Grillitsch",
+    "sport": "Football",
+    "country": "Austria",
+    "club": "Frosinone",
+    "wikidataId": "Q20752635",
+    "espnId": "219304",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "giacomo-calo",
+    "name": "Giacomo Calo",
+    "sport": "Football",
+    "country": "Italy",
+    "club": "Frosinone",
+    "wikidataId": "Q28729626",
+    "espnId": "236038",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "romano-schmid",
+    "name": "Romano Schmid",
+    "sport": "Football",
+    "country": "Austria",
+    "club": "Frosinone",
+    "wikidataId": "Q30080273",
+    "espnId": "238296",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "ben-lhassine-kone",
+    "name": "Ben Lhassine Kone",
+    "sport": "Football",
+    "country": "Ivory Coast",
+    "club": "Frosinone",
+    "wikidataId": "Q59914746",
+    "espnId": "268870",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "francesco-gelli",
+    "name": "Francesco Gelli",
+    "sport": "Football",
+    "country": "Italy",
+    "club": "Frosinone",
+    "wikidataId": "Q87758056",
+    "espnId": "308276",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "anouar-el-azzouzi",
+    "name": "Anouar El Azzouzi",
+    "sport": "Football",
+    "country": "Morocco",
+    "club": "Frosinone",
+    "wikidataId": "Q110494907",
+    "espnId": "324433",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "patrizio-masini",
+    "name": "Patrizio Masini",
+    "sport": "Football",
+    "country": "Italy",
+    "club": "Frosinone",
+    "wikidataId": "Q108691113",
+    "espnId": "346840",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "luis-hasa",
+    "name": "Luis Hasa",
+    "sport": "Football",
+    "country": "Italy",
+    "club": "Frosinone",
+    "wikidataId": "Q120491938",
+    "espnId": "364685",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "matteo-cichella",
+    "name": "Matteo Cichella",
+    "sport": "Football",
+    "country": "Italy",
+    "club": "Frosinone",
+    "wikidataId": "Q137605956",
+    "espnId": "388779",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "alessio-zerbin",
+    "name": "Alessio Zerbin",
+    "sport": "Football",
+    "country": "Italy",
+    "club": "Frosinone",
+    "wikidataId": "Q60734883",
+    "espnId": "252447",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "tomas-bobcek",
+    "name": "Tomas Bobcek",
+    "sport": "Football",
+    "country": "Slovakia",
+    "club": "Frosinone",
+    "wikidataId": "Q64929968",
+    "espnId": "306390",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "antonio-raimondo",
+    "name": "Antonio Raimondo",
+    "sport": "Football",
+    "country": "Italy",
+    "club": "Frosinone",
+    "wikidataId": "Q107999124",
+    "espnId": "319265",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "daniel-birligea",
+    "name": "Daniel Birligea",
+    "sport": "Football",
+    "country": "Romania",
+    "club": "Frosinone",
+    "wikidataId": "Q106542058",
+    "espnId": "335061",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "seydou-fini",
+    "name": "Seydou Fini",
+    "sport": "Football",
+    "country": "Italy",
+    "club": "Frosinone",
+    "wikidataId": "Q123176679",
+    "espnId": "347409",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "fares-ghedjemis",
+    "name": "Farès Ghedjemis",
+    "sport": "Football",
+    "country": "Algeria",
+    "club": "Frosinone",
+    "wikidataId": "Q124151324",
+    "espnId": "356536",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "giorgi-kvernadze",
+    "name": "Giorgi Kvernadze",
+    "sport": "Football",
+    "country": "Georgia",
+    "club": "Frosinone",
+    "wikidataId": "Q121778208",
+    "espnId": "360714",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "justin-bijlow",
+    "name": "Justin Bijlow",
+    "sport": "Football",
+    "country": "Netherlands",
+    "club": "Genoa",
+    "wikidataId": "Q36318897",
+    "espnId": "205653",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "daniele-sommariva",
+    "name": "Daniele Sommariva",
+    "sport": "Football",
+    "country": "Italy",
+    "club": "Genoa",
+    "wikidataId": "Q64009408",
+    "espnId": "210391",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "franz-stolz",
+    "name": "Franz Stolz",
+    "sport": "Football",
+    "country": "Austria",
+    "club": "Genoa",
+    "wikidataId": "Q64224732",
+    "espnId": "341773",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "rendijs-mihelsons",
+    "name": "Rendijs Mihelsons",
+    "sport": "Football",
+    "country": "Latvia",
+    "club": "Genoa",
+    "wikidataId": "Q141959989",
+    "espnId": "416531",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "stefano-sabelli",
+    "name": "Stefano Sabelli",
+    "sport": "Football",
+    "country": "Italy",
+    "club": "Genoa",
+    "wikidataId": "Q7606487",
+    "espnId": "177862",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "kingsley-ehizibue",
+    "name": "Kingsley Ehizibue",
+    "sport": "Football",
+    "country": "Netherlands",
+    "club": "Genoa",
+    "wikidataId": "Q18426157",
+    "espnId": "212476",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "johan-vasquez",
+    "name": "Johan Vásquez",
+    "sport": "Football",
+    "country": "Mexico",
+    "club": "Genoa",
+    "wikidataId": "Q9012371",
+    "espnId": "259975",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "cody-drameh",
+    "name": "Cody Drameh",
+    "sport": "Football",
+    "country": "England",
+    "club": "Genoa",
+    "wikidataId": "Q98815258",
+    "espnId": "279786",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "leo-østigard",
+    "name": "Leo Østigard",
+    "sport": "Football",
+    "country": "Norway",
+    "club": "Genoa",
+    "wikidataId": "Q30330390",
+    "espnId": "281736",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "mario-mitaj",
+    "name": "Mario Mitaj",
+    "sport": "Football",
+    "country": "Albania",
+    "club": "Genoa",
+    "wikidataId": "Q100271093",
+    "espnId": "306935",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "sebastian-otoa",
+    "name": "Sebastian Otoa",
+    "sport": "Football",
+    "country": "Denmark",
+    "club": "Genoa",
+    "wikidataId": "Q114390965",
+    "espnId": "350205",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "alessandro-marcandalli",
+    "name": "Alessandro Marcandalli",
+    "sport": "Football",
+    "country": "Italy",
+    "club": "Genoa",
+    "wikidataId": "Q125925137",
+    "espnId": "364761",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "david-puczka",
+    "name": "David Puczka",
+    "sport": "Football",
+    "country": "Austria",
+    "club": "Genoa",
+    "wikidataId": "Q118347581",
+    "espnId": "386505",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "mamedi-doucoure",
+    "name": "Mamedi Doucouré",
+    "sport": "Football",
+    "country": "France",
+    "club": "Genoa",
+    "wikidataId": "Q140855675",
+    "espnId": "419268",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "lukas-klisys",
+    "name": "Lukas Klisys",
+    "sport": "Football",
+    "country": "Lithuania",
+    "club": "Genoa",
+    "wikidataId": "Q141960049",
+    "espnId": "421761",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "marcelo-vaz",
+    "name": "Marcelo Vaz",
+    "sport": "Football",
+    "country": "Unknown",
+    "club": "Genoa",
+    "wikidataId": "Q140855677",
+    "espnId": "3098553",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "djibril-sow",
+    "name": "Djibril Sow",
+    "sport": "Football",
+    "country": "Switzerland",
+    "club": "Genoa",
+    "wikidataId": "Q27995699",
+    "espnId": "222446",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "hamed-traore",
+    "name": "Hamed Traoré",
+    "sport": "Football",
+    "country": "Ivory Coast",
+    "club": "Genoa",
+    "wikidataId": "Q43559571",
+    "espnId": "257058",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "morten-frendrup",
+    "name": "Morten Frendrup",
+    "sport": "Football",
+    "country": "Denmark",
+    "club": "Genoa",
+    "wikidataId": "Q52158000",
+    "espnId": "270884",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "tommaso-baldanzi",
+    "name": "Tommaso Baldanzi",
+    "sport": "Football",
+    "country": "Italy",
+    "club": "Genoa",
+    "wikidataId": "Q108188237",
+    "espnId": "309518",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "mikael-ellertsson",
+    "name": "Mikael Ellertsson",
+    "sport": "Football",
+    "country": "Iceland",
+    "club": "Genoa",
+    "wikidataId": null,
+    "espnId": "324256",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "alexsandro-amorim",
+    "name": "Alexsandro Amorim",
+    "sport": "Football",
+    "country": "Brazil",
+    "club": "Genoa",
+    "wikidataId": "Q135395465",
+    "espnId": "358445",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "gael-lafont",
+    "name": "Gaël Lafont",
+    "sport": "Football",
+    "country": "France",
+    "club": "Genoa",
+    "wikidataId": "Q125522252",
+    "espnId": "383999",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "ethan-meichtry",
+    "name": "Ethan Meichtry",
+    "sport": "Football",
+    "country": "Switzerland",
+    "club": "Genoa",
+    "wikidataId": "Q138328477",
+    "espnId": "406191",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "samuel-wiafe",
+    "name": "Samuel Wiafe",
+    "sport": "Football",
+    "country": "Italy",
+    "club": "Genoa",
+    "wikidataId": "Q139244033",
+    "espnId": "418840",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "stephan-el-shaarawy",
+    "name": "Stephan El Shaarawy",
+    "sport": "Football",
+    "country": "Italy",
+    "club": "Genoa",
+    "wikidataId": "Q12984",
+    "espnId": "130036",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "junior-messias",
+    "name": "Junior Messias",
+    "sport": "Football",
+    "country": "Brazil",
+    "club": "Genoa",
+    "wikidataId": "Q69691627",
+    "espnId": "261054",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "milutin-osmajic",
+    "name": "Milutin Osmajic",
+    "sport": "Football",
+    "country": "Montenegro",
+    "club": "Genoa",
+    "wikidataId": "Q57315517",
+    "espnId": "275444",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "lorenzo-colombo",
+    "name": "Lorenzo Colombo",
+    "sport": "Football",
+    "country": "Italy",
+    "club": "Genoa",
+    "wikidataId": "Q64896366",
+    "espnId": "297220",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "elias-havel",
+    "name": "Elias Havel",
+    "sport": "Football",
+    "country": "Austria",
+    "club": "Genoa",
+    "wikidataId": "Q105591986",
+    "espnId": "329489",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "lorenzo-venturino",
+    "name": "Lorenzo Venturino",
+    "sport": "Football",
+    "country": "Italy",
+    "club": "Genoa",
+    "wikidataId": "Q131796025",
+    "espnId": "389431",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "joi-nuredini",
+    "name": "Joi Nuredini",
+    "sport": "Football",
+    "country": "Albania",
+    "club": "Genoa",
+    "wikidataId": "Q137807910",
+    "espnId": "401482",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "robinho-junior",
+    "name": "Robinho Junior",
+    "sport": "Football",
+    "country": "Brazil",
+    "club": "Genoa",
+    "wikidataId": "Q131693296",
+    "espnId": "407480",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "raffaele-di-gennaro",
+    "name": "Raffaele Di Gennaro",
+    "sport": "Football",
+    "country": "Italy",
+    "club": "Internazionale",
+    "wikidataId": "Q13101126",
+    "espnId": "181322",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "ivan-provedel",
+    "name": "Ivan Provedel",
+    "sport": "Football",
+    "country": "Italy",
+    "club": "Internazionale",
+    "wikidataId": "Q18600395",
+    "espnId": "181836",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "josep-martinez",
+    "name": "Josep Martínez",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "Internazionale",
+    "wikidataId": "Q63384393",
+    "espnId": "240533",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "alain-taho",
+    "name": "Alain Taho",
+    "sport": "Football",
+    "country": "Albania",
+    "club": "Internazionale",
+    "wikidataId": "Q140472027",
+    "espnId": "400734",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "john-stones",
+    "name": "John Stones",
+    "sport": "Football",
+    "country": "England",
+    "club": "Internazionale",
+    "wikidataId": "Q2025900",
+    "espnId": "157974",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "federico-dimarco",
+    "name": "Federico Dimarco",
+    "sport": "Football",
+    "country": "Italy",
+    "club": "Internazionale",
+    "wikidataId": "Q20204829",
+    "espnId": "194748",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "manuel-akanji",
+    "name": "Manuel Akanji",
+    "sport": "Football",
+    "country": "Switzerland",
+    "club": "Internazionale",
+    "wikidataId": "Q19938984",
+    "espnId": "214562",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "benjamin-pavard",
+    "name": "Benjamin Pavard",
+    "sport": "Football",
+    "country": "France",
+    "club": "Internazionale",
+    "wikidataId": "Q19599124",
+    "espnId": "215378",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "alessandro-bastoni",
+    "name": "Alessandro Bastoni",
+    "sport": "Football",
+    "country": "Italy",
+    "club": "Internazionale",
+    "wikidataId": "Q28561068",
+    "espnId": "249280",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "yann-bisseck",
+    "name": "Yann Bisseck",
+    "sport": "Football",
+    "country": "Germany",
+    "club": "Internazionale",
+    "wikidataId": "Q43769705",
+    "espnId": "266660",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "djed-spence",
+    "name": "Djed Spence",
+    "sport": "Football",
+    "country": "England",
+    "club": "Internazionale",
+    "wikidataId": "Q56222532",
+    "espnId": "267711",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "carlos-augusto",
+    "name": "Carlos Augusto",
+    "sport": "Football",
+    "country": "Brazil",
+    "club": "Internazionale",
+    "wikidataId": "Q819016",
+    "espnId": "271769",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "leon-jakirovic",
+    "name": "Leon Jakirovic",
+    "sport": "Football",
+    "country": "Croatia",
+    "club": "Internazionale",
+    "wikidataId": "Q126041528",
+    "espnId": "384534",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "francesco-stante",
+    "name": "Francesco Stante",
+    "sport": "Football",
+    "country": "Italy",
+    "club": "Internazionale",
+    "wikidataId": "Q141495843",
+    "espnId": "387837",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "leonardo-bovio",
+    "name": "Leonardo Bovio",
+    "sport": "Football",
+    "country": "Italy",
+    "club": "Internazionale",
+    "wikidataId": "Q142063297",
+    "espnId": "403808",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "mattia-marello",
+    "name": "Mattia Marello",
+    "sport": "Football",
+    "country": "Italy",
+    "club": "Internazionale",
+    "wikidataId": null,
+    "espnId": "412245",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "henrikh-mkhitaryan",
+    "name": "Henrikh Mkhitaryan",
+    "sport": "Football",
+    "country": "Armenia",
+    "club": "Internazionale",
+    "wikidataId": "Q196219",
+    "espnId": "147625",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "hakan-calhanoglu",
+    "name": "Hakan Çalhanoglu",
+    "sport": "Football",
+    "country": "Türkiye",
+    "club": "Internazionale",
+    "wikidataId": "Q763465",
+    "espnId": "170785",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "piotr-zielinski",
+    "name": "Piotr Zielinski",
+    "sport": "Football",
+    "country": "Poland",
+    "club": "Internazionale",
+    "wikidataId": "Q7197034",
+    "espnId": "177782",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "curtis-jones",
+    "name": "Curtis Jones",
+    "sport": "Football",
+    "country": "England",
+    "club": "Internazionale",
+    "wikidataId": "Q59913917",
+    "espnId": "190257",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "aleksandar-stankovic",
+    "name": "Aleksandar Stankovic",
+    "sport": "Football",
+    "country": "Serbia",
+    "club": "Internazionale",
+    "wikidataId": "Q18421601",
+    "espnId": "240109",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "andy-diouf",
+    "name": "Andy Diouf",
+    "sport": "Football",
+    "country": "France",
+    "club": "Internazionale",
+    "wikidataId": "Q106776925",
+    "espnId": "319167",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "petar-sucic",
+    "name": "Petar Sucic",
+    "sport": "Football",
+    "country": "Croatia",
+    "club": "Internazionale",
+    "wikidataId": "Q120907522",
+    "espnId": "341494",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "leonardo-bovo",
+    "name": "Leonardo Bovo",
+    "sport": "Football",
+    "country": "Italy",
+    "club": "Internazionale",
+    "wikidataId": "Q137260561",
+    "espnId": "409052",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "luis-henrique",
+    "name": "Luis Henrique",
+    "sport": "Football",
+    "country": "Brazil",
+    "club": "Internazionale",
+    "wikidataId": "Q85782624",
+    "espnId": "286369",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "ange-yoan-bonny",
+    "name": "Ange-Yoan Bonny",
+    "sport": "Football",
+    "country": "Ivory Coast",
+    "club": "Internazionale",
+    "wikidataId": "Q101067809",
+    "espnId": "309185",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "pio-esposito",
+    "name": "Pio Esposito",
+    "sport": "Football",
+    "country": "Italy",
+    "club": "Internazionale",
+    "wikidataId": "Q136813682",
+    "espnId": "362674",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "matteo-lavelli",
+    "name": "Matteo Lavelli",
+    "sport": "Football",
+    "country": "Italy",
+    "club": "Internazionale",
+    "wikidataId": "Q137698750",
+    "espnId": "402778",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "mattia-mosconi",
+    "name": "Mattia Mosconi",
+    "sport": "Football",
+    "country": "Italy",
+    "club": "Internazionale",
+    "wikidataId": "Q126292799",
+    "espnId": "409051",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "jamal-iddrissou",
+    "name": "Jamal Iddrissou",
+    "sport": "Football",
+    "country": "Italy",
+    "club": "Internazionale",
+    "wikidataId": "Q140467410",
+    "espnId": "410613",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "carlo-pinsoglio",
+    "name": "Carlo Pinsoglio",
+    "sport": "Football",
+    "country": "Italy",
+    "club": "Juventus",
+    "wikidataId": "Q2742115",
+    "espnId": "121036",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "neto",
+    "name": "Neto",
+    "sport": "Football",
+    "country": "Brazil",
+    "club": "Juventus",
+    "wikidataId": "Q892981",
+    "espnId": "138398",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "guglielmo-vicario",
+    "name": "Guglielmo Vicario",
+    "sport": "Football",
+    "country": "Italy",
+    "club": "Juventus",
+    "wikidataId": "Q44083681",
+    "espnId": "204082",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "kamil-grabara",
+    "name": "Kamil Grabara",
+    "sport": "Football",
+    "country": "Poland",
+    "club": "Juventus",
+    "wikidataId": "Q56441182",
+    "espnId": "259474",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "riccardo-radu",
+    "name": "Riccardo Radu",
+    "sport": "Football",
+    "country": "Romania",
+    "club": "Juventus",
+    "wikidataId": null,
+    "espnId": "421739",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "juan-cabal",
+    "name": "Juan Cabal",
+    "sport": "Football",
+    "country": "Colombia",
+    "club": "Juventus",
+    "wikidataId": "Q104820962",
+    "espnId": "24412",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "daniele-rugani",
+    "name": "Daniele Rugani",
+    "sport": "Football",
+    "country": "Italy",
+    "club": "Juventus",
+    "wikidataId": "Q15830919",
+    "espnId": "181673",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "jhon-lucumi",
+    "name": "Jhon Lucumí",
+    "sport": "Football",
+    "country": "Colombia",
+    "club": "Juventus",
+    "wikidataId": "Q21573188",
+    "espnId": "227697",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "lloyd-kelly",
+    "name": "Lloyd Kelly",
+    "sport": "Football",
+    "country": "England",
+    "club": "Juventus",
+    "wikidataId": "Q35851317",
+    "espnId": "243787",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "bremer",
+    "name": "Bremer",
+    "sport": "Football",
+    "country": "Brazil",
+    "club": "Juventus",
+    "wikidataId": "Q16860394",
+    "espnId": "258307",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "zeki-celik",
+    "name": "Zeki Çelik",
+    "sport": "Football",
+    "country": "Türkiye",
+    "club": "Juventus",
+    "wikidataId": "Q50628268",
+    "espnId": "271873",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "pierre-kalulu",
+    "name": "Pierre Kalulu",
+    "sport": "Football",
+    "country": "France",
+    "club": "Juventus",
+    "wikidataId": "Q98815671",
+    "espnId": "290129",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "andrea-cambiaso",
+    "name": "Andrea Cambiaso",
+    "sport": "Football",
+    "country": "Italy",
+    "club": "Juventus",
+    "wikidataId": "Q69656941",
+    "espnId": "308029",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "federico-gatti",
+    "name": "Federico Gatti",
+    "sport": "Football",
+    "country": "Italy",
+    "club": "Juventus",
+    "wikidataId": "Q108491198",
+    "espnId": "323147",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "manuel-locatelli",
+    "name": "Manuel Locatelli",
+    "sport": "Football",
+    "country": "Italy",
+    "club": "Juventus",
+    "wikidataId": "Q23899393",
+    "espnId": "217538",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "weston-mckennie",
+    "name": "Weston McKennie",
+    "sport": "Football",
+    "country": "USA",
+    "club": "Juventus",
+    "wikidataId": "Q29998966",
+    "espnId": "256715",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "teun-koopmeiners",
+    "name": "Teun Koopmeiners",
+    "sport": "Football",
+    "country": "Netherlands",
+    "club": "Juventus",
+    "wikidataId": "Q39498277",
+    "espnId": "258968",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "khephren-thuram",
+    "name": "Khéphren Thuram",
+    "sport": "Football",
+    "country": "France",
+    "club": "Juventus",
+    "wikidataId": "Q58465451",
+    "espnId": "283139",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "pape-matar-sarr",
+    "name": "Pape Matar Sarr",
+    "sport": "Football",
+    "country": "Senegal",
+    "club": "Juventus",
+    "wikidataId": "Q104877690",
+    "espnId": "297337",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "douglas-luiz",
+    "name": "Douglas Luiz",
+    "sport": "Football",
+    "country": "Brazil",
+    "club": "Juventus",
+    "wikidataId": "Q28363823",
+    "espnId": "320074",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "filippo-pagnucco",
+    "name": "Filippo Pagnucco",
+    "sport": "Football",
+    "country": "Italy",
+    "club": "Juventus",
+    "wikidataId": "Q141494385",
+    "espnId": "387434",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "augusto-owusu",
+    "name": "Augusto Owusu",
+    "sport": "Football",
+    "country": "Italy",
+    "club": "Juventus",
+    "wikidataId": "Q140265080",
+    "espnId": "397258",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "stefano-turco",
+    "name": "Stefano Turco",
+    "sport": "Football",
+    "country": "Italy",
+    "club": "Juventus",
+    "wikidataId": "Q140265367",
+    "espnId": "405623",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "grady-makiobo-makiobo",
+    "name": "Grady Makiobo Makiobo",
+    "sport": "Football",
+    "country": "Unknown",
+    "club": "Juventus",
+    "wikidataId": null,
+    "espnId": "3121500",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "arkadiusz-milik",
+    "name": "Arkadiusz Milik",
+    "sport": "Football",
+    "country": "Poland",
+    "club": "Juventus",
+    "wikidataId": "Q137231",
+    "espnId": "179359",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "jeremie-boga",
+    "name": "Jérémie Boga",
+    "sport": "Football",
+    "country": "Ivory Coast",
+    "club": "Juventus",
+    "wikidataId": "Q20925240",
+    "espnId": "206153",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "randal-kolo-muani",
+    "name": "Randal Kolo Muani",
+    "sport": "Football",
+    "country": "France",
+    "club": "Juventus",
+    "wikidataId": "Q59655998",
+    "espnId": "252971",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "edon-zhegrova",
+    "name": "Edon Zhegrova",
+    "sport": "Football",
+    "country": "Kosovo",
+    "club": "Juventus",
+    "wikidataId": "Q42303600",
+    "espnId": "260300",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "nick-woltemade",
+    "name": "Nick Woltemade",
+    "sport": "Football",
+    "country": "Germany",
+    "club": "Juventus",
+    "wikidataId": "Q84158344",
+    "espnId": "298349",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "francisco-conceicao",
+    "name": "Francisco Conceição",
+    "sport": "Football",
+    "country": "Portugal",
+    "club": "Juventus",
+    "wikidataId": "Q99617367",
+    "espnId": "312659",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "justin-oboavwoduo",
+    "name": "Justin Oboavwoduo",
+    "sport": "Football",
+    "country": "England",
+    "club": "Juventus",
+    "wikidataId": "Q118571544",
+    "espnId": "349101",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "kenan-yildiz",
+    "name": "Kenan Yildiz",
+    "sport": "Football",
+    "country": "Türkiye",
+    "club": "Juventus",
+    "wikidataId": "Q113184832",
+    "espnId": "366509",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "jeff-ekhator",
+    "name": "Jeff Ekhator",
+    "sport": "Football",
+    "country": "Italy",
+    "club": "Juventus",
+    "wikidataId": "Q128895710",
+    "espnId": "388606",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "kerim-alajbegovic",
+    "name": "Kerim Alajbegovic",
+    "sport": "Football",
+    "country": "Bosnia and Herzegovina",
+    "club": "Juventus",
+    "wikidataId": "Q130741313",
+    "espnId": "391034",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "destiny-elimoghale",
+    "name": "Destiny Elimoghale",
+    "sport": "Football",
+    "country": "Italy",
+    "club": "Juventus",
+    "wikidataId": "Q135991982",
+    "espnId": "404034",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "arman-durmisi",
+    "name": "Arman Durmiši",
+    "sport": "Football",
+    "country": "Unknown",
+    "club": "Juventus",
+    "wikidataId": "Q133307538",
+    "espnId": "3102531",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "antonio-stefano-merola",
+    "name": "Antonio Stefano Merola",
+    "sport": "Football",
+    "country": "Unknown",
+    "club": "Juventus",
+    "wikidataId": null,
+    "espnId": "3129035",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "christos-mandas",
+    "name": "Christos Mandas",
+    "sport": "Football",
+    "country": "Greece",
+    "club": "Lazio",
+    "wikidataId": "Q47088449",
+    "espnId": "265140",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "alessio-furlanetto",
+    "name": "Alessio Furlanetto",
+    "sport": "Football",
+    "country": "Italy",
+    "club": "Lazio",
+    "wikidataId": "Q130545737",
+    "espnId": "288361",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "davide-renzetti",
+    "name": "Davide Renzetti",
+    "sport": "Football",
+    "country": "Italy",
+    "club": "Lazio",
+    "wikidataId": "Q130545762",
+    "espnId": "359647",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "edoardo-motta",
+    "name": "Edoardo Motta",
+    "sport": "Football",
+    "country": "Italy",
+    "club": "Lazio",
+    "wikidataId": "Q137906799",
+    "espnId": "367320",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "adam-marusic",
+    "name": "Adam Marusic",
+    "sport": "Football",
+    "country": "Montenegro",
+    "club": "Lazio",
+    "wikidataId": "Q16234793",
+    "espnId": "218105",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "alfonso-pedraza",
+    "name": "Alfonso Pedraza",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "Lazio",
+    "wikidataId": "Q19871936",
+    "espnId": "218439",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "danilho-doekhi",
+    "name": "Danilho Doekhi",
+    "sport": "Football",
+    "country": "Netherlands",
+    "club": "Lazio",
+    "wikidataId": "Q23817858",
+    "espnId": "233622",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "luca-pellegrini",
+    "name": "Luca Pellegrini",
+    "sport": "Football",
+    "country": "Italy",
+    "club": "Lazio",
+    "wikidataId": "Q1337445",
+    "espnId": "251144",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "diogo-leite",
+    "name": "Diogo Leite",
+    "sport": "Football",
+    "country": "Portugal",
+    "club": "Lazio",
+    "wikidataId": "Q38218627",
+    "espnId": "258910",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "nuno-tavares",
+    "name": "Nuno Tavares",
+    "sport": "Football",
+    "country": "Portugal",
+    "club": "Lazio",
+    "wikidataId": "Q60676459",
+    "espnId": "288901",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "josip-sutalo",
+    "name": "Josip Sutalo",
+    "sport": "Football",
+    "country": "Croatia",
+    "club": "Lazio",
+    "wikidataId": "Q98592909",
+    "espnId": "305552",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "romano-floriani",
+    "name": "Romano Floriani",
+    "sport": "Football",
+    "country": "Italy",
+    "club": "Lazio",
+    "wikidataId": "Q105268643",
+    "espnId": "330041",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "oliver-provstgaard",
+    "name": "Oliver Provstgaard",
+    "sport": "Football",
+    "country": "Denmark",
+    "club": "Lazio",
+    "wikidataId": "Q113787260",
+    "espnId": "333311",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "filipe-bordon",
+    "name": "Filipe Bordon",
+    "sport": "Football",
+    "country": "Brazil",
+    "club": "Lazio",
+    "wikidataId": "Q130416078",
+    "espnId": "359380",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "ricardo-bordon",
+    "name": "Ricardo Bordon",
+    "sport": "Football",
+    "country": "Unknown",
+    "club": "Lazio",
+    "wikidataId": "Q141321327",
+    "espnId": "3127847",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "danilo-cataldi",
+    "name": "Danilo Cataldi",
+    "sport": "Football",
+    "country": "Italy",
+    "club": "Lazio",
+    "wikidataId": "Q15951287",
+    "espnId": "178627",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "mattia-zaccagni",
+    "name": "Mattia Zaccagni",
+    "sport": "Football",
+    "country": "Italy",
+    "club": "Lazio",
+    "wikidataId": "Q28968068",
+    "espnId": "204669",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "manuel-lazzari",
+    "name": "Manuel Lazzari",
+    "sport": "Football",
+    "country": "Italy",
+    "club": "Lazio",
+    "wikidataId": "Q29558961",
+    "espnId": "241430",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "davide-frattesi",
+    "name": "Davide Frattesi",
+    "sport": "Football",
+    "country": "Italy",
+    "club": "Lazio",
+    "wikidataId": "Q55366763",
+    "espnId": "250850",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "kenneth-taylor",
+    "name": "Kenneth Taylor",
+    "sport": "Football",
+    "country": "Netherlands",
+    "club": "Lazio",
+    "wikidataId": "Q57457130",
+    "espnId": "282228",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "nicolo-rovella",
+    "name": "Nicolò Rovella",
+    "sport": "Football",
+    "country": "Italy",
+    "club": "Lazio",
+    "wikidataId": "Q74105143",
+    "espnId": "285969",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "fisayo-dele-bashiru",
+    "name": "Fisayo Dele-Bashiru",
+    "sport": "Football",
+    "country": "Nigeria",
+    "club": "Lazio",
+    "wikidataId": "Q98959093",
+    "espnId": "295515",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "reda-belahyane",
+    "name": "Reda Belahyane",
+    "sport": "Football",
+    "country": "Morocco",
+    "club": "Lazio",
+    "wikidataId": "Q116972162",
+    "espnId": "345323",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "adrian-przyborek",
+    "name": "Adrian Przyborek",
+    "sport": "Football",
+    "country": "Poland",
+    "club": "Lazio",
+    "wikidataId": "Q121549185",
+    "espnId": "364224",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "valerio-farcomeni",
+    "name": "Valerio Farcomeni",
+    "sport": "Football",
+    "country": "Italy",
+    "club": "Lazio",
+    "wikidataId": "Q140855687",
+    "espnId": "411164",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "bruno-galassi",
+    "name": "Bruno Galassi",
+    "sport": "Football",
+    "country": "Unknown",
+    "club": "Lazio",
+    "wikidataId": "Q140820429",
+    "espnId": "3102821",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "albert-gudmundsson",
+    "name": "Albert Gudmundsson",
+    "sport": "Football",
+    "country": "Iceland",
+    "club": "Lazio",
+    "wikidataId": "Q21171299",
+    "espnId": "224044",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "andrea-pinamonti",
+    "name": "Andrea Pinamonti",
+    "sport": "Football",
+    "country": "Italy",
+    "club": "Lazio",
+    "wikidataId": "Q27981508",
+    "espnId": "239086",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "gustav-isaksen",
+    "name": "Gustav Isaksen",
+    "sport": "Football",
+    "country": "Denmark",
+    "club": "Lazio",
+    "wikidataId": "Q70007561",
+    "espnId": "291550",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "matteo-cancellieri",
+    "name": "Matteo Cancellieri",
+    "sport": "Football",
+    "country": "Italy",
+    "club": "Lazio",
+    "wikidataId": "Q108312337",
+    "espnId": "308944",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "tijjani-noslin",
+    "name": "Tijjani Noslin",
+    "sport": "Football",
+    "country": "Netherlands",
+    "club": "Lazio",
+    "wikidataId": "Q108783669",
+    "espnId": "323113",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "federico-serra",
+    "name": "Federico Serra",
+    "sport": "Football",
+    "country": "Italy",
+    "club": "Lazio",
+    "wikidataId": "Q28976413",
+    "espnId": "399454",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "wladimiro-falcone",
+    "name": "Wladimiro Falcone",
+    "sport": "Football",
+    "country": "Italy",
+    "club": "Lecce",
+    "wikidataId": "Q22004248",
+    "espnId": "177812",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "marco-bleve",
+    "name": "Marco Bleve",
+    "sport": "Football",
+    "country": "Italy",
+    "club": "Lecce",
+    "wikidataId": "Q31762810",
+    "espnId": "192570",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "alexandru-borbei",
+    "name": "Alexandru Borbei",
+    "sport": "Football",
+    "country": "Romania",
+    "club": "Lecce",
+    "wikidataId": "Q99432331",
+    "espnId": "308318",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "plamen-penev",
+    "name": "Plamen Penev",
+    "sport": "Football",
+    "country": "Bulgaria",
+    "club": "Lecce",
+    "wikidataId": "Q10544517",
+    "espnId": "409073",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "christian-lupo",
+    "name": "Christian Lupo",
+    "sport": "Football",
+    "country": "Italy",
+    "club": "Lecce",
+    "wikidataId": "Q140128115",
+    "espnId": "422962",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "antonino-gallo",
+    "name": "Antonino Gallo",
+    "sport": "Football",
+    "country": "Italy",
+    "club": "Lecce",
+    "wikidataId": "Q66382853",
+    "espnId": "277441",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "corrie-ndaba",
+    "name": "Corrie Ndaba",
+    "sport": "Football",
+    "country": "England",
+    "club": "Lecce",
+    "wikidataId": "Q98930014",
+    "espnId": "287673",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "jamil-siebert",
+    "name": "Jamil Siebert",
+    "sport": "Football",
+    "country": "Germany",
+    "club": "Lecce",
+    "wikidataId": "Q99646038",
+    "espnId": "307391",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "kialonda-gaspar",
+    "name": "Kialonda Gaspar",
+    "sport": "Football",
+    "country": "Angola",
+    "club": "Lecce",
+    "wikidataId": "Q109116256",
+    "espnId": "318604",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "danilo-veiga",
+    "name": "Danilo Veiga",
+    "sport": "Football",
+    "country": "Portugal",
+    "club": "Lecce",
+    "wikidataId": "Q114007856",
+    "espnId": "344844",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "gaby-jean",
+    "name": "Gaby Jean",
+    "sport": "Football",
+    "country": "France",
+    "club": "Lecce",
+    "wikidataId": "Q113389170",
+    "espnId": "346283",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "ali-dembele",
+    "name": "Ali Dembélé",
+    "sport": "Football",
+    "country": "France",
+    "club": "Lecce",
+    "wikidataId": "Q129167404",
+    "espnId": "356576",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "tiago-gabriel",
+    "name": "Tiago Gabriel",
+    "sport": "Football",
+    "country": "Portugal",
+    "club": "Lecce",
+    "wikidataId": "Q130453642",
+    "espnId": "379865",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "elijah-scott",
+    "name": "Elijah Scott",
+    "sport": "Football",
+    "country": "Germany",
+    "club": "Lecce",
+    "wikidataId": "Q128430948",
+    "espnId": "399632",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "marlon-nnamdi-ubani",
+    "name": "Marlon Nnamdi Ubani",
+    "sport": "Football",
+    "country": "Unknown",
+    "club": "Lecce",
+    "wikidataId": "Q135424878",
+    "espnId": "3115809",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "mohamed-kaba",
+    "name": "Mohamed Kaba",
+    "sport": "Football",
+    "country": "France",
+    "club": "Lecce",
+    "wikidataId": "Q107743711",
+    "espnId": "223292",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "lassana-coulibaly",
+    "name": "Lassana Coulibaly",
+    "sport": "Football",
+    "country": "Mali",
+    "club": "Lecce",
+    "wikidataId": "Q20949218",
+    "espnId": "223947",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "youssef-maleh",
+    "name": "Youssef Maleh",
+    "sport": "Football",
+    "country": "Morocco",
+    "club": "Lecce",
+    "wikidataId": "Q57017503",
+    "espnId": "241405",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "ivan-ilic",
+    "name": "Ivan Ilic",
+    "sport": "Football",
+    "country": "Serbia",
+    "club": "Lecce",
+    "wikidataId": "Q29081863",
+    "espnId": "260004",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "sadik-fofana",
+    "name": "Sadik Fofana",
+    "sport": "Football",
+    "country": "Togo",
+    "club": "Lecce",
+    "wikidataId": "Q113376200",
+    "espnId": "324661",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "omri-gandelman",
+    "name": "Omri Gandelman",
+    "sport": "Football",
+    "country": "Israel",
+    "club": "Lecce",
+    "wikidataId": "Q101246957",
+    "espnId": "326642",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "oumar-ngom",
+    "name": "Oumar Ngom",
+    "sport": "Football",
+    "country": "Mauritania",
+    "club": "Lecce",
+    "wikidataId": "Q111128401",
+    "espnId": "334793",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "medon-berisha",
+    "name": "Medon Berisha",
+    "sport": "Football",
+    "country": "Albania",
+    "club": "Lecce",
+    "wikidataId": "Q124633002",
+    "espnId": "341756",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "olaf-gorter",
+    "name": "Olaf Gorter",
+    "sport": "Football",
+    "country": "Netherlands",
+    "club": "Lecce",
+    "wikidataId": "Q123353604",
+    "espnId": "374812",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "niko-kovac",
+    "name": "Niko Kovac",
+    "sport": "Football",
+    "country": "Unknown",
+    "club": "Lecce",
+    "wikidataId": "Q154305",
+    "espnId": "391033",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "willem-geubbels",
+    "name": "Willem Geubbels",
+    "sport": "Football",
+    "country": "France",
+    "club": "Lecce",
+    "wikidataId": "Q40848615",
+    "espnId": "259744",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "konan-n’dri",
+    "name": "Konan N’Dri",
+    "sport": "Football",
+    "country": "Ivory Coast",
+    "club": "Lecce",
+    "wikidataId": "Q62056421",
+    "espnId": "286582",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "santiago-pierotti",
+    "name": "Santiago Pierotti",
+    "sport": "Football",
+    "country": "Argentina",
+    "club": "Lecce",
+    "wikidataId": "Q63111660",
+    "espnId": "288429",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "nikola-stulic",
+    "name": "Nikola Stulic",
+    "sport": "Football",
+    "country": "Serbia",
+    "club": "Lecce",
+    "wikidataId": "Q106415341",
+    "espnId": "304512",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "joel-monteiro",
+    "name": "Joel Monteiro",
+    "sport": "Football",
+    "country": "Switzerland",
+    "club": "Lecce",
+    "wikidataId": "Q21622111",
+    "espnId": "307893",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "amar-ahmed",
+    "name": "Amar Ahmed",
+    "sport": "Football",
+    "country": "Sweden",
+    "club": "Lecce",
+    "wikidataId": "Q109462442",
+    "espnId": "330550",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "hjalte-morel-lærke",
+    "name": "Hjalte Morel Lærke",
+    "sport": "Football",
+    "country": "Unknown",
+    "club": "Lecce",
+    "wikidataId": null,
+    "espnId": "3099569",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "divine-onyemachi",
+    "name": "Divine Onyemachi",
+    "sport": "Football",
+    "country": "Unknown",
+    "club": "Lecce",
+    "wikidataId": null,
+    "espnId": "3123405",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "francisco-esteban-sanchez",
+    "name": "Francisco Esteban Sánchez",
+    "sport": "Football",
+    "country": "Unknown",
+    "club": "Lecce",
+    "wikidataId": null,
+    "espnId": "3123406",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "demba-thiam",
+    "name": "Demba Thiam",
+    "sport": "Football",
+    "country": "France",
+    "club": "Monza",
+    "wikidataId": "Q59914667",
+    "espnId": "250460",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "noel-tornqvist",
+    "name": "Noel Törnqvist",
+    "sport": "Football",
+    "country": "Sweden",
+    "club": "Monza",
+    "wikidataId": "Q108816588",
+    "espnId": "301377",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "aljaz-strajnar",
+    "name": "Aljaz Strajnar",
+    "sport": "Football",
+    "country": "Slovenia",
+    "club": "Monza",
+    "wikidataId": "Q140855702",
+    "espnId": "409565",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "aleksandr-ballabio",
+    "name": "Aleksandr Ballabio",
+    "sport": "Football",
+    "country": "Unknown",
+    "club": "Monza",
+    "wikidataId": null,
+    "espnId": "3131891",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "samuele-birindelli",
+    "name": "Samuele Birindelli",
+    "sport": "Football",
+    "country": "Italy",
+    "club": "Monza",
+    "wikidataId": "Q28976858",
+    "espnId": "248440",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "ricardo-mangas",
+    "name": "Ricardo Mangas",
+    "sport": "Football",
+    "country": "Portugal",
+    "club": "Monza",
+    "wikidataId": "Q81003636",
+    "espnId": "259871",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "valentin-antov",
+    "name": "Valentin Antov",
+    "sport": "Football",
+    "country": "Bulgaria",
+    "club": "Monza",
+    "wikidataId": "Q52088347",
+    "espnId": "274733",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "andrea-carboni",
+    "name": "Andrea Carboni",
+    "sport": "Football",
+    "country": "Italy",
+    "club": "Monza",
+    "wikidataId": "Q96617433",
+    "espnId": "301278",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "adam-bakoune",
+    "name": "Adam Bakoune",
+    "sport": "Football",
+    "country": "Italy",
+    "club": "Monza",
+    "wikidataId": "Q130545732",
+    "espnId": "355859",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "saba-goglichidze",
+    "name": "Saba Goglichidze",
+    "sport": "Football",
+    "country": "Georgia",
+    "club": "Monza",
+    "wikidataId": "Q113414679",
+    "espnId": "363886",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "jan-ziolkowski",
+    "name": "Jan Ziólkowski",
+    "sport": "Football",
+    "country": "Poland",
+    "club": "Monza",
+    "wikidataId": "Q122114003",
+    "espnId": "364223",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "lorenzo-lucchesi",
+    "name": "Lorenzo Lucchesi",
+    "sport": "Football",
+    "country": "Italy",
+    "club": "Monza",
+    "wikidataId": "Q133289044",
+    "espnId": "367635",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "eddy-kouadio",
+    "name": "Eddy Kouadio",
+    "sport": "Football",
+    "country": "Italy",
+    "club": "Monza",
+    "wikidataId": "Q130545741",
+    "espnId": "390673",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "yvan-maye",
+    "name": "Yvan Maye",
+    "sport": "Football",
+    "country": "France",
+    "club": "Monza",
+    "wikidataId": "Q141187585",
+    "espnId": "412249",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "matteo-pessina",
+    "name": "Matteo Pessina",
+    "sport": "Football",
+    "country": "Italy",
+    "club": "Monza",
+    "wikidataId": "Q21622362",
+    "espnId": "224455",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "idrissa-toure",
+    "name": "Idrissa Touré",
+    "sport": "Football",
+    "country": "Germany",
+    "club": "Monza",
+    "wikidataId": "Q23047466",
+    "espnId": "234951",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "michael-folorunsho",
+    "name": "Michael Folorunsho",
+    "sport": "Football",
+    "country": "Italy",
+    "club": "Monza",
+    "wikidataId": "Q65553869",
+    "espnId": "252385",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "andrea-colpani",
+    "name": "Andrea Colpani",
+    "sport": "Football",
+    "country": "Italy",
+    "club": "Monza",
+    "wikidataId": "Q64031831",
+    "espnId": "272892",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "leonardo-colombo",
+    "name": "Leonardo Colombo",
+    "sport": "Football",
+    "country": "Italy",
+    "club": "Monza",
+    "wikidataId": "Q139923266",
+    "espnId": "353013",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "ebenezer-akinsanmiro",
+    "name": "Ebenezer Akinsanmiro",
+    "sport": "Football",
+    "country": "Nigeria",
+    "club": "Monza",
+    "wikidataId": "Q116788482",
+    "espnId": "362776",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "manga-foe-ondoa",
+    "name": "Manga Foe Ondoa",
+    "sport": "Football",
+    "country": "France",
+    "club": "Monza",
+    "wikidataId": "Q135440599",
+    "espnId": "376261",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "mathis-mout",
+    "name": "Mathis Mout",
+    "sport": "Football",
+    "country": "Italy",
+    "club": "Monza",
+    "wikidataId": "Q141158470",
+    "espnId": "416515",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "keita-balde",
+    "name": "Keita Baldé",
+    "sport": "Football",
+    "country": "Senegal",
+    "club": "Monza",
+    "wikidataId": "Q14945895",
+    "espnId": "184883",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "patrick-ciurria",
+    "name": "Patrick Ciurria",
+    "sport": "Football",
+    "country": "Italy",
+    "club": "Monza",
+    "wikidataId": "Q42888251",
+    "espnId": "192743",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "kevin-martins",
+    "name": "Kevin Martins",
+    "sport": "Football",
+    "country": "Italy",
+    "club": "Monza",
+    "wikidataId": "Q130371386",
+    "espnId": "197764",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "dany-mota",
+    "name": "Dany Mota",
+    "sport": "Football",
+    "country": "Portugal",
+    "club": "Monza",
+    "wikidataId": "Q24451806",
+    "espnId": "235453",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "patrick-cutrone",
+    "name": "Patrick Cutrone",
+    "sport": "Football",
+    "country": "Italy",
+    "club": "Monza",
+    "wikidataId": "Q28377792",
+    "espnId": "238885",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "cyril-ngonge",
+    "name": "Cyril Ngonge",
+    "sport": "Football",
+    "country": "Belgium",
+    "club": "Monza",
+    "wikidataId": "Q59352209",
+    "espnId": "283741",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "exequiel-zeballos",
+    "name": "Exequiel Zeballos",
+    "sport": "Football",
+    "country": "Argentina",
+    "club": "Monza",
+    "wikidataId": "Q71735627",
+    "espnId": "297051",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "omari-forson",
+    "name": "Omari Forson",
+    "sport": "Football",
+    "country": "England",
+    "club": "Monza",
+    "wikidataId": "Q121032001",
+    "espnId": "325554",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "jay-robinson",
+    "name": "Jay Robinson",
+    "sport": "Football",
+    "country": "England",
+    "club": "Monza",
+    "wikidataId": "Q133866377",
+    "espnId": "355359",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "gustavo-varela",
+    "name": "Gustavo Varela",
+    "sport": "Football",
+    "country": "Portugal",
+    "club": "Monza",
+    "wikidataId": "Q736488",
+    "espnId": "384482",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "nikita-contini",
+    "name": "Nikita Contini",
+    "sport": "Football",
+    "country": "Italy",
+    "club": "Napoli",
+    "wikidataId": "Q20740730",
+    "espnId": "198082",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "alex-meret",
+    "name": "Alex Meret",
+    "sport": "Football",
+    "country": "Italy",
+    "club": "Napoli",
+    "wikidataId": "Q21622039",
+    "espnId": "209746",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "vanja-milinkovic-savic",
+    "name": "Vanja Milinkovic-Savic",
+    "sport": "Football",
+    "country": "Serbia",
+    "club": "Napoli",
+    "wikidataId": "Q17517223",
+    "espnId": "219531",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "david-spinelli",
+    "name": "David Spinelli",
+    "sport": "Football",
+    "country": "Italy",
+    "club": "Napoli",
+    "wikidataId": "Q140472043",
+    "espnId": "413630",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "claudio-pugliese",
+    "name": "Claudio Pugliese",
+    "sport": "Football",
+    "country": "Unknown",
+    "club": "Napoli",
+    "wikidataId": "Q141321325",
+    "espnId": "3138825",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "leonardo-spinazzola",
+    "name": "Leonardo Spinazzola",
+    "sport": "Football",
+    "country": "Italy",
+    "club": "Napoli",
+    "wikidataId": "Q6526099",
+    "espnId": "148974",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "giovanni-di-lorenzo",
+    "name": "Giovanni Di Lorenzo",
+    "sport": "Football",
+    "country": "Italy",
+    "club": "Napoli",
+    "wikidataId": "Q14831282",
+    "espnId": "155904",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "amir-rrahmani",
+    "name": "Amir Rrahmani",
+    "sport": "Football",
+    "country": "Kosovo",
+    "club": "Napoli",
+    "wikidataId": "Q16147481",
+    "espnId": "205576",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "mathias-olivera",
+    "name": "Mathías Olivera",
+    "sport": "Football",
+    "country": "Uruguay",
+    "club": "Napoli",
+    "wikidataId": "Q23679804",
+    "espnId": "234881",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "alessandro-buongiorno",
+    "name": "Alessandro Buongiorno",
+    "sport": "Football",
+    "country": "Italy",
+    "club": "Napoli",
+    "wikidataId": "Q51389133",
+    "espnId": "252605",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "sam-beukema",
+    "name": "Sam Beukema",
+    "sport": "Football",
+    "country": "Netherlands",
+    "club": "Napoli",
+    "wikidataId": "Q40854589",
+    "espnId": "261594",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "benoit-badiashile",
+    "name": "Benoît Badiashile",
+    "sport": "Football",
+    "country": "France",
+    "club": "Napoli",
+    "wikidataId": "Q57704058",
+    "espnId": "282585",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "rafa-marin",
+    "name": "Rafa Marín",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "Napoli",
+    "wikidataId": "Q114222941",
+    "espnId": "297360",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "costantino-favasuli",
+    "name": "Costantino Favasuli",
+    "sport": "Football",
+    "country": "Italy",
+    "club": "Napoli",
+    "wikidataId": "Q130295509",
+    "espnId": "346622",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "luca-marianucci",
+    "name": "Luca Marianucci",
+    "sport": "Football",
+    "country": "Italy",
+    "club": "Napoli",
+    "wikidataId": "Q130545770",
+    "espnId": "367690",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "nikita-melnyk",
+    "name": "Nikita Melnyk",
+    "sport": "Football",
+    "country": "Unknown",
+    "club": "Napoli",
+    "wikidataId": null,
+    "espnId": "5327645",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "claudio-lieto",
+    "name": "Claudio Lieto",
+    "sport": "Football",
+    "country": "Unknown",
+    "club": "Napoli",
+    "wikidataId": "Q142063316",
+    "espnId": "5327646",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "stanislav-lobotka",
+    "name": "Stanislav Lobotka",
+    "sport": "Football",
+    "country": "Slovakia",
+    "club": "Napoli",
+    "wikidataId": "Q7599020",
+    "espnId": "188412",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "frank-anguissa",
+    "name": "Frank Anguissa",
+    "sport": "Football",
+    "country": "Cameroon",
+    "club": "Napoli",
+    "wikidataId": "Q21039587",
+    "espnId": "215721",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "billy-gilmour",
+    "name": "Billy Gilmour",
+    "sport": "Football",
+    "country": "Scotland",
+    "club": "Napoli",
+    "wikidataId": "Q42847487",
+    "espnId": "274217",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "antonio-vergara",
+    "name": "Antonio Vergara",
+    "sport": "Football",
+    "country": "Italy",
+    "club": "Napoli",
+    "wikidataId": "Q135336407",
+    "espnId": "332411",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "francisco-barido",
+    "name": "Francisco Baridó",
+    "sport": "Football",
+    "country": "Argentina",
+    "club": "Napoli",
+    "wikidataId": "Q133859130",
+    "espnId": "416154",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "andrea-chiummariello",
+    "name": "Andrea Chiummariello",
+    "sport": "Football",
+    "country": "Unknown",
+    "club": "Napoli",
+    "wikidataId": "Q142063334",
+    "espnId": "5327647",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "matteo-politano",
+    "name": "Matteo Politano",
+    "sport": "Football",
+    "country": "Italy",
+    "club": "Napoli",
+    "wikidataId": "Q6789694",
+    "espnId": "188306",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "david-neres",
+    "name": "David Neres",
+    "sport": "Football",
+    "country": "Brazil",
+    "club": "Napoli",
+    "wikidataId": "Q27801691",
+    "espnId": "245637",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "noa-lang",
+    "name": "Noa Lang",
+    "sport": "Football",
+    "country": "Netherlands",
+    "club": "Napoli",
+    "wikidataId": "Q29441778",
+    "espnId": "255344",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "lorenzo-lucca",
+    "name": "Lorenzo Lucca",
+    "sport": "Football",
+    "country": "Italy",
+    "club": "Napoli",
+    "wikidataId": "Q105620383",
+    "espnId": "282564",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "rasmus-højlund",
+    "name": "Rasmus Højlund",
+    "sport": "Football",
+    "country": "Denmark",
+    "club": "Napoli",
+    "wikidataId": "Q66467324",
+    "espnId": "309273",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "alisson-santos",
+    "name": "Alisson Santos",
+    "sport": "Football",
+    "country": "Brazil",
+    "club": "Napoli",
+    "wikidataId": "Q134055641",
+    "espnId": "319697",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "giovane",
+    "name": "Giovane",
+    "sport": "Football",
+    "country": "Brazil",
+    "club": "Napoli",
+    "wikidataId": "Q44815",
+    "espnId": "339953",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "milton-agustin-pereyra",
+    "name": "Milton Agustín Pereyra",
+    "sport": "Football",
+    "country": "Unknown",
+    "club": "Napoli",
+    "wikidataId": null,
+    "espnId": "3145436",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "simone-ghidotti",
+    "name": "Simone Ghidotti",
+    "sport": "Football",
+    "country": "Italy",
+    "club": "Parma",
+    "wikidataId": "Q59914389",
+    "espnId": "252927",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "edoardo-corvi",
+    "name": "Edoardo Corvi",
+    "sport": "Football",
+    "country": "Italy",
+    "club": "Parma",
+    "wikidataId": "Q108694799",
+    "espnId": "290792",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "giovanni-daffara",
+    "name": "Giovanni Daffara",
+    "sport": "Football",
+    "country": "Italy",
+    "club": "Parma",
+    "wikidataId": "Q140046722",
+    "espnId": "366510",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "gabriele-casentini",
+    "name": "Gabriele Casentini",
+    "sport": "Football",
+    "country": "Italy",
+    "club": "Parma",
+    "wikidataId": null,
+    "espnId": "417784",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "alessandro-mazzocchi",
+    "name": "Alessandro Mazzocchi",
+    "sport": "Football",
+    "country": "Italy",
+    "club": "Parma",
+    "wikidataId": "Q116447480",
+    "espnId": "423017",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "diego-carlos",
+    "name": "Diego Carlos",
+    "sport": "Football",
+    "country": "Brazil",
+    "club": "Parma",
+    "wikidataId": "Q15830968",
+    "espnId": "196860",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "emanuele-valeri",
+    "name": "Emanuele Valeri",
+    "sport": "Football",
+    "country": "Italy",
+    "club": "Parma",
+    "wikidataId": "Q102156391",
+    "espnId": "261274",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "enrico-del-prato",
+    "name": "Enrico Del Prato",
+    "sport": "Football",
+    "country": "Italy",
+    "club": "Parma",
+    "wikidataId": "Q64433039",
+    "espnId": "272694",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "lautaro-valenti",
+    "name": "Lautaro Valenti",
+    "sport": "Football",
+    "country": "Argentina",
+    "club": "Parma",
+    "wikidataId": "Q64009227",
+    "espnId": "281590",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "abdoulaye-ndiaye",
+    "name": "Abdoulaye Ndiaye",
+    "sport": "Football",
+    "country": "Senegal",
+    "club": "Parma",
+    "wikidataId": "Q113559374",
+    "espnId": "288540",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "franco-carboni",
+    "name": "Franco Carboni",
+    "sport": "Football",
+    "country": "Argentina",
+    "club": "Parma",
+    "wikidataId": "Q111345962",
+    "espnId": "308939",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "mariano-troilo",
+    "name": "Mariano Troilo",
+    "sport": "Football",
+    "country": "Argentina",
+    "club": "Parma",
+    "wikidataId": "Q124021747",
+    "espnId": "366526",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "sascha-britschgi",
+    "name": "Sascha Britschgi",
+    "sport": "Football",
+    "country": "Switzerland",
+    "club": "Parma",
+    "wikidataId": "Q136032582",
+    "espnId": "396009",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "karlo-pajsar",
+    "name": "Karlo Pajsar",
+    "sport": "Football",
+    "country": "Croatia",
+    "club": "Parma",
+    "wikidataId": null,
+    "espnId": "403819",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "dominik-drobnic",
+    "name": "Dominik Drobnic",
+    "sport": "Football",
+    "country": "Slovenia",
+    "club": "Parma",
+    "wikidataId": "Q140855718",
+    "espnId": "417783",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "djibril-diallo",
+    "name": "Djibril Diallo",
+    "sport": "Football",
+    "country": "Italy",
+    "club": "Parma",
+    "wikidataId": "Q11651718",
+    "espnId": "422950",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "vincent-sierro",
+    "name": "Vincent Sierro",
+    "sport": "Football",
+    "country": "Switzerland",
+    "club": "Parma",
+    "wikidataId": "Q23707676",
+    "espnId": "218857",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "adrian-bernabe",
+    "name": "Adrián Bernabé",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "Parma",
+    "wikidataId": "Q56809124",
+    "espnId": "276653",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "hans-nicolussi-caviglia",
+    "name": "Hans Nicolussi Caviglia",
+    "sport": "Football",
+    "country": "Italy",
+    "club": "Parma",
+    "wikidataId": "Q58303861",
+    "espnId": "286764",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "mandela-keita",
+    "name": "Mandela Keita",
+    "sport": "Football",
+    "country": "Belgium",
+    "club": "Parma",
+    "wikidataId": "Q106095219",
+    "espnId": "316609",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "giovanni-fabbian",
+    "name": "Giovanni Fabbian",
+    "sport": "Football",
+    "country": "Italy",
+    "club": "Parma",
+    "wikidataId": "Q113997600",
+    "espnId": "323118",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "christian-ordonez",
+    "name": "Christian Ordoñez",
+    "sport": "Football",
+    "country": "Argentina",
+    "club": "Parma",
+    "wikidataId": "Q118208067",
+    "espnId": "339198",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "benjamin-cremaschi",
+    "name": "Benjamin Cremaschi",
+    "sport": "Football",
+    "country": "USA",
+    "club": "Parma",
+    "wikidataId": "Q116980096",
+    "espnId": "356358",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "abdou-salam-konate",
+    "name": "Abdou-Salam Konate",
+    "sport": "Football",
+    "country": "Senegal",
+    "club": "Parma",
+    "wikidataId": "Q140855716",
+    "espnId": "371539",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "ousmane-diallo",
+    "name": "Ousmane Diallo",
+    "sport": "Football",
+    "country": "Mali",
+    "club": "Parma",
+    "wikidataId": "Q136849237",
+    "espnId": "194718",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "pontus-almqvist",
+    "name": "Pontus Almqvist",
+    "sport": "Football",
+    "country": "Sweden",
+    "club": "Parma",
+    "wikidataId": "Q42393756",
+    "espnId": "253569",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "el-bilal-toure",
+    "name": "El Bilal Toure",
+    "sport": "Football",
+    "country": "Mali",
+    "club": "Parma",
+    "wikidataId": "Q84522640",
+    "espnId": "287430",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "jose-romero",
+    "name": "José Romero",
+    "sport": "Football",
+    "country": "Argentina",
+    "club": "Parma",
+    "wikidataId": "Q110163557",
+    "espnId": "301980",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "matija-frigan",
+    "name": "Matija Frigan",
+    "sport": "Football",
+    "country": "Croatia",
+    "club": "Parma",
+    "wikidataId": "Q111344591",
+    "espnId": "310860",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "nesta-elphege",
+    "name": "Nesta Elphege",
+    "sport": "Football",
+    "country": "France",
+    "club": "Parma",
+    "wikidataId": "Q137999711",
+    "espnId": "361749",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "thomas-de-martis",
+    "name": "Thomás De Martis",
+    "sport": "Football",
+    "country": "Argentina",
+    "club": "Parma",
+    "wikidataId": "Q135854952",
+    "espnId": "402608",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "simone-lontani",
+    "name": "Simone Lontani",
+    "sport": "Football",
+    "country": "Italy",
+    "club": "Parma",
+    "wikidataId": "Q140048541",
+    "espnId": "413818",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "giacomo-satalino",
+    "name": "Giacomo Satalino",
+    "sport": "Football",
+    "country": "Italy",
+    "club": "Sassuolo",
+    "wikidataId": "Q59914591",
+    "espnId": "234305",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "arijanet-muric",
+    "name": "Arijanet Muric",
+    "sport": "Football",
+    "country": "Kosovo",
+    "club": "Sassuolo",
+    "wikidataId": "Q55956044",
+    "espnId": "259838",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "stefano-turati",
+    "name": "Stefano Turati",
+    "sport": "Football",
+    "country": "Italy",
+    "club": "Sassuolo",
+    "wikidataId": "Q59914648",
+    "espnId": "261399",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "lorenzo-nyarko",
+    "name": "Lorenzo Nyarko",
+    "sport": "Football",
+    "country": "Italy",
+    "club": "Sassuolo",
+    "wikidataId": "Q141321329",
+    "espnId": "413868",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "duje-caleta-car",
+    "name": "Duje Caleta-Car",
+    "sport": "Football",
+    "country": "Croatia",
+    "club": "Sassuolo",
+    "wikidataId": "Q17612806",
+    "espnId": "194766",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "jay-idzes",
+    "name": "Jay Idzes",
+    "sport": "Football",
+    "country": "Indonesia",
+    "club": "Sassuolo",
+    "wikidataId": "Q52348645",
+    "espnId": "272873",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "fali-cande",
+    "name": "Fali Candé",
+    "sport": "Football",
+    "country": "Guinea-Bissau",
+    "club": "Sassuolo",
+    "wikidataId": "Q96201194",
+    "espnId": "287677",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "sebastian-walukiewicz",
+    "name": "Sebastian Walukiewicz",
+    "sport": "Football",
+    "country": "Poland",
+    "club": "Sassuolo",
+    "wikidataId": "Q58756940",
+    "espnId": "288483",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "josh-doig",
+    "name": "Josh Doig",
+    "sport": "Football",
+    "country": "Scotland",
+    "club": "Sassuolo",
+    "wikidataId": "Q97993835",
+    "espnId": "290418",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "cas-odenthal",
+    "name": "Cas Odenthal",
+    "sport": "Football",
+    "country": "Netherlands",
+    "club": "Sassuolo",
+    "wikidataId": "Q66360942",
+    "espnId": "291729",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "ignace-van-der-brempt",
+    "name": "Ignace van der Brempt",
+    "sport": "Football",
+    "country": "Belgium",
+    "club": "Sassuolo",
+    "wikidataId": "Q67539138",
+    "espnId": "292199",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "rafael-obrador",
+    "name": "Rafael Obrador",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "Sassuolo",
+    "wikidataId": "Q97570439",
+    "espnId": "304217",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "fedde-leysen",
+    "name": "Fedde Leysen",
+    "sport": "Football",
+    "country": "Belgium",
+    "club": "Sassuolo",
+    "wikidataId": "Q102179091",
+    "espnId": "310140",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "yeferson-paz",
+    "name": "Yeferson Paz",
+    "sport": "Football",
+    "country": "Colombia",
+    "club": "Sassuolo",
+    "wikidataId": "Q113989444",
+    "espnId": "333924",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "edoardo-pieragnolo",
+    "name": "Edoardo Pieragnolo",
+    "sport": "Football",
+    "country": "Italy",
+    "club": "Sassuolo",
+    "wikidataId": "Q126486934",
+    "espnId": "333925",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "giorgio-vezzosi",
+    "name": "Giorgio Vezzosi",
+    "sport": "Football",
+    "country": "Italy",
+    "club": "Sassuolo",
+    "wikidataId": "Q140855738",
+    "espnId": "423015",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "nemanja-matic",
+    "name": "Nemanja Matic",
+    "sport": "Football",
+    "country": "Serbia",
+    "club": "Sassuolo",
+    "wikidataId": "Q297603",
+    "espnId": "135743",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "kristian-thorstvedt",
+    "name": "Kristian Thorstvedt",
+    "sport": "Football",
+    "country": "Norway",
+    "club": "Sassuolo",
+    "wikidataId": "Q61721648",
+    "espnId": "284212",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "andrea-ghion",
+    "name": "Andrea Ghion",
+    "sport": "Football",
+    "country": "Italy",
+    "club": "Sassuolo",
+    "wikidataId": "Q66382861",
+    "espnId": "288788",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "daniel-boloca",
+    "name": "Daniel Boloca",
+    "sport": "Football",
+    "country": "Romania",
+    "club": "Sassuolo",
+    "wikidataId": "Q30113960",
+    "espnId": "307061",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "ismael-kone",
+    "name": "Ismaël Koné",
+    "sport": "Football",
+    "country": "Canada",
+    "club": "Sassuolo",
+    "wikidataId": "Q111009946",
+    "espnId": "325001",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "cristian-volpato",
+    "name": "Cristian Volpato",
+    "sport": "Football",
+    "country": "Australia",
+    "club": "Sassuolo",
+    "wikidataId": "Q109924046",
+    "espnId": "330259",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "vasilije-adzic",
+    "name": "Vasilije Adzic",
+    "sport": "Football",
+    "country": "Montenegro",
+    "club": "Sassuolo",
+    "wikidataId": "Q116194607",
+    "espnId": "344917",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "sulemana",
+    "name": "Sulemana",
+    "sport": "Football",
+    "country": "Ghana",
+    "club": "Sassuolo",
+    "wikidataId": "Q100138514",
+    "espnId": "347018",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "luca-lipani",
+    "name": "Luca Lipani",
+    "sport": "Football",
+    "country": "Italy",
+    "club": "Sassuolo",
+    "wikidataId": "Q116913651",
+    "espnId": "347408",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "darryl-bakola",
+    "name": "Darryl Bakola",
+    "sport": "Football",
+    "country": "France",
+    "club": "Sassuolo",
+    "wikidataId": "Q131322446",
+    "espnId": "384170",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "simone-cinquegrano",
+    "name": "Simone Cinquegrano",
+    "sport": "Football",
+    "country": "Italy",
+    "club": "Sassuolo",
+    "wikidataId": "Q135911299",
+    "espnId": "412248",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "christian-frangella",
+    "name": "Christian Frangella",
+    "sport": "Football",
+    "country": "Italy",
+    "club": "Sassuolo",
+    "wikidataId": null,
+    "espnId": "415198",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "domenico-berardi",
+    "name": "Domenico Berardi",
+    "sport": "Football",
+    "country": "Italy",
+    "club": "Sassuolo",
+    "wikidataId": "Q348407",
+    "espnId": "173817",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "nicholas-pierini",
+    "name": "Nicholas Pierini",
+    "sport": "Football",
+    "country": "Italy",
+    "club": "Sassuolo",
+    "wikidataId": "Q44188079",
+    "espnId": "233088",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "armand-lauriente",
+    "name": "Armand Laurienté",
+    "sport": "Football",
+    "country": "France",
+    "club": "Sassuolo",
+    "wikidataId": "Q58009580",
+    "espnId": "272719",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "kieron-bowie",
+    "name": "Kieron Bowie",
+    "sport": "Football",
+    "country": "Scotland",
+    "club": "Sassuolo",
+    "wikidataId": "Q107362893",
+    "espnId": "283375",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "sebastiano-esposito",
+    "name": "Sebastiano Esposito",
+    "sport": "Football",
+    "country": "Italy",
+    "club": "Sassuolo",
+    "wikidataId": "Q62076054",
+    "espnId": "286929",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "laurs-skjellerup",
+    "name": "Laurs Skjellerup",
+    "sport": "Football",
+    "country": "Denmark",
+    "club": "Sassuolo",
+    "wikidataId": "Q109659684",
+    "espnId": "303980",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "benjamin-dominguez",
+    "name": "Benjamín Domínguez",
+    "sport": "Football",
+    "country": "Argentina",
+    "club": "Sassuolo",
+    "wikidataId": "Q110062672",
+    "espnId": "331231",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "gabriel-kulla",
+    "name": "Gabriel Kulla",
+    "sport": "Football",
+    "country": "Unknown",
+    "club": "Sassuolo",
+    "wikidataId": "Q141169824",
+    "espnId": "3129533",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "lucas-perri",
+    "name": "Lucas Perri",
+    "sport": "Football",
+    "country": "Brazil",
+    "club": "Torino",
+    "wikidataId": "Q23893097",
+    "espnId": "252406",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "franco-israel",
+    "name": "Franco Israel",
+    "sport": "Football",
+    "country": "Uruguay",
+    "club": "Torino",
+    "wikidataId": "Q60842316",
+    "espnId": "271445",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "lapo-siviero",
+    "name": "Lapo Siviero",
+    "sport": "Football",
+    "country": "Italy",
+    "club": "Torino",
+    "wikidataId": "Q138007219",
+    "espnId": "367321",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "diego-mascardi",
+    "name": "Diego Mascardi",
+    "sport": "Football",
+    "country": "Italy",
+    "club": "Torino",
+    "wikidataId": "Q136118192",
+    "espnId": "368006",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "francesco-cereser",
+    "name": "Francesco Cereser",
+    "sport": "Football",
+    "country": "Italy",
+    "club": "Torino",
+    "wikidataId": null,
+    "espnId": "413819",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "ricardo-rodriguez",
+    "name": "Ricardo Rodríguez",
+    "sport": "Football",
+    "country": "Switzerland",
+    "club": "Torino",
+    "wikidataId": "Q666506",
+    "espnId": "136865",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "cristiano-biraghi",
+    "name": "Cristiano Biraghi",
+    "sport": "Football",
+    "country": "Italy",
+    "club": "Torino",
+    "wikidataId": "Q824938",
+    "espnId": "152044",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "eray-comert",
+    "name": "Eray Cömert",
+    "sport": "Football",
+    "country": "Switzerland",
+    "club": "Torino",
+    "wikidataId": "Q24052364",
+    "espnId": "231697",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "adrian-ismajli",
+    "name": "Adrian Ismajli",
+    "sport": "Football",
+    "country": "Albania",
+    "club": "Torino",
+    "wikidataId": null,
+    "espnId": "239120",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "nathan-patterson",
+    "name": "Nathan Patterson",
+    "sport": "Football",
+    "country": "Scotland",
+    "club": "Torino",
+    "wikidataId": "Q83264648",
+    "espnId": "271191",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "saul-coco",
+    "name": "Saúl Coco",
+    "sport": "Football",
+    "country": "Equatorial Guinea",
+    "club": "Torino",
+    "wikidataId": "Q38977285",
+    "espnId": "274258",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "rafik-belghali",
+    "name": "Rafik Belghali",
+    "sport": "Football",
+    "country": "Algeria",
+    "club": "Torino",
+    "wikidataId": "Q106030853",
+    "espnId": "364590",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "pietro-comuzzo",
+    "name": "Pietro Comuzzo",
+    "sport": "Football",
+    "country": "Italy",
+    "club": "Torino",
+    "wikidataId": "Q122979479",
+    "espnId": "367168",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "niccolo-fortini",
+    "name": "Niccolò Fortini",
+    "sport": "Football",
+    "country": "Italy",
+    "club": "Torino",
+    "wikidataId": "Q135402289",
+    "espnId": "384300",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "manuel-carrascosa-moreno",
+    "name": "Manuel Carrascosa Moreno",
+    "sport": "Football",
+    "country": "Unknown",
+    "club": "Torino",
+    "wikidataId": null,
+    "espnId": "3131323",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "nikola-vlasic",
+    "name": "Nikola Vlasic",
+    "sport": "Football",
+    "country": "Croatia",
+    "club": "Torino",
+    "wikidataId": "Q17501875",
+    "espnId": "206378",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "rolando-mandragora",
+    "name": "Rolando Mandragora",
+    "sport": "Football",
+    "country": "Italy",
+    "club": "Torino",
+    "wikidataId": "Q18402294",
+    "espnId": "210392",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "daniel-braganca",
+    "name": "Daniel Bragança",
+    "sport": "Football",
+    "country": "Portugal",
+    "club": "Torino",
+    "wikidataId": "Q61978222",
+    "espnId": "290592",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "gaetano-oristanio",
+    "name": "Gaetano Oristanio",
+    "sport": "Football",
+    "country": "Italy",
+    "club": "Torino",
+    "wikidataId": "Q108215572",
+    "espnId": "297786",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "kian-fitz-jim",
+    "name": "Kian Fitz-Jim",
+    "sport": "Football",
+    "country": "Netherlands",
+    "club": "Torino",
+    "wikidataId": "Q104602629",
+    "espnId": "305589",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "emirhan-ilkhan",
+    "name": "Emirhan Ilkhan",
+    "sport": "Football",
+    "country": "Türkiye",
+    "club": "Torino",
+    "wikidataId": "Q110486415",
+    "espnId": "330707",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "cesare-casadei",
+    "name": "Cesare Casadei",
+    "sport": "Football",
+    "country": "Italy",
+    "club": "Torino",
+    "wikidataId": "Q112081015",
+    "espnId": "336394",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "gvidas-gineitis",
+    "name": "Gvidas Gineitis",
+    "sport": "Football",
+    "country": "Lithuania",
+    "club": "Torino",
+    "wikidataId": "Q115300322",
+    "espnId": "338266",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "alessio-cacciamani",
+    "name": "Alessio Cacciamani",
+    "sport": "Football",
+    "country": "Italy",
+    "club": "Torino",
+    "wikidataId": "Q53450103",
+    "espnId": "403148",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "zalan-kugyela",
+    "name": "Zalán Kugyela",
+    "sport": "Football",
+    "country": "Hungary",
+    "club": "Torino",
+    "wikidataId": null,
+    "espnId": "417945",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "andrea-ballanti",
+    "name": "Andrea Ballanti",
+    "sport": "Football",
+    "country": "Unknown",
+    "club": "Torino",
+    "wikidataId": null,
+    "espnId": "3131322",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "giovanni-simeone",
+    "name": "Giovanni Simeone",
+    "sport": "Football",
+    "country": "Argentina",
+    "club": "Torino",
+    "wikidataId": "Q6439494",
+    "espnId": "189974",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "duvan-zapata",
+    "name": "Duván Zapata",
+    "sport": "Football",
+    "country": "Colombia",
+    "club": "Torino",
+    "wikidataId": "Q577481",
+    "espnId": "193644",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "che-adams",
+    "name": "Ché Adams",
+    "sport": "Football",
+    "country": "Scotland",
+    "club": "Torino",
+    "wikidataId": "Q18683792",
+    "espnId": "213725",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "sandro-kulenovic",
+    "name": "Sandro Kulenovic",
+    "sport": "Football",
+    "country": "Croatia",
+    "club": "Torino",
+    "wikidataId": "Q56539556",
+    "espnId": "245538",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "pietro-pellegri",
+    "name": "Pietro Pellegri",
+    "sport": "Football",
+    "country": "Italy",
+    "club": "Torino",
+    "wikidataId": "Q28051511",
+    "espnId": "251141",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "zakaria-aboukhlal",
+    "name": "Zakaria Aboukhlal",
+    "sport": "Football",
+    "country": "Morocco",
+    "club": "Torino",
+    "wikidataId": "Q56257819",
+    "espnId": "277865",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "andrea-luongo",
+    "name": "Andrea Luongo",
+    "sport": "Football",
+    "country": "Italy",
+    "club": "Torino",
+    "wikidataId": "Q141321330",
+    "espnId": "403824",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "daniele-padelli",
+    "name": "Daniele Padelli",
+    "sport": "Football",
+    "country": "Italy",
+    "club": "Udinese",
+    "wikidataId": "Q941852",
+    "espnId": "93816",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "bartosz-mrozek",
+    "name": "Bartosz Mrozek",
+    "sport": "Football",
+    "country": "Poland",
+    "club": "Udinese",
+    "wikidataId": "Q113170833",
+    "espnId": "258424",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "maduka-okoye",
+    "name": "Maduka Okoye",
+    "sport": "Football",
+    "country": "Nigeria",
+    "club": "Udinese",
+    "wikidataId": "Q66700393",
+    "espnId": "295476",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "david-alaba",
+    "name": "David Alaba",
+    "sport": "Football",
+    "country": "Austria",
+    "club": "Udinese",
+    "wikidataId": "Q31981",
+    "espnId": "118444",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "christian-kabasele",
+    "name": "Christian Kabasele",
+    "sport": "Football",
+    "country": "Belgium",
+    "club": "Udinese",
+    "wikidataId": "Q2057994",
+    "espnId": "150081",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "hassane-kamara",
+    "name": "Hassane Kamara",
+    "sport": "Football",
+    "country": "Ivory Coast",
+    "club": "Udinese",
+    "wikidataId": "Q18044346",
+    "espnId": "193919",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "mergim-vojvoda",
+    "name": "Mërgim Vojvoda",
+    "sport": "Football",
+    "country": "Kosovo",
+    "club": "Udinese",
+    "wikidataId": "Q18589243",
+    "espnId": "221436",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "enzo-ebosse",
+    "name": "Enzo Ebosse",
+    "sport": "Football",
+    "country": "Cameroon",
+    "club": "Udinese",
+    "wikidataId": "Q30103130",
+    "espnId": "242601",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "oumar-solet",
+    "name": "Oumar Solet",
+    "sport": "Football",
+    "country": "France",
+    "club": "Udinese",
+    "wikidataId": "Q42907495",
+    "espnId": "261066",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "alessandro-zanoli",
+    "name": "Alessandro Zanoli",
+    "sport": "Football",
+    "country": "Italy",
+    "club": "Udinese",
+    "wikidataId": "Q108616460",
+    "espnId": "270010",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "nicolo-bertola",
+    "name": "Nicolò Bertola",
+    "sport": "Football",
+    "country": "Italy",
+    "club": "Udinese",
+    "wikidataId": "Q120488145",
+    "espnId": "319437",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "james-abankwah",
+    "name": "James Abankwah",
+    "sport": "Football",
+    "country": "Unknown",
+    "club": "Udinese",
+    "wikidataId": "Q110714297",
+    "espnId": "342837",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "matteo-palma",
+    "name": "Matteo Palma",
+    "sport": "Football",
+    "country": "Germany",
+    "club": "Udinese",
+    "wikidataId": "Q130385243",
+    "espnId": "384519",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "sandi-lovric",
+    "name": "Sandi Lovric",
+    "sport": "Football",
+    "country": "Slovenia",
+    "club": "Udinese",
+    "wikidataId": "Q19862001",
+    "espnId": "219725",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "jesper-karlstrom",
+    "name": "Jesper Karlström",
+    "sport": "Football",
+    "country": "Sweden",
+    "club": "Udinese",
+    "wikidataId": "Q16633144",
+    "espnId": "237055",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "nicolo-zaniolo",
+    "name": "Nicolò Zaniolo",
+    "sport": "Football",
+    "country": "Italy",
+    "club": "Udinese",
+    "wikidataId": "Q28974273",
+    "espnId": "251388",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "giorgi-chakvetadze",
+    "name": "Giorgi Chakvetadze",
+    "sport": "Football",
+    "country": "Georgia",
+    "club": "Udinese",
+    "wikidataId": "Q36641637",
+    "espnId": "258933",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "jurgen-ekkelenkamp",
+    "name": "Jurgen Ekkelenkamp",
+    "sport": "Football",
+    "country": "Netherlands",
+    "club": "Udinese",
+    "wikidataId": "Q51796228",
+    "espnId": "270817",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "jakub-piotrowski",
+    "name": "Jakub Piotrowski",
+    "sport": "Football",
+    "country": "Poland",
+    "club": "Udinese",
+    "wikidataId": "Q28059306",
+    "espnId": "276267",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "oier-zarraga",
+    "name": "Oier Zarraga",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "Udinese",
+    "wikidataId": "Q99231391",
+    "espnId": "306579",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "lennon-miller",
+    "name": "Lennon Miller",
+    "sport": "Football",
+    "country": "Scotland",
+    "club": "Udinese",
+    "wikidataId": "Q118414966",
+    "espnId": "347009",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "juan-david-arizala",
+    "name": "Juan David Arizala",
+    "sport": "Football",
+    "country": "Colombia",
+    "club": "Udinese",
+    "wikidataId": "Q122037096",
+    "espnId": "360207",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "unai-gomez",
+    "name": "Unai Gómez",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "Udinese",
+    "wikidataId": "Q115186979",
+    "espnId": "362376",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "keinan-davis",
+    "name": "Keinan Davis",
+    "sport": "Football",
+    "country": "England",
+    "club": "Udinese",
+    "wikidataId": "Q28465214",
+    "espnId": "233654",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "lazar-jovanovic",
+    "name": "Lazar Jovanovic",
+    "sport": "Football",
+    "country": "Serbia",
+    "club": "Udinese",
+    "wikidataId": "Q121086658",
+    "espnId": "252323",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "bayo-youssouf",
+    "name": "Bayo Youssouf",
+    "sport": "Football",
+    "country": "Ivory Coast",
+    "club": "Udinese",
+    "wikidataId": null,
+    "espnId": "263508",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "idrissa-gueye",
+    "name": "Idrissa Gueye",
+    "sport": "Football",
+    "country": "Senegal",
+    "club": "Udinese",
+    "wikidataId": "Q46679",
+    "espnId": "377170",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "giulio-vinciati",
+    "name": "Giulio Vinciati",
+    "sport": "Football",
+    "country": "Italy",
+    "club": "Udinese",
+    "wikidataId": "Q140855766",
+    "espnId": "408146",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "matteo-grandi",
+    "name": "Matteo Grandi",
+    "sport": "Football",
+    "country": "Italy",
+    "club": "Venezia",
+    "wikidataId": "Q29001672",
+    "espnId": "145138",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "lorenzo-montipo",
+    "name": "Lorenzo Montipò",
+    "sport": "Football",
+    "country": "Italy",
+    "club": "Venezia",
+    "wikidataId": "Q21055339",
+    "espnId": "184737",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "alessio-pozzi",
+    "name": "Alessio Pozzi",
+    "sport": "Football",
+    "country": "Italy",
+    "club": "Venezia",
+    "wikidataId": "Q140855770",
+    "espnId": "263816",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "filip-stankovic",
+    "name": "Filip Stankovic",
+    "sport": "Football",
+    "country": "Serbia",
+    "club": "Venezia",
+    "wikidataId": "Q65194574",
+    "espnId": "289560",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "juan-jesus",
+    "name": "Juan Jesus",
+    "sport": "Football",
+    "country": "Brazil",
+    "club": "Venezia",
+    "wikidataId": "Q11929297",
+    "espnId": "170663",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "ridgeciano-haps",
+    "name": "Ridgeciano Haps",
+    "sport": "Football",
+    "country": "Suriname",
+    "club": "Venezia",
+    "wikidataId": "Q14964792",
+    "espnId": "181192",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "matias-moreno",
+    "name": "Matías Moreno",
+    "sport": "Football",
+    "country": "Argentina",
+    "club": "Venezia",
+    "wikidataId": "Q123735549",
+    "espnId": "186457",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "marin-sverko",
+    "name": "Marin Sverko",
+    "sport": "Football",
+    "country": "Croatia",
+    "club": "Venezia",
+    "wikidataId": "Q27921588",
+    "espnId": "228328",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "pasquale-mazzocchi",
+    "name": "Pasquale Mazzocchi",
+    "sport": "Football",
+    "country": "Italy",
+    "club": "Venezia",
+    "wikidataId": "Q43886448",
+    "espnId": "260188",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "thierry-correia",
+    "name": "Thierry Correia",
+    "sport": "Football",
+    "country": "Portugal",
+    "club": "Venezia",
+    "wikidataId": "Q59306442",
+    "espnId": "275983",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "armel-bella-kotchap",
+    "name": "Armel Bella-Kotchap",
+    "sport": "Football",
+    "country": "Germany",
+    "club": "Venezia",
+    "wikidataId": "Q63364037",
+    "espnId": "286128",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "bartol-franjic",
+    "name": "Bartol Franjic",
+    "sport": "Football",
+    "country": "Croatia",
+    "club": "Venezia",
+    "wikidataId": "Q60791975",
+    "espnId": "291405",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "redouane-halhal",
+    "name": "Redouane Halhal",
+    "sport": "Football",
+    "country": "Morocco",
+    "club": "Venezia",
+    "wikidataId": "Q120389429",
+    "espnId": "328300",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "joel-schingtienne",
+    "name": "Joel Schingtienne",
+    "sport": "Football",
+    "country": "Belgium",
+    "club": "Venezia",
+    "wikidataId": "Q117730926",
+    "espnId": "345152",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "richie-sagrado",
+    "name": "Richie Sagrado",
+    "sport": "Football",
+    "country": "Belgium",
+    "club": "Venezia",
+    "wikidataId": "Q105955048",
+    "espnId": "345713",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "antoine-hainaut",
+    "name": "Antoine Hainaut",
+    "sport": "Football",
+    "country": "France",
+    "club": "Venezia",
+    "wikidataId": "Q125885075",
+    "espnId": "346916",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "rufai-mohammed",
+    "name": "Rufai Mohammed",
+    "sport": "Football",
+    "country": "Ghana",
+    "club": "Venezia",
+    "wikidataId": "Q135196894",
+    "espnId": "383897",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "ale-gomes",
+    "name": "Ale Gomes",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "Venezia",
+    "wikidataId": "Q130218534",
+    "espnId": "414161",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "alfred-duncan",
+    "name": "Alfred Duncan",
+    "sport": "Football",
+    "country": "Ghana",
+    "club": "Venezia",
+    "wikidataId": "Q151518",
+    "espnId": "173282",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "toma-basic",
+    "name": "Toma Basic",
+    "sport": "Football",
+    "country": "Croatia",
+    "club": "Venezia",
+    "wikidataId": "Q21063639",
+    "espnId": "221057",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "gianluca-busio",
+    "name": "Gianluca Busio",
+    "sport": "Football",
+    "country": "USA",
+    "club": "Venezia",
+    "wikidataId": "Q51455020",
+    "espnId": "263705",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "simon-sohm",
+    "name": "Simon Sohm",
+    "sport": "Football",
+    "country": "Switzerland",
+    "club": "Venezia",
+    "wikidataId": "Q58215762",
+    "espnId": "275015",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "thorir-johann-helgason",
+    "name": "Thorir Johann Helgason",
+    "sport": "Football",
+    "country": "Iceland",
+    "club": "Venezia",
+    "wikidataId": "Q70755514",
+    "espnId": "275227",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "enrique-perez",
+    "name": "Enrique Perez",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "Venezia",
+    "wikidataId": "Q2071448",
+    "espnId": "276636",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "simone-panada",
+    "name": "Simone Panada",
+    "sport": "Football",
+    "country": "Italy",
+    "club": "Venezia",
+    "wikidataId": "Q67402231",
+    "espnId": "297233",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "lamine-dabo",
+    "name": "Lamine Dabo",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "Venezia",
+    "wikidataId": "Q124666675",
+    "espnId": "361838",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "matteo-dagasso",
+    "name": "Matteo Dagasso",
+    "sport": "Football",
+    "country": "Italy",
+    "club": "Venezia",
+    "wikidataId": "Q136129942",
+    "espnId": "366972",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "toni-fernandez",
+    "name": "Toni Fernández",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "Venezia",
+    "wikidataId": "Q128214524",
+    "espnId": "388285",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "lorenzo-berardi",
+    "name": "Lorenzo Berardi",
+    "sport": "Football",
+    "country": "Italy",
+    "club": "Venezia",
+    "wikidataId": "Q140855786",
+    "espnId": "408725",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "lion-lauberbach",
+    "name": "Lion Lauberbach",
+    "sport": "Football",
+    "country": "Germany",
+    "club": "Venezia",
+    "wikidataId": "Q37305729",
+    "espnId": "259357",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "john-yeboah",
+    "name": "John Yeboah",
+    "sport": "Football",
+    "country": "Ecuador",
+    "club": "Venezia",
+    "wikidataId": "Q58215731",
+    "espnId": "265926",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "andrea-adorante",
+    "name": "Andrea Adorante",
+    "sport": "Football",
+    "country": "Italy",
+    "club": "Venezia",
+    "wikidataId": "Q66382854",
+    "espnId": "286317",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "akor-adams",
+    "name": "Akor Adams",
+    "sport": "Football",
+    "country": "Nigeria",
+    "club": "Venezia",
+    "wikidataId": "Q62059870",
+    "espnId": "288472",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "albion-rrahmani",
+    "name": "Albion Rrahmani",
+    "sport": "Football",
+    "country": "Kosovo",
+    "club": "Venezia",
+    "wikidataId": "Q121271905",
+    "espnId": "342763",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "kornel-lisman",
+    "name": "Kornel Lisman",
+    "sport": "Football",
+    "country": "Poland",
+    "club": "Venezia",
+    "wikidataId": "Q133801107",
+    "espnId": "405754",
+    "source": "espn-serie-a-roster"
+  },
+  {
+    "id": "mohamed-malang-toure",
+    "name": "Mohamed Malang Touré",
+    "sport": "Football",
+    "country": "Unknown",
+    "club": "Venezia",
+    "wikidataId": "Q140855795",
+    "espnId": "3111599",
+    "source": "espn-serie-a-roster"
   }
 ]
