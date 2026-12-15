@@ -15,9 +15,9 @@ const sans = Manrope({
 })
 
 export const metadata: Metadata = {
-  title: "Field Index — Athlete Ranking",
+  title: "Field Index — Who peaked highest",
   description:
-    "Rank athletes with an overall score from 1–100 based on the average of skills, achievements, and consistency.",
+    "Cross-sport athlete ranks from open data: sporting peak, current form, and a separate Sports Icon score.",
 }
 
 export default function RootLayout({ children }: LayoutProps<"/">) {

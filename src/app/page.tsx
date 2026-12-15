@@ -33,9 +33,7 @@ export default function Home() {
             Field Index
           </p>
           <p className="hero-copy-delay mt-5 max-w-xl text-lg text-emerald-50/90 sm:text-xl">
-            Pure sporting peak and current form, a separate Sports Icon for fame
-            and influence, and visitor Top 10s — from Wikidata, Wikipedia, ATP,
-            and F1.
+            Who peaked highest. Who’s still on top. One scale across sports.
           </p>
           <div className="hero-cta mt-8 flex flex-wrap items-center gap-3">
             <Link

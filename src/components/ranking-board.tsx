@@ -134,11 +134,11 @@ export function RankingBoard() {
             Open-data ranking
           </p>
           <h2 className="font-display mt-1 text-3xl tracking-tight text-stone-900 sm:text-4xl">
-            Peak. Current. Sports Icon.
+            Rank the field
           </h2>
           <p className="mt-2 max-w-2xl text-stone-600">
-            Pure sporting Peak and Current — plus a separate Sports Icon for
-            fame and influence, and visitor Top 10s for the community board.
+            Sort by sporting peak, current form, or cultural icon — then argue
+            it out in Compare and the community Top 10.
             {bundle?.generatedAt
               ? ` Snapshot: ${formatGeneratedAt(bundle.generatedAt)} (Vienna).`
               : " Loading snapshot…"}
