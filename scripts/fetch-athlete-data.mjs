@@ -19,6 +19,8 @@ import fs from "node:fs"
 import path from "node:path"
 import { fileURLToPath } from "node:url"
 
+import { FORMULA, SPORT_PEAK_AGE, scoreRoster } from "./lib/scoring.mjs"
+
 const __dirname = path.dirname(fileURLToPath(import.meta.url))
 const root = path.join(__dirname, "..")
 const cacheDir = path.join(root, "data", "cache")
@@ -113,33 +115,6 @@ async function cached(key, fn, { ttlMs = 1000 * 60 * 60 * 24 * 7 } = {}) {
   const data = await fn()
   fs.writeFileSync(file, JSON.stringify({ fetchedAt: Date.now(), data }, null, 2))
   return data
-}
-
-function logMinMax(values) {
-  const positive = values.map((v) => Math.log1p(Math.max(0, v)))
-  const min = Math.min(...positive)
-  const max = Math.max(...positive)
-  const span = max - min || 1
-  return values.map((v) => {
-    const norm = (Math.log1p(Math.max(0, v)) - min) / span
-    return Math.min(100, Math.max(1, Math.round(1 + norm * 99)))
-  })
-}
-
-function linearMinMax(values) {
-  const min = Math.min(...values)
-  const max = Math.max(...values)
-  const span = max - min || 1
-  return values.map((v) =>
-    Math.min(100, Math.max(1, Math.round(1 + ((v - min) / span) * 99)))
-  )
-}
-
-function rankToScore(rank, listSize) {
-  if (!rank || rank < 1) return null
-  const size = Math.max(listSize || 100, rank + 1)
-  const score = 100 * (1 - Math.log(rank) / Math.log(size + 1))
-  return Math.min(100, Math.max(1, Math.round(score)))
 }
 
 function isMajorAward(label) {
@@ -783,59 +758,6 @@ function lookupStandingByName(byName, athleteName) {
   return candidates.length === 1 ? candidates[0] : null
 }
 
-function overallFromSkills(skills) {
-  const values = Object.values(skills)
-  return Math.min(100, Math.max(1, Math.round(values.reduce((a, b) => a + b, 0) / values.length)))
-}
-
-/** Typical prime age by sport — used to estimate current level vs career peak. */
-const SPORT_PEAK_AGE = {
-  Football: 28,
-  Tennis: 26,
-  Basketball: 28,
-  Athletics: 27,
-  Swimming: 24,
-  "Alpine Skiing": 27,
-  "Formula 1": 30,
-  MMA: 30,
-  Boxing: 29,
-  Cycling: 28,
-  Golf: 32,
-  Gymnastics: 20,
-  Volleyball: 27,
-  Handball: 28,
-  Cricket: 30,
-  Baseball: 28,
-  "American Football": 28,
-  Rugby: 28,
-  "Ice Hockey": 27,
-  "Figure Skating": 22,
-  Badminton: 26,
-  "Table Tennis": 25,
-  Judo: 26,
-  Diving: 23,
-  Biathlon: 28,
-  "Cross-Country Skiing": 28,
-  NASCAR: 32,
-}
-
-/**
- * Form factor relative to career prime.
- * ~1.0 near prime, declines after (and is slightly lower while still rising).
- */
-function primeFormFactor(age, sport) {
-  if (age == null || !Number.isFinite(age)) return 0.75
-  const peakAge = SPORT_PEAK_AGE[sport] ?? 27
-  if (age <= peakAge) {
-    // Rise from ~0.55 at 18 toward 1.0 at peak.
-    const t = Math.max(0, Math.min(1, (age - 18) / Math.max(1, peakAge - 18)))
-    return 0.55 + 0.45 * t
-  }
-  const yearsPast = age - peakAge
-  // ~5.5% drop per year after prime, floor at 0.28 so veterans aren't zeroed.
-  return Math.max(0.28, 1 - yearsPast * 0.055)
-}
-
 async function main() {
   if (!fs.existsSync(rosterPath)) {
     throw new Error(`Missing ${rosterPath}`)
@@ -1059,216 +981,12 @@ async function main() {
     )
   }
 
-  const awardScores = logMinMax(enriched.map((a) => a.metrics.awardCount))
-  const majorScores = logMinMax(enriched.map((a) => a.metrics.majorPoints))
-  const notabilityScores = logMinMax(enriched.map((a) => a.metrics.sitelinks))
-  const attentionScores = logMinMax(enriched.map((a) => a.metrics.pageviews90d))
-  const longevityScores = linearMinMax(enriched.map((a) => a.metrics.careerYears))
-
-  const athletes = enriched.map((athlete, index) => {
-    const currentStandingFromRank = rankToScore(
-      athlete.metrics.worldRank,
-      athlete.metrics.rankListSize
-    )
-    const peakStandingFromRank = rankToScore(
-      athlete.metrics.peakWorldRank,
-      Math.max(athlete.metrics.rankListSize || 0, 500)
-    )
-    // Standing without an official peak rank: blend notability + majors + awards
-    // so incomplete Wikidata award pages cannot crush current stars alone.
-    const blendedStanding = Math.round(
-      notabilityScores[index] * 0.4 +
-        majorScores[index] * 0.4 +
-        awardScores[index] * 0.2
-    )
-    const accoladesProxy = Math.round(
-      awardScores[index] * 0.45 + majorScores[index] * 0.55
-    )
-
-    // Peak = career-high quality. Do NOT use current pageviews here —
-    // fame today would otherwise make veterans look like they're still at peak.
-    const peakStanding = peakStandingFromRank ?? blendedStanding
-    const formFactor = primeFormFactor(athlete.metrics.age, athlete.sport)
-    const peakAge = SPORT_PEAK_AGE[athlete.sport] ?? 27
-
-    const skills = {
-      standing: peakStanding,
-      accolades: awardScores[index],
-      majors: majorScores[index],
-      notability: notabilityScores[index],
-      // Store age-curve "prime signal" in the attention slot for peak breakdown
-      // (historical peak form = 100 at prime age model).
-      attention: Math.min(100, Math.max(1, Math.round(100 * Math.min(1, formFactor + (1 - formFactor) * 0.15)))),
-      longevity: longevityScores[index],
-    }
-    // For peak index, treat prime-era form as fully realized (100), not today's curve.
-    const peakSkills = {
-      standing: peakStanding,
-      accolades: awardScores[index],
-      majors: majorScores[index],
-      notability: notabilityScores[index],
-      prime: 100,
-      longevity: longevityScores[index],
-    }
-    const peakScore = overallFromSkills(peakSkills)
-
-    // Current level: live ranking if available, otherwise peak scaled by age curve,
-    // with a small recent-attention nudge (capped so fame ≠ form).
-    const attentionNudge = Math.round(attentionScores[index] * 0.12)
-    let currentStanding
-    let standingMeta
-    if (currentStandingFromRank != null) {
-      currentStanding = currentStandingFromRank
-      standingMeta = {
-        metric: "current_world_rank",
-        value: athlete.metrics.worldRank,
-        source: athlete.metrics.worldRankSource,
-      }
-    } else {
-      currentStanding = Math.min(
-        100,
-        Math.max(1, Math.round(peakStanding * formFactor + attentionNudge * 0.25))
-      )
-      standingMeta = {
-        metric: "age_curve_from_peak",
-        value: Number(formFactor.toFixed(3)),
-        source: `No live ranking feed; current standing = peak standing × sport age curve (prime ≈ ${peakAge}).`,
-      }
-    }
-
-    const currentForm = Math.min(
-      100,
-      Math.max(1, Math.round(100 * formFactor + attentionNudge * 0.35))
-    )
-    const currentPedigree = Math.min(
-      100,
-      Math.max(1, Math.round(accoladesProxy * (0.55 + 0.45 * formFactor)))
-    )
-
-    const currentSkills = athlete.metrics.active
-      ? {
-          standing: currentStanding,
-          form: currentForm,
-          pedigree: currentPedigree,
-        }
-      : null
-    let currentScore = currentSkills ? overallFromSkills(currentSkills) : null
-    // Past prime: current must stay below peak (fame/pageviews cannot erase aging).
-    if (
-      currentScore != null &&
-      athlete.metrics.age != null &&
-      athlete.metrics.age > peakAge + 1
-    ) {
-      const ceiling = Math.max(
-        1,
-        Math.round(peakScore * Math.min(0.97, formFactor + 0.08))
-      )
-      currentScore = Math.min(currentScore, ceiling, peakScore - 1)
-    } else if (currentScore != null) {
-      currentScore = Math.min(currentScore, peakScore)
-    }
-
-    // Keep UI skill bars on peak dimensions; expose today's curve in meta.
-    skills.attention = attentionScores[index]
-
-    const skillMeta = {
-      standing: peakStandingFromRank
-        ? {
-            metric: "peak_world_rank",
-            value: athlete.metrics.peakWorldRank,
-            source: athlete.metrics.peakWorldRankSource,
-          }
-        : {
-            metric: "blended_standing_proxy",
-            value: blendedStanding,
-            source:
-              "No Wikidata peak ranking (P1352); standing blends notability + curated/Wikidata majors + awards (40/40/20).",
-          },
-      accolades: {
-        metric: "wikidata_award_count",
-        value: athlete.metrics.awardCount,
-        source: "Wikidata P166 (award received), CC0",
-      },
-      majors: {
-        metric: "major_title_points",
-        value: athlete.metrics.majorPoints,
-        source:
-          athlete.metrics.catalogMajorCount > 0
-            ? `Curated title catalog (${athlete.metrics.catalogMajorCount} titles, weighted) supplemented by Wikidata majors (${athlete.metrics.wikidataMajorCount})`
-            : "Wikidata P166 labels matched to major-title patterns",
-      },
-      notability: {
-        metric: "wikidata_sitelinks",
-        value: athlete.metrics.sitelinks,
-        source: "Wikidata sitelinks count, CC0",
-      },
-      attention: {
-        metric: "wikipedia_pageviews_90d",
-        value: athlete.metrics.pageviews90d,
-        source:
-          "Wikimedia Pageviews API — used only as a small nudge for current form, not for peak.",
-      },
-      longevity: {
-        metric: "career_years_proxy",
-        value: athlete.metrics.careerYears,
-        source: "Derived from Wikidata birth year (P569): years since age 18, capped at 30",
-      },
-    }
-
-    return {
-      id: athlete.id,
-      name: athlete.name,
-      sport: athlete.sport,
-      country: athlete.country,
-      club: athlete.club,
-      wikidataId: athlete.wikidataId,
-      wikipediaTitle: athlete.wikipediaTitle,
-      bio: athlete.bio,
-      peakYear: athlete.peakYear,
-      peakGame: athlete.peakGame,
-      peakMomentSource: athlete.peakMomentSource,
-      youtubeChannelId: athlete.youtubeChannelId || null,
-      metrics: {
-        ...athlete.metrics,
-        primeAge: peakAge,
-        formFactor: Number(formFactor.toFixed(3)),
-      },
-      skills,
-      skillMeta,
-      score: peakScore,
-      peakScore,
-      currentScore,
-      currentSkills,
-      currentStandingMeta: athlete.metrics.active ? standingMeta : null,
-      active: athlete.metrics.active,
-      statusReason: athlete.metrics.statusReason,
-    }
-  })
-
+  const athletes = scoreRoster(enriched)
   athletes.sort((a, b) => b.peakScore - a.peakScore || a.name.localeCompare(b.name))
 
   const payload = {
     generatedAt: new Date().toISOString(),
-    formula: {
-      overall:
-        "Peak is a career-high index. Current is an age-adjusted form estimate for active athletes and is forced below peak after prime age — pageview fame alone cannot keep veterans at all-time level.",
-      peak:
-        "Peak averages peak standing, accolades, majors, notability, a full prime-era signal (100), and longevity. Majors use a curated title catalog (FIFA/UEFA/NBA/ATP/etc.) plus Wikidata. Peak standing uses P1352 when present; otherwise notability+majors+awards. Sorted by peakScore. Each athlete also carries a bio plus peak year / signature game when sources allow.",
-      current:
-        "Active only. Uses live ATP/F1 rank, ESPN NBA/WNBA PPG leaders, or ESPN football league/UCL goal ranks when available; otherwise peak standing × sport-specific age curve (e.g. football prime ≈ 28, ~5.5% drop per year after). Small Wikipedia attention nudge only. After prime+1 year, current is capped below peak.",
-      normalization:
-        "Accolades, major points, notability, and pageviews use log1p min-max across the roster. Longevity uses linear min-max. Standing uses log rank conversion.",
-      dimensions: {
-        standing:
-          "Peak: best Wikidata P1352, else blend of notability + major titles + awards. Current: live rank or age-curved peak standing.",
-        accolades: "Count of Wikidata award_received (P166).",
-        majors:
-          "Weighted major titles from curated catalog (with sources) and/or Wikidata major-pattern awards.",
-        notability: "Number of Wikidata sitelinks.",
-        attention: "Pageviews shown for context; only a small nudge to current form, not peak.",
-        longevity: "Years since age 18 from Wikidata birth date, capped at 30.",
-      },
-    },
+    formula: { ...FORMULA },
     sources: [
       {
         name: "Curated major-title catalog",

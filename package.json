@@ -12,6 +12,7 @@
     "expand-roster": "node scripts/expand-roster.mjs",
     "fetch-images": "node scripts/fetch-athlete-images.mjs",
     "shard-athletes": "node scripts/shard-athletes.mjs",
+    "recompute-scores": "node scripts/recompute-scores.mjs",
     "fetch-data": "npm run build-titles && node scripts/fetch-athlete-data.mjs && node scripts/apply-peak-moments.mjs && node scripts/fetch-athlete-images.mjs && node scripts/shard-athletes.mjs"
   },
   "dependencies": {

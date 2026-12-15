@@ -1,10 +1,6 @@
-export type SkillKey =
-  | "standing"
-  | "accolades"
-  | "majors"
-  | "notability"
-  | "attention"
-  | "longevity"
+export type SportSkillKey = "standing" | "accolades" | "majors"
+export type IconSkillKey = "notability" | "attention" | "longevity"
+export type SkillKey = SportSkillKey | IconSkillKey
 
 export type SkillMeta = {
   metric: string
@@ -59,6 +55,8 @@ export type Athlete = {
   skillMeta: Record<SkillKey, SkillMeta>
   score: number
   peakScore: number
+  /** Cultural / popularity index — never feeds Peak or Current. */
+  iconScore: number
   currentScore: number | null
   currentSkills: {
     standing: number
@@ -76,6 +74,7 @@ export type AthletesBundle = {
     overall: string
     peak?: string
     current?: string
+    icon?: string
     normalization: string
     dimensions: Record<string, string>
   }
@@ -97,6 +96,16 @@ export const SKILL_LABELS: Record<SkillKey, string> = {
   longevity: "Longevity",
 }
 
+export const SPORT_SKILL_KEYS: SportSkillKey[] = [
+  "standing",
+  "accolades",
+  "majors",
+]
+export const ICON_SKILL_KEYS: IconSkillKey[] = [
+  "notability",
+  "attention",
+  "longevity",
+]
 export const SKILL_KEYS = Object.keys(SKILL_LABELS) as SkillKey[]
 
 export function overallScore(skills: Record<string, number>): number {
@@ -121,7 +130,7 @@ export const TIER_LABELS = {
   rising: "Rising",
 } as const
 
-export type SortKey = "peak" | "current" | SkillKey
+export type SortKey = "peak" | "current" | "icon" | SkillKey
 
 export type RankedAthlete = Athlete & {
   rank: number
@@ -138,6 +147,7 @@ export function rankAthletes(
       let displayScore: number | null = athlete.peakScore
       if (sortSkill === "peak") displayScore = athlete.peakScore
       else if (sortSkill === "current") displayScore = athlete.currentScore
+      else if (sortSkill === "icon") displayScore = athlete.iconScore
       else displayScore = athlete.skills[sortSkill]
 
       return {

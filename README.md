@@ -1,32 +1,46 @@
 # Field Index
 
-Cross-sport athlete ranking with an overall score from **1–100**, computed from **open data** plus a curated major-title catalog (not hand-scored opinions).
+Cross-sport athlete ranking with scores from **1–100**, computed from **open data** plus a curated major-title catalog (not hand-scored opinions).
 
-## Peak vs current
+## Peak vs Current vs Sports Icon
 
 Every athlete shows:
 
-- **Peak level** — career-high index (default sort)
-- **Current level** — only if still active; otherwise shown as `—` / retired
+- **Peak** — pure sporting career-high (default sort)
+- **Current (Now)** — only if still active; retired athletes show `—`
+- **Sports Icon** — separate cultural score for popularity, reach, and influence (never feeds Peak or Current)
 
 Active status comes from Wikidata (death date, work-period end, open club membership) and live ranking feeds.
 
-### Peak dimensions
+### Peak (sport only)
 
-Equal-weight average of:
+Weighted sporting career-high:
 
-| Dimension | Real metric |
+| Weight | Dimension | Real metric |
+| --- | --- | --- |
+| 65% | Major Titles | Weighted titles from `data/title-catalog.json` (FIFA/UEFA/NBA/ATP/IOC/…) and Wikidata major patterns |
+| 35% | World Standing | Best Wikidata ranking (P1352) when present; otherwise majors + awards only (no fame) |
+
+Accolades (Wikidata P166) are shown on the card but **do not** feed Peak — honorary and media awards would otherwise outrank titles.
+
+### Current (sport only, active athletes)
+
+- With a **live** ATP / F1 / ESPN feed: mostly that standing (70%), plus soft age-curve form and title pedigree — **no** pageview nudge and **no** harsh age ceiling that ignores the live rank
+- Without a live feed: peak standing × sport-specific age curve
+- Always capped at Peak; retired players have no Current
+
+### Sports Icon (fame / influence)
+
+Separate index for cultural weight:
+
+| Weight | Signal |
 | --- | --- |
-| World Standing | Best Wikidata ranking (P1352) when present; otherwise blend of notability + major titles + awards |
-| Accolades | Wikidata `award received` (P166) count |
-| Major Titles | Weighted titles from `data/title-catalog.json` (FIFA/UEFA/NBA/ATP/IOC/…) and Wikidata major patterns |
-| Notability | Wikidata sitelinks count |
-| Public Attention | English Wikipedia pageviews (~90 days) — context / small current nudge only |
-| Longevity | Years since age 18 from Wikidata birth date (capped at 30) |
+| 35% | Public attention (English Wikipedia pageviews, ~90 days) |
+| 30% | Notability (Wikidata sitelinks) |
+| 15% | Longevity (years since age 18, capped at 30) |
+| 20% | Soft sporting influence (majors + peak standing) |
 
-### Current dimensions (active only)
-
-Average of current standing (live ATP/F1 rank, ESPN NBA/WNBA PPG or football league/UCL scorers, or peak standing × sport age curve), age-curve form, and pedigree × form. After prime age, current is capped **below** peak — Wikipedia fame alone cannot keep Messi/Ronaldo at all-time level.
+Sort by **Sports Icon** in the board when you want fame, not pure sporting rank.
 
 ### Bio, peak moment, news & video
 
@@ -54,6 +68,12 @@ Refresh the snapshot:
 npm run fetch-data
 ```
 
+Recompute Peak / Current / Icon from existing metrics (no network):
+
+```bash
+npm run recompute-scores
+```
+
 Rebuild only the title catalog:
 
 ```bash
@@ -79,7 +99,4 @@ Open [http://127.0.0.1:3417](http://127.0.0.1:3417).
 
 ## Stack
 
-- Next.js (App Router)
-- TypeScript
-- Tailwind CSS
-- shadcn/ui
+Next.js (App Router), TypeScript, Tailwind CSS, shadcn/ui, Postgres / PGlite.

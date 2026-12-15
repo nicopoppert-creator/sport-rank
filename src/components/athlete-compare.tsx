@@ -7,8 +7,9 @@ import { AthletePortrait } from "@/components/athlete-portrait"
 import { Button } from "@/components/ui/button"
 import { Input } from "@/components/ui/input"
 import {
-  SKILL_KEYS,
+  ICON_SKILL_KEYS,
   SKILL_LABELS,
+  SPORT_SKILL_KEYS,
   statusLabel,
   type Athlete,
 } from "@/lib/athletes"
@@ -290,8 +291,8 @@ export function AthleteCompare({
           <div className="text-sm text-stone-600">
             <p className="font-medium text-stone-800">Head-to-head</p>
             <p className="mt-1">
-              Pick two athletes and compare peak level, current form, and every
-              skill dimension. Higher score wins each row.
+              Pick two athletes and compare sporting Peak/Current, Sports Icon,
+              and every skill dimension. Higher score wins each row.
             </p>
           </div>
         </div>
@@ -352,23 +353,40 @@ export function AthleteCompare({
             </p>
           ) : null}
           <DualMetric
-            label="Peak level"
+            label="Peak (sport)"
             left={left.peakScore}
             right={right.peakScore}
             leftName={left.name}
             rightName={right.name}
           />
           <DualMetric
-            label="Current level"
+            label="Current (sport)"
             left={left.active ? left.currentScore : null}
             right={right.active ? right.currentScore : null}
             leftName={left.name}
             rightName={right.name}
           />
-          {SKILL_KEYS.map((key) => (
+          <DualMetric
+            label="Sports Icon"
+            left={left.iconScore}
+            right={right.iconScore}
+            leftName={left.name}
+            rightName={right.name}
+          />
+          {SPORT_SKILL_KEYS.map((key) => (
             <DualMetric
               key={key}
               label={SKILL_LABELS[key]}
+              left={left.skills[key]}
+              right={right.skills[key]}
+              leftName={left.name}
+              rightName={right.name}
+            />
+          ))}
+          {ICON_SKILL_KEYS.map((key) => (
+            <DualMetric
+              key={key}
+              label={`${SKILL_LABELS[key]} (Icon)`}
               left={left.skills[key]}
               right={right.skills[key]}
               leftName={left.name}

@@ -52,8 +52,9 @@ export default function Home() {
             Field Index
           </p>
           <p className="hero-copy-delay mt-5 max-w-xl text-lg text-emerald-50/90 sm:text-xl">
-            Career peak, current form, and visitor Top 10s that build a live
-            community board — from Wikidata, Wikipedia, ATP, and F1.
+            Pure sporting peak and current form, a separate Sports Icon for fame
+            and influence, and visitor Top 10s — from Wikidata, Wikipedia, ATP,
+            and F1.
           </p>
           <div className="hero-cta mt-8 flex flex-wrap items-center gap-3">
             <Link
@@ -75,7 +76,8 @@ export default function Home() {
       </div>
 
       <footer className="mt-auto border-t border-stone-200/80 px-4 py-8 text-center text-sm text-stone-500 sm:px-6">
-        Field Index averages six open-data dimensions. Refresh metrics with{" "}
+        Peak and Current are sporting-only; Sports Icon is fame and influence.
+        Refresh metrics with{" "}
         <code className="rounded bg-stone-100 px-1.5 py-0.5 text-stone-700">
           npm run fetch-data
         </code>

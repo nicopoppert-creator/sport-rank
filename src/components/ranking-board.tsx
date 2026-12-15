@@ -28,8 +28,9 @@ import { AthletePortrait } from "@/components/athlete-portrait"
 import { FanComments } from "@/components/fan-comments"
 import { VisitorRankingPanel } from "@/components/visitor-ranking-panel"
 import {
-  SKILL_KEYS,
+  ICON_SKILL_KEYS,
   SKILL_LABELS,
+  SPORT_SKILL_KEYS,
   TIER_LABELS,
   type Athlete,
   type AthletesBundle,
@@ -133,11 +134,11 @@ export function RankingBoard() {
             Open-data ranking
           </p>
           <h2 className="font-display mt-1 text-3xl tracking-tight text-stone-900 sm:text-4xl">
-            Peak level. Current level. Your call.
+            Peak. Current. Sports Icon.
           </h2>
           <p className="mt-2 max-w-2xl text-stone-600">
-            Open-data peak and current levels — plus a visitor Top 10 that
-            builds the community board.
+            Pure sporting Peak and Current — plus a separate Sports Icon for
+            fame and influence, and visitor Top 10s for the community board.
             {bundle?.generatedAt
               ? ` Snapshot: ${formatGeneratedAt(bundle.generatedAt)} (Vienna).`
               : " Loading snapshot…"}
@@ -212,9 +213,10 @@ export function RankingBoard() {
                 <p>{formula.overall}</p>
                 {formula.peak ? <p>{formula.peak}</p> : null}
                 {formula.current ? <p>{formula.current}</p> : null}
+                {formula.icon ? <p>{formula.icon}</p> : null}
                 <p>{formula.normalization}</p>
                 <ul className="grid gap-1 sm:grid-cols-2">
-                  {SKILL_KEYS.map((key) => (
+                  {[...SPORT_SKILL_KEYS, ...ICON_SKILL_KEYS].map((key) => (
                     <li key={key}>
                       <span className="font-medium text-stone-800">
                         {SKILL_LABELS[key]}:
@@ -265,9 +267,10 @@ export function RankingBoard() {
                 <SelectValue placeholder="Sort by" />
               </SelectTrigger>
               <SelectContent>
-                <SelectItem value="peak">Peak level</SelectItem>
-                <SelectItem value="current">Current level (active)</SelectItem>
-                {SKILL_KEYS.map((key) => (
+                <SelectItem value="peak">Peak (sport only)</SelectItem>
+                <SelectItem value="current">Current (active)</SelectItem>
+                <SelectItem value="icon">Sports Icon</SelectItem>
+                {[...SPORT_SKILL_KEYS, ...ICON_SKILL_KEYS].map((key) => (
                   <SelectItem key={key} value={key}>
                     {SKILL_LABELS[key]}
                   </SelectItem>
@@ -359,7 +362,7 @@ export function RankingBoard() {
                   </div>
 
                   <div className="flex items-center gap-3 sm:gap-4">
-                    <div className="flex items-end gap-3 sm:gap-4">
+                    <div className="flex items-end gap-2.5 sm:gap-3.5">
                       <div className="text-right">
                         <p className="text-[10px] tracking-wide text-stone-400 uppercase">
                           Peak
@@ -373,7 +376,7 @@ export function RankingBoard() {
                           {athlete.peakScore}
                         </p>
                       </div>
-                      <div className="text-right min-w-[3.25rem]">
+                      <div className="text-right min-w-[2.75rem]">
                         <p className="text-[10px] tracking-wide text-stone-400 uppercase">
                           Now
                         </p>
@@ -391,6 +394,19 @@ export function RankingBoard() {
                             —
                           </p>
                         )}
+                      </div>
+                      <div className="text-right min-w-[2.75rem]">
+                        <p className="text-[10px] tracking-wide text-stone-400 uppercase">
+                          Icon
+                        </p>
+                        <p
+                          className={cn(
+                            "font-display text-xl leading-none tabular-nums text-stone-600 sm:text-2xl",
+                            scoreColor(athlete.iconScore)
+                          )}
+                        >
+                          {athlete.iconScore}
+                        </p>
                       </div>
                     </div>
                     <ChevronDown
@@ -417,6 +433,7 @@ export function RankingBoard() {
                         {athlete.active && athlete.currentScore != null
                           ? ` · Current ${athlete.currentScore}/100`
                           : ` · ${statusLabel(athlete)} (no current level)`}
+                        {` · Icon ${athlete.iconScore}/100`}
                         {" · "}
                         {TIER_LABELS[athlete.tier]}
                         {athlete.wikidataId ? (
@@ -519,8 +536,8 @@ export function RankingBoard() {
                                   ? `, rank #${athlete.metrics.worldRank}`
                                   : ""}
                                 {athlete.currentStandingMeta.source ? ")" : ""}
-                                . Age-curve form and pedigree still apply;
-                                fame/pageviews only nudge slightly.
+                                . Age-curve form and title pedigree are soft
+                                weights only — pageviews do not affect Current.
                               </>
                             ) : (
                               <>
@@ -532,8 +549,8 @@ export function RankingBoard() {
                                   ? `, factor ${athlete.metrics.formFactor}`
                                   : ""}
                                 {athlete.metrics.primeAge ? ")" : ""}.
-                                Fame/pageviews only nudge slightly — they cannot
-                                keep a veteran at peak.
+                                Pure sporting estimate — fame stays in Sports
+                                Icon.
                               </>
                             )}
                           </p>
@@ -542,7 +559,7 @@ export function RankingBoard() {
                               [
                                 ["standing", "Current standing"],
                                 ["form", "Age-curve form"],
-                                ["pedigree", "Pedigree × form"],
+                                ["pedigree", "Titles × form"],
                               ] as const
                             ).map(([key, label]) => (
                               <div
@@ -568,46 +585,101 @@ export function RankingBoard() {
                         </div>
                       ) : null}
 
-                      <div className="grid gap-3 sm:grid-cols-2">
-                        {SKILL_KEYS.map((key) => {
-                          const value = athlete.skills[key]
-                          const meta = athlete.skillMeta[key]
-                          return (
-                            <div
-                              key={key}
-                              className="rounded-xl bg-stone-50 px-3 py-3"
-                            >
-                              <div className="mb-2 flex items-center justify-between text-sm">
-                                <span className="font-medium text-stone-700">
-                                  {SKILL_LABELS[key]}
-                                </span>
-                                <span
-                                  className={cn(
-                                    "font-display tabular-nums",
-                                    scoreColor(value)
-                                  )}
-                                >
-                                  {value}
-                                </span>
+                      <div className="space-y-3">
+                        <p className="text-xs font-medium tracking-wide text-stone-500 uppercase">
+                          Sporting dimensions (Peak / Current)
+                        </p>
+                        <div className="grid gap-3 sm:grid-cols-3">
+                          {SPORT_SKILL_KEYS.map((key) => {
+                            const value = athlete.skills[key]
+                            const meta = athlete.skillMeta[key]
+                            return (
+                              <div
+                                key={key}
+                                className="rounded-xl bg-stone-50 px-3 py-3"
+                              >
+                                <div className="mb-2 flex items-center justify-between text-sm">
+                                  <span className="font-medium text-stone-700">
+                                    {SKILL_LABELS[key]}
+                                  </span>
+                                  <span
+                                    className={cn(
+                                      "font-display tabular-nums",
+                                      scoreColor(value)
+                                    )}
+                                  >
+                                    {value}
+                                  </span>
+                                </div>
+                                <div className="h-1.5 overflow-hidden rounded-full bg-stone-200">
+                                  <div
+                                    className={cn(
+                                      "h-full rounded-full transition-[width] duration-700 ease-out",
+                                      barColor(value)
+                                    )}
+                                    style={{
+                                      width: isOpen ? `${value}%` : "0%",
+                                    }}
+                                  />
+                                </div>
+                                <p className="mt-2 text-xs text-stone-500">
+                                  Raw {meta.metric}:{" "}
+                                  {formatMetricValue(meta.value)}
+                                </p>
+                                <p className="mt-1 text-xs leading-relaxed text-stone-400">
+                                  {meta.source}
+                                </p>
                               </div>
-                              <div className="h-1.5 overflow-hidden rounded-full bg-stone-200">
-                                <div
-                                  className={cn(
-                                    "h-full rounded-full transition-[width] duration-700 ease-out",
-                                    barColor(value)
-                                  )}
-                                  style={{ width: isOpen ? `${value}%` : "0%" }}
-                                />
+                            )
+                          })}
+                        </div>
+                        <p className="pt-1 text-xs font-medium tracking-wide text-stone-500 uppercase">
+                          Sports Icon dimensions (fame / influence)
+                        </p>
+                        <div className="grid gap-3 sm:grid-cols-3">
+                          {ICON_SKILL_KEYS.map((key) => {
+                            const value = athlete.skills[key]
+                            const meta = athlete.skillMeta[key]
+                            return (
+                              <div
+                                key={key}
+                                className="rounded-xl border border-stone-200/80 bg-white px-3 py-3"
+                              >
+                                <div className="mb-2 flex items-center justify-between text-sm">
+                                  <span className="font-medium text-stone-700">
+                                    {SKILL_LABELS[key]}
+                                  </span>
+                                  <span
+                                    className={cn(
+                                      "font-display tabular-nums",
+                                      scoreColor(value)
+                                    )}
+                                  >
+                                    {value}
+                                  </span>
+                                </div>
+                                <div className="h-1.5 overflow-hidden rounded-full bg-stone-200">
+                                  <div
+                                    className={cn(
+                                      "h-full rounded-full transition-[width] duration-700 ease-out",
+                                      barColor(value)
+                                    )}
+                                    style={{
+                                      width: isOpen ? `${value}%` : "0%",
+                                    }}
+                                  />
+                                </div>
+                                <p className="mt-2 text-xs text-stone-500">
+                                  Raw {meta.metric}:{" "}
+                                  {formatMetricValue(meta.value)}
+                                </p>
+                                <p className="mt-1 text-xs leading-relaxed text-stone-400">
+                                  {meta.source}
+                                </p>
                               </div>
-                              <p className="mt-2 text-xs text-stone-500">
-                                Raw {meta.metric}: {formatMetricValue(meta.value)}
-                              </p>
-                              <p className="mt-1 text-xs leading-relaxed text-stone-400">
-                                {meta.source}
-                              </p>
-                            </div>
-                          )
-                        })}
+                            )
+                          })}
+                        </div>
                       </div>
 
                       {(athlete.metrics.sampleMajors.length > 0 ||
@@ -657,9 +729,9 @@ export function RankingBoard() {
           ))}
         </ul>
         <p className="mt-4 text-xs text-stone-400">
-          Accolades still come from Wikidata P166 (coverage varies). Major Titles
-          blend a curated catalog with sourced FIFA/UEFA/NBA/ATP/IOC titles and
-          Wikidata majors, so thin award pages alone cannot crush current stars.
+          Peak/Current ignore sitelinks, pageviews, and Wikidata accolades noise.
+          Peak is major titles + world standing. Sports Icon is fame, reach, and
+          cultural influence.
         </p>
       </div>
     </section>

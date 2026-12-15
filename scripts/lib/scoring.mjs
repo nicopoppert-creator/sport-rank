@@ -1,0 +1,325 @@
+/**
+ * Shared Field Index scoring.
+ * Peak / Current = pure sporting factors only.
+ * Sports Icon = popularity, reach, cultural staying power, soft sporting influence.
+ */
+
+export const SPORT_PEAK_AGE = {
+  Football: 28,
+  Tennis: 26,
+  Basketball: 28,
+  Athletics: 27,
+  Swimming: 24,
+  "Alpine Skiing": 27,
+  "Formula 1": 30,
+  MMA: 30,
+  Boxing: 29,
+  Cycling: 28,
+  Golf: 32,
+  Gymnastics: 20,
+  Volleyball: 27,
+  Handball: 28,
+  Cricket: 30,
+  Baseball: 28,
+  "American Football": 28,
+  Rugby: 28,
+  "Ice Hockey": 27,
+  "Figure Skating": 22,
+  Badminton: 26,
+  "Table Tennis": 25,
+  Judo: 26,
+  Diving: 23,
+  Biathlon: 28,
+  "Cross-Country Skiing": 28,
+  NASCAR: 32,
+}
+
+export const FORMULA = {
+  overall:
+    "Peak and Current are pure sporting indexes (titles, world standing, competitive awards, live form). Sports Icon is a separate cultural score for popularity, reach, and influence — it never feeds Peak or Current.",
+  peak:
+    "Peak is a weighted sporting career-high: major titles (65%) and peak world standing (35%). Wikidata accolades are shown for context but do not feed Peak (too many honorary / media awards). No Wikipedia fame, sitelinks, or longevity. Peak standing uses Wikidata P1352 when present; otherwise majors + awards only. Sorted by peakScore by default.",
+  current:
+    "Active athletes only (retired = —). With a live ATP/F1/ESPN feed, Current is mostly that standing (70%) plus soft age-curve form and title pedigree — no pageview nudge and no harsh age ceiling that ignores the live rank. Without a live feed, Current = peak standing × sport age curve. Always capped at Peak.",
+  icon:
+    "Sports Icon blends public attention / pageviews (35%), notability / sitelinks (30%), longevity (15%), and soft sporting influence from majors + peak standing (20%). Use it for fame and cultural weight — not for pure sporting rank.",
+  normalization:
+    "Awards, major points, sitelinks, and pageviews use log1p min-max across the roster. Longevity uses linear min-max. Standing uses log rank conversion.",
+  dimensions: {
+    standing:
+      "Peak: best Wikidata P1352, else majors + awards (no fame). Current: live rank or age-curved peak standing.",
+    accolades:
+      "Count of Wikidata award_received (P166) — shown for context; not used in Peak (honorary/media awards would distort pure sport rank).",
+    majors:
+      "Weighted major titles from curated catalog (FIFA/UEFA/NBA/ATP/IOC/…) and/or Wikidata major-pattern awards. Primary Peak driver (65%).",
+    notability: "Wikidata sitelinks — Sports Icon only (global recognition).",
+    attention: "Wikipedia pageviews (~90 days) — Sports Icon only (popularity / commercial reach proxy).",
+    longevity: "Years since age 18 (capped at 30) — Sports Icon cultural staying power, not Peak.",
+  },
+}
+
+export function logMinMax(values) {
+  const positive = values.map((v) => Math.log1p(Math.max(0, v)))
+  const min = Math.min(...positive)
+  const max = Math.max(...positive)
+  const span = max - min || 1
+  return values.map((v) => {
+    const norm = (Math.log1p(Math.max(0, v)) - min) / span
+    return Math.min(100, Math.max(1, Math.round(1 + norm * 99)))
+  })
+}
+
+export function linearMinMax(values) {
+  const min = Math.min(...values)
+  const max = Math.max(...values)
+  const span = max - min || 1
+  return values.map((v) =>
+    Math.min(100, Math.max(1, Math.round(1 + ((v - min) / span) * 99)))
+  )
+}
+
+export function rankToScore(rank, listSize) {
+  if (!rank || rank < 1) return null
+  const size = Math.max(listSize || 100, rank + 1)
+  const score = 100 * (1 - Math.log(rank) / Math.log(size + 1))
+  return Math.min(100, Math.max(1, Math.round(score)))
+}
+
+export function clampScore(value) {
+  return Math.min(100, Math.max(1, Math.round(value)))
+}
+
+export function weightedScore(parts) {
+  let sum = 0
+  let weight = 0
+  for (const [value, w] of parts) {
+    sum += value * w
+    weight += w
+  }
+  return clampScore(sum / (weight || 1))
+}
+
+/**
+ * Form factor relative to career prime.
+ * ~1.0 near prime, declines after (and is slightly lower while still rising).
+ */
+export function primeFormFactor(age, sport) {
+  if (age == null || !Number.isFinite(age)) return 0.75
+  const peakAge = SPORT_PEAK_AGE[sport] ?? 27
+  if (age <= peakAge) {
+    const t = Math.max(0, Math.min(1, (age - 18) / Math.max(1, peakAge - 18)))
+    return 0.55 + 0.45 * t
+  }
+  const yearsPast = age - peakAge
+  return Math.max(0.28, 1 - yearsPast * 0.055)
+}
+
+/**
+ * Score one athlete given roster-wide normalized skill arrays.
+ */
+export function scoreAthlete(athlete, index, norms) {
+  const {
+    awardScores,
+    majorScores,
+    notabilityScores,
+    attentionScores,
+    longevityScores,
+  } = norms
+
+  const metrics = athlete.metrics
+  const currentStandingFromRank = rankToScore(
+    metrics.worldRank,
+    metrics.rankListSize
+  )
+  const peakStandingFromRank = rankToScore(
+    metrics.peakWorldRank,
+    Math.max(metrics.rankListSize || 0, 500)
+  )
+
+  // Standing proxy without fame: majors + competitive awards only.
+  const blendedStanding = clampScore(
+    majorScores[index] * 0.7 + awardScores[index] * 0.3
+  )
+  const peakStanding = peakStandingFromRank ?? blendedStanding
+  const formFactor = primeFormFactor(metrics.age, athlete.sport)
+  const peakAge = SPORT_PEAK_AGE[athlete.sport] ?? 27
+
+  const skills = {
+    standing: peakStanding,
+    accolades: awardScores[index],
+    majors: majorScores[index],
+    notability: notabilityScores[index],
+    attention: attentionScores[index],
+    longevity: longevityScores[index],
+  }
+
+  // Pure sporting Peak — majors + standing only.
+  // Accolades stay in the skill bars but stay out of Peak (honorary awards skew it).
+  const peakScore = weightedScore([
+    [peakStanding, 0.35],
+    [majorScores[index], 0.65],
+  ])
+
+  // Sports Icon — popularity, reach, staying power, soft sporting influence.
+  const iconScore = weightedScore([
+    [attentionScores[index], 0.35],
+    [notabilityScores[index], 0.3],
+    [longevityScores[index], 0.15],
+    [majorScores[index], 0.1],
+    [peakStanding, 0.1],
+  ])
+
+  const sportPedigree = clampScore(
+    awardScores[index] * 0.35 + majorScores[index] * 0.65
+  )
+
+  let currentStanding
+  let standingMeta
+  const hasLiveRank = currentStandingFromRank != null
+  if (hasLiveRank) {
+    currentStanding = currentStandingFromRank
+    standingMeta = {
+      metric: "current_world_rank",
+      value: metrics.worldRank,
+      source: metrics.worldRankSource,
+    }
+  } else {
+    currentStanding = clampScore(peakStanding * formFactor)
+    standingMeta = {
+      metric: "age_curve_from_peak",
+      value: Number(formFactor.toFixed(3)),
+      source: `No live ranking feed; current standing = peak standing × sport age curve (prime ≈ ${peakAge}).`,
+    }
+  }
+
+  const currentForm = clampScore(100 * formFactor)
+  const currentPedigree = clampScore(
+    sportPedigree * (0.55 + 0.45 * formFactor)
+  )
+
+  const currentSkills = metrics.active
+    ? {
+        standing: currentStanding,
+        form: currentForm,
+        pedigree: currentPedigree,
+      }
+    : null
+
+  let currentScore = null
+  if (currentSkills) {
+    if (hasLiveRank) {
+      // Live feeds are sporting reality — do not crush #12 with an age ceiling.
+      currentScore = weightedScore([
+        [currentStanding, 0.7],
+        [currentForm, 0.15],
+        [currentPedigree, 0.15],
+      ])
+      currentScore = Math.min(currentScore, peakScore)
+    } else {
+      currentScore = weightedScore([
+        [currentStanding, 0.45],
+        [currentForm, 0.3],
+        [currentPedigree, 0.25],
+      ])
+      if (metrics.age != null && metrics.age > peakAge + 1) {
+        const ceiling = Math.max(
+          1,
+          Math.round(peakScore * Math.min(0.97, formFactor + 0.08))
+        )
+        currentScore = Math.min(currentScore, ceiling, peakScore - 1)
+      } else {
+        currentScore = Math.min(currentScore, peakScore)
+      }
+    }
+  }
+
+  const skillMeta = {
+    standing: peakStandingFromRank
+      ? {
+          metric: "peak_world_rank",
+          value: metrics.peakWorldRank,
+          source: metrics.peakWorldRankSource,
+        }
+      : {
+          metric: "blended_standing_proxy",
+          value: blendedStanding,
+          source:
+            "No Wikidata peak ranking (P1352); standing blends majors + awards (70/30) — no fame/sitelinks.",
+        },
+    accolades: {
+      metric: "wikidata_award_count",
+      value: metrics.awardCount,
+      source: "Wikidata P166 (award received), CC0 — low Peak weight",
+    },
+    majors: {
+      metric: "major_title_points",
+      value: metrics.majorPoints,
+      source:
+        metrics.catalogMajorCount > 0
+          ? `Curated title catalog (${metrics.catalogMajorCount} titles, weighted) supplemented by Wikidata majors (${metrics.wikidataMajorCount})`
+          : "Wikidata P166 labels matched to major-title patterns",
+    },
+    notability: {
+      metric: "wikidata_sitelinks",
+      value: metrics.sitelinks,
+      source: "Wikidata sitelinks — Sports Icon only",
+    },
+    attention: {
+      metric: "wikipedia_pageviews_90d",
+      value: metrics.pageviews90d,
+      source: "Wikimedia Pageviews API — Sports Icon only (not Peak/Current)",
+    },
+    longevity: {
+      metric: "career_years_proxy",
+      value: metrics.careerYears,
+      source:
+        "Years since age 18 from Wikidata birth date, capped at 30 — Sports Icon only",
+    },
+  }
+
+  return {
+    skills,
+    skillMeta,
+    score: peakScore,
+    peakScore,
+    iconScore,
+    currentScore,
+    currentSkills,
+    currentStandingMeta: metrics.active ? standingMeta : null,
+    active: metrics.active,
+    statusReason: metrics.statusReason,
+    metrics: {
+      ...metrics,
+      primeAge: peakAge,
+      formFactor: Number(formFactor.toFixed(3)),
+    },
+  }
+}
+
+export function scoreRoster(athletes) {
+  const norms = {
+    awardScores: logMinMax(athletes.map((a) => a.metrics.awardCount)),
+    majorScores: logMinMax(athletes.map((a) => a.metrics.majorPoints)),
+    notabilityScores: logMinMax(athletes.map((a) => a.metrics.sitelinks)),
+    attentionScores: logMinMax(athletes.map((a) => a.metrics.pageviews90d)),
+    longevityScores: linearMinMax(athletes.map((a) => a.metrics.careerYears)),
+  }
+
+  return athletes.map((athlete, index) => {
+    const scored = scoreAthlete(athlete, index, norms)
+    return {
+      ...athlete,
+      metrics: scored.metrics,
+      skills: scored.skills,
+      skillMeta: scored.skillMeta,
+      score: scored.score,
+      peakScore: scored.peakScore,
+      iconScore: scored.iconScore,
+      currentScore: scored.currentScore,
+      currentSkills: scored.currentSkills,
+      currentStandingMeta: scored.currentStandingMeta,
+      active: scored.active,
+      statusReason: scored.statusReason,
+    }
+  })
+}
