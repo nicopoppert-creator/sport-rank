@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T12:46:12.113Z",
+  "generatedAt": "2026-12-15T13:09:28.835Z",
   "formula": {
     "overall": "Peak and Current are pure sporting indexes (titles, world standing, competitive awards, live form). Sports Icon is a separate cultural score for popularity, reach, and influence — it never feeds Peak or Current.",
     "peak": "Peak is a weighted sporting career-high: major titles (65%) and peak world standing (35%). Wikidata accolades are shown for context but do not feed Peak (too many honorary / media awards). No Wikipedia fame, sitelinks, or longevity. Peak standing uses Wikidata P1352 when present; otherwise majors + awards only. Sorted by peakScore by default.",
@@ -84,11 +84,11 @@
       ]
     },
     {
-      "name": "Wikidata Germany / East Germany national teams",
+      "name": "Wikidata national football teams",
       "license": "CC0-1.0",
       "url": "https://www.wikidata.org/",
       "usedFor": [
-        "Former German internationals (men/women DE + DDR) without an open national-team membership"
+        "Former internationals (Germany/East Germany, France; men/women) without an open national-team membership"
       ]
     },
     {
@@ -192,7 +192,18 @@
     "part-088.json",
     "part-089.json",
     "part-090.json",
-    "part-091.json"
+    "part-091.json",
+    "part-092.json",
+    "part-093.json",
+    "part-094.json",
+    "part-095.json",
+    "part-096.json",
+    "part-097.json",
+    "part-098.json",
+    "part-099.json",
+    "part-100.json",
+    "part-101.json",
+    "part-102.json"
   ],
-  "athleteCount": 7353
+  "athleteCount": 8221
 }

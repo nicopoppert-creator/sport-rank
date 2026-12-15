@@ -93,6 +93,17 @@ import part088 from "@/data/athletes/part-088.json"
 import part089 from "@/data/athletes/part-089.json"
 import part090 from "@/data/athletes/part-090.json"
 import part091 from "@/data/athletes/part-091.json"
+import part092 from "@/data/athletes/part-092.json"
+import part093 from "@/data/athletes/part-093.json"
+import part094 from "@/data/athletes/part-094.json"
+import part095 from "@/data/athletes/part-095.json"
+import part096 from "@/data/athletes/part-096.json"
+import part097 from "@/data/athletes/part-097.json"
+import part098 from "@/data/athletes/part-098.json"
+import part099 from "@/data/athletes/part-099.json"
+import part100 from "@/data/athletes/part-100.json"
+import part101 from "@/data/athletes/part-101.json"
+import part102 from "@/data/athletes/part-102.json"
 
 const shards: Athlete[][] = [
   part000,
@@ -186,7 +197,18 @@ const shards: Athlete[][] = [
   part088,
   part089,
   part090,
-  part091
+  part091,
+  part092,
+  part093,
+  part094,
+  part095,
+  part096,
+  part097,
+  part098,
+  part099,
+  part100,
+  part101,
+  part102
 ]
 
 export const athletesBundle: AthletesBundle = {

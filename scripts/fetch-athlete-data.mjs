@@ -1123,11 +1123,11 @@ async function main() {
         ],
       },
       {
-        name: "Wikidata Germany / East Germany national teams",
+        name: "Wikidata national football teams",
         license: "CC0-1.0",
         url: "https://www.wikidata.org/",
         usedFor: [
-          "Former German internationals (men/women DE + DDR) without an open national-team membership",
+          "Former internationals (Germany/East Germany, France; men/women) without an open national-team membership",
         ],
       },
     ],
