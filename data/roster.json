@@ -7452,7 +7452,7 @@
     "name": "Mario Götze",
     "sport": "Football",
     "country": "Germany",
-    "club": null,
+    "club": "Eintracht Frankfurt",
     "wikidataId": "Q104454"
   },
   {
@@ -13534,5 +13534,4349 @@
     "country": "Brazil",
     "club": null,
     "wikidataId": "Q105160"
+  },
+  {
+    "id": "frederik-ronnow",
+    "name": "Frederik Ronnow",
+    "sport": "Football",
+    "country": "Denmark",
+    "club": "1. FC Union Berlin",
+    "wikidataId": "Q5499311"
+  },
+  {
+    "id": "carl-klaus",
+    "name": "Carl Klaus",
+    "sport": "Football",
+    "country": "Germany",
+    "club": "1. FC Union Berlin",
+    "wikidataId": "Q20744922"
+  },
+  {
+    "id": "matheo-raab",
+    "name": "Matheo Raab",
+    "sport": "Football",
+    "country": "Germany",
+    "club": "1. FC Union Berlin",
+    "wikidataId": "Q104418651"
+  },
+  {
+    "id": "christopher-trimmel",
+    "name": "Christopher Trimmel",
+    "sport": "Football",
+    "country": "Austria",
+    "club": "1. FC Union Berlin",
+    "wikidataId": "Q583000"
+  },
+  {
+    "id": "marvin-friedrich",
+    "name": "Marvin Friedrich",
+    "sport": "Football",
+    "country": "Germany",
+    "club": "1. FC Union Berlin",
+    "wikidataId": "Q18031864"
+  },
+  {
+    "id": "josip-juranovic",
+    "name": "Josip Juranovic",
+    "sport": "Football",
+    "country": "Croatia",
+    "club": "1. FC Union Berlin",
+    "wikidataId": "Q19968645"
+  },
+  {
+    "id": "felix-uduokhai",
+    "name": "Felix Uduokhai",
+    "sport": "Football",
+    "country": "Germany",
+    "club": "1. FC Union Berlin",
+    "wikidataId": "Q27107103"
+  },
+  {
+    "id": "derrick-kohn",
+    "name": "Derrick Köhn",
+    "sport": "Football",
+    "country": "Ghana",
+    "club": "1. FC Union Berlin",
+    "wikidataId": "Q70206730"
+  },
+  {
+    "id": "stanley-nsoki",
+    "name": "Stanley N'Soki",
+    "sport": "Football",
+    "country": "France",
+    "club": "1. FC Union Berlin",
+    "wikidataId": "Q46258476"
+  },
+  {
+    "id": "zeno-van-den-bosch",
+    "name": "Zeno Van Den Bosch",
+    "sport": "Football",
+    "country": "Belgium",
+    "club": "1. FC Union Berlin",
+    "wikidataId": "Q115103823"
+  },
+  {
+    "id": "tom-rothe",
+    "name": "Tom Rothe",
+    "sport": "Football",
+    "country": "Germany",
+    "club": "1. FC Union Berlin",
+    "wikidataId": "Q111626301"
+  },
+  {
+    "id": "leopold-querfeld",
+    "name": "Leopold Querfeld",
+    "sport": "Football",
+    "country": "Austria",
+    "club": "1. FC Union Berlin",
+    "wikidataId": "Q100894027"
+  },
+  {
+    "id": "andrik-markgraf",
+    "name": "Andrik Markgraf",
+    "sport": "Football",
+    "country": "Germany",
+    "club": "1. FC Union Berlin",
+    "wikidataId": "Q135393237"
+  },
+  {
+    "id": "rani-khedira",
+    "name": "Rani Khedira",
+    "sport": "Football",
+    "country": "Tunisia",
+    "club": "1. FC Union Berlin",
+    "wikidataId": "Q86312"
+  },
+  {
+    "id": "janik-haberer",
+    "name": "Janik Haberer",
+    "sport": "Football",
+    "country": "Germany",
+    "club": "1. FC Union Berlin",
+    "wikidataId": "Q1682741"
+  },
+  {
+    "id": "robert-skov",
+    "name": "Robert Skov",
+    "sport": "Football",
+    "country": "Denmark",
+    "club": "1. FC Union Berlin",
+    "wikidataId": "Q19973701"
+  },
+  {
+    "id": "tim-skarke",
+    "name": "Tim Skarke",
+    "sport": "Football",
+    "country": "Germany",
+    "club": "1. FC Union Berlin",
+    "wikidataId": "Q21146090"
+  },
+  {
+    "id": "michel-aebischer",
+    "name": "Michel Aebischer",
+    "sport": "Football",
+    "country": "Switzerland",
+    "club": "1. FC Union Berlin",
+    "wikidataId": "Q27469951"
+  },
+  {
+    "id": "jeong-woo-yeong",
+    "name": "Jeong Woo-Yeong",
+    "sport": "Football",
+    "country": "South Korea",
+    "club": "1. FC Union Berlin",
+    "wikidataId": "Q36346274"
+  },
+  {
+    "id": "andras-schafer",
+    "name": "András Schäfer",
+    "sport": "Football",
+    "country": "Hungary",
+    "club": "1. FC Union Berlin",
+    "wikidataId": "Q56249797"
+  },
+  {
+    "id": "kastriot-imeri",
+    "name": "Kastriot Imeri",
+    "sport": "Football",
+    "country": "Switzerland",
+    "club": "1. FC Union Berlin",
+    "wikidataId": "Q70780296"
+  },
+  {
+    "id": "aljoscha-kemlein",
+    "name": "Aljoscha Kemlein",
+    "sport": "Football",
+    "country": "Germany",
+    "club": "1. FC Union Berlin",
+    "wikidataId": "Q121720422"
+  },
+  {
+    "id": "julien-piet-friedrich",
+    "name": "Julien Piet Friedrich",
+    "sport": "Football",
+    "country": "Unknown",
+    "club": "1. FC Union Berlin",
+    "wikidataId": null
+  },
+  {
+    "id": "oliver-burke",
+    "name": "Oliver Burke",
+    "sport": "Football",
+    "country": "Scotland",
+    "club": "1. FC Union Berlin",
+    "wikidataId": "Q18125392"
+  },
+  {
+    "id": "emmanuel-latte-lath",
+    "name": "Emmanuel Latte Lath",
+    "sport": "Football",
+    "country": "Unknown",
+    "club": "1. FC Union Berlin",
+    "wikidataId": "Q27062813"
+  },
+  {
+    "id": "marin-ljubicic",
+    "name": "Marin Ljubicic",
+    "sport": "Football",
+    "country": "Croatia",
+    "club": "1. FC Union Berlin",
+    "wikidataId": "Q106096063"
+  },
+  {
+    "id": "andrej-ilic",
+    "name": "Andrej Ilic",
+    "sport": "Football",
+    "country": "Serbia",
+    "club": "1. FC Union Berlin",
+    "wikidataId": "Q97924313"
+  },
+  {
+    "id": "livan-burcu",
+    "name": "Livan Burcu",
+    "sport": "Football",
+    "country": "Türkiye",
+    "club": "1. FC Union Berlin",
+    "wikidataId": "Q121243464"
+  },
+  {
+    "id": "linus-guther",
+    "name": "Linus Güther",
+    "sport": "Football",
+    "country": "Germany",
+    "club": "1. FC Union Berlin",
+    "wikidataId": "Q139185338"
+  },
+  {
+    "id": "mekhi-anthony-gray",
+    "name": "Mekhi Anthony Gray",
+    "sport": "Football",
+    "country": "Unknown",
+    "club": "1. FC Union Berlin",
+    "wikidataId": "Q140855145"
+  },
+  {
+    "id": "janis-blaswich",
+    "name": "Janis Blaswich",
+    "sport": "Football",
+    "country": "Germany",
+    "club": "Bayer Leverkusen",
+    "wikidataId": "Q20435757"
+  },
+  {
+    "id": "niklas-lomb",
+    "name": "Niklas Lomb",
+    "sport": "Football",
+    "country": "Germany",
+    "club": "Bayer Leverkusen",
+    "wikidataId": "Q502103"
+  },
+  {
+    "id": "mark-flekken",
+    "name": "Mark Flekken",
+    "sport": "Football",
+    "country": "Netherlands",
+    "club": "Bayer Leverkusen",
+    "wikidataId": "Q5811691"
+  },
+  {
+    "id": "lucas-vazquez",
+    "name": "Lucas Vázquez",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "Bayer Leverkusen",
+    "wikidataId": "Q5981954"
+  },
+  {
+    "id": "facundo-medina",
+    "name": "Facundo Medina",
+    "sport": "Football",
+    "country": "Argentina",
+    "club": "Bayer Leverkusen",
+    "wikidataId": "Q28056787"
+  },
+  {
+    "id": "edmond-tapsoba",
+    "name": "Edmond Tapsoba",
+    "sport": "Football",
+    "country": "Burkina Faso",
+    "club": "Bayer Leverkusen",
+    "wikidataId": "Q56433997"
+  },
+  {
+    "id": "miguel-gutierrez",
+    "name": "Miguel Gutiérrez",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "Bayer Leverkusen",
+    "wikidataId": "Q3857297"
+  },
+  {
+    "id": "jarell-quansah",
+    "name": "Jarell Quansah",
+    "sport": "Football",
+    "country": "England",
+    "club": "Bayer Leverkusen",
+    "wikidataId": "Q112813857"
+  },
+  {
+    "id": "loic-bade",
+    "name": "Loïc Badé",
+    "sport": "Football",
+    "country": "France",
+    "club": "Bayer Leverkusen",
+    "wikidataId": "Q81741599"
+  },
+  {
+    "id": "tim-oermann",
+    "name": "Tim Oermann",
+    "sport": "Football",
+    "country": "Germany",
+    "club": "Bayer Leverkusen",
+    "wikidataId": "Q114035712"
+  },
+  {
+    "id": "guela-doue",
+    "name": "Guela Doué",
+    "sport": "Football",
+    "country": "Ivory Coast",
+    "club": "Bayer Leverkusen",
+    "wikidataId": "Q116605365"
+  },
+  {
+    "id": "ben-hawighorst",
+    "name": "Ben Hawighorst",
+    "sport": "Football",
+    "country": "Germany",
+    "club": "Bayer Leverkusen",
+    "wikidataId": "Q140472048"
+  },
+  {
+    "id": "jonas-hofmann",
+    "name": "Jonas Hofmann",
+    "sport": "Football",
+    "country": "Germany",
+    "club": "Bayer Leverkusen",
+    "wikidataId": "Q822781"
+  },
+  {
+    "id": "robert-andrich",
+    "name": "Robert Andrich",
+    "sport": "Football",
+    "country": "Germany",
+    "club": "Bayer Leverkusen",
+    "wikidataId": "Q19958843"
+  },
+  {
+    "id": "aleix-garcia",
+    "name": "Aleix García",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "Bayer Leverkusen",
+    "wikidataId": "Q19968626"
+  },
+  {
+    "id": "malik-tillman",
+    "name": "Malik Tillman",
+    "sport": "Football",
+    "country": "USA",
+    "club": "Bayer Leverkusen",
+    "wikidataId": "Q96391665"
+  },
+  {
+    "id": "ibrahim-maza",
+    "name": "Ibrahim Maza",
+    "sport": "Football",
+    "country": "Algeria",
+    "club": "Bayer Leverkusen",
+    "wikidataId": "Q118118504"
+  },
+  {
+    "id": "ezequiel-fernandez",
+    "name": "Ezequiel Fernández",
+    "sport": "Football",
+    "country": "Argentina",
+    "club": "Bayer Leverkusen",
+    "wikidataId": "Q83750159"
+  },
+  {
+    "id": "kennet-eichhorn",
+    "name": "Kennet Eichhorn",
+    "sport": "Football",
+    "country": "Germany",
+    "club": "Bayer Leverkusen",
+    "wikidataId": "Q135686049"
+  },
+  {
+    "id": "montrell-culbreath",
+    "name": "Montrell Culbreath",
+    "sport": "Football",
+    "country": "Germany",
+    "club": "Bayer Leverkusen",
+    "wikidataId": "Q137507166"
+  },
+  {
+    "id": "kenan-doganay",
+    "name": "Kenan Doganay",
+    "sport": "Football",
+    "country": "France",
+    "club": "Bayer Leverkusen",
+    "wikidataId": null
+  },
+  {
+    "id": "gabriel-minutillo",
+    "name": "Gabriel Minutillo",
+    "sport": "Football",
+    "country": "Unknown",
+    "club": "Bayer Leverkusen",
+    "wikidataId": null
+  },
+  {
+    "id": "patrik-schick",
+    "name": "Patrik Schick",
+    "sport": "Football",
+    "country": "Czechia",
+    "club": "Bayer Leverkusen",
+    "wikidataId": "Q16910257"
+  },
+  {
+    "id": "martin-terrier",
+    "name": "Martin Terrier",
+    "sport": "Football",
+    "country": "France",
+    "club": "Bayer Leverkusen",
+    "wikidataId": "Q27978968"
+  },
+  {
+    "id": "nathan-tella",
+    "name": "Nathan Tella",
+    "sport": "Football",
+    "country": "Nigeria",
+    "club": "Bayer Leverkusen",
+    "wikidataId": "Q96464733"
+  },
+  {
+    "id": "moussa-diaby",
+    "name": "Moussa Diaby",
+    "sport": "Football",
+    "country": "France",
+    "club": "Bayer Leverkusen",
+    "wikidataId": "Q51855361"
+  },
+  {
+    "id": "victor-boniface",
+    "name": "Victor Boniface",
+    "sport": "Football",
+    "country": "Nigeria",
+    "club": "Bayer Leverkusen",
+    "wikidataId": "Q61968862"
+  },
+  {
+    "id": "eliesse-ben-seghir",
+    "name": "Eliesse Ben Seghir",
+    "sport": "Football",
+    "country": "Morocco",
+    "club": "Bayer Leverkusen",
+    "wikidataId": "Q113506942"
+  },
+  {
+    "id": "afonso-moreira",
+    "name": "Afonso Moreira",
+    "sport": "Football",
+    "country": "Portugal",
+    "club": "Bayer Leverkusen",
+    "wikidataId": "Q121423143"
+  },
+  {
+    "id": "christian-kofane",
+    "name": "Christian Kofane",
+    "sport": "Football",
+    "country": "Cameroon",
+    "club": "Bayer Leverkusen",
+    "wikidataId": "Q131740042"
+  },
+  {
+    "id": "dustin-buck",
+    "name": "Dustin Buck",
+    "sport": "Football",
+    "country": "Unknown",
+    "club": "Bayer Leverkusen",
+    "wikidataId": null
+  },
+  {
+    "id": "sven-ulreich",
+    "name": "Sven Ulreich",
+    "sport": "Football",
+    "country": "Germany",
+    "club": "Bayern Munich",
+    "wikidataId": "Q60340"
+  },
+  {
+    "id": "jonas-urbig",
+    "name": "Jonas Urbig",
+    "sport": "Football",
+    "country": "Germany",
+    "club": "Bayern Munich",
+    "wikidataId": "Q116752839"
+  },
+  {
+    "id": "jannis-bartl",
+    "name": "Jannis Bärtl",
+    "sport": "Football",
+    "country": "Germany",
+    "club": "Bayern Munich",
+    "wikidataId": "Q137509520"
+  },
+  {
+    "id": "david-podar-stiube",
+    "name": "David Podar-Stiube",
+    "sport": "Football",
+    "country": "Unknown",
+    "club": "Bayern Munich",
+    "wikidataId": "Q142063339"
+  },
+  {
+    "id": "hiroki-ito",
+    "name": "Hiroki Ito",
+    "sport": "Football",
+    "country": "Japan",
+    "club": "Bayern Munich",
+    "wikidataId": "Q30933054"
+  },
+  {
+    "id": "nathaniel-brown",
+    "name": "Nathaniel Brown",
+    "sport": "Football",
+    "country": "Germany",
+    "club": "Bayern Munich",
+    "wikidataId": "Q122351097"
+  },
+  {
+    "id": "kim-min-jae",
+    "name": "Kim Min-Jae",
+    "sport": "Football",
+    "country": "South Korea",
+    "club": "Bayern Munich",
+    "wikidataId": "Q28699707"
+  },
+  {
+    "id": "jonathan-tah",
+    "name": "Jonathan Tah",
+    "sport": "Football",
+    "country": "Germany",
+    "club": "Bayern Munich",
+    "wikidataId": "Q14640027"
+  },
+  {
+    "id": "dayot-upamecano",
+    "name": "Dayot Upamecano",
+    "sport": "Football",
+    "country": "France",
+    "club": "Bayern Munich",
+    "wikidataId": "Q20723878"
+  },
+  {
+    "id": "alphonso-davies",
+    "name": "Alphonso Davies",
+    "sport": "Football",
+    "country": "Canada",
+    "club": "Bayern Munich",
+    "wikidataId": "Q23540953"
+  },
+  {
+    "id": "josip-stanisic",
+    "name": "Josip Stanisic",
+    "sport": "Football",
+    "country": "Croatia",
+    "club": "Bayern Munich",
+    "wikidataId": "Q65950201"
+  },
+  {
+    "id": "sacha-boey",
+    "name": "Sacha Boey",
+    "sport": "Football",
+    "country": "France",
+    "club": "Bayern Munich",
+    "wikidataId": "Q63699748"
+  },
+  {
+    "id": "cassiano-kiala",
+    "name": "Cassiano Kiala",
+    "sport": "Football",
+    "country": "Germany",
+    "club": "Bayern Munich",
+    "wikidataId": "Q134462732"
+  },
+  {
+    "id": "konrad-laimer",
+    "name": "Konrad Laimer",
+    "sport": "Football",
+    "country": "Austria",
+    "club": "Bayern Munich",
+    "wikidataId": "Q18670270"
+  },
+  {
+    "id": "ismael-saibari",
+    "name": "Ismael Saibari",
+    "sport": "Football",
+    "country": "Morocco",
+    "club": "Bayern Munich",
+    "wikidataId": "Q98784065"
+  },
+  {
+    "id": "tom-bischof",
+    "name": "Tom Bischof",
+    "sport": "Football",
+    "country": "Germany",
+    "club": "Bayern Munich",
+    "wikidataId": "Q111308591"
+  },
+  {
+    "id": "aleksandar-pavlovic",
+    "name": "Aleksandar Pavlovic",
+    "sport": "Football",
+    "country": "Germany",
+    "club": "Bayern Munich",
+    "wikidataId": "Q121068701"
+  },
+  {
+    "id": "lennart-karl",
+    "name": "Lennart Karl",
+    "sport": "Football",
+    "country": "Germany",
+    "club": "Bayern Munich",
+    "wikidataId": "Q130776450"
+  },
+  {
+    "id": "david-daiber",
+    "name": "David Daiber",
+    "sport": "Football",
+    "country": "Portugal",
+    "club": "Bayern Munich",
+    "wikidataId": "Q134713602"
+  },
+  {
+    "id": "bara-sapoko-ndiaye",
+    "name": "Bara Sapoko Ndiaye",
+    "sport": "Football",
+    "country": "Senegal",
+    "club": "Bayern Munich",
+    "wikidataId": "Q137733792"
+  },
+  {
+    "id": "maycon-cardozo",
+    "name": "Maycon Cardozo",
+    "sport": "Football",
+    "country": "Brazil",
+    "club": "Bayern Munich",
+    "wikidataId": "Q135728711"
+  },
+  {
+    "id": "serge-gnabry",
+    "name": "Serge Gnabry",
+    "sport": "Football",
+    "country": "Germany",
+    "club": "Bayern Munich",
+    "wikidataId": "Q59490"
+  },
+  {
+    "id": "luis-diaz",
+    "name": "Luis Díaz",
+    "sport": "Football",
+    "country": "Colombia",
+    "club": "Bayern Munich",
+    "wikidataId": "Q28531111"
+  },
+  {
+    "id": "bastian-assomo",
+    "name": "Bastian Assomo",
+    "sport": "Football",
+    "country": "Germany",
+    "club": "Bayern Munich",
+    "wikidataId": "Q139562854"
+  },
+  {
+    "id": "noah-codjo-evora",
+    "name": "Noah Codjo-Evora",
+    "sport": "Football",
+    "country": "Unknown",
+    "club": "Bayern Munich",
+    "wikidataId": "Q127946020"
+  },
+  {
+    "id": "tim-binder",
+    "name": "Tim Binder",
+    "sport": "Football",
+    "country": "Unknown",
+    "club": "Bayern Munich",
+    "wikidataId": "Q137473617"
+  },
+  {
+    "id": "patrick-drewes",
+    "name": "Patrick Drewes",
+    "sport": "Football",
+    "country": "Germany",
+    "club": "Borussia Dortmund",
+    "wikidataId": "Q21923379"
+  },
+  {
+    "id": "alexander-meyer",
+    "name": "Alexander Meyer",
+    "sport": "Football",
+    "country": "Germany",
+    "club": "Borussia Dortmund",
+    "wikidataId": "Q318086"
+  },
+  {
+    "id": "gregor-kobel",
+    "name": "Gregor Kobel",
+    "sport": "Football",
+    "country": "Switzerland",
+    "club": "Borussia Dortmund",
+    "wikidataId": "Q36184031"
+  },
+  {
+    "id": "silas-ostrzinski",
+    "name": "Silas Ostrzinski",
+    "sport": "Football",
+    "country": "Germany",
+    "club": "Borussia Dortmund",
+    "wikidataId": "Q114436146"
+  },
+  {
+    "id": "ramy-bensebaini",
+    "name": "Ramy Bensebaini",
+    "sport": "Football",
+    "country": "Algeria",
+    "club": "Borussia Dortmund",
+    "wikidataId": "Q17484446"
+  },
+  {
+    "id": "waldemar-anton",
+    "name": "Waldemar Anton",
+    "sport": "Football",
+    "country": "Germany",
+    "club": "Borussia Dortmund",
+    "wikidataId": "Q23559699"
+  },
+  {
+    "id": "julian-ryerson",
+    "name": "Julian Ryerson",
+    "sport": "Football",
+    "country": "Norway",
+    "club": "Borussia Dortmund",
+    "wikidataId": "Q28717698"
+  },
+  {
+    "id": "nico-schlotterbeck",
+    "name": "Nico Schlotterbeck",
+    "sport": "Football",
+    "country": "Germany",
+    "club": "Borussia Dortmund",
+    "wikidataId": "Q62015814"
+  },
+  {
+    "id": "daniel-svensson",
+    "name": "Daniel Svensson",
+    "sport": "Football",
+    "country": "Sweden",
+    "club": "Borussia Dortmund",
+    "wikidataId": "Q106967174"
+  },
+  {
+    "id": "kouakou-gadou",
+    "name": "Kouakou Gadou",
+    "sport": "Football",
+    "country": "France",
+    "club": "Borussia Dortmund",
+    "wikidataId": null
+  },
+  {
+    "id": "filippo-mane",
+    "name": "Filippo Mané",
+    "sport": "Football",
+    "country": "Italy",
+    "club": "Borussia Dortmund",
+    "wikidataId": "Q124694195"
+  },
+  {
+    "id": "kaua-prates",
+    "name": "Kauã Prates",
+    "sport": "Football",
+    "country": "Brazil",
+    "club": "Borussia Dortmund",
+    "wikidataId": "Q134086937"
+  },
+  {
+    "id": "luca-reggiani",
+    "name": "Luca Reggiani",
+    "sport": "Football",
+    "country": "Italy",
+    "club": "Borussia Dortmund",
+    "wikidataId": "Q134546606"
+  },
+  {
+    "id": "miguel-adje",
+    "name": "Miguel Adje",
+    "sport": "Football",
+    "country": "Switzerland",
+    "club": "Borussia Dortmund",
+    "wikidataId": null
+  },
+  {
+    "id": "jan-luca-riedl",
+    "name": "Jan-Luca Riedl",
+    "sport": "Football",
+    "country": "Unknown",
+    "club": "Borussia Dortmund",
+    "wikidataId": "Q142440285"
+  },
+  {
+    "id": "emre-can",
+    "name": "Emre Can",
+    "sport": "Football",
+    "country": "Germany",
+    "club": "Borussia Dortmund",
+    "wikidataId": "Q27694"
+  },
+  {
+    "id": "marcel-sabitzer",
+    "name": "Marcel Sabitzer",
+    "sport": "Football",
+    "country": "Austria",
+    "club": "Borussia Dortmund",
+    "wikidataId": "Q472300"
+  },
+  {
+    "id": "joey-veerman",
+    "name": "Joey Veerman",
+    "sport": "Football",
+    "country": "Netherlands",
+    "club": "Borussia Dortmund",
+    "wikidataId": "Q27518278"
+  },
+  {
+    "id": "felix-nmecha",
+    "name": "Felix Nmecha",
+    "sport": "Football",
+    "country": "Germany",
+    "club": "Borussia Dortmund",
+    "wikidataId": "Q60889488"
+  },
+  {
+    "id": "carney-chukwuemeka",
+    "name": "Carney Chukwuemeka",
+    "sport": "Football",
+    "country": "Austria",
+    "club": "Borussia Dortmund",
+    "wikidataId": "Q106915801"
+  },
+  {
+    "id": "giannis-konstantelias",
+    "name": "Giannis Konstantelias",
+    "sport": "Football",
+    "country": "Greece",
+    "club": "Borussia Dortmund",
+    "wikidataId": "Q104870781"
+  },
+  {
+    "id": "jobe-bellingham",
+    "name": "Jobe Bellingham",
+    "sport": "Football",
+    "country": "England",
+    "club": "Borussia Dortmund",
+    "wikidataId": "Q110483835"
+  },
+  {
+    "id": "ethan-nwaneri",
+    "name": "Ethan Nwaneri",
+    "sport": "Football",
+    "country": "England",
+    "club": "Borussia Dortmund",
+    "wikidataId": "Q114027518"
+  },
+  {
+    "id": "konstantinos-karetsas",
+    "name": "Konstantinos Karetsas",
+    "sport": "Football",
+    "country": "Greece",
+    "club": "Borussia Dortmund",
+    "wikidataId": "Q121422699"
+  },
+  {
+    "id": "justin-lerma",
+    "name": "Justin Lerma",
+    "sport": "Football",
+    "country": "Ecuador",
+    "club": "Borussia Dortmund",
+    "wikidataId": "Q125476516"
+  },
+  {
+    "id": "enzo-de-pina-duarte-dos-santos",
+    "name": "Enzo De Pina Duarte Dos Santos",
+    "sport": "Football",
+    "country": "Luxembourg",
+    "club": "Borussia Dortmund",
+    "wikidataId": "Q134722733"
+  },
+  {
+    "id": "mussa-kaba",
+    "name": "Mussa Kaba",
+    "sport": "Football",
+    "country": "Germany",
+    "club": "Borussia Dortmund",
+    "wikidataId": "Q137395975"
+  },
+  {
+    "id": "takato-yamamoto",
+    "name": "Takato Yamamoto",
+    "sport": "Football",
+    "country": "Japan",
+    "club": "Borussia Dortmund",
+    "wikidataId": "Q140289154"
+  },
+  {
+    "id": "serhou-guirassy",
+    "name": "Serhou Guirassy",
+    "sport": "Football",
+    "country": "Guinea",
+    "club": "Borussia Dortmund",
+    "wikidataId": "Q18637429"
+  },
+  {
+    "id": "maximilian-beier",
+    "name": "Maximilian Beier",
+    "sport": "Football",
+    "country": "Germany",
+    "club": "Borussia Dortmund",
+    "wikidataId": "Q80314837"
+  },
+  {
+    "id": "fabio-silva",
+    "name": "Fábio Silva",
+    "sport": "Football",
+    "country": "Portugal",
+    "club": "Borussia Dortmund",
+    "wikidataId": "Q66738004"
+  },
+  {
+    "id": "mathis-albert",
+    "name": "Mathis Albert",
+    "sport": "Football",
+    "country": "USA",
+    "club": "Borussia Dortmund",
+    "wikidataId": "Q130316017"
+  },
+  {
+    "id": "samuele-inacio",
+    "name": "Samuele Inácio",
+    "sport": "Football",
+    "country": "Italy",
+    "club": "Borussia Dortmund",
+    "wikidataId": "Q130316575"
+  },
+  {
+    "id": "tobias-sippel",
+    "name": "Tobias Sippel",
+    "sport": "Football",
+    "country": "Germany",
+    "club": "Borussia Mönchengladbach",
+    "wikidataId": "Q720139"
+  },
+  {
+    "id": "daniel-batz",
+    "name": "Daniel Batz",
+    "sport": "Football",
+    "country": "Germany",
+    "club": "Borussia Mönchengladbach",
+    "wikidataId": "Q1160026"
+  },
+  {
+    "id": "moritz-nicolas",
+    "name": "Moritz Nicolas",
+    "sport": "Football",
+    "country": "Germany",
+    "club": "Borussia Mönchengladbach",
+    "wikidataId": "Q57398922"
+  },
+  {
+    "id": "jan-olschowsky",
+    "name": "Jan Olschowsky",
+    "sport": "Football",
+    "country": "Germany",
+    "club": "Borussia Mönchengladbach",
+    "wikidataId": "Q98168915"
+  },
+  {
+    "id": "kevin-diks",
+    "name": "Kevin Diks",
+    "sport": "Football",
+    "country": "Indonesia",
+    "club": "Borussia Mönchengladbach",
+    "wikidataId": "Q17602824"
+  },
+  {
+    "id": "kou-itakura",
+    "name": "Kou Itakura",
+    "sport": "Football",
+    "country": "Japan",
+    "club": "Borussia Mönchengladbach",
+    "wikidataId": "Q20038711"
+  },
+  {
+    "id": "daiki-hashioka",
+    "name": "Daiki Hashioka",
+    "sport": "Football",
+    "country": "Japan",
+    "club": "Borussia Mönchengladbach",
+    "wikidataId": "Q39117170"
+  },
+  {
+    "id": "joe-scally",
+    "name": "Joe Scally",
+    "sport": "Football",
+    "country": "USA",
+    "club": "Borussia Mönchengladbach",
+    "wikidataId": "Q54861644"
+  },
+  {
+    "id": "yukhym-konoplia",
+    "name": "Yukhym Konoplia",
+    "sport": "Football",
+    "country": "Ukraine",
+    "club": "Borussia Mönchengladbach",
+    "wikidataId": "Q64031854"
+  },
+  {
+    "id": "lion-schweers",
+    "name": "Lion Schweers",
+    "sport": "Football",
+    "country": "Germany",
+    "club": "Borussia Mönchengladbach",
+    "wikidataId": "Q24006307"
+  },
+  {
+    "id": "fabio-chiarodia",
+    "name": "Fabio Chiarodia",
+    "sport": "Football",
+    "country": "Italy",
+    "club": "Borussia Mönchengladbach",
+    "wikidataId": "Q110043588"
+  },
+  {
+    "id": "david-herold",
+    "name": "David Herold",
+    "sport": "Football",
+    "country": "Germany",
+    "club": "Borussia Mönchengladbach",
+    "wikidataId": "Q116766165"
+  },
+  {
+    "id": "lukas-ullrich",
+    "name": "Lukas Ullrich",
+    "sport": "Football",
+    "country": "Germany",
+    "club": "Borussia Mönchengladbach",
+    "wikidataId": "Q118108336"
+  },
+  {
+    "id": "jan-leszczynski",
+    "name": "Jan Leszczynski",
+    "sport": "Football",
+    "country": "Poland",
+    "club": "Borussia Mönchengladbach",
+    "wikidataId": "Q11718260"
+  },
+  {
+    "id": "kevin-stoger",
+    "name": "Kevin Stöger",
+    "sport": "Football",
+    "country": "Austria",
+    "club": "Borussia Mönchengladbach",
+    "wikidataId": "Q86523"
+  },
+  {
+    "id": "franck-honorat",
+    "name": "Franck Honorat",
+    "sport": "Football",
+    "country": "France",
+    "club": "Borussia Mönchengladbach",
+    "wikidataId": "Q15146137"
+  },
+  {
+    "id": "florian-neuhaus",
+    "name": "Florian Neuhaus",
+    "sport": "Football",
+    "country": "Germany",
+    "club": "Borussia Mönchengladbach",
+    "wikidataId": "Q27651401"
+  },
+  {
+    "id": "robin-hack",
+    "name": "Robin Hack",
+    "sport": "Football",
+    "country": "Germany",
+    "club": "Borussia Mönchengladbach",
+    "wikidataId": "Q41487752"
+  },
+  {
+    "id": "philipp-sander",
+    "name": "Philipp Sander",
+    "sport": "Football",
+    "country": "Germany",
+    "club": "Borussia Mönchengladbach",
+    "wikidataId": "Q57579312"
+  },
+  {
+    "id": "jens-castrop",
+    "name": "Jens Castrop",
+    "sport": "Football",
+    "country": "South Korea",
+    "club": "Borussia Mönchengladbach",
+    "wikidataId": "Q98829565"
+  },
+  {
+    "id": "hugo-bolin",
+    "name": "Hugo Bolin",
+    "sport": "Football",
+    "country": "Sweden",
+    "club": "Borussia Mönchengladbach",
+    "wikidataId": "Q118151312"
+  },
+  {
+    "id": "zento-uno",
+    "name": "Zento Uno",
+    "sport": "Football",
+    "country": "Japan",
+    "club": "Borussia Mönchengladbach",
+    "wikidataId": "Q110403334"
+  },
+  {
+    "id": "enzo-leopold",
+    "name": "Enzo Leopold",
+    "sport": "Football",
+    "country": "Germany",
+    "club": "Borussia Mönchengladbach",
+    "wikidataId": "Q111955261"
+  },
+  {
+    "id": "mathieu-nguefack",
+    "name": "Mathieu Nguefack",
+    "sport": "Football",
+    "country": "Germany",
+    "club": "Borussia Mönchengladbach",
+    "wikidataId": "Q141321232"
+  },
+  {
+    "id": "wael-mohya",
+    "name": "Wael Mohya",
+    "sport": "Football",
+    "country": "Germany",
+    "club": "Borussia Mönchengladbach",
+    "wikidataId": "Q135879349"
+  },
+  {
+    "id": "fritz-fleck",
+    "name": "Fritz Fleck",
+    "sport": "Football",
+    "country": "Germany",
+    "club": "Borussia Mönchengladbach",
+    "wikidataId": "Q141321234"
+  },
+  {
+    "id": "tim-kleindienst",
+    "name": "Tim Kleindienst",
+    "sport": "Football",
+    "country": "Germany",
+    "club": "Borussia Mönchengladbach",
+    "wikidataId": "Q15627096"
+  },
+  {
+    "id": "isac-lidberg",
+    "name": "Isac Lidberg",
+    "sport": "Football",
+    "country": "Sweden",
+    "club": "Borussia Mönchengladbach",
+    "wikidataId": "Q21860037"
+  },
+  {
+    "id": "nicolas-kuhn",
+    "name": "Nicolas Kühn",
+    "sport": "Football",
+    "country": "Germany",
+    "club": "Borussia Mönchengladbach",
+    "wikidataId": "Q50822050"
+  },
+  {
+    "id": "shuto-machino",
+    "name": "Shuto Machino",
+    "sport": "Football",
+    "country": "Japan",
+    "club": "Borussia Mönchengladbach",
+    "wikidataId": "Q47582288"
+  },
+  {
+    "id": "josiah-kaled-uwakhonye",
+    "name": "Josiah Kaled Uwakhonye",
+    "sport": "Football",
+    "country": "Unknown",
+    "club": "Borussia Mönchengladbach",
+    "wikidataId": null
+  },
+  {
+    "id": "iaia-manco-danfa",
+    "name": "Iaia Manco Danfa",
+    "sport": "Football",
+    "country": "Unknown",
+    "club": "Borussia Mönchengladbach",
+    "wikidataId": "Q141321235"
+  },
+  {
+    "id": "jens-grahl",
+    "name": "Jens Grahl",
+    "sport": "Football",
+    "country": "Germany",
+    "club": "Eintracht Frankfurt",
+    "wikidataId": "Q15285035"
+  },
+  {
+    "id": "noah-atubolu",
+    "name": "Noah Atubolu",
+    "sport": "Football",
+    "country": "Germany",
+    "club": "Eintracht Frankfurt",
+    "wikidataId": "Q107723576"
+  },
+  {
+    "id": "kaua-santos",
+    "name": "Kauã Santos",
+    "sport": "Football",
+    "country": "Brazil",
+    "club": "Eintracht Frankfurt",
+    "wikidataId": "Q124249434"
+  },
+  {
+    "id": "amil-siljevic",
+    "name": "Amil Siljevic",
+    "sport": "Football",
+    "country": "Germany",
+    "club": "Eintracht Frankfurt",
+    "wikidataId": "Q136296091"
+  },
+  {
+    "id": "timothy-chandler",
+    "name": "Timothy Chandler",
+    "sport": "Football",
+    "country": "USA",
+    "club": "Eintracht Frankfurt",
+    "wikidataId": "Q65297"
+  },
+  {
+    "id": "robin-koch",
+    "name": "Robin Koch",
+    "sport": "Football",
+    "country": "Germany",
+    "club": "Eintracht Frankfurt",
+    "wikidataId": "Q27077869"
+  },
+  {
+    "id": "lilian-brassier",
+    "name": "Lilian Brassier",
+    "sport": "Football",
+    "country": "France",
+    "club": "Eintracht Frankfurt",
+    "wikidataId": "Q66095792"
+  },
+  {
+    "id": "nnamdi-collins",
+    "name": "Nnamdi Collins",
+    "sport": "Football",
+    "country": "Germany",
+    "club": "Eintracht Frankfurt",
+    "wikidataId": "Q106367360"
+  },
+  {
+    "id": "keita-kosugi",
+    "name": "Keita Kosugi",
+    "sport": "Football",
+    "country": "Japan",
+    "club": "Eintracht Frankfurt",
+    "wikidataId": "Q125044295"
+  },
+  {
+    "id": "elias-baum",
+    "name": "Elias Baum",
+    "sport": "Football",
+    "country": "Germany",
+    "club": "Eintracht Frankfurt",
+    "wikidataId": "Q123390886"
+  },
+  {
+    "id": "otavio",
+    "name": "Otávio",
+    "sport": "Football",
+    "country": "Brazil",
+    "club": "Eintracht Frankfurt",
+    "wikidataId": "Q3887042"
+  },
+  {
+    "id": "jeremiaha-maluze",
+    "name": "Jeremiaha Maluze",
+    "sport": "Football",
+    "country": "Germany",
+    "club": "Eintracht Frankfurt",
+    "wikidataId": "Q141217815"
+  },
+  {
+    "id": "julian-etse",
+    "name": "Julian Etse",
+    "sport": "Football",
+    "country": "Germany",
+    "club": "Eintracht Frankfurt",
+    "wikidataId": null
+  },
+  {
+    "id": "ritsu-doan",
+    "name": "Ritsu Doan",
+    "sport": "Football",
+    "country": "Japan",
+    "club": "Eintracht Frankfurt",
+    "wikidataId": "Q20630956"
+  },
+  {
+    "id": "raphael-onyedika",
+    "name": "Raphael Onyedika",
+    "sport": "Football",
+    "country": "Nigeria",
+    "club": "Eintracht Frankfurt",
+    "wikidataId": "Q107985602"
+  },
+  {
+    "id": "fares-chaibi",
+    "name": "Farès Chaïbi",
+    "sport": "Football",
+    "country": "Algeria",
+    "club": "Eintracht Frankfurt",
+    "wikidataId": "Q113474248"
+  },
+  {
+    "id": "noel-aseko",
+    "name": "Noël Aséko",
+    "sport": "Football",
+    "country": "Germany",
+    "club": "Eintracht Frankfurt",
+    "wikidataId": "Q112570858"
+  },
+  {
+    "id": "can-uzun",
+    "name": "Can Uzun",
+    "sport": "Football",
+    "country": "Türkiye",
+    "club": "Eintracht Frankfurt",
+    "wikidataId": "Q118799181"
+  },
+  {
+    "id": "oscar-højlund",
+    "name": "Oscar Højlund",
+    "sport": "Football",
+    "country": "Denmark",
+    "club": "Eintracht Frankfurt",
+    "wikidataId": "Q120804891"
+  },
+  {
+    "id": "love-arrhov",
+    "name": "Love Arrhov",
+    "sport": "Football",
+    "country": "Sweden",
+    "club": "Eintracht Frankfurt",
+    "wikidataId": "Q134271451"
+  },
+  {
+    "id": "niko-ilicevic",
+    "name": "Niko Iličević",
+    "sport": "Football",
+    "country": "Unknown",
+    "club": "Eintracht Frankfurt",
+    "wikidataId": "Q139762960"
+  },
+  {
+    "id": "jessic-ngankam",
+    "name": "Jessic Ngankam",
+    "sport": "Football",
+    "country": "Germany",
+    "club": "Eintracht Frankfurt",
+    "wikidataId": "Q94579243"
+  },
+  {
+    "id": "jonathan-burkardt",
+    "name": "Jonathan Burkardt",
+    "sport": "Football",
+    "country": "Germany",
+    "club": "Eintracht Frankfurt",
+    "wikidataId": "Q56635612"
+  },
+  {
+    "id": "ansgar-knauff",
+    "name": "Ansgar Knauff",
+    "sport": "Football",
+    "country": "Germany",
+    "club": "Eintracht Frankfurt",
+    "wikidataId": "Q104035264"
+  },
+  {
+    "id": "younes-ebnoutalib",
+    "name": "Younes Ebnoutalib",
+    "sport": "Football",
+    "country": "Germany",
+    "club": "Eintracht Frankfurt",
+    "wikidataId": "Q136388604"
+  },
+  {
+    "id": "ayoube-amaimouni",
+    "name": "Ayoube Amaimouni",
+    "sport": "Football",
+    "country": "Morocco",
+    "club": "Eintracht Frankfurt",
+    "wikidataId": "Q137705019"
+  },
+  {
+    "id": "malik-pimpong",
+    "name": "Malik Pimpong",
+    "sport": "Football",
+    "country": "Denmark",
+    "club": "Eintracht Frankfurt",
+    "wikidataId": "Q140435636"
+  },
+  {
+    "id": "finn-dahmen",
+    "name": "Finn Dahmen",
+    "sport": "Football",
+    "country": "Germany",
+    "club": "FC Augsburg",
+    "wikidataId": "Q57581259"
+  },
+  {
+    "id": "nediljko-labrovic",
+    "name": "Nediljko Labrovic",
+    "sport": "Football",
+    "country": "Croatia",
+    "club": "FC Augsburg",
+    "wikidataId": "Q99482523"
+  },
+  {
+    "id": "tom-wisbereit",
+    "name": "Tom Wisbereit",
+    "sport": "Football",
+    "country": "Germany",
+    "club": "FC Augsburg",
+    "wikidataId": "Q140855090"
+  },
+  {
+    "id": "jeffrey-gouweleeuw",
+    "name": "Jeffrey Gouweleeuw",
+    "sport": "Football",
+    "country": "Netherlands",
+    "club": "FC Augsburg",
+    "wikidataId": "Q2062157"
+  },
+  {
+    "id": "marius-wolf",
+    "name": "Marius Wolf",
+    "sport": "Football",
+    "country": "Germany",
+    "club": "FC Augsburg",
+    "wikidataId": "Q18342471"
+  },
+  {
+    "id": "chrislain-matsima",
+    "name": "Chrislain Matsima",
+    "sport": "Football",
+    "country": "France",
+    "club": "FC Augsburg",
+    "wikidataId": "Q74048217"
+  },
+  {
+    "id": "seol-young-woo",
+    "name": "Seol Young-Woo",
+    "sport": "Football",
+    "country": "South Korea",
+    "club": "FC Augsburg",
+    "wikidataId": "Q97205258"
+  },
+  {
+    "id": "calvin-brackelmann",
+    "name": "Calvin Brackelmann",
+    "sport": "Football",
+    "country": "Germany",
+    "club": "FC Augsburg",
+    "wikidataId": "Q114406918"
+  },
+  {
+    "id": "juma-bah",
+    "name": "Juma Bah",
+    "sport": "Football",
+    "country": "Sierra Leone",
+    "club": "FC Augsburg",
+    "wikidataId": "Q130457678"
+  },
+  {
+    "id": "noahkai-banks",
+    "name": "Noahkai Banks",
+    "sport": "Football",
+    "country": "USA",
+    "club": "FC Augsburg",
+    "wikidataId": "Q131320803"
+  },
+  {
+    "id": "hennes-behrens",
+    "name": "Hennes Behrens",
+    "sport": "Football",
+    "country": "Germany",
+    "club": "FC Augsburg",
+    "wikidataId": "Q131987115"
+  },
+  {
+    "id": "alexis-claude-maurice",
+    "name": "Alexis Claude-Maurice",
+    "sport": "Football",
+    "country": "France",
+    "club": "FC Augsburg",
+    "wikidataId": "Q35537374"
+  },
+  {
+    "id": "yannik-keitel",
+    "name": "Yannik Keitel",
+    "sport": "Football",
+    "country": "Germany",
+    "club": "FC Augsburg",
+    "wikidataId": "Q86740704"
+  },
+  {
+    "id": "han-noah-massengo",
+    "name": "Han-Noah Massengo",
+    "sport": "Football",
+    "country": "France",
+    "club": "FC Augsburg",
+    "wikidataId": "Q58313463"
+  },
+  {
+    "id": "robin-fellhauer",
+    "name": "Robin Fellhauer",
+    "sport": "Football",
+    "country": "Germany",
+    "club": "FC Augsburg",
+    "wikidataId": "Q115620045"
+  },
+  {
+    "id": "fabian-rieder",
+    "name": "Fabian Rieder",
+    "sport": "Football",
+    "country": "Switzerland",
+    "club": "FC Augsburg",
+    "wikidataId": "Q101033685"
+  },
+  {
+    "id": "tim-breithaupt",
+    "name": "Tim Breithaupt",
+    "sport": "Football",
+    "country": "Germany",
+    "club": "FC Augsburg",
+    "wikidataId": "Q104630389"
+  },
+  {
+    "id": "arijon-ibrahimovic",
+    "name": "Arijon Ibrahimovic",
+    "sport": "Football",
+    "country": "Germany",
+    "club": "FC Augsburg",
+    "wikidataId": "Q114288689"
+  },
+  {
+    "id": "anton-kade",
+    "name": "Anton Kade",
+    "sport": "Football",
+    "country": "Germany",
+    "club": "FC Augsburg",
+    "wikidataId": "Q110978698"
+  },
+  {
+    "id": "mert-komur",
+    "name": "Mert Kömür",
+    "sport": "Football",
+    "country": "Germany",
+    "club": "FC Augsburg",
+    "wikidataId": "Q125472882"
+  },
+  {
+    "id": "klaus-suso",
+    "name": "Klaus Suso",
+    "sport": "Football",
+    "country": "Germany",
+    "club": "FC Augsburg",
+    "wikidataId": null
+  },
+  {
+    "id": "loris-husic",
+    "name": "Loris Husic",
+    "sport": "Football",
+    "country": "Austria",
+    "club": "FC Augsburg",
+    "wikidataId": "Q137190119"
+  },
+  {
+    "id": "tim-schnitzer",
+    "name": "Tim Schnitzer",
+    "sport": "Football",
+    "country": "Germany",
+    "club": "FC Augsburg",
+    "wikidataId": "Q140550716"
+  },
+  {
+    "id": "michael-gregoritsch",
+    "name": "Michael Gregoritsch",
+    "sport": "Football",
+    "country": "Austria",
+    "club": "FC Augsburg",
+    "wikidataId": "Q699094"
+  },
+  {
+    "id": "steve-mounie",
+    "name": "Steve Mounié",
+    "sport": "Football",
+    "country": "Benin",
+    "club": "FC Augsburg",
+    "wikidataId": "Q21064219"
+  },
+  {
+    "id": "rodrigo-ribeiro",
+    "name": "Rodrigo Ribeiro",
+    "sport": "Football",
+    "country": "Portugal",
+    "club": "FC Augsburg",
+    "wikidataId": "Q111173636"
+  },
+  {
+    "id": "faik-sakar",
+    "name": "Faik Sakar",
+    "sport": "Football",
+    "country": "Germany",
+    "club": "FC Augsburg",
+    "wikidataId": "Q131401860"
+  },
+  {
+    "id": "uchenna-ogundu",
+    "name": "Uchenna Ogundu",
+    "sport": "Football",
+    "country": "Nigeria",
+    "club": "FC Augsburg",
+    "wikidataId": "Q133849194"
+  },
+  {
+    "id": "ron-robert-zieler",
+    "name": "Ron-Robert Zieler",
+    "sport": "Football",
+    "country": "Germany",
+    "club": "FC Cologne",
+    "wikidataId": "Q155049"
+  },
+  {
+    "id": "marvin-schwabe",
+    "name": "Marvin Schwäbe",
+    "sport": "Football",
+    "country": "Germany",
+    "club": "FC Cologne",
+    "wikidataId": "Q3296081"
+  },
+  {
+    "id": "matthias-kobbing",
+    "name": "Matthias Köbbing",
+    "sport": "Football",
+    "country": "Germany",
+    "club": "FC Cologne",
+    "wikidataId": "Q135393299"
+  },
+  {
+    "id": "martin-james",
+    "name": "Martin James",
+    "sport": "Football",
+    "country": "France",
+    "club": "FC Cologne",
+    "wikidataId": "Q6775793"
+  },
+  {
+    "id": "luka-lochoshvili",
+    "name": "Luka Lochoshvili",
+    "sport": "Football",
+    "country": "Georgia",
+    "club": "FC Cologne",
+    "wikidataId": "Q31355135"
+  },
+  {
+    "id": "borna-sosa",
+    "name": "Borna Sosa",
+    "sport": "Football",
+    "country": "Croatia",
+    "club": "FC Cologne",
+    "wikidataId": "Q20093885"
+  },
+  {
+    "id": "timo-hubers",
+    "name": "Timo Hübers",
+    "sport": "Football",
+    "country": "Germany",
+    "club": "FC Cologne",
+    "wikidataId": "Q51846167"
+  },
+  {
+    "id": "gideon-mensah",
+    "name": "Gideon Mensah",
+    "sport": "Football",
+    "country": "Ghana",
+    "club": "FC Cologne",
+    "wikidataId": "Q25939340"
+  },
+  {
+    "id": "sebastian-sebulonsen",
+    "name": "Sebastian Sebulonsen",
+    "sport": "Football",
+    "country": "Norway",
+    "club": "FC Cologne",
+    "wikidataId": "Q97137124"
+  },
+  {
+    "id": "rav-van-den-berg",
+    "name": "Rav van den Berg",
+    "sport": "Football",
+    "country": "Netherlands",
+    "club": "FC Cologne",
+    "wikidataId": "Q106704187"
+  },
+  {
+    "id": "joel-schmied",
+    "name": "Joel Schmied",
+    "sport": "Football",
+    "country": "Switzerland",
+    "club": "FC Cologne",
+    "wikidataId": "Q100349887"
+  },
+  {
+    "id": "jahmai-simpson-pusey",
+    "name": "Jahmai Simpson-Pusey",
+    "sport": "Football",
+    "country": "England",
+    "club": "FC Cologne",
+    "wikidataId": "Q130740691"
+  },
+  {
+    "id": "luis-magnus-stapelmann",
+    "name": "Luis Magnus Stapelmann",
+    "sport": "Football",
+    "country": "Unknown",
+    "club": "FC Cologne",
+    "wikidataId": null
+  },
+  {
+    "id": "assad-kotya-fofana",
+    "name": "Assad Kotya-Fofana",
+    "sport": "Football",
+    "country": "Unknown",
+    "club": "FC Cologne",
+    "wikidataId": null
+  },
+  {
+    "id": "ellyes-skhiri",
+    "name": "Ellyes Skhiri",
+    "sport": "Football",
+    "country": "Tunisia",
+    "club": "FC Cologne",
+    "wikidataId": "Q20641500"
+  },
+  {
+    "id": "linton-maina",
+    "name": "Linton Maina",
+    "sport": "Football",
+    "country": "Germany",
+    "club": "FC Cologne",
+    "wikidataId": "Q50746984"
+  },
+  {
+    "id": "alessio-castro-montes",
+    "name": "Alessio Castro-Montes",
+    "sport": "Football",
+    "country": "Belgium",
+    "club": "FC Cologne",
+    "wikidataId": "Q42303279"
+  },
+  {
+    "id": "tom-krauss",
+    "name": "Tom Krauss",
+    "sport": "Football",
+    "country": "Germany",
+    "club": "FC Cologne",
+    "wikidataId": "Q61680475"
+  },
+  {
+    "id": "isak-johannesson",
+    "name": "Ísak Jóhannesson",
+    "sport": "Football",
+    "country": "Iceland",
+    "club": "FC Cologne",
+    "wikidataId": "Q73404602"
+  },
+  {
+    "id": "jan-thielmann",
+    "name": "Jan Thielmann",
+    "sport": "Football",
+    "country": "Germany",
+    "club": "FC Cologne",
+    "wikidataId": "Q78494289"
+  },
+  {
+    "id": "said-el-mala",
+    "name": "Said El Mala",
+    "sport": "Football",
+    "country": "Germany",
+    "club": "FC Cologne",
+    "wikidataId": "Q125549770"
+  },
+  {
+    "id": "paul-okon-engstler",
+    "name": "Paul Okon-Engstler",
+    "sport": "Football",
+    "country": "Australia",
+    "club": "FC Cologne",
+    "wikidataId": "Q117000107"
+  },
+  {
+    "id": "gil-neves",
+    "name": "Gil Neves",
+    "sport": "Football",
+    "country": "Portugal",
+    "club": "FC Cologne",
+    "wikidataId": "Q134612058"
+  },
+  {
+    "id": "jonathan-friemel",
+    "name": "Jonathan Friemel",
+    "sport": "Football",
+    "country": "Unknown",
+    "club": "FC Cologne",
+    "wikidataId": null
+  },
+  {
+    "id": "luca-waldschmidt",
+    "name": "Luca Waldschmidt",
+    "sport": "Football",
+    "country": "Germany",
+    "club": "FC Cologne",
+    "wikidataId": "Q19831784"
+  },
+  {
+    "id": "ragnar-ache",
+    "name": "Ragnar Ache",
+    "sport": "Football",
+    "country": "Germany",
+    "club": "FC Cologne",
+    "wikidataId": "Q29441774"
+  },
+  {
+    "id": "thijs-dallinga",
+    "name": "Thijs Dallinga",
+    "sport": "Football",
+    "country": "Netherlands",
+    "club": "FC Cologne",
+    "wikidataId": "Q46351665"
+  },
+  {
+    "id": "marius-bulter",
+    "name": "Marius Bulter",
+    "sport": "Football",
+    "country": "Germany",
+    "club": "FC Cologne",
+    "wikidataId": "Q55979357"
+  },
+  {
+    "id": "imad-rondic",
+    "name": "Imad Rondic",
+    "sport": "Football",
+    "country": "Unknown",
+    "club": "FC Cologne",
+    "wikidataId": "Q100287932"
+  },
+  {
+    "id": "mikey-moore",
+    "name": "Mikey Moore",
+    "sport": "Football",
+    "country": "England",
+    "club": "FC Cologne",
+    "wikidataId": "Q119700600"
+  },
+  {
+    "id": "reigan-heskey",
+    "name": "Reigan Heskey",
+    "sport": "Football",
+    "country": "England",
+    "club": "FC Cologne",
+    "wikidataId": "Q127375659"
+  },
+  {
+    "id": "malek-el-mala",
+    "name": "Malek El Mala",
+    "sport": "Football",
+    "country": "Germany",
+    "club": "FC Cologne",
+    "wikidataId": "Q125723955"
+  },
+  {
+    "id": "nilas-kossi-henriksen-yacubi",
+    "name": "Nilas Kossi Henriksen Yacubi",
+    "sport": "Football",
+    "country": "Unknown",
+    "club": "FC Cologne",
+    "wikidataId": null
+  },
+  {
+    "id": "daniel-heuer-fernandes",
+    "name": "Daniel Heuer Fernandes",
+    "sport": "Football",
+    "country": "Portugal",
+    "club": "Hamburg SV",
+    "wikidataId": "Q15120696"
+  },
+  {
+    "id": "sander-tangvik",
+    "name": "Sander Tangvik",
+    "sport": "Football",
+    "country": "Norway",
+    "club": "Hamburg SV",
+    "wikidataId": "Q105754161"
+  },
+  {
+    "id": "fernando-dickes",
+    "name": "Fernando Dickes",
+    "sport": "Football",
+    "country": "Germany",
+    "club": "Hamburg SV",
+    "wikidataId": "Q135393114"
+  },
+  {
+    "id": "miro-muheim",
+    "name": "Miro Muheim",
+    "sport": "Football",
+    "country": "Switzerland",
+    "club": "Hamburg SV",
+    "wikidataId": "Q49167084"
+  },
+  {
+    "id": "jordan-torunarigha",
+    "name": "Jordan Torunarigha",
+    "sport": "Football",
+    "country": "Nigeria",
+    "club": "Hamburg SV",
+    "wikidataId": "Q28653717"
+  },
+  {
+    "id": "sebastiaan-bornauw",
+    "name": "Sebastiaan Bornauw",
+    "sport": "Football",
+    "country": "Belgium",
+    "club": "Hamburg SV",
+    "wikidataId": "Q55806994"
+  },
+  {
+    "id": "mario-vuskovic",
+    "name": "Mario Vuskovic",
+    "sport": "Football",
+    "country": "Croatia",
+    "club": "Hamburg SV",
+    "wikidataId": "Q115189470"
+  },
+  {
+    "id": "warmed-omari",
+    "name": "Warmed Omari",
+    "sport": "Football",
+    "country": "France",
+    "club": "Hamburg SV",
+    "wikidataId": "Q108105534"
+  },
+  {
+    "id": "david-møller-wolfe",
+    "name": "David Møller Wolfe",
+    "sport": "Football",
+    "country": "Norway",
+    "club": "Hamburg SV",
+    "wikidataId": "Q101095985"
+  },
+  {
+    "id": "zakaria-el-ouahdi",
+    "name": "Zakaria El Ouahdi",
+    "sport": "Football",
+    "country": "Morocco",
+    "club": "Hamburg SV",
+    "wikidataId": "Q108156269"
+  },
+  {
+    "id": "joel-agyekum",
+    "name": "Joel Agyekum",
+    "sport": "Football",
+    "country": "Germany",
+    "club": "Hamburg SV",
+    "wikidataId": "Q132174135"
+  },
+  {
+    "id": "louis-lemke",
+    "name": "Louis Lemke",
+    "sport": "Football",
+    "country": "Germany",
+    "club": "Hamburg SV",
+    "wikidataId": "Q138007069"
+  },
+  {
+    "id": "shafiq-nandja",
+    "name": "Shafiq Nandja",
+    "sport": "Football",
+    "country": "Germany",
+    "club": "Hamburg SV",
+    "wikidataId": "Q138007104"
+  },
+  {
+    "id": "jason-dean-bissi-mouelle",
+    "name": "Jason-Dean Bissi Mouelle",
+    "sport": "Football",
+    "country": "Unknown",
+    "club": "Hamburg SV",
+    "wikidataId": "Q141960094"
+  },
+  {
+    "id": "fabio-vieira",
+    "name": "Fabio Vieira",
+    "sport": "Football",
+    "country": "Portugal",
+    "club": "Hamburg SV",
+    "wikidataId": "Q63032399"
+  },
+  {
+    "id": "bakery-jatta",
+    "name": "Bakery Jatta",
+    "sport": "Football",
+    "country": "Gambia",
+    "club": "Hamburg SV",
+    "wikidataId": "Q24577799"
+  },
+  {
+    "id": "albert-sambi-lokonga",
+    "name": "Albert Sambi Lokonga",
+    "sport": "Football",
+    "country": "Belgium",
+    "club": "Hamburg SV",
+    "wikidataId": "Q46694474"
+  },
+  {
+    "id": "nicolas-capaldo",
+    "name": "Nicolás Capaldo",
+    "sport": "Football",
+    "country": "Argentina",
+    "club": "Hamburg SV",
+    "wikidataId": "Q60842498"
+  },
+  {
+    "id": "immanuel-pherai",
+    "name": "Immanuel Pherai",
+    "sport": "Football",
+    "country": "Suriname",
+    "club": "Hamburg SV",
+    "wikidataId": "Q96192572"
+  },
+  {
+    "id": "albert-grønbaek",
+    "name": "Albert Grønbaek",
+    "sport": "Football",
+    "country": "Denmark",
+    "club": "Hamburg SV",
+    "wikidataId": "Q98479427"
+  },
+  {
+    "id": "nicolai-remberg",
+    "name": "Nicolai Remberg",
+    "sport": "Football",
+    "country": "Germany",
+    "club": "Hamburg SV",
+    "wikidataId": "Q118066704"
+  },
+  {
+    "id": "bilal-nadir",
+    "name": "Bilal Nadir",
+    "sport": "Football",
+    "country": "Morocco",
+    "club": "Hamburg SV",
+    "wikidataId": "Q122809324"
+  },
+  {
+    "id": "martin-adeline",
+    "name": "Martin Adeline",
+    "sport": "Football",
+    "country": "France",
+    "club": "Hamburg SV",
+    "wikidataId": "Q110243714"
+  },
+  {
+    "id": "kofi-amoako",
+    "name": "Kofi Amoako",
+    "sport": "Football",
+    "country": "Germany",
+    "club": "Hamburg SV",
+    "wikidataId": "Q123913081"
+  },
+  {
+    "id": "yussuf-poulsen",
+    "name": "Yussuf Poulsen",
+    "sport": "Football",
+    "country": "Denmark",
+    "club": "Hamburg SV",
+    "wikidataId": "Q759710"
+  },
+  {
+    "id": "patson-daka",
+    "name": "Patson Daka",
+    "sport": "Football",
+    "country": "Zambia",
+    "club": "Hamburg SV",
+    "wikidataId": "Q20810726"
+  },
+  {
+    "id": "terem-moffi",
+    "name": "Terem Moffi",
+    "sport": "Football",
+    "country": "Nigeria",
+    "club": "Hamburg SV",
+    "wikidataId": "Q65261290"
+  },
+  {
+    "id": "otto-stange",
+    "name": "Otto Stange",
+    "sport": "Football",
+    "country": "Germany",
+    "club": "Hamburg SV",
+    "wikidataId": "Q131090282"
+  },
+  {
+    "id": "alexander-røssing-lelesiit",
+    "name": "Alexander Røssing-Lelesiit",
+    "sport": "Football",
+    "country": "Norway",
+    "club": "Hamburg SV",
+    "wikidataId": "Q130902510"
+  },
+  {
+    "id": "kelvin-ojo",
+    "name": "Kelvin Ojo",
+    "sport": "Football",
+    "country": "Unknown",
+    "club": "Hamburg SV",
+    "wikidataId": null
+  },
+  {
+    "id": "jannes-von-diczelski",
+    "name": "Jannes Von Diczelski",
+    "sport": "Football",
+    "country": "Unknown",
+    "club": "Hamburg SV",
+    "wikidataId": "Q142567695"
+  },
+  {
+    "id": "alexander-schwolow",
+    "name": "Alexander Schwolow",
+    "sport": "Football",
+    "country": "Germany",
+    "club": "Mainz",
+    "wikidataId": "Q16830322"
+  },
+  {
+    "id": "robin-zentner",
+    "name": "Robin Zentner",
+    "sport": "Football",
+    "country": "Germany",
+    "club": "Mainz",
+    "wikidataId": "Q18027449"
+  },
+  {
+    "id": "maximilian-kinzig",
+    "name": "Maximilian Kinzig",
+    "sport": "Football",
+    "country": "Germany",
+    "club": "Mainz",
+    "wikidataId": "Q113005378"
+  },
+  {
+    "id": "stefan-bell",
+    "name": "Stefan Bell",
+    "sport": "Football",
+    "country": "Germany",
+    "club": "Mainz",
+    "wikidataId": "Q263053"
+  },
+  {
+    "id": "danny-da-costa",
+    "name": "Danny da Costa",
+    "sport": "Football",
+    "country": "Germany",
+    "club": "Mainz",
+    "wikidataId": "Q481570"
+  },
+  {
+    "id": "dominik-kohr",
+    "name": "Dominik Kohr",
+    "sport": "Football",
+    "country": "Germany",
+    "club": "Mainz",
+    "wikidataId": "Q444474"
+  },
+  {
+    "id": "silvan-widmer",
+    "name": "Silvan Widmer",
+    "sport": "Football",
+    "country": "Switzerland",
+    "club": "Mainz",
+    "wikidataId": "Q114386"
+  },
+  {
+    "id": "stefan-posch",
+    "name": "Stefan Posch",
+    "sport": "Football",
+    "country": "Austria",
+    "club": "Mainz",
+    "wikidataId": "Q41447930"
+  },
+  {
+    "id": "phillipp-mwene",
+    "name": "Phillipp Mwene",
+    "sport": "Football",
+    "country": "Austria",
+    "club": "Mainz",
+    "wikidataId": "Q11634138"
+  },
+  {
+    "id": "anthony-caci",
+    "name": "Anthony Caci",
+    "sport": "Football",
+    "country": "France",
+    "club": "Mainz",
+    "wikidataId": "Q27735334"
+  },
+  {
+    "id": "kacper-potulski",
+    "name": "Kacper Potulski",
+    "sport": "Football",
+    "country": "Poland",
+    "club": "Mainz",
+    "wikidataId": "Q137111456"
+  },
+  {
+    "id": "fabio-gruber",
+    "name": "Fabio Gruber",
+    "sport": "Football",
+    "country": "Peru",
+    "club": "Mainz",
+    "wikidataId": "Q123537307"
+  },
+  {
+    "id": "rael-tshimbela-nakuzola",
+    "name": "Rael-Tshimbela Nakuzola",
+    "sport": "Football",
+    "country": "Unknown",
+    "club": "Mainz",
+    "wikidataId": "Q141496736"
+  },
+  {
+    "id": "lee-jae-sung",
+    "name": "Lee Jae-Sung",
+    "sport": "Football",
+    "country": "South Korea",
+    "club": "Mainz",
+    "wikidataId": "Q16234741"
+  },
+  {
+    "id": "nadiem-amiri",
+    "name": "Nadiem Amiri",
+    "sport": "Football",
+    "country": "Germany",
+    "club": "Mainz",
+    "wikidataId": "Q19274473"
+  },
+  {
+    "id": "lennard-maloney",
+    "name": "Lennard Maloney",
+    "sport": "Football",
+    "country": "USA",
+    "club": "Mainz",
+    "wikidataId": "Q51217743"
+  },
+  {
+    "id": "eric-martel",
+    "name": "Eric Martel",
+    "sport": "Football",
+    "country": "Germany",
+    "club": "Mainz",
+    "wikidataId": "Q102068288"
+  },
+  {
+    "id": "paul-nebel",
+    "name": "Paul Nebel",
+    "sport": "Football",
+    "country": "Germany",
+    "club": "Mainz",
+    "wikidataId": "Q97344548"
+  },
+  {
+    "id": "sota-kawasaki",
+    "name": "Sota Kawasaki",
+    "sport": "Football",
+    "country": "Japan",
+    "club": "Mainz",
+    "wikidataId": "Q89448881"
+  },
+  {
+    "id": "otto-ruoppi",
+    "name": "Otto Ruoppi",
+    "sport": "Football",
+    "country": "Finland",
+    "club": "Mainz",
+    "wikidataId": "Q123240891"
+  },
+  {
+    "id": "kaishu-sano",
+    "name": "Kaishu Sano",
+    "sport": "Football",
+    "country": "Japan",
+    "club": "Mainz",
+    "wikidataId": "Q65029955"
+  },
+  {
+    "id": "sheraldo-becker",
+    "name": "Sheraldo Becker",
+    "sport": "Football",
+    "country": "Suriname",
+    "club": "Mainz",
+    "wikidataId": "Q16069260"
+  },
+  {
+    "id": "phillip-tietz",
+    "name": "Phillip Tietz",
+    "sport": "Football",
+    "country": "Germany",
+    "club": "Mainz",
+    "wikidataId": "Q23290106"
+  },
+  {
+    "id": "silas-katompa-mvumpa",
+    "name": "Silas Katompa-Mvumpa",
+    "sport": "Football",
+    "country": "Congo DR",
+    "club": "Mainz",
+    "wikidataId": "Q56678276"
+  },
+  {
+    "id": "ransford-yeboah-konigsdorffer",
+    "name": "Ransford-Yeboah Königsdörffer",
+    "sport": "Football",
+    "country": "Ghana",
+    "club": "Mainz",
+    "wikidataId": "Q79800632"
+  },
+  {
+    "id": "benedict-hollerbach",
+    "name": "Benedict Hollerbach",
+    "sport": "Football",
+    "country": "Germany",
+    "club": "Mainz",
+    "wikidataId": "Q99484682"
+  },
+  {
+    "id": "alynho-haidara",
+    "name": "Alynho Haïdara",
+    "sport": "Football",
+    "country": "Unknown",
+    "club": "Mainz",
+    "wikidataId": "Q136540101"
+  },
+  {
+    "id": "ørjan-nyland",
+    "name": "Ørjan Nyland",
+    "sport": "Football",
+    "country": "Norway",
+    "club": "RB Leipzig",
+    "wikidataId": "Q869214"
+  },
+  {
+    "id": "leopold-zingerle",
+    "name": "Leopold Zingerle",
+    "sport": "Football",
+    "country": "Germany",
+    "club": "RB Leipzig",
+    "wikidataId": "Q18223974"
+  },
+  {
+    "id": "maarten-vandevoordt",
+    "name": "Maarten Vandevoordt",
+    "sport": "Football",
+    "country": "Belgium",
+    "club": "RB Leipzig",
+    "wikidataId": "Q60791064"
+  },
+  {
+    "id": "willi-orban",
+    "name": "Willi Orbán",
+    "sport": "Football",
+    "country": "Hungary",
+    "club": "RB Leipzig",
+    "wikidataId": "Q2577379"
+  },
+  {
+    "id": "lukas-klostermann",
+    "name": "Lukas Klostermann",
+    "sport": "Football",
+    "country": "Germany",
+    "club": "RB Leipzig",
+    "wikidataId": "Q16239602"
+  },
+  {
+    "id": "benjamin-henrichs",
+    "name": "Benjamin Henrichs",
+    "sport": "Football",
+    "country": "Germany",
+    "club": "RB Leipzig",
+    "wikidataId": "Q20992981"
+  },
+  {
+    "id": "david-raum",
+    "name": "David Raum",
+    "sport": "Football",
+    "country": "Germany",
+    "club": "RB Leipzig",
+    "wikidataId": "Q28540571"
+  },
+  {
+    "id": "ridle-baku",
+    "name": "Ridle Baku",
+    "sport": "Football",
+    "country": "Germany",
+    "club": "RB Leipzig",
+    "wikidataId": "Q46126025"
+  },
+  {
+    "id": "maxime-esteve",
+    "name": "Maxime Estève",
+    "sport": "Football",
+    "country": "France",
+    "club": "RB Leipzig",
+    "wikidataId": "Q108000822"
+  },
+  {
+    "id": "castello-lukeba",
+    "name": "Castello Lukeba",
+    "sport": "Football",
+    "country": "France",
+    "club": "RB Leipzig",
+    "wikidataId": "Q106766554"
+  },
+  {
+    "id": "max-finkgrafe",
+    "name": "Max Finkgrafe",
+    "sport": "Football",
+    "country": "Germany",
+    "club": "RB Leipzig",
+    "wikidataId": "Q121630775"
+  },
+  {
+    "id": "abdoul-kone",
+    "name": "Abdoul Koné",
+    "sport": "Football",
+    "country": "France",
+    "club": "RB Leipzig",
+    "wikidataId": "Q126811692"
+  },
+  {
+    "id": "christoph-baumgartner",
+    "name": "Christoph Baumgartner",
+    "sport": "Football",
+    "country": "Austria",
+    "club": "RB Leipzig",
+    "wikidataId": "Q55999670"
+  },
+  {
+    "id": "nicolas-seiwald",
+    "name": "Nicolas Seiwald",
+    "sport": "Football",
+    "country": "Austria",
+    "club": "RB Leipzig",
+    "wikidataId": "Q64010197"
+  },
+  {
+    "id": "rocco-reitz",
+    "name": "Rocco Reitz",
+    "sport": "Football",
+    "country": "Germany",
+    "club": "RB Leipzig",
+    "wikidataId": "Q98248124"
+  },
+  {
+    "id": "antonio-nusa",
+    "name": "Antonio Nusa",
+    "sport": "Football",
+    "country": "Norway",
+    "club": "RB Leipzig",
+    "wikidataId": "Q107357509"
+  },
+  {
+    "id": "neil-el-aynaoui",
+    "name": "Neil El Aynaoui",
+    "sport": "Football",
+    "country": "Morocco",
+    "club": "RB Leipzig",
+    "wikidataId": "Q107745867"
+  },
+  {
+    "id": "ezechiel-banzuzi",
+    "name": "Ezechiel Banzuzi",
+    "sport": "Football",
+    "country": "Netherlands",
+    "club": "RB Leipzig",
+    "wikidataId": "Q110831293"
+  },
+  {
+    "id": "assan-ouedraogo",
+    "name": "Assan Ouédraogo",
+    "sport": "Football",
+    "country": "Germany",
+    "club": "RB Leipzig",
+    "wikidataId": "Q114825245"
+  },
+  {
+    "id": "andrija-maksimovic",
+    "name": "Andrija Maksimovic",
+    "sport": "Football",
+    "country": "Serbia",
+    "club": "RB Leipzig",
+    "wikidataId": "Q122260202"
+  },
+  {
+    "id": "viggo-gebel",
+    "name": "Viggo Gebel",
+    "sport": "Football",
+    "country": "Germany",
+    "club": "RB Leipzig",
+    "wikidataId": "Q129259791"
+  },
+  {
+    "id": "benno-kaltefleiter",
+    "name": "Benno Kaltefleiter",
+    "sport": "Football",
+    "country": "Germany",
+    "club": "RB Leipzig",
+    "wikidataId": "Q140855105"
+  },
+  {
+    "id": "toni-stefan-langsteiner",
+    "name": "Toni Stefan Langsteiner",
+    "sport": "Football",
+    "country": "Unknown",
+    "club": "RB Leipzig",
+    "wikidataId": null
+  },
+  {
+    "id": "christopher-nkunku",
+    "name": "Christopher Nkunku",
+    "sport": "Football",
+    "country": "France",
+    "club": "RB Leipzig",
+    "wikidataId": "Q21693199"
+  },
+  {
+    "id": "johan-bakayoko",
+    "name": "Johan Bakayoko",
+    "sport": "Football",
+    "country": "Belgium",
+    "club": "RB Leipzig",
+    "wikidataId": "Q102179077"
+  },
+  {
+    "id": "romulo",
+    "name": "Rômulo",
+    "sport": "Football",
+    "country": "Brazil",
+    "club": "RB Leipzig",
+    "wikidataId": "Q1027415"
+  },
+  {
+    "id": "brajan-gruda",
+    "name": "Brajan Gruda",
+    "sport": "Football",
+    "country": "Germany",
+    "club": "RB Leipzig",
+    "wikidataId": "Q116432094"
+  },
+  {
+    "id": "marc-guiu",
+    "name": "Marc Guiu",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "RB Leipzig",
+    "wikidataId": "Q118472572"
+  },
+  {
+    "id": "tidiam-gomis",
+    "name": "Tidiam Gomis",
+    "sport": "Football",
+    "country": "France",
+    "club": "RB Leipzig",
+    "wikidataId": "Q118611120"
+  },
+  {
+    "id": "samba-konate",
+    "name": "Samba Konate",
+    "sport": "Football",
+    "country": "France",
+    "club": "RB Leipzig",
+    "wikidataId": "Q137204751"
+  },
+  {
+    "id": "florian-muller",
+    "name": "Florian Müller",
+    "sport": "Football",
+    "country": "Germany",
+    "club": "SC Freiburg",
+    "wikidataId": "Q24061542"
+  },
+  {
+    "id": "jannik-huth",
+    "name": "Jannik Huth",
+    "sport": "Football",
+    "country": "Germany",
+    "club": "SC Freiburg",
+    "wikidataId": "Q18626179"
+  },
+  {
+    "id": "mio-backhaus",
+    "name": "Mio Backhaus",
+    "sport": "Football",
+    "country": "Germany",
+    "club": "SC Freiburg",
+    "wikidataId": "Q120763210"
+  },
+  {
+    "id": "anthony-jung",
+    "name": "Anthony Jung",
+    "sport": "Football",
+    "country": "Germany",
+    "club": "SC Freiburg",
+    "wikidataId": "Q573461"
+  },
+  {
+    "id": "matthias-ginter",
+    "name": "Matthias Ginter",
+    "sport": "Football",
+    "country": "Germany",
+    "club": "SC Freiburg",
+    "wikidataId": "Q129109"
+  },
+  {
+    "id": "lukas-kubler",
+    "name": "Lukas Kübler",
+    "sport": "Football",
+    "country": "Germany",
+    "club": "SC Freiburg",
+    "wikidataId": "Q4419904"
+  },
+  {
+    "id": "christian-gunter",
+    "name": "Christian Günter",
+    "sport": "Football",
+    "country": "Germany",
+    "club": "SC Freiburg",
+    "wikidataId": "Q2668870"
+  },
+  {
+    "id": "philipp-lienhart",
+    "name": "Philipp Lienhart",
+    "sport": "Football",
+    "country": "Austria",
+    "club": "SC Freiburg",
+    "wikidataId": "Q20078774"
+  },
+  {
+    "id": "philipp-treu",
+    "name": "Philipp Treu",
+    "sport": "Football",
+    "country": "Germany",
+    "club": "SC Freiburg",
+    "wikidataId": "Q108114740"
+  },
+  {
+    "id": "max-rosenfelder",
+    "name": "Max Rosenfelder",
+    "sport": "Football",
+    "country": "Germany",
+    "club": "SC Freiburg",
+    "wikidataId": "Q107723629"
+  },
+  {
+    "id": "jordy-makengo",
+    "name": "Jordy Makengo",
+    "sport": "Football",
+    "country": "France",
+    "club": "SC Freiburg",
+    "wikidataId": "Q107723702"
+  },
+  {
+    "id": "berkay-yilmaz",
+    "name": "Berkay Yilmaz",
+    "sport": "Football",
+    "country": "Türkiye",
+    "club": "SC Freiburg",
+    "wikidataId": "Q52688956"
+  },
+  {
+    "id": "ifechukwu-ogbus",
+    "name": "Ifechukwu Ogbus",
+    "sport": "Football",
+    "country": "Switzerland",
+    "club": "SC Freiburg",
+    "wikidataId": null
+  },
+  {
+    "id": "vincenzo-grifo",
+    "name": "Vincenzo Grifo",
+    "sport": "Football",
+    "country": "Italy",
+    "club": "SC Freiburg",
+    "wikidataId": "Q1756602"
+  },
+  {
+    "id": "maximilian-eggestein",
+    "name": "Maximilian Eggestein",
+    "sport": "Football",
+    "country": "Germany",
+    "club": "SC Freiburg",
+    "wikidataId": "Q18580880"
+  },
+  {
+    "id": "niklas-beste",
+    "name": "Niklas Beste",
+    "sport": "Football",
+    "country": "Germany",
+    "club": "SC Freiburg",
+    "wikidataId": "Q36391177"
+  },
+  {
+    "id": "florent-muslija",
+    "name": "Florent Muslija",
+    "sport": "Football",
+    "country": "Kosovo",
+    "club": "SC Freiburg",
+    "wikidataId": "Q30006877"
+  },
+  {
+    "id": "patrick-osterhage",
+    "name": "Patrick Osterhage",
+    "sport": "Football",
+    "country": "Germany",
+    "club": "SC Freiburg",
+    "wikidataId": "Q66432974"
+  },
+  {
+    "id": "yuito-suzuki",
+    "name": "Yuito Suzuki",
+    "sport": "Football",
+    "country": "Japan",
+    "club": "SC Freiburg",
+    "wikidataId": "Q85884126"
+  },
+  {
+    "id": "yannick-engelhardt",
+    "name": "Yannick Engelhardt",
+    "sport": "Football",
+    "country": "Germany",
+    "club": "SC Freiburg",
+    "wikidataId": null
+  },
+  {
+    "id": "rihito-yamamoto",
+    "name": "Rihito Yamamoto",
+    "sport": "Football",
+    "country": "Japan",
+    "club": "SC Freiburg",
+    "wikidataId": "Q60990665"
+  },
+  {
+    "id": "rouven-tarnutzer",
+    "name": "Rouven Tarnutzer",
+    "sport": "Football",
+    "country": "Switzerland",
+    "club": "SC Freiburg",
+    "wikidataId": "Q140685196"
+  },
+  {
+    "id": "lucas-holer",
+    "name": "Lucas Höler",
+    "sport": "Football",
+    "country": "Germany",
+    "club": "SC Freiburg",
+    "wikidataId": "Q20871889"
+  },
+  {
+    "id": "igor-matanovic",
+    "name": "Igor Matanovic",
+    "sport": "Football",
+    "country": "Croatia",
+    "club": "SC Freiburg",
+    "wikidataId": "Q102399064"
+  },
+  {
+    "id": "keisuke-goto",
+    "name": "Keisuke Goto",
+    "sport": "Football",
+    "country": "Japan",
+    "club": "SC Freiburg",
+    "wikidataId": "Q114736627"
+  },
+  {
+    "id": "derry-scherhant",
+    "name": "Derry Scherhant",
+    "sport": "Football",
+    "country": "Germany",
+    "club": "SC Freiburg",
+    "wikidataId": "Q113532157"
+  },
+  {
+    "id": "cyriaque-irie",
+    "name": "Cyriaque Irié",
+    "sport": "Football",
+    "country": "Burkina Faso",
+    "club": "SC Freiburg",
+    "wikidataId": "Q133808438"
+  },
+  {
+    "id": "mateo-zelic",
+    "name": "Mateo Zelic",
+    "sport": "Football",
+    "country": "Unknown",
+    "club": "SC Freiburg",
+    "wikidataId": null
+  },
+  {
+    "id": "markus-schubert",
+    "name": "Markus Schubert",
+    "sport": "Football",
+    "country": "Germany",
+    "club": "SC Paderborn 07",
+    "wikidataId": "Q21588109"
+  },
+  {
+    "id": "nahuel-nicolas-noll",
+    "name": "Nahuel Nicolas Noll",
+    "sport": "Football",
+    "country": "Germany",
+    "club": "SC Paderborn 07",
+    "wikidataId": "Q106948093"
+  },
+  {
+    "id": "florian-pruhs",
+    "name": "Florian Pruhs",
+    "sport": "Football",
+    "country": "Germany",
+    "club": "SC Paderborn 07",
+    "wikidataId": "Q140855115"
+  },
+  {
+    "id": "felix-gotze",
+    "name": "Felix Götze",
+    "sport": "Football",
+    "country": "Germany",
+    "club": "SC Paderborn 07",
+    "wikidataId": "Q19201325"
+  },
+  {
+    "id": "marcel-hoffmeier",
+    "name": "Marcel Hoffmeier",
+    "sport": "Football",
+    "country": "Germany",
+    "club": "SC Paderborn 07",
+    "wikidataId": "Q76445964"
+  },
+  {
+    "id": "laurin-curda",
+    "name": "Laurin Curda",
+    "sport": "Football",
+    "country": "Germany",
+    "club": "SC Paderborn 07",
+    "wikidataId": "Q124260635"
+  },
+  {
+    "id": "mattes-hansen",
+    "name": "Mattes Hansen",
+    "sport": "Football",
+    "country": "Germany",
+    "club": "SC Paderborn 07",
+    "wikidataId": "Q124261341"
+  },
+  {
+    "id": "jano-horst",
+    "name": "Jano Horst",
+    "sport": "Football",
+    "country": "Germany",
+    "club": "SC Paderborn 07",
+    "wikidataId": null
+  },
+  {
+    "id": "jonah-sticker",
+    "name": "Jonah Sticker",
+    "sport": "Football",
+    "country": "Germany",
+    "club": "SC Paderborn 07",
+    "wikidataId": "Q123532613"
+  },
+  {
+    "id": "nyamekye-awortwie-grant",
+    "name": "Nyamekye Awortwie-Grant",
+    "sport": "Football",
+    "country": "Germany",
+    "club": "SC Paderborn 07",
+    "wikidataId": "Q135913910"
+  },
+  {
+    "id": "tjark-scheller",
+    "name": "Tjark Scheller",
+    "sport": "Football",
+    "country": "Germany",
+    "club": "SC Paderborn 07",
+    "wikidataId": "Q124822821"
+  },
+  {
+    "id": "tristan-zobel",
+    "name": "Tristan Zobel",
+    "sport": "Football",
+    "country": "Germany",
+    "club": "SC Paderborn 07",
+    "wikidataId": "Q136684193"
+  },
+  {
+    "id": "ruben-muller",
+    "name": "Ruben Müller",
+    "sport": "Football",
+    "country": "Germany",
+    "club": "SC Paderborn 07",
+    "wikidataId": "Q139990258"
+  },
+  {
+    "id": "clemens-lippmann",
+    "name": "Clemens Lippmann",
+    "sport": "Football",
+    "country": "Unknown",
+    "club": "SC Paderborn 07",
+    "wikidataId": "Q140855112"
+  },
+  {
+    "id": "tom-baack",
+    "name": "Tom Baack",
+    "sport": "Football",
+    "country": "Germany",
+    "club": "SC Paderborn 07",
+    "wikidataId": "Q57017552"
+  },
+  {
+    "id": "raphael-obermair",
+    "name": "Raphael Obermair",
+    "sport": "Football",
+    "country": "Philippines",
+    "club": "SC Paderborn 07",
+    "wikidataId": "Q51828125"
+  },
+  {
+    "id": "sebastian-klaas",
+    "name": "Sebastian Klaas",
+    "sport": "Football",
+    "country": "Germany",
+    "club": "SC Paderborn 07",
+    "wikidataId": "Q29917040"
+  },
+  {
+    "id": "oliver-batista-meier",
+    "name": "Oliver Batista Meier",
+    "sport": "Football",
+    "country": "Germany",
+    "club": "SC Paderborn 07",
+    "wikidataId": "Q65683252"
+  },
+  {
+    "id": "santiago-castaneda",
+    "name": "Santiago Castaneda",
+    "sport": "Football",
+    "country": "USA",
+    "club": "SC Paderborn 07",
+    "wikidataId": "Q122899456"
+  },
+  {
+    "id": "laurin-ulrich",
+    "name": "Laurin Ulrich",
+    "sport": "Football",
+    "country": "Germany",
+    "club": "SC Paderborn 07",
+    "wikidataId": "Q115190702"
+  },
+  {
+    "id": "timur-gayret",
+    "name": "Timur Gayret",
+    "sport": "Football",
+    "country": "Germany",
+    "club": "SC Paderborn 07",
+    "wikidataId": "Q114943700"
+  },
+  {
+    "id": "luka-djuric",
+    "name": "Luka Djuric",
+    "sport": "Football",
+    "country": "Serbia",
+    "club": "SC Paderborn 07",
+    "wikidataId": "Q135703925"
+  },
+  {
+    "id": "niklas-mohr",
+    "name": "Niklas Mohr",
+    "sport": "Football",
+    "country": "Germany",
+    "club": "SC Paderborn 07",
+    "wikidataId": "Q140696853"
+  },
+  {
+    "id": "sven-michel",
+    "name": "Sven Michel",
+    "sport": "Football",
+    "country": "Germany",
+    "club": "SC Paderborn 07",
+    "wikidataId": "Q15731783"
+  },
+  {
+    "id": "steffen-tigges",
+    "name": "Steffen Tigges",
+    "sport": "Football",
+    "country": "Germany",
+    "club": "SC Paderborn 07",
+    "wikidataId": "Q24061870"
+  },
+  {
+    "id": "rayan-philippe",
+    "name": "Rayan Philippe",
+    "sport": "Football",
+    "country": "France",
+    "club": "SC Paderborn 07",
+    "wikidataId": "Q67157835"
+  },
+  {
+    "id": "marvin-pieringer",
+    "name": "Marvin Pieringer",
+    "sport": "Football",
+    "country": "Germany",
+    "club": "SC Paderborn 07",
+    "wikidataId": "Q104696207"
+  },
+  {
+    "id": "gabriel-vidovic",
+    "name": "Gabriel Vidovic",
+    "sport": "Football",
+    "country": "Croatia",
+    "club": "SC Paderborn 07",
+    "wikidataId": "Q110611871"
+  },
+  {
+    "id": "stefano-marino",
+    "name": "Stefano Marino",
+    "sport": "Football",
+    "country": "Germany",
+    "club": "SC Paderborn 07",
+    "wikidataId": "Q112843278"
+  },
+  {
+    "id": "deniz-zeitler",
+    "name": "Deniz Zeitler",
+    "sport": "Football",
+    "country": "Germany",
+    "club": "SC Paderborn 07",
+    "wikidataId": "Q123651623"
+  },
+  {
+    "id": "lasse-eickel",
+    "name": "Lasse Eickel",
+    "sport": "Football",
+    "country": "Germany",
+    "club": "SC Paderborn 07",
+    "wikidataId": "Q140855119"
+  },
+  {
+    "id": "albert-millgramm",
+    "name": "Albert Millgramm",
+    "sport": "Football",
+    "country": "Germany",
+    "club": "SC Paderborn 07",
+    "wikidataId": "Q140685654"
+  },
+  {
+    "id": "frank-lehmann",
+    "name": "Frank Lehmann",
+    "sport": "Football",
+    "country": "Germany",
+    "club": "SV Elversberg",
+    "wikidataId": "Q1443647"
+  },
+  {
+    "id": "tim-boss",
+    "name": "Tim Boss",
+    "sport": "Football",
+    "country": "Germany",
+    "club": "SV Elversberg",
+    "wikidataId": "Q21191141"
+  },
+  {
+    "id": "nicolas-kristof",
+    "name": "Nicolas Kristof",
+    "sport": "Football",
+    "country": "Austria",
+    "club": "SV Elversberg",
+    "wikidataId": "Q113226875"
+  },
+  {
+    "id": "elias-etringer",
+    "name": "Elias Etringer",
+    "sport": "Football",
+    "country": "Unknown",
+    "club": "SV Elversberg",
+    "wikidataId": "Q140855139"
+  },
+  {
+    "id": "jan-gyamerah",
+    "name": "Jan Gyamerah",
+    "sport": "Football",
+    "country": "Ghana",
+    "club": "SV Elversberg",
+    "wikidataId": "Q15729468"
+  },
+  {
+    "id": "maximilian-rohr",
+    "name": "Maximilian Rohr",
+    "sport": "Football",
+    "country": "Germany",
+    "club": "SV Elversberg",
+    "wikidataId": "Q66125888"
+  },
+  {
+    "id": "florian-le-joncour",
+    "name": "Florian Le Joncour",
+    "sport": "Football",
+    "country": "France",
+    "club": "SV Elversberg",
+    "wikidataId": "Q20991472"
+  },
+  {
+    "id": "nicholas-mickelson",
+    "name": "Nicholas Mickelson",
+    "sport": "Football",
+    "country": "Thailand",
+    "club": "SV Elversberg",
+    "wikidataId": "Q31080531"
+  },
+  {
+    "id": "lasse-gunther",
+    "name": "Lasse Günther",
+    "sport": "Football",
+    "country": "Germany",
+    "club": "SV Elversberg",
+    "wikidataId": "Q106451287"
+  },
+  {
+    "id": "luca-sirch",
+    "name": "Luca Sirch",
+    "sport": "Football",
+    "country": "Germany",
+    "club": "SV Elversberg",
+    "wikidataId": "Q107035469"
+  },
+  {
+    "id": "felix-keidel",
+    "name": "Felix Keidel",
+    "sport": "Football",
+    "country": "Germany",
+    "club": "SV Elversberg",
+    "wikidataId": "Q116687736"
+  },
+  {
+    "id": "lukas-finn-pinckert",
+    "name": "Lukas Finn Pinckert",
+    "sport": "Football",
+    "country": "Germany",
+    "club": "SV Elversberg",
+    "wikidataId": null
+  },
+  {
+    "id": "luis-seifert",
+    "name": "Luis Seifert",
+    "sport": "Football",
+    "country": "Germany",
+    "club": "SV Elversberg",
+    "wikidataId": "Q140855129"
+  },
+  {
+    "id": "luca-schnellbacher",
+    "name": "Luca Schnellbacher",
+    "sport": "Football",
+    "country": "Germany",
+    "club": "SV Elversberg",
+    "wikidataId": "Q14776663"
+  },
+  {
+    "id": "amara-conde",
+    "name": "Amara Conde",
+    "sport": "Football",
+    "country": "Germany",
+    "club": "SV Elversberg",
+    "wikidataId": "Q26211996"
+  },
+  {
+    "id": "lukasz-poreba",
+    "name": "Lukasz Poreba",
+    "sport": "Football",
+    "country": "Poland",
+    "club": "SV Elversberg",
+    "wikidataId": "Q61910842"
+  },
+  {
+    "id": "maurice-krattenmacher",
+    "name": "Maurice Krattenmacher",
+    "sport": "Football",
+    "country": "Germany",
+    "club": "SV Elversberg",
+    "wikidataId": "Q124150768"
+  },
+  {
+    "id": "noah-darvich",
+    "name": "Noah Darvich",
+    "sport": "Football",
+    "country": "Germany",
+    "club": "SV Elversberg",
+    "wikidataId": "Q118465124"
+  },
+  {
+    "id": "francis-ikechukwu-onyeka",
+    "name": "Francis-Ikechukwu Onyeka",
+    "sport": "Football",
+    "country": "Germany",
+    "club": "SV Elversberg",
+    "wikidataId": "Q130729966"
+  },
+  {
+    "id": "frederik-schmahl",
+    "name": "Frederik Schmahl",
+    "sport": "Football",
+    "country": "Germany",
+    "club": "SV Elversberg",
+    "wikidataId": "Q130390911"
+  },
+  {
+    "id": "luca-pfeiffer",
+    "name": "Luca Pfeiffer",
+    "sport": "Football",
+    "country": "Germany",
+    "club": "SV Elversberg",
+    "wikidataId": "Q56434183"
+  },
+  {
+    "id": "noel-futkeu",
+    "name": "Noel Futkeu",
+    "sport": "Football",
+    "country": "Germany",
+    "club": "SV Elversberg",
+    "wikidataId": "Q124757622"
+  },
+  {
+    "id": "lukas-petkov",
+    "name": "Lukas Petkov",
+    "sport": "Football",
+    "country": "Bulgaria",
+    "club": "SV Elversberg",
+    "wikidataId": "Q106938641"
+  },
+  {
+    "id": "tom-zimmerschied",
+    "name": "Tom Zimmerschied",
+    "sport": "Football",
+    "country": "Germany",
+    "club": "SV Elversberg",
+    "wikidataId": "Q99244389"
+  },
+  {
+    "id": "cole-campbell",
+    "name": "Cole Campbell",
+    "sport": "Football",
+    "country": "USA",
+    "club": "SV Elversberg",
+    "wikidataId": "Q116725515"
+  },
+  {
+    "id": "david-mokwa",
+    "name": "David Mokwa",
+    "sport": "Football",
+    "country": "France",
+    "club": "SV Elversberg",
+    "wikidataId": "Q117266388"
+  },
+  {
+    "id": "raif-adam",
+    "name": "Raif Adam",
+    "sport": "Football",
+    "country": "Germany",
+    "club": "SV Elversberg",
+    "wikidataId": "Q140559114"
+  },
+  {
+    "id": "kevin-muller",
+    "name": "Kevin Müller",
+    "sport": "Football",
+    "country": "Germany",
+    "club": "Schalke 04",
+    "wikidataId": "Q1740225"
+  },
+  {
+    "id": "loris-karius",
+    "name": "Loris Karius",
+    "sport": "Football",
+    "country": "Germany",
+    "club": "Schalke 04",
+    "wikidataId": "Q339252"
+  },
+  {
+    "id": "johannes-siebeking",
+    "name": "Johannes Siebeking",
+    "sport": "Football",
+    "country": "Germany",
+    "club": "Schalke 04",
+    "wikidataId": "Q140855125"
+  },
+  {
+    "id": "timo-becker",
+    "name": "Timo Becker",
+    "sport": "Football",
+    "country": "Germany",
+    "club": "Schalke 04",
+    "wikidataId": "Q77080530"
+  },
+  {
+    "id": "robin-gosens",
+    "name": "Robin Gosens",
+    "sport": "Football",
+    "country": "Germany",
+    "club": "Schalke 04",
+    "wikidataId": "Q15644548"
+  },
+  {
+    "id": "nikola-katic",
+    "name": "Nikola Katic",
+    "sport": "Football",
+    "country": "Bosnia and Herzegovina",
+    "club": "Schalke 04",
+    "wikidataId": "Q27957334"
+  },
+  {
+    "id": "maximilian-wober",
+    "name": "Maximilian Wöber",
+    "sport": "Football",
+    "country": "Austria",
+    "club": "Schalke 04",
+    "wikidataId": "Q22951388"
+  },
+  {
+    "id": "hasan-kurucay",
+    "name": "Hasan Kurucay",
+    "sport": "Football",
+    "country": "Türkiye",
+    "club": "Schalke 04",
+    "wikidataId": "Q47003664"
+  },
+  {
+    "id": "adrian-gantenbein",
+    "name": "Adrian Gantenbein",
+    "sport": "Football",
+    "country": "Switzerland",
+    "club": "Schalke 04",
+    "wikidataId": "Q113371053"
+  },
+  {
+    "id": "vitalie-becker",
+    "name": "Vitalie Becker",
+    "sport": "Football",
+    "country": "Germany",
+    "club": "Schalke 04",
+    "wikidataId": "Q135554272"
+  },
+  {
+    "id": "mert-can-ayhan",
+    "name": "Mert Can Ayhan",
+    "sport": "Football",
+    "country": "Türkiye",
+    "club": "Schalke 04",
+    "wikidataId": null
+  },
+  {
+    "id": "mika-khadr",
+    "name": "Mika Khadr",
+    "sport": "Football",
+    "country": "Germany",
+    "club": "Schalke 04",
+    "wikidataId": null
+  },
+  {
+    "id": "janik-bachmann",
+    "name": "Janik Bachmann",
+    "sport": "Football",
+    "country": "Germany",
+    "club": "Schalke 04",
+    "wikidataId": "Q40785106"
+  },
+  {
+    "id": "finn-porath",
+    "name": "Finn Porath",
+    "sport": "Football",
+    "country": "Germany",
+    "club": "Schalke 04",
+    "wikidataId": "Q26212027"
+  },
+  {
+    "id": "ron-schallenberg",
+    "name": "Ron Schallenberg",
+    "sport": "Football",
+    "country": "Germany",
+    "club": "Schalke 04",
+    "wikidataId": "Q97344688"
+  },
+  {
+    "id": "dejan-ljubicic",
+    "name": "Dejan Ljubicic",
+    "sport": "Football",
+    "country": "Austria",
+    "club": "Schalke 04",
+    "wikidataId": "Q33131174"
+  },
+  {
+    "id": "junior-dina-ebimbe",
+    "name": "Junior Dina Ebimbe",
+    "sport": "Football",
+    "country": "Cameroon",
+    "club": "Schalke 04",
+    "wikidataId": "Q65951999"
+  },
+  {
+    "id": "adil-aouchiche",
+    "name": "Adil Aouchiche",
+    "sport": "Football",
+    "country": "Algeria",
+    "club": "Schalke 04",
+    "wikidataId": "Q63636233"
+  },
+  {
+    "id": "satoshi-tanaka",
+    "name": "Satoshi Tanaka",
+    "sport": "Football",
+    "country": "Japan",
+    "club": "Schalke 04",
+    "wikidataId": "Q113957638"
+  },
+  {
+    "id": "soufian-el-faouzi",
+    "name": "Soufian El-Faouzi",
+    "sport": "Football",
+    "country": "Morocco",
+    "club": "Schalke 04",
+    "wikidataId": null
+  },
+  {
+    "id": "edion-gashi",
+    "name": "Edion Gashi",
+    "sport": "Football",
+    "country": "Kosovo",
+    "club": "Schalke 04",
+    "wikidataId": null
+  },
+  {
+    "id": "luca-vozar",
+    "name": "Luca Vozar",
+    "sport": "Football",
+    "country": "Germany",
+    "club": "Schalke 04",
+    "wikidataId": "Q140855128"
+  },
+  {
+    "id": "moussa-sylla",
+    "name": "Moussa Sylla",
+    "sport": "Football",
+    "country": "Mali",
+    "club": "Schalke 04",
+    "wikidataId": "Q52765781"
+  },
+  {
+    "id": "edin-dzeko",
+    "name": "Edin Dzeko",
+    "sport": "Football",
+    "country": "Bosnia and Herzegovina",
+    "club": "Schalke 04",
+    "wikidataId": "Q153786"
+  },
+  {
+    "id": "kenan-karaman",
+    "name": "Kenan Karaman",
+    "sport": "Football",
+    "country": "Türkiye",
+    "club": "Schalke 04",
+    "wikidataId": "Q15901932"
+  },
+  {
+    "id": "hwang-hee-chan",
+    "name": "Hwang Hee-Chan",
+    "sport": "Football",
+    "country": "South Korea",
+    "club": "Schalke 04",
+    "wikidataId": "Q18551518"
+  },
+  {
+    "id": "bryan-lasme",
+    "name": "Bryan Lasme",
+    "sport": "Football",
+    "country": "France",
+    "club": "Schalke 04",
+    "wikidataId": "Q45162869"
+  },
+  {
+    "id": "junior-adamu",
+    "name": "Junior Adamu",
+    "sport": "Football",
+    "country": "Austria",
+    "club": "Schalke 04",
+    "wikidataId": "Q58170823"
+  },
+  {
+    "id": "emil-hojlund",
+    "name": "Emil Höjlund",
+    "sport": "Football",
+    "country": "Denmark",
+    "club": "Schalke 04",
+    "wikidataId": "Q120802868"
+  },
+  {
+    "id": "jean-paul-ndiaye",
+    "name": "Jean-Paul N'Diaye",
+    "sport": "Football",
+    "country": "Unknown",
+    "club": "Schalke 04",
+    "wikidataId": null
+  },
+  {
+    "id": "oliver-baumann",
+    "name": "Oliver Baumann",
+    "sport": "Football",
+    "country": "Germany",
+    "club": "TSG Hoffenheim",
+    "wikidataId": "Q129116"
+  },
+  {
+    "id": "luca-philipp",
+    "name": "Luca Philipp",
+    "sport": "Football",
+    "country": "Germany",
+    "club": "TSG Hoffenheim",
+    "wikidataId": "Q98106393"
+  },
+  {
+    "id": "lukas-petersson",
+    "name": "Lúkas Petersson",
+    "sport": "Football",
+    "country": "Iceland",
+    "club": "TSG Hoffenheim",
+    "wikidataId": "Q124670649"
+  },
+  {
+    "id": "vladimir-coufal",
+    "name": "Vladimír Coufal",
+    "sport": "Football",
+    "country": "Czechia",
+    "club": "TSG Hoffenheim",
+    "wikidataId": "Q15113326"
+  },
+  {
+    "id": "bernardo",
+    "name": "Bernardo",
+    "sport": "Football",
+    "country": "Brazil",
+    "club": "TSG Hoffenheim",
+    "wikidataId": "Q15521306"
+  },
+  {
+    "id": "koki-machida",
+    "name": "Koki Machida",
+    "sport": "Football",
+    "country": "Japan",
+    "club": "TSG Hoffenheim",
+    "wikidataId": "Q22910803"
+  },
+  {
+    "id": "ozan-kabak",
+    "name": "Ozan Kabak",
+    "sport": "Football",
+    "country": "Türkiye",
+    "club": "TSG Hoffenheim",
+    "wikidataId": "Q53280628"
+  },
+  {
+    "id": "valentin-gendrey",
+    "name": "Valentin Gendrey",
+    "sport": "Football",
+    "country": "France",
+    "club": "TSG Hoffenheim",
+    "wikidataId": "Q60050172"
+  },
+  {
+    "id": "albian-hajdari",
+    "name": "Albian Hajdari",
+    "sport": "Football",
+    "country": "Kosovo",
+    "club": "TSG Hoffenheim",
+    "wikidataId": "Q99694316"
+  },
+  {
+    "id": "alexander-prass",
+    "name": "Alexander Prass",
+    "sport": "Football",
+    "country": "Austria",
+    "club": "TSG Hoffenheim",
+    "wikidataId": "Q62006510"
+  },
+  {
+    "id": "robin-hranac",
+    "name": "Robin Hranác",
+    "sport": "Football",
+    "country": "Czechia",
+    "club": "TSG Hoffenheim",
+    "wikidataId": "Q107647351"
+  },
+  {
+    "id": "mats-rots",
+    "name": "Mats Rots",
+    "sport": "Football",
+    "country": "Netherlands",
+    "club": "TSG Hoffenheim",
+    "wikidataId": "Q121746385"
+  },
+  {
+    "id": "natnael-abraha",
+    "name": "Natnael Abraha",
+    "sport": "Football",
+    "country": "Germany",
+    "club": "TSG Hoffenheim",
+    "wikidataId": "Q140855102"
+  },
+  {
+    "id": "valentin-lassig",
+    "name": "Valentin Lässig",
+    "sport": "Football",
+    "country": "Germany",
+    "club": "TSG Hoffenheim",
+    "wikidataId": "Q142086361"
+  },
+  {
+    "id": "sean-dulic",
+    "name": "Sean Dulic",
+    "sport": "Football",
+    "country": "Unknown",
+    "club": "TSG Hoffenheim",
+    "wikidataId": "Q131983290"
+  },
+  {
+    "id": "tristan-spranger",
+    "name": "Tristan Spranger",
+    "sport": "Football",
+    "country": "Unknown",
+    "club": "TSG Hoffenheim",
+    "wikidataId": null
+  },
+  {
+    "id": "klaus-gjasula",
+    "name": "Klaus Gjasula",
+    "sport": "Football",
+    "country": "Albania",
+    "club": "TSG Hoffenheim",
+    "wikidataId": "Q20631116"
+  },
+  {
+    "id": "wouter-burger",
+    "name": "Wouter Burger",
+    "sport": "Football",
+    "country": "Netherlands",
+    "club": "TSG Hoffenheim",
+    "wikidataId": "Q53998229"
+  },
+  {
+    "id": "patrick-wimmer",
+    "name": "Patrick Wimmer",
+    "sport": "Football",
+    "country": "Austria",
+    "club": "TSG Hoffenheim",
+    "wikidataId": "Q65948837"
+  },
+  {
+    "id": "bambase-conte",
+    "name": "Bambasé Conté",
+    "sport": "Football",
+    "country": "Germany",
+    "club": "TSG Hoffenheim",
+    "wikidataId": "Q123409527"
+  },
+  {
+    "id": "leon-avdullahu",
+    "name": "Leon Avdullahu",
+    "sport": "Football",
+    "country": "Kosovo",
+    "club": "TSG Hoffenheim",
+    "wikidataId": "Q123575103"
+  },
+  {
+    "id": "luis-engelns",
+    "name": "Luis Engelns",
+    "sport": "Football",
+    "country": "Germany",
+    "club": "TSG Hoffenheim",
+    "wikidataId": "Q135875446"
+  },
+  {
+    "id": "nathan-de-cat",
+    "name": "Nathan De Cat",
+    "sport": "Football",
+    "country": "Belgium",
+    "club": "TSG Hoffenheim",
+    "wikidataId": "Q124416502"
+  },
+  {
+    "id": "cajetan-lenz",
+    "name": "Cajetan Lenz",
+    "sport": "Football",
+    "country": "Germany",
+    "club": "TSG Hoffenheim",
+    "wikidataId": "Q135678341"
+  },
+  {
+    "id": "juan-tiago-esteban-poller",
+    "name": "Juan Tiago Esteban Poller",
+    "sport": "Football",
+    "country": "Unknown",
+    "club": "TSG Hoffenheim",
+    "wikidataId": "Q142081712"
+  },
+  {
+    "id": "oskar-hencke",
+    "name": "Oskar Hencke",
+    "sport": "Football",
+    "country": "Unknown",
+    "club": "TSG Hoffenheim",
+    "wikidataId": null
+  },
+  {
+    "id": "andrej-kramaric",
+    "name": "Andrej Kramaric",
+    "sport": "Football",
+    "country": "Croatia",
+    "club": "TSG Hoffenheim",
+    "wikidataId": "Q502898"
+  },
+  {
+    "id": "adam-hlozek",
+    "name": "Adam Hlozek",
+    "sport": "Football",
+    "country": "Czechia",
+    "club": "TSG Hoffenheim",
+    "wikidataId": "Q59782306"
+  },
+  {
+    "id": "tim-lemperle",
+    "name": "Tim Lemperle",
+    "sport": "Football",
+    "country": "Germany",
+    "club": "TSG Hoffenheim",
+    "wikidataId": "Q96678433"
+  },
+  {
+    "id": "fisnik-asllani",
+    "name": "Fisnik Asllani",
+    "sport": "Football",
+    "country": "Kosovo",
+    "club": "TSG Hoffenheim",
+    "wikidataId": "Q109653419"
+  },
+  {
+    "id": "adam-daghim",
+    "name": "Adam Daghim",
+    "sport": "Football",
+    "country": "Denmark",
+    "club": "TSG Hoffenheim",
+    "wikidataId": "Q112970825"
+  },
+  {
+    "id": "max-moerstedt",
+    "name": "Max Moerstedt",
+    "sport": "Football",
+    "country": "Germany",
+    "club": "TSG Hoffenheim",
+    "wikidataId": "Q113510031"
+  },
+  {
+    "id": "jykese-fields",
+    "name": "Jykese Fields",
+    "sport": "Football",
+    "country": "Unknown",
+    "club": "TSG Hoffenheim",
+    "wikidataId": "Q140472795"
+  },
+  {
+    "id": "muhammed-yasin-batuhan-zor",
+    "name": "Muhammed Yasin Batuhan Zor",
+    "sport": "Football",
+    "country": "Unknown",
+    "club": "TSG Hoffenheim",
+    "wikidataId": "Q141496690"
+  },
+  {
+    "id": "lion-wagenbach",
+    "name": "Lion Wagenbach",
+    "sport": "Football",
+    "country": "Unknown",
+    "club": "TSG Hoffenheim",
+    "wikidataId": null
+  },
+  {
+    "id": "fabian-bredlow",
+    "name": "Fabian Bredlow",
+    "sport": "Football",
+    "country": "Germany",
+    "club": "VfB Stuttgart",
+    "wikidataId": "Q16519559"
+  },
+  {
+    "id": "marius-funk",
+    "name": "Marius Funk",
+    "sport": "Football",
+    "country": "Germany",
+    "club": "VfB Stuttgart",
+    "wikidataId": "Q20743348"
+  },
+  {
+    "id": "stefan-drljaca",
+    "name": "Stefan Drljaca",
+    "sport": "Football",
+    "country": "Germany",
+    "club": "VfB Stuttgart",
+    "wikidataId": "Q104520730"
+  },
+  {
+    "id": "dennis-seimen",
+    "name": "Dennis Seimen",
+    "sport": "Football",
+    "country": "Germany",
+    "club": "VfB Stuttgart",
+    "wikidataId": "Q114825196"
+  },
+  {
+    "id": "maximilian-mittelstadt",
+    "name": "Maximilian Mittelstädt",
+    "sport": "Football",
+    "country": "Germany",
+    "club": "VfB Stuttgart",
+    "wikidataId": "Q22998602"
+  },
+  {
+    "id": "dan-axel-zagadou",
+    "name": "Dan-Axel Zagadou",
+    "sport": "Football",
+    "country": "France",
+    "club": "VfB Stuttgart",
+    "wikidataId": "Q30131952"
+  },
+  {
+    "id": "jeff-chabot",
+    "name": "Jeff Chabot",
+    "sport": "Football",
+    "country": "Germany",
+    "club": "VfB Stuttgart",
+    "wikidataId": "Q39082971"
+  },
+  {
+    "id": "josha-vagnoman",
+    "name": "Josha Vagnoman",
+    "sport": "Football",
+    "country": "Germany",
+    "club": "VfB Stuttgart",
+    "wikidataId": "Q50384596"
+  },
+  {
+    "id": "leonidas-stergiou",
+    "name": "Leonidas Stergiou",
+    "sport": "Football",
+    "country": "Switzerland",
+    "club": "VfB Stuttgart",
+    "wikidataId": "Q64009619"
+  },
+  {
+    "id": "ramon-hendriks",
+    "name": "Ramon Hendriks",
+    "sport": "Football",
+    "country": "Netherlands",
+    "club": "VfB Stuttgart",
+    "wikidataId": "Q56306162"
+  },
+  {
+    "id": "lorenz-assignon",
+    "name": "Lorenz Assignon",
+    "sport": "Football",
+    "country": "France",
+    "club": "VfB Stuttgart",
+    "wikidataId": "Q108199499"
+  },
+  {
+    "id": "ameen-al-dakhil",
+    "name": "Ameen Al Dakhil",
+    "sport": "Football",
+    "country": "Belgium",
+    "club": "VfB Stuttgart",
+    "wikidataId": "Q98546080"
+  },
+  {
+    "id": "luca-jaquez",
+    "name": "Luca Jaquez",
+    "sport": "Football",
+    "country": "Switzerland",
+    "club": "VfB Stuttgart",
+    "wikidataId": "Q122160785"
+  },
+  {
+    "id": "finn-jeltsch",
+    "name": "Finn Jeltsch",
+    "sport": "Football",
+    "country": "Germany",
+    "club": "VfB Stuttgart",
+    "wikidataId": "Q118859259"
+  },
+  {
+    "id": "maximilian-herwerth",
+    "name": "Maximilian Herwerth",
+    "sport": "Football",
+    "country": "Germany",
+    "club": "VfB Stuttgart",
+    "wikidataId": "Q123641559"
+  },
+  {
+    "id": "yanik-spalt",
+    "name": "Yanik Spalt",
+    "sport": "Football",
+    "country": "Austria",
+    "club": "VfB Stuttgart",
+    "wikidataId": "Q136384878"
+  },
+  {
+    "id": "grischa-promel",
+    "name": "Grischa Prömel",
+    "sport": "Football",
+    "country": "Germany",
+    "club": "VfB Stuttgart",
+    "wikidataId": "Q20436216"
+  },
+  {
+    "id": "atakan-karazor",
+    "name": "Atakan Karazor",
+    "sport": "Football",
+    "country": "Türkiye",
+    "club": "VfB Stuttgart",
+    "wikidataId": "Q47487632"
+  },
+  {
+    "id": "nikolas-nartey",
+    "name": "Nikolas Nartey",
+    "sport": "Football",
+    "country": "Denmark",
+    "club": "VfB Stuttgart",
+    "wikidataId": "Q43780652"
+  },
+  {
+    "id": "chris-fuhrich",
+    "name": "Chris Führich",
+    "sport": "Football",
+    "country": "Germany",
+    "club": "VfB Stuttgart",
+    "wikidataId": "Q45369082"
+  },
+  {
+    "id": "angelo-stiller",
+    "name": "Angelo Stiller",
+    "sport": "Football",
+    "country": "Germany",
+    "club": "VfB Stuttgart",
+    "wikidataId": "Q68676722"
+  },
+  {
+    "id": "bilal-el-khannouss",
+    "name": "Bilal El Khannouss",
+    "sport": "Football",
+    "country": "Morocco",
+    "club": "VfB Stuttgart",
+    "wikidataId": "Q105955374"
+  },
+  {
+    "id": "jarzinho-malanga",
+    "name": "Jarzinho Malanga",
+    "sport": "Football",
+    "country": "Germany",
+    "club": "VfB Stuttgart",
+    "wikidataId": "Q118611564"
+  },
+  {
+    "id": "ertugrul-yigit",
+    "name": "Ertugrul Yigit",
+    "sport": "Football",
+    "country": "Germany",
+    "club": "VfB Stuttgart",
+    "wikidataId": "Q140855156"
+  },
+  {
+    "id": "ermedin-demirovic",
+    "name": "Ermedin Demirovic",
+    "sport": "Football",
+    "country": "Bosnia and Herzegovina",
+    "club": "VfB Stuttgart",
+    "wikidataId": "Q47067481"
+  },
+  {
+    "id": "deniz-undav",
+    "name": "Deniz Undav",
+    "sport": "Football",
+    "country": "Germany",
+    "club": "VfB Stuttgart",
+    "wikidataId": "Q55955918"
+  },
+  {
+    "id": "jamie-leweling",
+    "name": "Jamie Leweling",
+    "sport": "Football",
+    "country": "Germany",
+    "club": "VfB Stuttgart",
+    "wikidataId": "Q65964628"
+  },
+  {
+    "id": "tiago-tomas",
+    "name": "Tiago Tomás",
+    "sport": "Football",
+    "country": "Portugal",
+    "club": "VfB Stuttgart",
+    "wikidataId": "Q96793422"
+  },
+  {
+    "id": "dzenan-pejcinovic",
+    "name": "Dzenan Pejcinovic",
+    "sport": "Football",
+    "country": "Germany",
+    "club": "VfB Stuttgart",
+    "wikidataId": "Q114868096"
+  },
+  {
+    "id": "leo-sauer",
+    "name": "Leo Sauer",
+    "sport": "Football",
+    "country": "Slovakia",
+    "club": "VfB Stuttgart",
+    "wikidataId": "Q118515513"
+  },
+  {
+    "id": "justin-diehl",
+    "name": "Justin Diehl",
+    "sport": "Football",
+    "country": "Germany",
+    "club": "VfB Stuttgart",
+    "wikidataId": "Q116294228"
+  },
+  {
+    "id": "markus-kolke",
+    "name": "Markus Kolke",
+    "sport": "Football",
+    "country": "Germany",
+    "club": "Werder Bremen",
+    "wikidataId": "Q15834084"
+  },
+  {
+    "id": "alexander-schlager",
+    "name": "Alexander Schlager",
+    "sport": "Football",
+    "country": "Austria",
+    "club": "Werder Bremen",
+    "wikidataId": "Q20745286"
+  },
+  {
+    "id": "karl-hein",
+    "name": "Karl Hein",
+    "sport": "Football",
+    "country": "Estonia",
+    "club": "Werder Bremen",
+    "wikidataId": "Q1729801"
+  },
+  {
+    "id": "stefan-smarkalev",
+    "name": "Stefan Smarkalev",
+    "sport": "Football",
+    "country": "Bulgaria",
+    "club": "Werder Bremen",
+    "wikidataId": "Q134442870"
+  },
+  {
+    "id": "mitchell-weiser",
+    "name": "Mitchell Weiser",
+    "sport": "Football",
+    "country": "Germany",
+    "club": "Werder Bremen",
+    "wikidataId": "Q694852"
+  },
+  {
+    "id": "niklas-stark",
+    "name": "Niklas Stark",
+    "sport": "Football",
+    "country": "Germany",
+    "club": "Werder Bremen",
+    "wikidataId": "Q3341549"
+  },
+  {
+    "id": "marco-friedl",
+    "name": "Marco Friedl",
+    "sport": "Football",
+    "country": "Austria",
+    "club": "Werder Bremen",
+    "wikidataId": "Q28692516"
+  },
+  {
+    "id": "amos-pieper",
+    "name": "Amos Pieper",
+    "sport": "Football",
+    "country": "Germany",
+    "club": "Werder Bremen",
+    "wikidataId": "Q61640976"
+  },
+  {
+    "id": "felix-agu",
+    "name": "Felix Agu",
+    "sport": "Football",
+    "country": "Nigeria",
+    "club": "Werder Bremen",
+    "wikidataId": "Q52357690"
+  },
+  {
+    "id": "olivier-deman",
+    "name": "Olivier Deman",
+    "sport": "Football",
+    "country": "Belgium",
+    "club": "Werder Bremen",
+    "wikidataId": "Q69496466"
+  },
+  {
+    "id": "oskar-wojcik",
+    "name": "Oskar Wójcik",
+    "sport": "Football",
+    "country": "Poland",
+    "club": "Werder Bremen",
+    "wikidataId": "Q135811091"
+  },
+  {
+    "id": "arthur",
+    "name": "Arthur",
+    "sport": "Football",
+    "country": "Brazil",
+    "club": "Werder Bremen",
+    "wikidataId": "Q1778168"
+  },
+  {
+    "id": "ndiaye-moussa",
+    "name": "N'Diaye Moussa",
+    "sport": "Football",
+    "country": "Senegal",
+    "club": "Werder Bremen",
+    "wikidataId": null
+  },
+  {
+    "id": "mick-schmetgens",
+    "name": "Mick Schmetgens",
+    "sport": "Football",
+    "country": "Germany",
+    "club": "Werder Bremen",
+    "wikidataId": "Q135393092"
+  },
+  {
+    "id": "mats-heitmann",
+    "name": "Mats Heitmann",
+    "sport": "Football",
+    "country": "Germany",
+    "club": "Werder Bremen",
+    "wikidataId": "Q140855163"
+  },
+  {
+    "id": "jens-stage",
+    "name": "Jens Stage",
+    "sport": "Football",
+    "country": "Denmark",
+    "club": "Werder Bremen",
+    "wikidataId": "Q24901052"
+  },
+  {
+    "id": "ludovit-reis",
+    "name": "Ludovit Reis",
+    "sport": "Football",
+    "country": "Netherlands",
+    "club": "Werder Bremen",
+    "wikidataId": "Q41779982"
+  },
+  {
+    "id": "senne-lynen",
+    "name": "Senne Lynen",
+    "sport": "Football",
+    "country": "Belgium",
+    "club": "Werder Bremen",
+    "wikidataId": "Q48291946"
+  },
+  {
+    "id": "youri-regeer",
+    "name": "Youri Regeer",
+    "sport": "Football",
+    "country": "Netherlands",
+    "club": "Werder Bremen",
+    "wikidataId": "Q86072107"
+  },
+  {
+    "id": "skelly-alvero",
+    "name": "Skelly Alvero",
+    "sport": "Football",
+    "country": "France",
+    "club": "Werder Bremen",
+    "wikidataId": "Q114842149"
+  },
+  {
+    "id": "chuki",
+    "name": "Chuki",
+    "sport": "Football",
+    "country": "Spain",
+    "club": "Werder Bremen",
+    "wikidataId": "Q130223651"
+  },
+  {
+    "id": "dariusz-stalmach",
+    "name": "Dariusz Stalmach",
+    "sport": "Football",
+    "country": "Poland",
+    "club": "Werder Bremen",
+    "wikidataId": "Q110890452"
+  },
+  {
+    "id": "darwin-kaan-soylu",
+    "name": "Darwin Kaan Soylu",
+    "sport": "Football",
+    "country": "Unknown",
+    "club": "Werder Bremen",
+    "wikidataId": null
+  },
+  {
+    "id": "niclas-fullkrug",
+    "name": "Niclas Füllkrug",
+    "sport": "Football",
+    "country": "Germany",
+    "club": "Werder Bremen",
+    "wikidataId": "Q326159"
+  },
+  {
+    "id": "cedric-itten",
+    "name": "Cedric Itten",
+    "sport": "Football",
+    "country": "Switzerland",
+    "club": "Werder Bremen",
+    "wikidataId": "Q22965497"
+  },
+  {
+    "id": "marco-grull",
+    "name": "Marco Grüll",
+    "sport": "Football",
+    "country": "Austria",
+    "club": "Werder Bremen",
+    "wikidataId": "Q61869848"
+  },
+  {
+    "id": "eren-dinkci",
+    "name": "Eren Dinkci",
+    "sport": "Football",
+    "country": "Türkiye",
+    "club": "Werder Bremen",
+    "wikidataId": "Q98169045"
+  },
+  {
+    "id": "keke-topp",
+    "name": "Keke Topp",
+    "sport": "Football",
+    "country": "Germany",
+    "club": "Werder Bremen",
+    "wikidataId": "Q109925006"
+  },
+  {
+    "id": "justin-njinmah",
+    "name": "Justin Njinmah",
+    "sport": "Football",
+    "country": "Germany",
+    "club": "Werder Bremen",
+    "wikidataId": "Q110610689"
+  },
+  {
+    "id": "salim-musah",
+    "name": "Salim Musah",
+    "sport": "Football",
+    "country": "Germany",
+    "club": "Werder Bremen",
+    "wikidataId": "Q135393007"
+  },
+  {
+    "id": "kenny-quetant",
+    "name": "Kenny Quetant",
+    "sport": "Football",
+    "country": "France",
+    "club": "Werder Bremen",
+    "wikidataId": "Q137970998"
+  },
+  {
+    "id": "paul-bright-max-erevbenagie",
+    "name": "Paul Bright Max Erevbenagie",
+    "sport": "Football",
+    "country": "Unknown",
+    "club": "Werder Bremen",
+    "wikidataId": "Q140855166"
   }
 ]

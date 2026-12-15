@@ -765,6 +765,18 @@ async function main() {
   const roster = JSON.parse(fs.readFileSync(rosterPath, "utf8"))
   console.log(`Roster: ${roster.length} athletes`)
 
+  const onlyMissing = process.argv.includes("--only-missing")
+  const existingById = new Map()
+  if (onlyMissing && fs.existsSync(outPath)) {
+    const prev = JSON.parse(fs.readFileSync(outPath, "utf8"))
+    for (const athlete of prev.athletes || []) {
+      existingById.set(athlete.id, athlete)
+    }
+    console.log(
+      `--only-missing: reusing ${existingById.size} athletes from ${path.basename(outPath)}`
+    )
+  }
+
   if (!fs.existsSync(titleCatalogPath)) {
     throw new Error(
       `Missing ${titleCatalogPath}. Run: python3 scripts/build-title-catalog.py`
@@ -783,14 +795,23 @@ async function main() {
     `ATP rows: ${atp.size}, F1 drivers: ${f1.size}, NBA/WNBA: ${nba.size}, Football scorers: ${football.size}`
   )
 
-  for (const athlete of roster) {
+  const workRoster = onlyMissing
+    ? roster.filter((a) => !existingById.has(a.id))
+    : roster
+  console.log(
+    onlyMissing
+      ? `Fetching metrics for ${workRoster.length} new athletes`
+      : `Fetching metrics for full roster (${workRoster.length})`
+  )
+
+  for (const athlete of workRoster) {
     if (!athlete.wikidataId) {
       athlete.wikidataId = await resolveWikidataId(athlete.name, athlete.sport)
       console.log(`Resolved ${athlete.name} -> ${athlete.wikidataId}`)
     }
   }
 
-  const ids = roster.map((a) => a.wikidataId).filter(Boolean)
+  const ids = workRoster.map((a) => a.wikidataId).filter(Boolean)
   const entities = await fetchEntities(ids)
 
   const allAwardIds = []
@@ -810,8 +831,8 @@ async function main() {
   const wikiExtracts = await fetchWikipediaExtracts(wikiTitles)
   console.log(`Wikipedia extracts: ${wikiExtracts.size}`)
 
-  const enriched = []
-  for (const athlete of roster) {
+  const enrichedNew = []
+  for (const athlete of workRoster) {
     const entity = athlete.wikidataId ? entities[athlete.wikidataId] : null
     const awardIds = claimValues(entity, "P166")
       .map((v) => v.id)
@@ -942,7 +963,7 @@ async function main() {
 
     const youtubeChannelId = extractYoutubeChannelId(entity)
 
-    enriched.push({
+    enrichedNew.push({
       ...athlete,
       wikipediaTitle: title,
       bio,
@@ -979,6 +1000,29 @@ async function main() {
     console.log(
       `Metrics ${athlete.name}: awards=${awards.length} majors=${majorAwardCount} peak=${peakMoment.year ?? "-"}/${peakMoment.game ? "game" : "-"} sitelinks=${sitelinks} pv=${pageviews90d} active=${activity.active}`
     )
+  }
+
+  const enriched = []
+  if (onlyMissing) {
+    for (const row of roster) {
+      const prev = existingById.get(row.id)
+      if (prev) {
+        enriched.push({
+          ...prev,
+          name: row.name,
+          sport: row.sport,
+          country: row.country ?? prev.country,
+          club: row.club ?? prev.club,
+          wikidataId: row.wikidataId || prev.wikidataId,
+        })
+      }
+    }
+    enriched.push(...enrichedNew)
+    console.log(
+      `Merged ${enriched.length - enrichedNew.length} existing + ${enrichedNew.length} new`
+    )
+  } else {
+    enriched.push(...enrichedNew)
   }
 
   const athletes = scoreRoster(enriched)
@@ -1043,6 +1087,7 @@ async function main() {
         usedFor: [
           "NBA & WNBA points-per-game leaders (current basketball standing)",
           "Premier League, La Liga, Bundesliga, Serie A, Ligue 1, MLS, and UCL goal leaders (current football standing)",
+          "Bundesliga (ger.1) club rosters for squad import",
         ],
       },
     ],

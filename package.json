@@ -10,6 +10,7 @@
     "build-titles": "python3 scripts/build-title-catalog.py",
     "apply-peaks": "npm run build-titles && node scripts/apply-peak-moments.mjs",
     "expand-roster": "node scripts/expand-roster.mjs",
+    "import-bundesliga": "node scripts/import-bundesliga.mjs",
     "fetch-images": "node scripts/fetch-athlete-images.mjs",
     "shard-athletes": "node scripts/shard-athletes.mjs",
     "recompute-scores": "node scripts/recompute-scores.mjs",
