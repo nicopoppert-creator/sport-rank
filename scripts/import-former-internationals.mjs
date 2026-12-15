@@ -40,6 +40,13 @@ const NATIONS = {
     // Italy men/women
     teams: ["Q676899", "Q774242"],
   },
+  england: {
+    label: "England",
+    defaultCountry: "England",
+    source: "wikidata-english-former-internationals",
+    // England men/women
+    teams: ["Q47762", "Q204353"],
+  },
 }
 
 const key = (process.argv[2] || "").toLowerCase()
