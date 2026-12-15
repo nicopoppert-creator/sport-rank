@@ -19,7 +19,12 @@ import fs from "node:fs"
 import path from "node:path"
 import { fileURLToPath } from "node:url"
 
-import { FORMULA, SPORT_PEAK_AGE, scoreRoster } from "./lib/scoring.mjs"
+import {
+  FORMULA,
+  SPORT_PEAK_AGE,
+  resolveCareerSpan,
+  scoreRoster,
+} from "./lib/scoring.mjs"
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url))
 const root = path.join(__dirname, "..")
@@ -429,6 +434,22 @@ function extractPeakWorldRank(entity) {
     if (best === null || rank < best) best = rank
   }
   return best
+}
+
+/** Earliest elite-career start: work-period start (P2031) or first team start (P54/P580). */
+function extractCareerStartYear(entity) {
+  const workStart = claimValues(entity, "P2031")[0]
+  const fromWork = parseWikiYear(workStart)
+  let earliestTeam = null
+  for (const claim of entity?.claims?.P54 || []) {
+    const start = claim.qualifiers?.P580?.[0]?.datavalue?.value
+    const year = parseWikiYear(start)
+    if (year != null && (earliestTeam === null || year < earliestTeam)) {
+      earliestTeam = year
+    }
+  }
+  if (fromWork != null && earliestTeam != null) return Math.min(fromWork, earliestTeam)
+  return fromWork ?? earliestTeam
 }
 
 /**
@@ -874,8 +895,7 @@ async function main() {
       birthYear: year,
     })
     const age = year ? new Date().getUTCFullYear() - year : null
-    // Longevity proxy: years since age 18, capped.
-    const careerYears = age ? Math.max(0, Math.min(age - 18, 30)) : 0
+    const careerStartYear = extractCareerStartYear(entity)
 
     let worldRank = null
     let worldRankPoints = null
@@ -962,6 +982,16 @@ async function main() {
     }
 
     const youtubeChannelId = extractYoutubeChannelId(entity)
+    const span = resolveCareerSpan(
+      {
+        birthYear: year,
+        age,
+        active: activity.active,
+        careerStartYear,
+        careerEndYear: activity.careerEndYear,
+      },
+      athlete.sport
+    )
 
     enrichedNew.push({
       ...athlete,
@@ -981,7 +1011,9 @@ async function main() {
         pageviews90d,
         birthYear: year,
         age,
-        careerYears,
+        careerStartYear: span.careerStartYear,
+        careerYears: span.activeCareerYears,
+        activeCareerYears: span.activeCareerYears,
         worldRank,
         worldRankPoints,
         worldRankSource,

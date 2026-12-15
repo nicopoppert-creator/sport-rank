@@ -38,7 +38,7 @@ Separate index for cultural and commercial weight — **not** Peak:
 | 40% | Brand power (`data/brand-catalog.json`, e.g. Jordan Brand = 100) |
 | 22% | Notability (Wikidata sitelinks) |
 | 15% | Public attention (English Wikipedia pageviews, ~90 days) |
-| 10% | Longevity (years since age 18, capped at 30) |
+| 10% | Career longevity (active elite years × career level from standing/majors) |
 | 13% | Soft sporting influence (majors + peak standing) |
 
 Athletes without a curated brand entry get a soft sitelinks proxy **capped below mega-brands**, so recent Wikipedia traffic cannot outrank Jordan Brand. Sort by **Sports Icon** when you want fame and commercial gravity, not pure sporting rank.

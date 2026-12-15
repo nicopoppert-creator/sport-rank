@@ -73,6 +73,74 @@ export const SPORT_PEAK_AGE = {
   NASCAR: 32,
 }
 
+/** Typical age when a pro/elite career begins — used when Wikidata has no start year. */
+export const SPORT_DEBUT_AGE = {
+  Football: 17,
+  Tennis: 16,
+  Basketball: 19,
+  Athletics: 18,
+  Swimming: 16,
+  "Alpine Skiing": 18,
+  "Formula 1": 20,
+  MMA: 20,
+  Boxing: 19,
+  Cycling: 19,
+  Golf: 20,
+  Gymnastics: 14,
+  Volleyball: 18,
+  Handball: 18,
+  Cricket: 19,
+  Baseball: 20,
+  "American Football": 21,
+  Rugby: 19,
+  "Ice Hockey": 19,
+  "Figure Skating": 15,
+  Badminton: 17,
+  "Table Tennis": 16,
+  Judo: 18,
+  Diving: 16,
+  Biathlon: 19,
+  "Cross-Country Skiing": 19,
+  NASCAR: 21,
+}
+
+/**
+ * Active career span: start of elite career → retirement (or now if still active).
+ * Prefers Wikidata careerStartYear / careerEndYear; otherwise sport debut age + birth.
+ */
+export function resolveCareerSpan(
+  metrics,
+  sport,
+  nowYear = new Date().getUTCFullYear()
+) {
+  const debutAge = SPORT_DEBUT_AGE[sport] ?? 18
+  const birth = metrics.birthYear
+  const start =
+    metrics.careerStartYear ??
+    (birth != null && Number.isFinite(birth) ? birth + debutAge : null)
+
+  let end = metrics.careerEndYear
+  if (end == null) {
+    if (metrics.active) end = nowYear
+    else if (birth != null && metrics.age != null) end = birth + metrics.age
+  }
+
+  let activeCareerYears = 0
+  if (start != null && end != null && end >= start) {
+    activeCareerYears = Math.max(0, Math.min(40, end - start))
+  } else if (metrics.careerYears) {
+    // Legacy fallback from older snapshots.
+    activeCareerYears = Math.max(0, Math.min(40, metrics.careerYears))
+  }
+
+  return {
+    careerStartYear: start,
+    careerEndYear: end,
+    activeCareerYears,
+    debutAge,
+  }
+}
+
 export const FORMULA = {
   overall:
     "Peak and Current are pure sporting indexes (titles, world standing, competitive awards, live form). Sports Icon is a separate cultural score for popularity, reach, and influence — it never feeds Peak or Current.",
@@ -81,9 +149,9 @@ export const FORMULA = {
   current:
     "Active athletes only (retired = —). With a live ATP/F1/ESPN feed, Current is mostly that standing (70%) plus soft age-curve form and title pedigree — no pageview nudge and no harsh age ceiling that ignores the live rank. Without a live feed, Current = peak standing × sport age curve. Always capped at Peak.",
   icon:
-    "Sports Icon is cultural/commercial weight — not Peak. Brand power (40%, curated catalog e.g. Jordan Brand) leads, then notability/sitelinks (22%), recent pageviews (15%), longevity (10%), and soft sporting influence (13%). Recent Wikipedia traffic alone cannot outrank the largest athlete brands.",
+    "Sports Icon is cultural/commercial weight — not Peak. Brand power (40%, curated catalog e.g. Jordan Brand) leads, then notability/sitelinks (22%), recent pageviews (15%), career longevity (10%), and soft sporting influence (13%). Recent Wikipedia traffic alone cannot outrank the largest athlete brands.",
   normalization:
-    "Awards, major points, sitelinks, and pageviews use log1p min-max across the roster. Longevity uses linear min-max. Standing uses log rank conversion. Brand uses curated scores (or a capped sitelinks proxy).",
+    "Awards, major points, sitelinks, and pageviews use log1p min-max across the roster. Active career years use linear min-max. Standing uses log rank conversion. Brand uses curated scores (or a capped sitelinks proxy). Longevity blends career length with career level.",
   dimensions: {
     standing:
       "Peak: best Wikidata P1352, else majors + awards (no fame). Current: live rank or age-curved peak standing.",
@@ -96,7 +164,8 @@ export const FORMULA = {
     notability: "Wikidata sitelinks — Sports Icon (global recognition).",
     attention:
       "Wikipedia pageviews (~90 days) — Sports Icon only; lower weight so retired mega-brands are not beaten by short-term traffic.",
-    longevity: "Years since age 18 (capped at 30) — Sports Icon cultural staying power, not Peak.",
+    longevity:
+      "Active career span × level: years from elite debut to retirement (or now if active), weighted with peak standing/majors so a long top-level career beats a long lower-level one.",
   },
 }
 
@@ -165,10 +234,11 @@ export function scoreAthlete(athlete, index, norms) {
     majorScores,
     notabilityScores,
     attentionScores,
-    longevityScores,
+    careerYearScores,
   } = norms
 
   const metrics = athlete.metrics
+  const span = resolveCareerSpan(metrics, athlete.sport)
   const currentStandingFromRank = rankToScore(
     metrics.worldRank,
     metrics.rankListSize
@@ -188,6 +258,15 @@ export function scoreAthlete(athlete, index, norms) {
 
   const brand = brandScoreFor(athlete.id, notabilityScores[index], norms.brandCatalog)
 
+  // Longevity = how long they competed at a high level (not "years since turning 18").
+  const careerLevel = clampScore(
+    peakStanding * 0.55 + majorScores[index] * 0.45
+  )
+  const longevity = weightedScore([
+    [careerYearScores[index], 0.55],
+    [careerLevel, 0.45],
+  ])
+
   const skills = {
     standing: peakStanding,
     accolades: awardScores[index],
@@ -195,7 +274,7 @@ export function scoreAthlete(athlete, index, norms) {
     brand: brand.score,
     notability: notabilityScores[index],
     attention: attentionScores[index],
-    longevity: longevityScores[index],
+    longevity,
   }
 
   // Pure sporting Peak — majors + standing only.
@@ -210,7 +289,7 @@ export function scoreAthlete(athlete, index, norms) {
     [brand.score, 0.4],
     [notabilityScores[index], 0.22],
     [attentionScores[index], 0.15],
-    [longevityScores[index], 0.1],
+    [longevity, 0.1],
     [majorScores[index], 0.08],
     [peakStanding, 0.05],
   ])
@@ -322,10 +401,12 @@ export function scoreAthlete(athlete, index, norms) {
         "Wikimedia Pageviews API — Sports Icon only; lower weight than brand power",
     },
     longevity: {
-      metric: "career_years_proxy",
-      value: metrics.careerYears,
+      metric: "active_career_years_x_level",
+      value: span.activeCareerYears,
       source:
-        "Years since age 18 from Wikidata birth date, capped at 30 — Sports Icon only",
+        span.careerStartYear != null && span.careerEndYear != null
+          ? `Active career ${span.careerStartYear}–${span.careerEndYear} (${span.activeCareerYears} yrs) × level from peak standing/majors`
+          : `Active career ~${span.activeCareerYears} yrs (debut age ≈ ${span.debutAge}) × level from peak standing/majors`,
     },
   }
 
@@ -342,6 +423,11 @@ export function scoreAthlete(athlete, index, norms) {
     statusReason: metrics.statusReason,
     metrics: {
       ...metrics,
+      careerStartYear: span.careerStartYear,
+      careerEndYear: metrics.careerEndYear ?? (metrics.active ? null : span.careerEndYear),
+      careerYears: span.activeCareerYears,
+      activeCareerYears: span.activeCareerYears,
+      careerLevel,
       primeAge: peakAge,
       formFactor: Number(formFactor.toFixed(3)),
       brandScore: brand.score,
@@ -351,12 +437,13 @@ export function scoreAthlete(athlete, index, norms) {
 }
 
 export function scoreRoster(athletes) {
+  const spans = athletes.map((a) => resolveCareerSpan(a.metrics, a.sport))
   const norms = {
     awardScores: logMinMax(athletes.map((a) => a.metrics.awardCount)),
     majorScores: logMinMax(athletes.map((a) => a.metrics.majorPoints)),
     notabilityScores: logMinMax(athletes.map((a) => a.metrics.sitelinks)),
     attentionScores: logMinMax(athletes.map((a) => a.metrics.pageviews90d)),
-    longevityScores: linearMinMax(athletes.map((a) => a.metrics.careerYears)),
+    careerYearScores: linearMinMax(spans.map((s) => s.activeCareerYears)),
     brandCatalog: loadBrandCatalog(),
   }
 

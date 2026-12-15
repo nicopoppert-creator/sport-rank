@@ -19,6 +19,12 @@ export type AthleteMetrics = {
   birthYear: number | null
   age: number | null
   careerYears: number
+  /** Elite debut year when known / inferred. */
+  careerStartYear?: number | null
+  /** Years from elite debut to retirement (or now if active). */
+  activeCareerYears?: number
+  /** Peak standing/majors blend used inside longevity. */
+  careerLevel?: number
   worldRank: number | null
   worldRankPoints: number | null
   worldRankSource: string | null
@@ -96,7 +102,7 @@ export const SKILL_LABELS: Record<SkillKey, string> = {
   brand: "Brand Power",
   notability: "Notability",
   attention: "Public Attention",
-  longevity: "Longevity",
+  longevity: "Career Longevity",
 }
 
 export const SPORT_SKILL_KEYS: SportSkillKey[] = [
