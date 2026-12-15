@@ -1,10 +1,10 @@
 {
   "name": "feldindex",
-  "version": "0.2.0",
+  "version": "0.2.1",
   "private": true,
   "scripts": {
     "dev": "next dev --hostname 127.0.0.1 --port 3417",
-    "build": "node scripts/assert-no-athletes-api.mjs && next build && node scripts/migrate.mjs",
+    "build": "node scripts/assert-no-athletes-api.mjs && node -e \"console.log('FIELD_INDEX_BUILD=0.2.1-shards')\" && next build && node scripts/migrate.mjs",
     "start": "next start --hostname 127.0.0.1 --port 3417",
     "lint": "eslint",
     "build-titles": "python3 scripts/build-title-catalog.py",
