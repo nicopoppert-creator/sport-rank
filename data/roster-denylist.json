@@ -1,0 +1,27 @@
+{
+  "ids": [
+    "george-h-w-bush",
+    "george-w-bush",
+    "gerald-ford",
+    "sean-connery",
+    "samuel-beckett",
+    "bing-crosby",
+    "antony-garrett-lisi",
+    "larry-smith",
+    "sprent-dabwido",
+    "marina-kaljurand"
+  ],
+  "wikidataIds": [
+    "Q23505",
+    "Q207",
+    "Q9582",
+    "Q4573",
+    "Q37327",
+    "Q72984",
+    "Q2600403",
+    "Q3218104",
+    "Q57543",
+    "Q439111"
+  ],
+  "note": "People who appear in Wikidata with a sport occupation but are not Field Index athletes (politicians, actors, writers, etc.)."
+}

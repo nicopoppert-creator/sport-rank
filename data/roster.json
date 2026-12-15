@@ -6400,14 +6400,6 @@
     "wikidataId": "Q4599"
   },
   {
-    "id": "sean-connery",
-    "name": "Sean Connery",
-    "sport": "Football",
-    "country": "United Kingdom",
-    "club": null,
-    "wikidataId": "Q4573"
-  },
-  {
     "id": "rachel-brown",
     "name": "Rachel Brown",
     "sport": "Football",
@@ -11128,14 +11120,6 @@
     "wikidataId": "Q10233"
   },
   {
-    "id": "samuel-beckett",
-    "name": "Samuel Beckett",
-    "sport": "Cricket",
-    "country": "France",
-    "club": null,
-    "wikidataId": "Q37327"
-  },
-  {
     "id": "nawaz-sharif",
     "name": "Nawaz Sharif",
     "sport": "Cricket",
@@ -11704,28 +11688,12 @@
     "wikidataId": "Q50604"
   },
   {
-    "id": "george-h-w-bush",
-    "name": "George H. W. Bush",
-    "sport": "Baseball",
-    "country": "United States",
-    "club": null,
-    "wikidataId": "Q23505"
-  },
-  {
     "id": "colin-kaepernick",
     "name": "Colin Kaepernick",
     "sport": "Baseball",
     "country": "United States",
     "club": null,
     "wikidataId": "Q82496"
-  },
-  {
-    "id": "bing-crosby",
-    "name": "Bing Crosby",
-    "sport": "Baseball",
-    "country": "United States",
-    "club": null,
-    "wikidataId": "Q72984"
   },
   {
     "id": "yogi-berra",
@@ -11950,14 +11918,6 @@
     "country": "United Kingdom",
     "club": null,
     "wikidataId": "Q176596"
-  },
-  {
-    "id": "george-w-bush",
-    "name": "George W. Bush",
-    "sport": "Rugby",
-    "country": "United States",
-    "club": null,
-    "wikidataId": "Q207"
   },
   {
     "id": "jacques-chaban-delmas",
@@ -13032,30 +12992,6 @@
     "wikidataId": "Q435974"
   },
   {
-    "id": "antony-garrett-lisi",
-    "name": "Antony Garrett Lisi",
-    "sport": "Surfing",
-    "country": "United States",
-    "club": null,
-    "wikidataId": "Q2600403"
-  },
-  {
-    "id": "gerald-ford",
-    "name": "Gerald Ford",
-    "sport": "Wrestling",
-    "country": "United States",
-    "club": null,
-    "wikidataId": "Q9582"
-  },
-  {
-    "id": "larry-smith",
-    "name": "Larry Smith",
-    "sport": "Wrestling",
-    "country": "Canada",
-    "club": null,
-    "wikidataId": "Q3218104"
-  },
-  {
     "id": "lionel-conacher",
     "name": "Lionel Conacher",
     "sport": "Wrestling",
@@ -13134,14 +13070,6 @@
     "country": "Germany",
     "club": null,
     "wikidataId": "Q84308"
-  },
-  {
-    "id": "sprent-dabwido",
-    "name": "Sprent Dabwido",
-    "sport": "Weightlifting",
-    "country": "Nauru",
-    "club": null,
-    "wikidataId": "Q57543"
   },
   {
     "id": "vasily-alekseyev",
@@ -13382,14 +13310,6 @@
     "country": "Peru",
     "club": null,
     "wikidataId": "Q436378"
-  },
-  {
-    "id": "marina-kaljurand",
-    "name": "Marina Kaljurand",
-    "sport": "Badminton",
-    "country": "Estonia",
-    "club": null,
-    "wikidataId": "Q439111"
   },
   {
     "id": "monika-fasungova",

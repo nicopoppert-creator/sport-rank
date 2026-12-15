@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T22:16:21.790Z",
+  "generatedAt": "2026-12-15T07:09:45.712Z",
   "formula": {
     "overall": "Peak is a career-high index. Current is an age-adjusted form estimate for active athletes and is forced below peak after prime age — pageview fame alone cannot keep veterans at all-time level.",
     "peak": "Peak averages peak standing, accolades, majors, notability, a full prime-era signal (100), and longevity. Majors use a curated title catalog (FIFA/UEFA/NBA/ATP/etc.) plus Wikidata. Peak standing uses P1352 when present; otherwise notability+majors+awards. Sorted by peakScore. Each athlete also carries a bio plus peak year / signature game when sources allow.",
@@ -113,5 +113,5 @@
     "part-020.json",
     "part-021.json"
   ],
-  "athleteCount": 1702
+  "athleteCount": 1692
 }

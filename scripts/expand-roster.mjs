@@ -8,7 +8,23 @@ import { fileURLToPath } from "node:url"
 
 const root = path.join(path.dirname(fileURLToPath(import.meta.url)), "..")
 const rosterPath = path.join(root, "data", "roster.json")
+const denylistPath = path.join(root, "data", "roster-denylist.json")
 const UA = "FieldIndex/1.0 (roster expansion; https://cursor.com)"
+
+/** Exclude politicians so college-sport presidents don't enter the ranking. */
+function withAthleteGuards(query) {
+  const guard = `
+        FILTER NOT EXISTS { ?item wdt:P106 wd:Q82955 } # politician
+        FILTER NOT EXISTS { ?item wdt:P39 ?position } # held public office
+  `
+  if (query.includes("FILTER NOT EXISTS { ?item wdt:P106 wd:Q82955 }")) {
+    return query
+  }
+  return query.replace(
+    /SERVICE wikibase:label/i,
+    `${guard}        SERVICE wikibase:label`
+  )
+}
 
 const SPORT_QUERIES = [
   {
@@ -346,7 +362,15 @@ async function sparql(query) {
 }
 
 async function main() {
-  const roster = JSON.parse(fs.readFileSync(rosterPath, "utf8"))
+  const denylist = fs.existsSync(denylistPath)
+    ? JSON.parse(fs.readFileSync(denylistPath, "utf8"))
+    : { ids: [], wikidataIds: [] }
+  const blockedIds = new Set(denylist.ids || [])
+  const blockedQids = new Set(denylist.wikidataIds || [])
+
+  let roster = JSON.parse(fs.readFileSync(rosterPath, "utf8")).filter(
+    (a) => !blockedIds.has(a.id) && !blockedQids.has(a.wikidataId)
+  )
   const byQid = new Set(roster.map((a) => a.wikidataId).filter(Boolean))
   const byId = new Set(roster.map((a) => a.id))
   let added = 0
@@ -355,7 +379,7 @@ async function main() {
     process.stdout.write(`Query ${sportQuery.sport}... `)
     let data
     try {
-      data = await sparql(sportQuery.query)
+      data = await sparql(withAthleteGuards(sportQuery.query))
     } catch (error) {
       console.log(`failed: ${error.message}`)
       await new Promise((r) => setTimeout(r, 2000))
@@ -365,10 +389,11 @@ async function main() {
     for (const row of data.results?.bindings || []) {
       const qid = qidFromUri(row.item?.value)
       const name = row.itemLabel?.value
-      if (!qid || !name || name.includes("Q") && /^Q\d+$/.test(name)) continue
+      if (!qid || !name || (name.includes("Q") && /^Q\d+$/.test(name))) continue
+      if (blockedQids.has(qid)) continue
       if (byQid.has(qid)) continue
       let id = slugify(name)
-      if (!id) continue
+      if (!id || blockedIds.has(id)) continue
       if (byId.has(id)) id = `${id}-${qid.toLowerCase()}`
       if (byId.has(id)) continue
       const country =
