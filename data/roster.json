@@ -75663,5 +75663,113 @@
     "club": null,
     "wikidataId": "Q3588751",
     "source": "wikidata-french-former-internationals"
+  },
+  {
+    "id": "lilian-thuram",
+    "name": "Lilian Thuram",
+    "sport": "Football",
+    "country": "France",
+    "club": null,
+    "wikidataId": "Q180326",
+    "source": "wikidata-french-former-internationals"
+  },
+  {
+    "id": "marcel-desailly",
+    "name": "Marcel Desailly",
+    "sport": "Football",
+    "country": "Ghana",
+    "club": null,
+    "wikidataId": "Q193625",
+    "source": "wikidata-french-former-internationals"
+  },
+  {
+    "id": "willy-sagnol",
+    "name": "Willy Sagnol",
+    "sport": "Football",
+    "country": "France",
+    "club": null,
+    "wikidataId": "Q44513",
+    "source": "wikidata-french-former-internationals"
+  },
+  {
+    "id": "bernard-lama",
+    "name": "Bernard Lama",
+    "sport": "Football",
+    "country": "France",
+    "club": null,
+    "wikidataId": "Q314328",
+    "source": "wikidata-french-former-internationals"
+  },
+  {
+    "id": "eric-di-meco",
+    "name": "Éric Di Meco",
+    "sport": "Football",
+    "country": "France",
+    "club": null,
+    "wikidataId": "Q288169",
+    "source": "wikidata-french-former-internationals"
+  },
+  {
+    "id": "leonard-specht",
+    "name": "Léonard Specht",
+    "sport": "Football",
+    "country": "France",
+    "club": null,
+    "wikidataId": "Q979800",
+    "source": "wikidata-french-former-internationals"
+  },
+  {
+    "id": "michel-mezy",
+    "name": "Michel Mézy",
+    "sport": "Football",
+    "country": "France",
+    "club": null,
+    "wikidataId": "Q3310453",
+    "source": "wikidata-french-former-internationals"
+  },
+  {
+    "id": "jean-michel-larque",
+    "name": "Jean-Michel Larqué",
+    "sport": "Football",
+    "country": "France",
+    "club": null,
+    "wikidataId": "Q711645",
+    "source": "wikidata-french-former-internationals"
+  },
+  {
+    "id": "raymond-domenech",
+    "name": "Raymond Domenech",
+    "sport": "Football",
+    "country": "France",
+    "club": null,
+    "wikidataId": "Q192648",
+    "source": "wikidata-french-former-internationals"
+  },
+  {
+    "id": "jean-claude-lemoult",
+    "name": "Jean-Claude Lemoult",
+    "sport": "Football",
+    "country": "France",
+    "club": null,
+    "wikidataId": "Q929709",
+    "source": "wikidata-french-former-internationals"
+  },
+  {
+    "id": "adolphe-touffait",
+    "name": "Adolphe Touffait",
+    "sport": "Football",
+    "country": "France",
+    "club": null,
+    "wikidataId": "Q2824922",
+    "source": "wikidata-french-former-internationals"
+  },
+  {
+    "id": "georges-bayrou",
+    "name": "Georges Bayrou",
+    "sport": "Football",
+    "country": "France",
+    "club": null,
+    "wikidataId": "Q1508795",
+    "source": "wikidata-french-former-internationals"
   }
 ]

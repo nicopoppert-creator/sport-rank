@@ -59,8 +59,7 @@ SELECT DISTINCT ?item ?itemLabel ?countryLabel ?caps WHERE {
     FILTER NOT EXISTS { ?openStmt pq:P582 ?openEnd }
   }
   OPTIONAL { ?item wdt:P27 ?country . }
-  FILTER NOT EXISTS { ?item wdt:P106 wd:Q82955 }
-  FILTER NOT EXISTS { ?item wdt:P39 ?position }
+  # Keep capped internationals even if they later held office / activism roles.
   SERVICE wikibase:label { bd:serviceParam wikibase:language "en,fr,de". }
 }
 ORDER BY DESC(?caps) ASC(?itemLabel)
